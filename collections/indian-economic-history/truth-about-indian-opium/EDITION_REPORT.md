@@ -50,7 +50,7 @@
 
 ## 4. Structural Stitches, Flyleaf Filtering & Line-Wrap Audit
 
-- **Cross-Page Assembly**: `28` prose joins, `0` split footnotes stitched, `0` multi-page tables unified, `10` total footnotes.
+- **Cross-Page Assembly**: `29` prose joins, `0` split footnotes stitched, `0` multi-page tables unified, `10` total footnotes.
 - **Suppressed Non-Authorial / Scanner Residue Blocks (`30` — verify no epigraph/dedication was caught)**:
   - Leaf `1` `p0001-b0001` (`scanner_residue`): *"HV 5816 G7 1922"*
   - Leaf `1` `p0001-b0002` (`scanner_residue`): *"UC-NRLF $B 47 182"*

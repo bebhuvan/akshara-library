@@ -1,7 +1,7 @@
 {
   "version": "akshara-library-v1",
   "book_count": 67,
-  "total_tables": 1310,
+  "total_tables": 1308,
   "books": [
     {
       "book_id": "brief-history-indian-peoples",
@@ -523,12 +523,12 @@
       ],
       "publication_year": 1908,
       "collection": "indian-economic-history",
-      "edition_tier": "community",
-      "rubric_score": 86.0,
-      "pages": 430,
-      "tables_count": 2,
-      "footnotes_count": 296,
-      "archive_id": "tdl.46404-the-english-factories-in-india-1622-1623-a-calendar-of-documents-in-th",
+      "edition_tier": "machine_checked",
+      "rubric_score": 100.0,
+      "pages": 434,
+      "tables_count": 0,
+      "footnotes_count": 310,
+      "archive_id": "in.ernet.dli.2015.210931",
       "path": "collections/indian-economic-history/english-factories-india-1622-1623-vol-02"
     },
     {

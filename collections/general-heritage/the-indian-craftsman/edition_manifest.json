@@ -61,8 +61,8 @@
       {
         "id": "audit:scan_triage",
         "axis": "provenance",
-        "label": "Scan-Triaged: 21 fixes · 11 pp. checked",
-        "detail": "21 anchored emendation(s) applied; 11 machine re-read / scan-check page(s) in proof_ledger.json"
+        "label": "Scan-Triaged: 20 fixes · 12 pp. checked",
+        "detail": "20 anchored emendation(s) applied; 12 machine re-read / scan-check page(s) in proof_ledger.json"
       },
       {
         "id": "human:0pct",
@@ -126,8 +126,8 @@
       "open_hotspots": 0,
       "extracted_page_count": 153,
       "p1_proofed_page_count": 0,
-      "reread_page_count": 11,
-      "machine_reread_page_count": 11,
+      "reread_page_count": 12,
+      "machine_reread_page_count": 12,
       "human_verified_page_count": 0,
       "two_person_verified_page_count": 0,
       "unevidenced_stamp_count": 0,
@@ -137,6 +137,7 @@
         69,
         76,
         78,
+        84,
         85,
         93,
         94,
@@ -146,7 +147,7 @@
       ],
       "human_verified_pages": [],
       "stale_proof_page_count": 0,
-      "provenance_statement": "Machine-checked; 11 of 153 pages had flagged passages re-read against the scan; no pages yet checked by a person."
+      "provenance_statement": "Machine-checked; 12 of 153 pages had flagged passages re-read against the scan; no pages yet checked by a person."
     },
     "validation_summary": {
       "critical": 0,
@@ -155,7 +156,7 @@
       "total": 7
     },
     "corrections": {
-      "applied": 21,
+      "applied": 20,
       "unmatched": 0,
       "details": [
         {
@@ -218,13 +219,6 @@
           "correction_id": "craftsman-p0080-b0002-spurious-quote",
           "page_number": 80,
           "matched_block_id": "p0080-b0002",
-          "op": "set_text",
-          "status": "applied"
-        },
-        {
-          "correction_id": "craftsman-p0084-b0003-dup-is",
-          "page_number": 84,
-          "matched_block_id": "p0084-b0003",
           "op": "set_text",
           "status": "applied"
         },
@@ -395,8 +389,8 @@
         {
           "id": "audit:scan_triage",
           "axis": "provenance",
-          "label": "Scan-Triaged: 21 fixes · 11 pp. checked",
-          "detail": "21 anchored emendation(s) applied; 11 machine re-read / scan-check page(s) in proof_ledger.json"
+          "label": "Scan-Triaged: 20 fixes · 12 pp. checked",
+          "detail": "20 anchored emendation(s) applied; 12 machine re-read / scan-check page(s) in proof_ledger.json"
         },
         {
           "id": "human:0pct",

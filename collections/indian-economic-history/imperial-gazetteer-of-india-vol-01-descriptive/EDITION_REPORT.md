@@ -75,7 +75,7 @@
 
 ## 4. Structural Stitches, Flyleaf Filtering & Line-Wrap Audit
 
-- **Cross-Page Assembly**: `413` prose joins, `3` split footnotes stitched, `1` multi-page tables unified, `155` total footnotes.
+- **Cross-Page Assembly**: `415` prose joins, `3` split footnotes stitched, `1` multi-page tables unified, `155` total footnotes.
   - Stitched cross-page footnotes: p.153->p.154 (`1`), p.234->p.235 (`2`), p.567->p.568 (`1`)
 - **Suppressed Non-Authorial / Scanner Residue Blocks (`182` — verify no epigraph/dedication was caught)**:
   - Leaf `1` `p0001-b0001` (`scanner_residue`): *"UNIVERSITY OF TORONTO 3 1761 00114401 3"*

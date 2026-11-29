@@ -75,7 +75,7 @@
 
 ## 4. Structural Stitches, Flyleaf Filtering & Line-Wrap Audit
 
-- **Cross-Page Assembly**: `345` prose joins, `0` split footnotes stitched, `20` multi-page tables unified, `2` total footnotes.
+- **Cross-Page Assembly**: `346` prose joins, `0` split footnotes stitched, `20` multi-page tables unified, `2` total footnotes.
 - **Suppressed Non-Authorial / Scanner Residue Blocks (`136` — verify no epigraph/dedication was caught)**:
   - Leaf `3` `p0003-b0001` (`scanner_residue`): *"LIBRARY OF PRINCETON OCT 17 1913 THEOLOGICAL SEMINARY"*
   - Leaf `4` `p0004-b0001` (`scanner_residue`): *"Digitized by the Internet Archive in 2016"*

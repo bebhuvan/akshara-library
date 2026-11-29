@@ -4,10 +4,10 @@
 - **Publication Year**: 1908
 - **Imprint**: Oxford: Clarendon Press
 - **Collection**: `indian-economic-history`
-- **Edition Tier**: `community` (**86.0 / 100**)
+- **Edition Tier**: `machine_checked` (**100.0 / 100**)
 - **Read Online**: https://akshara.ink/books/english-factories-india-1622-1623-vol-02/
 - **Proofreading Desk**: https://proof.akshara.ink/#book/english-factories-india-1622-1623-vol-02
-- **Internet Archive Source**: https://archive.org/details/tdl.46404-the-english-factories-in-india-1622-1623-a-calendar-of-documents-in-th
+- **Internet Archive Source**: https://archive.org/details/in.ernet.dli.2015.210931
 
 ## Files in This Folder
 

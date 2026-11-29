@@ -18,7 +18,7 @@
 | **4. Orthographic, Script & Diacritics** | **25.0 / 25.0** | Clean (0 deductions) |
 
 ### Recommended Operator Next Actions
-- Ready to ship as Machine-Checked Edition (no open validator hotspots; 7.2% of pages re-read; 0.0% verified by a person toward Source-Certified).
+- Ready to ship as Machine-Checked Edition (no open validator hotspots; 7.8% of pages re-read; 0.0% verified by a person toward Source-Certified).
 
 ---
 
@@ -68,4 +68,4 @@
 
 - **Detected Scripts**: `latin`: 143,670 chars
 - **Distinct Non-ASCII Glyphs (`11` across `65` leaves)**: æ é ñ ü Ā ā ē ī ō ś ū
-- **Corrections Replayed**: `21` applied, `0` orphaned/unmatched
+- **Corrections Replayed**: `20` applied, `0` orphaned/unmatched

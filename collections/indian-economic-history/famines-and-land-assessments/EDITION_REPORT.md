@@ -69,7 +69,7 @@
 
 ## 4. Structural Stitches, Flyleaf Filtering & Line-Wrap Audit
 
-- **Cross-Page Assembly**: `228` prose joins, `4` split footnotes stitched, `7` multi-page tables unified, `62` total footnotes.
+- **Cross-Page Assembly**: `229` prose joins, `4` split footnotes stitched, `7` multi-page tables unified, `62` total footnotes.
   - Stitched cross-page footnotes: p.132->p.133 (`1`), p.310->p.311 (`Note`), p.314->p.315 (`Note`), p.314->p.315 (`*`)
 - **Suppressed Non-Authorial / Scanner Residue Blocks (`44` — verify no epigraph/dedication was caught)**:
   - Leaf `1` `p0001-b0001` (`scanner_residue`): *"ASIA"*

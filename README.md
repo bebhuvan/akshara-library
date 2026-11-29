@@ -1,6 +1,6 @@
 # Akshara Public-Domain Digital Library (`akshara-library`)
 
-**67 full scholarly editions · 1310 structured CSV/JSON statistical tables · CC BY 4.0**
+**67 full scholarly editions · 1308 structured CSV/JSON statistical tables · CC BY 4.0**
 
 Every edition in this repository is compiled from camera-original Archive.org JP2 scans with 100% diplomatic orthographic fidelity.
 
@@ -69,7 +69,7 @@ Typeset EPUB 3 (`<book_id>.epub`), Print PDF (`<book_id>.pdf`), and de-blotted `
 | [The Economic History of India Under Early British Rule](collections/indian-economic-history/economic-history-india-early-british-dutt/README.md) | Romesh Chunder Dutt | 1906 | `community` | 96.0 | 27 |
 | [The Economic Life of a Bengal District](collections/indian-economic-history/economic-life-bengal-district-faridpur-1916/README.md) | J. C. Jack | 1916 | `machine_checked` | 100.0 | 20 |
 | [The English Factories in India, 1618–1621](collections/indian-economic-history/english-factories-india-1618-1621-vol-01/README.md) | William Foster | 1906 | `machine_checked` | 100.0 | 5 |
-| [The English Factories in India, 1622–1623](collections/indian-economic-history/english-factories-india-1622-1623-vol-02/README.md) | William Foster | 1908 | `community` | 86.0 | 2 |
+| [The English Factories in India, 1622–1623](collections/indian-economic-history/english-factories-india-1622-1623-vol-02/README.md) | William Foster | 1908 | `machine_checked` | 100.0 | 0 |
 | [The English Factories in India, 1624–1629](collections/indian-economic-history/english-factories-india-1624-1629-vol-03/README.md) | William Foster | 1909 | `community` | 100.0 | 1 |
 | [The English Factories in India, 1630–1633](collections/indian-economic-history/english-factories-india-1630-1633-vol-04/README.md) | William Foster | 1910 | `machine_checked` | 100.0 | 1 |
 | [The English Factories in India, 1634–1636](collections/indian-economic-history/english-factories-india-1634-1636-vol-05/README.md) | William Foster | 1911 | `machine_checked` | 100.0 | 0 |

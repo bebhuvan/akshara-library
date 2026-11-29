@@ -1,77 +1,53 @@
 # Community Proofreader's Field Guide — *The English Factories in India, 1622–1623*
 
-Welcome! You do **not** need to read all 430 leaves from start to finish to make a lasting scholarly contribution. Automated validators and cross-witness checks have narrowed the highest-value places needing human eyes into **four focused missions** below.
+Welcome! You do **not** need to read all 431 leaves from start to finish to make a lasting scholarly contribution. Automated validators and cross-witness checks have narrowed the highest-value places needing human eyes into **four focused missions** below.
 
-- **Current Edition Score**: **86.0 / 100** (`community`)
-- **Human Leaf Sign-Off Progress**: **0 / 430** leaves verified
-- **Original Camera Scans**: [Internet Archive (`tdl.46404-the-english-factories-in-india-1622-1623-a-calendar-of-documents-in-th`)](https://archive.org/details/tdl.46404-the-english-factories-in-india-1622-1623-a-calendar-of-documents-in-th)
+- **Current Edition Score**: **100.0 / 100** (`machine_checked`)
+- **Human Leaf Sign-Off Progress**: **0 / 431** leaves verified
+- **Original Camera Scans**: [Internet Archive (`in.ernet.dli.2015.210931`)](https://archive.org/details/in.ernet.dli.2015.210931)
 
 ---
 
 ## Mission 1 — Statistical Ledgers & Numerical Checks
 
-- **Sideways Broadside Tables to Eyeball**: PDF leaf(s) `395` were printed rotated 90° and auto-oriented.
+All statistical tables and numerical witnesses currently reconcile cleanly!
 
 ---
 
 ## Mission 2 — Footnotes, Cross-Page Stitches & Structure
 
-- [ ] Leaves **28 -> 29**: Confirm cross-page footnote `1` joins smoothly across the page turn.
-- [ ] Leaves **55 -> 56**: Confirm cross-page footnote `1` joins smoothly across the page turn.
-- [ ] Leaves **136 -> 137**: Confirm cross-page footnote `1` joins smoothly across the page turn.
-- [ ] Leaves **283 -> 284**: Confirm cross-page footnote `2` joins smoothly across the page turn.
-- [ ] Leaves **290 -> 291**: Confirm cross-page footnote `3` joins smoothly across the page turn.
+- [ ] Leaves **30 -> 31**: Confirm cross-page footnote `1` joins smoothly across the page turn.
+- [ ] Leaves **57 -> 58**: Confirm cross-page footnote `1` joins smoothly across the page turn.
+- [ ] Leaves **138 -> 139**: Confirm cross-page footnote `1` joins smoothly across the page turn.
+- [ ] Leaves **292 -> 293**: Confirm cross-page footnote `3` joins smoothly across the page turn.
 
 ---
 
 ## Mission 3 — Faded Ink (`<unclear>`), Diacritics & Hyphenation
 
-- [ ] Leaf **67**: Page 67: the reader's output held invisible control characters, which were removed.
-- [ ] Leaf **83**: Uncertain glyph reading marked <unclear>Etemaddoulet</unclear>.
-- [ ] Leaf **83**: Uncertain glyph reading marked <unclear>troubles in Burania</unclear>.
-- [ ] Leaf **83**: Uncertain glyph reading marked <unclear>upon the news thereof</unclear>.
-- [ ] Leaf **83**: Uncertain glyph reading marked <unclear>which came to the recepte of your</unclear>.
-- [ ] Leaf **83**: Uncertain glyph reading marked <unclear>Prince, and him her was</unclear>.
-- [ ] Leaf **83**: Uncertain glyph reading marked <unclear>order], and so from thence</unclear>.
-- [ ] Leaf **83**: Uncertain glyph reading marked <unclear>but findinge it soe</unclear>.
-- [ ] Leaf **83**: Uncertain glyph reading marked <unclear>troubles, and through the Princes</unclear>.
-- [ ] Leaf **83**: Uncertain glyph reading marked <unclear>pursute and the late murther of</unclear>.
-- [ ] Leaf **83**: Uncertain glyph reading marked <unclear>much hubbub as</unclear>.
-- [ ] Leaf **83**: Uncertain glyph reading marked <unclear>every day to increase, which at present is in</unclear>.
-- [ ] Leaf **83**: Uncertain glyph reading marked <unclear>with the Wazeer [or part of it] is</unclear>.
-- [ ] Leaf **83**: Uncertain glyph reading marked <unclear>cannot yet feare we</unclear>.
-- [ ] Leaf **83**: Uncertain glyph reading marked <unclear>untill express comittance</unclear>.
-- [ ] Leaf **83**: Uncertain glyph reading marked <unclear>Lapoora botto (if granted)</unclear>.
-- [ ] Leaf **83**: Uncertain glyph reading marked <unclear>which will require</unclear>.
-- [ ] Leaf **83**: Uncertain glyph reading marked <unclear>not granted untill</unclear>.
-- [ ] Leaf **83**: Uncertain glyph reading marked <unclear>come to agreement or</unclear>.
-- [ ] Leaf **83**: Uncertain glyph reading marked <unclear>or howe farr we</unclear>.
-- [ ] Leaf **83**: Uncertain glyph reading marked <unclear>again in questione</unclear>.
-- [ ] Leaf **83**: Uncertain glyph reading marked <unclear>resolutione</unclear>.
-- [ ] Leaf **102**: Out-of-alphabet Latin character U+0120 LATIN CAPITAL LETTER G WITH DOT ABOVE (likely meant 'Ī').
-- [ ] Leaf **121**: Uncertain glyph reading marked <unclear>...</unclear>.
-- [ ] Leaf **121**: Uncertain glyph reading marked <unclear>...</unclear>.
-- [ ] Leaf **9** (`p0009-b0003`): Faded ink `<unclear>had been</unclear>` in *"…had been reinforced by the English f…"*
-- [ ] Leaf **9** (`p0009-b0003`): Faded ink `<unclear>well-nigh hopeless.</unclear>` in *"…leet further resistance was well-nigh hopeless. In response to his overture…"*
-- [ ] Leaf **9** (`p0009-b0003`): Faded ink `<unclear>Monnox</unclear>` in *"…his overtures for a parley, Monnox went on shore to negotiate…"*
-- [ ] Leaf **83** (`p0083-b0003`): Faded ink `<unclear>Etemaddoulet</unclear>` in *"…resone of the late death of Etemaddoulet, which in that familye hath…"*
-- [ ] Leaf **83** (`p0083-b0003`): Faded ink `<unclear>troubles in Burania</unclear>` in *"…amilye hath occationed late troubles in Burania, espetially in Assuff Chonn…"*
-- [ ] Leaf **83** (`p0083-b0003`): Faded ink `<unclear>upon the news thereof</unclear>` in *"…Assuff Chonn his sonne. And upon the news thereof Mr. Banggam speeded your le…"*
-- [ ] Leaf **83** (`p0083-b0003`): Faded ink `<unclear>which came to the recepte of your</unclear>` in *"…anggam speeded your letters which came to the recepte of your Governours testymonyall let…"*
-- [ ] Leaf **83** (`p0083-b0003`): Faded ink `<unclear>Prince, and him her was</unclear>` in *"…testymonyall letters to the Prince, and him her was to solicite a nishane [nish…"*
-- [ ] Leaf **83** (`p0083-b0003`): Faded ink `<unclear>order], and so from thence</unclear>` in *"…solicite a nishane [nishān, order], and so from thence to Assuff Chon in our behal…"*
-- [ ] Leaf **83** (`p0083-b0003`): Faded ink `<unclear>but findinge it soe</unclear>` in *"…Assuff Chon in our behalfe, but findinge it soe difficultye at that instant…"*
-- [ ] Leaf **83** (`p0083-b0003`): Faded ink `<unclear>troubles, and through the Princes</unclear>` in *"…ficultye at that instant of troubles, and through the Princes then absence in [sic] pursu…"*
-- [ ] Leaf **83** (`p0083-b0003`): Faded ink `<unclear>pursute and the late murther of</unclear>` in *"…inces then absence in [sic] pursute and the late murther of Sultan Casserowe, which hat…"*
-- [ ] Leaf **83** (`p0083-b0003`): Faded ink `<unclear>much hubbub as</unclear>` in *"…Casserowe, which hath bred much hubbub as well then as here in Agra,…"*
-- [ ] Leaf **83** (`p0083-b0003`): Faded ink `<unclear>every day to increase, which at present is in</unclear>` in *"…here in Agra, and is likely every day to increase, which at present is in Congera,1 but Mr. Younge wi…"*
-- [ ] Leaf **83** (`p0083-b0003`): Faded ink `<unclear>with the Wazeer [or part of it] is</unclear>` in *"…in Congera,1 but Mr. Younge with the Wazeer [or part of it] is kept in Lahore. Soe that we…"*
-- [ ] Leaf **83** (`p0083-b0003`): Faded ink `<unclear>cannot yet feare we</unclear>` in *"…ept in Lahore. Soe that wee cannot yet feare we shall a longe tyme be quitt…"*
-- [ ] Leaf **83** (`p0083-b0003`): Faded ink `<unclear>untill express comittance</unclear>` in *"…be quitt of these troubles untill express comittance comes from lesker, whether…"*
-- [ ] Leaf **83** (`p0083-b0003`): Faded ink `<unclear>Lapoora botto (if granted)</unclear>` in *"…es from lesker, whether the Lapoora botto (if granted) must goe, and answere retor…"*
-- [ ] Leaf **83** (`p0083-b0003`): Faded ink `<unclear>which will require</unclear>` in *"…and answere retorne before which will require tyme, all loste to us, and…"*
-- [ ] Leaf **83** (`p0083-b0003`): Faded ink `<unclear>not granted untill</unclear>` in *"…oste to us, and then hapely not granted untill satisfaxtione made these Sy…"*
-- [ ] **Compound Hyphen Spot-Check**: Verify whether the author hyphenates `strenuously` (leaf 8), `relegated` (leaf 12), `withdrawing` (leaf 18), `battleground` (leaf 22), `affectionate` (leaf 23), `strengthening` (leaf 25), `consternation` (leaf 29), `cashbox` (leaf 38), `Vangerlee` (leaf 46), `complymentall` (leaf 49), `contrye` (leaf 55), `Cottonwool` (leaf 62), `Costake` (leaf 70), `com-m` (leaf 72), `unhumanly` (leaf 77).
+- [ ] Leaf **30**: Token 'Pasha' appears without diacritics here, whereas this volume consistently prints 'Pāshā' (11 occurrences).
+- [ ] Leaf **50**: Token 'Samana' appears without diacritics here, whereas this volume consistently prints 'Samāna' (18 occurrences).
+- [ ] Leaf **114**: Token 'Gurdas' appears without diacritics here, whereas this volume consistently prints 'Gurdās' (8 occurrences).
+- [ ] Leaf **117**: 'ï' (U+00EF LATIN SMALL LETTER I WITH DIAERESIS) appears only 1 time(s) in this book, here in 'followïnge'.
+- [ ] Leaf **137**: Token 'Handia' appears without diacritics here, whereas this volume consistently prints 'Handiā' (4 occurrences).
+- [ ] Leaf **143**: Token 'Thome' appears without diacritics here, whereas this volume consistently prints 'Thomé' (4 occurrences).
+- [ ] Leaf **152**: Token 'Mahmud' appears without diacritics here, whereas this volume consistently prints 'Mahmūd' (41 occurrences).
+- [ ] Leaf **163**: 'ç' (U+00E7 LATIN SMALL LETTER C WITH CEDILLA) appears only 2 time(s) in this book, here in 'mestiço,'.
+- [ ] Leaf **166**: Token 'Gurdas' appears without diacritics here, whereas this volume consistently prints 'Gurdās' (8 occurrences).
+- [ ] Leaf **169**: 'à' (U+00E0 LATIN SMALL LETTER A WITH GRAVE) appears only 1 time(s) in this book, here in 'càrry'.
+- [ ] Leaf **174**: 'ē' (U+0113 LATIN SMALL LETTER E WITH MACRON) appears only 2 time(s) in this book, here in 'Puthushēri'.
+- [ ] Leaf **222**: Token 'Shiraz' appears without diacritics here, whereas this volume consistently prints 'Shīrāz' (5 occurrences).
+- [ ] Leaf **272**: 'á' (U+00E1 LATIN SMALL LETTER A WITH ACUTE) appears only 2 time(s) in this book, here in 'páo'.
+- [ ] Leaf **313**: 'ũ' (U+0169 LATIN SMALL LETTER U WITH TILDE) appears only 1 time(s) in this book, here in 'dodarũ,'.
+- [ ] Leaf **318**: Page 318 has inline note callout(s) [] vs. labelled footnote(s) ['1'].
+- [ ] Leaf **325**: Token 'Biana' appears without diacritics here, whereas this volume consistently prints 'Biāna' (4 occurrences).
+- [ ] Leaf **351**: 'ṭ' (U+1E6D LATIN SMALL LETTER T WITH DOT BELOW) appears only 1 time(s) in this book, here in 'Daiṭa,'.
+- [ ] Leaf **405**: Token 'Mukim' appears without diacritics here, whereas this volume consistently prints 'Mukīm' (5 occurrences).
+- [ ] Leaf **413**: 'ç' (U+00E7 LATIN SMALL LETTER C WITH CEDILLA) appears only 2 time(s) in this book, here in 'Mestiço,'.
+- [ ] Leaf **416**: 'Ō' (U+014C LATIN CAPITAL LETTER O WITH MACRON) appears only 1 time(s) in this book, here in 'Ōlai'.
+- [ ] Leaf **417**: 'á' (U+00E1 LATIN SMALL LETTER A WITH ACUTE) appears only 2 time(s) in this book, here in 'Páo'.
+- [ ] Leaf **419**: 'ē' (U+0113 LATIN SMALL LETTER E WITH MACRON) appears only 2 time(s) in this book, here in 'Puthushēri.'.
+- [ ] **Compound Hyphen Spot-Check**: Verify whether the author hyphenates `strenuously` (leaf 10), `relegated` (leaf 14), `withdrawing` (leaf 20), `battleground` (leaf 24), `affectionate` (leaf 25), `strengthening` (leaf 27), `consternation` (leaf 31), `cashbox` (leaf 40), `Vangerlee` (leaf 48), `complymentall` (leaf 51), `contrye` (leaf 57), `Cottonwool` (leaf 64), `Costake` (leaf 72), `com-m` (leaf 74), `unhumanly` (leaf 79).
 
 ---
 
@@ -81,10 +57,10 @@ Pick any short section below in the Proofing Studio, compare against the scan, a
 
 | Section | PDF Leaves | Leaves | Open Hotspots | Verified |
 | :--- | :---: | ---: | ---: | ---: |
-| Frontmatter | `1–3` | 3 | 0 | 0 / 3 |
-| PREFACE | `4–5` | 2 | 0 | 0 / 2 |
-| INTRODUCTION | `6–39` | 34 | 1 | 0 / 34 |
-| The English Factories in India, 1622 | `40–218` | 179 | 174 | 0 / 179 |
-| The English Factories in India, 1623 | `218–386` | 169 | 150 | 0 / 169 |
-| ADDENDUM TO PREVIOUS VOLUME | `387–387` | 1 | 0 | 0 / 1 |
-| INDEX | `388–430` | 43 | 63 | 0 / 43 |
+| Frontmatter | `3–5` | 3 | 0 | 0 / 3 |
+| PREFACE | `6–7` | 2 | 0 | 0 / 2 |
+| INTRODUCTION | `8–41` | 34 | 1 | 0 / 34 |
+| The English Factories in India, 1622 | `42–220` | 179 | 10 | 0 / 179 |
+| The English Factories in India, 1623 | `220–388` | 169 | 6 | 0 / 169 |
+| ADDENDUM TO PREVIOUS VOLUME | `389–389` | 1 | 0 | 0 / 1 |
+| INDEX | `390–434` | 43 | 5 | 0 / 43 |
