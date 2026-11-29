@@ -8,13 +8,13 @@ Every edition in this repository is compiled from camera-original Archive.org JP
 
 ```text
 collections/<collection>/<book_id>/
-  README.md              # Overview & direct release links
+  README.md              # Overview, proofing link & direct release links
+  audit/                 # Raw proofreading & audit trail (dossier, corrections, scan_checks, proof_ledger)
   EDITORIAL_NOTE.md      # Source scan SHA-256 & normalization policy
   EDITION_REPORT.md      # 100-point rubric breakdown & validator telemetry
   PROOFING_BRIEFING.md   # Open items for community proofreaders
   edition_manifest.json  # Machine metadata & provenance tags
   cover.svg / cover.webp # Contextual series cover
-  epub/<book_id>.epub    # Typeset EPUB 3
   html/<book_id>.html    # Single-page Gutenberg-style HTML
   markdown/<book_id>.md  # Scholarly Markdown
   tei/<book_id>.tei.xml  # TEI P5 XML archival master
@@ -22,7 +22,7 @@ collections/<collection>/<book_id>/
   datasets/              # Diplomatic 2D + Tidy CSV/JSON tables
 ```
 
-Heavy Print PDFs and de-blotted `.originals.pdf` camera scan backups live under GitHub Releases (`edition-<book_id>`).
+Typeset EPUB 3 (`<book_id>.epub`), Print PDF (`<book_id>.pdf`), and de-blotted `.originals.pdf` camera scan backups live under GitHub Releases (`edition-<book_id>`).
 
 ## Complete Catalog
 

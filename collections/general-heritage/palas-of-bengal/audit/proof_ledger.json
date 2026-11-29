@@ -1,0 +1,186 @@
+{
+  "version": "proof-ledger-v3",
+  "book_id": "palas-of-bengal",
+  "pages": {
+    "28": {
+      "page_number": 28,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "8dab1b62eea65a715b61281fe2ae6f6e07a61f128f624939de6ca934d75f1387",
+      "page_text_sha256": "76efc56fe59b0f5ce340d98b980084334571ed59a80162c4aa8fe886d0f89472",
+      "reviewer": "audit-book:gemini-4-neon",
+      "verified_at": "2026-11-22T09:44:28.147169+00:00",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "audit-d49-shelf-v1",
+        "base_run_id": "g38-canonical-v1",
+        "verifications_sha256": "2e14160db93f8e997682edc1b8e65f103ed55fdc6ff158b3760ba9f181b2424d",
+        "reread_block_ids": [
+          "p0028-b0007"
+        ],
+        "confirmed_block_ids": [
+          "p0028-b0007"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ]
+      },
+      "additional_evidence": [
+        {
+          "kind": "scan_check",
+          "verify_id": "scan-check-2026-11-26-m6b-e3b",
+          "base_run_id": "g38-canonical-v1",
+          "verifications_sha256": "7d464c67212411b9ceef25018b4333681c8008224aa24e8efa1c1b26dd34ba3f",
+          "reread_block_ids": [
+            "p0028-b0003"
+          ],
+          "confirmed_block_ids": [],
+          "verdicts": [
+            "corrected_and_verified"
+          ]
+        }
+      ]
+    },
+    "34": {
+      "page_number": 34,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "c4104591fb2ec2fbe1b364e8ceb43568f15f7682a1ee17ba09a68e5f239b6cd9",
+      "page_text_sha256": "86fcf93638e0c7be32427a5a2040f4267c5e56e9fc10f855fff4c1cf912ee088",
+      "reviewer": "audit-book:gemini-4-neon",
+      "verified_at": "2026-11-22T09:44:28.147169+00:00",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "audit-d49-shelf-v1",
+        "base_run_id": "g38-canonical-v1",
+        "verifications_sha256": "2e14160db93f8e997682edc1b8e65f103ed55fdc6ff158b3760ba9f181b2424d",
+        "reread_block_ids": [
+          "p0034-b0012"
+        ],
+        "confirmed_block_ids": [
+          "p0034-b0012"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ]
+      },
+      "additional_evidence": [
+        {
+          "kind": "scan_check",
+          "verify_id": "scan-check-2026-11-26-m6b-e3b",
+          "base_run_id": "g38-canonical-v1",
+          "verifications_sha256": "7d464c67212411b9ceef25018b4333681c8008224aa24e8efa1c1b26dd34ba3f",
+          "reread_block_ids": [
+            "p0034-b0005"
+          ],
+          "confirmed_block_ids": [],
+          "verdicts": [
+            "corrected_and_verified"
+          ]
+        }
+      ]
+    },
+    "41": {
+      "page_number": 41,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "633bcaccca99d3b36c7ade27463e0e794f377d41860fe49690489809aa067d50",
+      "page_text_sha256": "66f3c5edac62f68361cd8e445876ead7c04f2edd19ef86223cba07415ad68635",
+      "reviewer": "audit-book:gemini-4-neon",
+      "verified_at": "2026-11-22T09:44:28.147169+00:00",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "audit-d49-shelf-v1",
+        "base_run_id": "g38-canonical-v1",
+        "verifications_sha256": "2e14160db93f8e997682edc1b8e65f103ed55fdc6ff158b3760ba9f181b2424d",
+        "reread_block_ids": [
+          "p0041-b0007"
+        ],
+        "confirmed_block_ids": [
+          "p0041-b0007"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ]
+      },
+      "additional_evidence": [
+        {
+          "kind": "scan_check",
+          "verify_id": "scan-check-2026-11-26-m6b-e3b",
+          "base_run_id": "g38-canonical-v1",
+          "verifications_sha256": "7d464c67212411b9ceef25018b4333681c8008224aa24e8efa1c1b26dd34ba3f",
+          "reread_block_ids": [
+            "p0041-b0008"
+          ],
+          "confirmed_block_ids": [],
+          "verdicts": [
+            "corrected_and_verified"
+          ]
+        }
+      ]
+    },
+    "82": {
+      "page_number": 82,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "62513de5d04a64d80bb645649ce0a34cbeb1d13e0ac752aec72bca2efd6e1c68",
+      "page_text_sha256": "410818373cded63425cd8879ab60debc37859a1678af08f0e4473e19de651014",
+      "reviewer": "audit-book:gemini-4-neon",
+      "verified_at": "2026-11-22T09:44:28.147169+00:00",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "audit-d49-shelf-v1",
+        "base_run_id": "g38-canonical-v1",
+        "verifications_sha256": "2e14160db93f8e997682edc1b8e65f103ed55fdc6ff158b3760ba9f181b2424d",
+        "reread_block_ids": [
+          "p0082-b0012"
+        ],
+        "confirmed_block_ids": [
+          "p0082-b0012"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ]
+      }
+    },
+    "122": {
+      "page_number": 122,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "27675aafcad66ed07fb1249c80f51727975e2bfc7a5bb71ce18f23f1731c0264",
+      "page_text_sha256": "643444b98df9f700b9b5e2bc73675513e9b3c3a4f1226cb09e5c935dc6fddb36",
+      "reviewer": "audit-book:gemini-4-neon",
+      "verified_at": "2026-11-22T09:44:28.147169+00:00",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "audit-d49-shelf-v1",
+        "base_run_id": "g38-canonical-v1",
+        "verifications_sha256": "2e14160db93f8e997682edc1b8e65f103ed55fdc6ff158b3760ba9f181b2424d",
+        "reread_block_ids": [
+          "p0122-b0016"
+        ],
+        "confirmed_block_ids": [
+          "p0122-b0016"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ]
+      },
+      "additional_evidence": [
+        {
+          "kind": "scan_check",
+          "verify_id": "scan-check-2026-11-26-m6b-e3b",
+          "base_run_id": "g38-canonical-v1",
+          "verifications_sha256": "7d464c67212411b9ceef25018b4333681c8008224aa24e8efa1c1b26dd34ba3f",
+          "reread_block_ids": [
+            "p0122-b0009"
+          ],
+          "confirmed_block_ids": [],
+          "verdicts": [
+            "corrected_and_verified"
+          ]
+        }
+      ]
+    }
+  }
+}

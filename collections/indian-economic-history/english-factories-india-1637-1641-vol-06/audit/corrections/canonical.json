@@ -1,0 +1,91 @@
+{
+  "version": "correction-v2",
+  "book_id": "english-factories-india-1637-1641-vol-06",
+  "corrections": [
+    {
+      "correction_id": "ef6-p0006-b0001",
+      "page_number": 6,
+      "block_id_hint": "p0006-b0001",
+      "anchor_text": "Photograph of the tomb of John Drake at Agra",
+      "op": "set_type",
+      "replacement_type": "illustration",
+      "replacement_bbox": [
+        128,
+        131,
+        843,
+        846
+      ],
+      "replacement_orientation": "rotated_ccw_90",
+      "reviewer": "scan-check:visual-audit",
+      "note": "Rotate sideways frontispiece plate ('THE TOMB OF JOHN DRAKE AT AGRA.') 90° CW (`rotated_ccw_90`) and align bbox to printed border on PDF leaf 6.",
+      "created_at": "2026-11-19T03:55:00+00:00"
+    },
+    {
+      "correction_id": "ef6-p0074-b0004",
+      "page_number": 74,
+      "block_id_hint": "p0074-b0004",
+      "anchor_text": "May 4/14, 1637",
+      "op": "set_text",
+      "replacement_tagged_text": "<sc>Pero da Silva, Viceroy of Goa, to President Methwold at Surat, May</sc> <sup>4</sup>/<sub>14</sub>, 1637 (<i>O.C.</i> 1598).",
+      "reviewer": "scan-check:visual-audit",
+      "note": "Verified on scan p. 74 (printed 20): numerator '4' in '4/14' is crisp and clear.",
+      "created_at": "2026-11-19T03:55:00+00:00"
+    },
+    {
+      "correction_id": "ef6-p0374-b0058",
+      "page_number": 374,
+      "block_id_hint": "p0374-b0058",
+      "anchor_text": "Capitão Môr.",
+      "op": "set_text",
+      "replacement_tagged_text": "<i>Capitão Mór. See</i> De Castro.",
+      "reviewer": "scan-check:visual-audit",
+      "note": "Verified on scan p. 374 (printed 320): acute accent printed on 'Mór', not circumflex 'Môr'.",
+      "created_at": "2026-11-19T03:55:00+00:00"
+    },
+    {
+      "correction_id": "scan-check-2026-11-23-p0330-b0003-glue",
+      "page_number": 330,
+      "block_id_hint": "p0330-b0003",
+      "anchor_text": "Bundur Laree from Asaph Ckaun, who had many yeares injoyed it, and farmed it to him; who i",
+      "op": "set_text",
+      "replacement_tagged_text": "Bundur Laree from Asaph Ckaun, who had many yeares injoyed it, and farmed it to him; who in all hast poasteth thither to setle his people theare and give directions for the managing of those affaires; whence he wrote unto the President a letter farsed [i. e. stuffed] with many kind expressions of his obligations to the English for the curtesies we did him in his passage to Gidda, which now, since the King had bestowed that port of Scinda on him, he had ample meanes to retribute; but it seemes intended nothing lesse, for from the passengers bound on the <i>Dyamond</i> to Persia, but inforced to winter with theire goods (which were not landed) in Bandur Laree, he inforced customes and causd theire goods to be brought on shoare against theire wills; which Asaph Ckaun had formerly remitted at our intreaties, which neverthelesse could not prevaile with him, who promised mountaines, yet thinke the best of his performances will not raise themselves to a molehills altitude. And therfore, though he very earnestly invited the President to come to Bundur Laree to speake and conferr with him about some propositions he is to make to us by the Kings order, and which he pretends will redound to our joint important benefits, yet his invitation coming at a time when the <i>Crispianaes</i> dispeed would not admit of any deviation to the President, and accompanied with advice of his late discurteous abearance in the matter of the <i>Dyamonds</i> customes, his owne enordered repaire to court when the Moors Rawmawzan [<i>Ramazān</i>] fast (which ends six daies hence) should be consumated conducing also therto, it was resolved to returne him as faire wordes as were received and no fewer promises of all ready willingnes to serve the King with our best and ablest faculties, to excuse the Presidents so suddaine repaire to Scinda for the reasons aforespecified, and to referr him to John Spiller, unto whom he might impart his pleasure touching the propositions he formerly pretended to prefer unto us, for that he had expresse order to further them with all expedition to our notice, as we would doe our answer to them by like hastned conveighance. We partly guesse at his meaning, which we thinke is to ingage you to carry and recarry (as here at Suratt accustomary) those merchants goods in your vessells to Persia and Bussora for fraught without touching at Muskatt, as now all vessells doe (yours excepted) which trade to and from that port, and soe defraud the Portugalls of the customes they",
+      "reviewer": "scan-check:claude-sonnet (AI)",
+      "note": "Scan shows: which neverthelesse could not prevaile. Model output had 'whichFilter' there.",
+      "created_at": "2026-11-23T17:42:54+05:30"
+    },
+    {
+      "correction_id": "scan-check-2026-11-23-p0364-b0003-glue",
+      "page_number": 364,
+      "block_id_hint": "p0364-b0003",
+      "anchor_text": "16 saile of Mallabar frigatts, who, after they had looked on her at some distance, shot fo",
+      "op": "set_text",
+      "replacement_tagged_text": "16 saile of Mallabar frigatts, who, after they had looked on her at some distance, shot four peeces artilery; and, being answered from the <i>Swan</i> with 24, awayted yet opportunity of a calme to board her. But the springing upp of a gale of wind giving motion to the <i>Swan</i>, her master, Michaell Yeats, steered directly with them and so daunted them that they disbanded, some roweing one way, some another, most to windward; yet all were too nimble for her, who was therefore enforced to leave them and ply her voyage.' Owing to contrary winds she spent fourteen days between Diu and Swally, which was reached on November 13. Error in the invoice of the <i>Supply</i>. Request a supply of horses, which are much needed, both for use and for sale. 'In Surat wee find wee can dispose of them to much better purpose then our freinds in Messlipatam did those sent them by the <i>Diamond</i>; which, having first undervalued (to make theire present appeare lesse grevious to the Company), they cloathed them in stamell broad cloth and at a clap gave them all away to the King of Goolcondah; who neverthelesse thinkes His Majestie will not accept of them. If he proves so conscionable, Mr. Cogans prophesy will, more then his (wee should call it) improvidence, please our masters.' For presents the Company have this year sent only some scarlet cloth and a few knives. Forward some of the latter, together with a supply of writing paper. Request an account of all freight dispatched from Gombroon from the time of Methwold's arrival there in 1633. <i>PS.</i>—The Agent may, if he pleases, reinstate Tulsī Dās as broker at Gombroon; otherwise, he should be sent back to India. (<i>Copy.</i> 17 <i>pp.</i>)",
+      "reviewer": "scan-check:claude-sonnet (AI)",
+      "note": "Scan shows: who neverthelesse thinkes His Majestie. Model output had 'whoFormat' there.",
+      "created_at": "2026-11-23T17:42:54+05:30"
+    },
+    {
+      "correction_id": "m4-p0214-b0009-fn2",
+      "page_number": 214,
+      "block_id_hint": "p0214-b0009",
+      "anchor_text": "A second copy forms O.C. 1703.",
+      "op": "set_type",
+      "replacement_type": "footnote",
+      "replacement_note_label": "[2]",
+      "reviewer": "builder:scan-check-m4",
+      "note": "300-DPI scan efi06_p214_fn.png confirms compositor omitted slug '2' on 'A second copy forms O.C. 1703.' answering '(O.C. 1690).²'.",
+      "created_at": "2026-11-25T08:05:00+00:00"
+    },
+    {
+      "correction_id": "m6b-e3a-efi06-p0238-b0003-besids",
+      "page_number": 238,
+      "block_id_hint": "p0238-b0003",
+      "anchor_text": "charges hee shall have disbursed. Secondly, hee gives us the whole benifite of a towne neere by for two years, which towne may bee at present worth about 2,000 pagodas per annum ; but after two years the proceede of that towne to be equally devided betwene him and us. Thirdly, wee to be custome free continually at the port of Madraspatam ; and yf wee carry any [of] our goods through his countray, to pay half the custome usually [paid] by other merchants. Fourthly, wee to injoye the priviledg of mintage, without payinge any dutyes. Fivethly, that for all such monyes as wee shall delliver out to workmen, hee the said Nague wilbe liable to make it good, allwayes provided hee be made accquainted with the delivery. Sixtly, what provisions soever wee shall buy, either for fort or shippinge, to pay noe dutyes at all. And lastly, if any shipp or vessell shall happen (belongeing to us or our freinds) to be cast away upon any his territoryes, all whatever is sav'd upon demand shall be restor'd. They are fayre priviledges, and [it] may be questioned why hee should make us these fayre proffers. Tis answered by himselfe : first, he desires his countray may flurrish and grow rich, which he conceives it will by draweinge merchants to him ; secondly, hee desires (for his money) good horses from Persia ; thirdly, that yearly upon our shipps hee may send a servant into the Bay Bengalla to buy him hawks, ap[e]s, parratts, and such like bables, and that when hee shall have occasion to send a vessell of his owne there, or to Persia, a man of ours may proceed upon her; and lastly, the fort, being made substantiall and strong, may bee able to defend his person on occasion against his insultinge neighbours. Yf Your Worships intend to continue this trade, as wee are confident you will (for without this your pepper trade is of smale vallew, espetially where you shall buy all for reddy moneyes), the abovesaid proffers are not to bee refus'd. For your fort of Armagon is of noe vallew ; indeed better left then keept, for tis but a meere charge to keepe it ; nay, yf it bee kept till next yeare, twill require as much charge as will build another in the prementioned place; besides, it affords at present not a peece of good cloath, for that Nague soe pills and pols the merchants that they are not able to comply with their contracts. Further, this place of Messulapatam is not fitt to bee your cheif factory ; for, soe longe as tis soe, in some measure wee must bee subject to these people ; for who",
+      "op": "set_text",
+      "replacement_tagged_text": "charges hee shall have disbursed. Secondly, hee gives us the whole benifite of a towne neere by for two years, which towne may bee at present worth about 2,000 pagodas per annum ; but after two years the proceede of that towne to be equally devided betwene him and us. Thirdly, wee to be custome free continually at the port of Madraspatam ; and yf wee carry any [of] our goods through his countray, to pay half the custome usually [paid] by other merchants. Fourthly, wee to injoye the priviledg of mintage, without payinge any dutyes. Fivethly, that for all such monyes as wee shall delliver out to workmen, hee the said Nague wilbe liable to make it good, allwayes provided hee be made accquainted with the delivery. Sixtly, what provisions soever wee shall buy, either for fort or shippinge, to pay noe dutyes at all. And lastly, if any shipp or vessell shall happen (belongeing to us or our freinds) to be cast away upon any his territoryes, all whatever is sav'd upon demand shall be restor'd. They are fayre priviledges, and [it] may be questioned why hee should make us these fayre proffers. Tis answered by himselfe : first, he desires his countray may flurrish and grow rich, which he conceives it will by draweinge merchants to him ; secondly, hee desires (for his money) good horses from Persia ; thirdly, that yearly upon our shipps hee may send a servant into the Bay Bengalla to buy him hawks, ap[e]s, parratts, and such like bables, and that when hee shall have occasion to send a vessell of his owne there, or to Persia, a man of ours may proceed upon her; and lastly, the fort, being made substantiall and strong, may bee able to defend his person on occasion against his insultinge neighbours. Yf Your Worships intend to continue this trade, as wee are confident you will (for without this your pepper trade is of smale vallew, espetially where you shall buy all for reddy moneyes), the abovesaid proffers are not to bee refus'd. For your fort of Armagon is of noe vallew ; indeed better left then keept, for tis but a meere charge to keepe it ; nay, yf it bee kept till next yeare, twill require as much charge as will build another in the prementioned place; besids, it affords at present not a peece of good cloath, for that Nague soe pills and pols the merchants that they are not able to comply with their contracts. Further, this place of Messulapatam is not fitt to bee your cheif factory ; for, soe longe as tis soe, in some measure wee must bee subject to these people ; for who",
+      "reviewer": "scan-check:builder-m6b-e3a (AI)",
+      "note": "E3a 300-DPI scan: prints archaic besids.",
+      "created_at": "2026-11-26T06:55:00+00:00"
+    }
+  ]
+}

@@ -1,0 +1,1321 @@
+{
+  "version": "correction-v2",
+  "book_id": "early-history-of-india-1924",
+  "corrections": [
+    {
+      "correction_id": "surg-hotspots-v1-p0064-b0006",
+      "page_number": 64,
+      "block_id_hint": "p0064-b0006",
+      "anchor_text": "1 Voyage of Skylax (Herod. iv, 44). The Periplus, attributed to Skylax though really written between 338 and 335 b. c., does not treat of India (Müller, Geogr. ",
+      "op": "set_text",
+      "replacement_tagged_text": "<sup>1</sup> Voyage of Skylax (<i>Herod.</i> iv, 44). The <i>Periplus</i>, attributed to Skylax though really written between 338 and 335 <sc>b. c.</sc>, does not treat of India (Müller, <i>Geogr. Graeci Minores</i>, vol. i, pp. xliv, 156–9). The city of Kaspatyros in the Paktyan land (Πακτυϊκὴ γῆ), from which Skylax began his voyage, is called Kaspapyros, a city of the Gandharians, by Hekataios. The site cannot be identified, and it is impossible to say which form of",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "note": "450-DPI surgical crop confirmed printed ink (Gandhariana -> Gandharians). Checked on the scan before import, 2026-11-15.",
+      "created_at": "2026-11-15T00:39:27.230444+00:00"
+    },
+    {
+      "correction_id": "surg-hotspots-v1-p0242-b0014",
+      "page_number": 242,
+      "block_id_hint": "p0242-b0014",
+      "anchor_text": "Oct. 1, 312 | Establishment of Seleukidan era.",
+      "op": "set_cells",
+      "replacement_cells": [
+        {
+          "text": "Oct. 1, 212 . .",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "Establishment of Seleukidan era.",
+          "colspan": 1,
+          "rowspan": 1
+        }
+      ],
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "note": "450-DPI isolated row crop confirmed printed ink (312 -> 212). Checked on the scan before import, 2026-11-15.",
+      "created_at": "2026-11-15T00:39:27.230444+00:00"
+    },
+    {
+      "correction_id": "surg-hotspots-v1-p0332-b0004",
+      "page_number": 332,
+      "block_id_hint": "p0332-b0004",
+      "anchor_text": "So much, however, is clear, that Vāsudeva was the last Kushān king who continued to hold extensive territories in India. After his death there is no indication ",
+      "op": "set_text",
+      "replacement_tagged_text": "So much, however, is clear, that Vāsudeva was the last Kushān king who continued to hold extensive territories in India. After his death there is no indication of the existence of a paramount power in Northern India. Probably numerous Rājas asserted their independence and formed a number of short-lived states, such as commonly arise from the ruins of a great oriental monarchy; but historical material for the third century is so completely lacking that it is impossible to say what or how many those states were. The period evidently was one of extreme confusion associated with foreign invasions from the north-west, which is reflected in the muddled statements of the <i>Purāṇas</i> concerning the Ābhīras,<sup>1</sup> Gardabbilas, Śakas, Yavanas, Bāhlīkas, and other outlandish dynasties named as the successors of the Āndhras. The dynasties thus enumerated clearly were to a large extent contemporary with one another, not consecutive, and none of them could claim paramount rank. It seems to be quite hopeless to attempt to reduce to order the Purāṇic accounts of this anarchical period, and nothing would be gained by quoting a long list of names, the very forms of which are uncertain.",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "note": "450-DPI surgical crop confirmed printed ink (Gardabhilas -> Gardabbilas). Checked on the scan before import, 2026-11-15.",
+      "created_at": "2026-11-15T00:39:27.230444+00:00"
+    },
+    {
+      "correction_id": "surg-hotspots-v1-p0523-b0006",
+      "page_number": 523,
+      "block_id_hint": "p0523-b0006",
+      "anchor_text": "1 Beal, ii, 228–30; Watters, ii, 228–33. See remarks by Hultzsch, Ind. Ant., xviii, 242. What has happened to the ruins of the Hindu and Buddhist buildings ante",
+      "op": "set_text",
+      "replacement_tagged_text": "<sup>1</sup> Beal, ii, 228–30; Watters, ii, 228–33. See remarks by Hultzsch, <i>Ind. Ant.</i>, xviii, 242. What has happened to the ruins of the Hindu and Buddhist buildings anterior to the seventh century? It seems tolerably certain that some of them were converted at a later date to Brahmanical use. This is clearly the case with the Buddhist apsidal <i>chaitya</i> hall at Chazarla in Guntūr District, converted into a Saiva temple of late Pallava style (<i>A. S. Ann. Rep. S. Circle, 1917– 18</i>, p. 35). See ‘Bouddha Vestiges in Kānchīpura’, by T. A. Gopinatha Rao, M.A., Trivandrum (<i>Ind. Ant.</i>, 1915, pp. 127–9) with plates. In twelve hours the author discovered five images of Buddha, two being inside the Kāmākshī Temple, which probably occupies the site of a Buddhist Tārā temple, the image inside at A being 7′ 10″, including pedestal, which is not likely to have been moved far. All five images are of considerable size. See also Wilson in Introduction to Mackenzie Coll. (ed. 1882), p. 40.",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "note": "450-DPI surgical crop confirmed printed ink (Chezarla -> Chazarla). Checked on the scan before import, 2026-11-15.",
+      "created_at": "2026-11-15T00:39:27.230444+00:00"
+    },
+    {
+      "correction_id": "surg-hotspots-v1-p0526-b0009",
+      "page_number": 526,
+      "block_id_hint": "p0526-b0009",
+      "anchor_text": "1 ‘Supplement to the List of Inscriptions of Southern India,’ in Ep. Ind. viii, App. ii, p. 24. In the second half of the sixteenth century the Pāṇḍyas ‘became ",
+      "op": "set_text",
+      "replacement_tagged_text": "<sup>1</sup> ‘Supplement to the List of Inscriptions of Southern India,’ in <i>Ep. Ind.</i> viii, App. ii, p. 24. In the second half of the sixteenth century the Pāṇḍyas ‘became more or less Polygars, and had to wait, like vassals, on the proud",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "note": "450-DPI surgical crop confirmed printed ink (Poligars -> Polygars). Checked on the scan before import, 2026-11-15.",
+      "created_at": "2026-11-15T00:39:27.230444+00:00"
+    },
+    {
+      "correction_id": "surg-hotspots-v1-p0116-b0003-impossible",
+      "page_number": 116,
+      "block_id_hint": "p0116-b0003",
+      "anchor_text": "outside of a curve. If the quicksands were in the same position in Alexander’s time as they now are, the forces of PŁros must necessarily have covered a long ci",
+      "op": "set_text",
+      "replacement_tagged_text": "outside of a curve. If the quicksands were in the same position in Alexander’s time as they now are, the forces of Pōros must necessarily have covered a long circuit before they could approach the Macedonian landing-place. In any case, the distance which the Indians had to traverse was considerably longer than the chord traversed by Alexander.",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "note": "450-DPI close-up reading of letters no transliteration uses (PŁros -> Pōros); applied offline from stored zoom reads. Checked on the scan before import, 2026-11-15.",
+      "created_at": "2026-11-15T01:59:38.774511+00:00"
+    },
+    {
+      "correction_id": "surg-hotspots-v1-p0116-b0011-impossible",
+      "page_number": 116,
+      "block_id_hint": "p0116-b0011",
+      "anchor_text": "I have not the slightest doubt that Alexander marched to the Hydaspes by the shortest and easiest route open to him; that he struck the river at or near Jihlam,",
+      "op": "set_text",
+      "replacement_tagged_text": "I have not the slightest doubt that Alexander marched to the Hydaspes by the shortest and easiest route open to him; that he struck the river at or near Jihlam, where he pitched his camp; that he crossed the stream where it was rocky and narrow, a little below the point where it emerges from the hills; and that the battle with Pōros was fought in the Karrī plain. The line of march between the Hydaspes and the Hyphasis cannot be precisely delineated, but it was certainly as close as possible",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "note": "450-DPI close-up reading of letters no transliteration uses (PŁros -> Pōros); applied offline from stored zoom reads. Checked on the scan before import, 2026-11-15.",
+      "created_at": "2026-11-15T01:59:38.774642+00:00"
+    },
+    {
+      "correction_id": "surg-hotspots-v1-p0159-b0005-impossible",
+      "page_number": 159,
+      "block_id_hint": "p0159-b0005",
+      "anchor_text": "Pātaliputra, the imperial capital, which had been founded in the fifth century b. c., stood in the tongue of land formed by the confluence of the SŁn with the G",
+      "op": "set_text",
+      "replacement_tagged_text": "Pātaliputra, the imperial capital, which had been founded in the fifth century <sc>b. c.</sc>, stood in the tongue of land formed by the confluence of the Sōn with the Ganges, on the northern bank of the former, and a few miles distant from the latter. The site is now occupied by the large native city of Patna and the English civil station of Bankipore, but the rivers changed their courses many centuries ago, and the confluence is at present near the cantonment of Dinapore, about 12 miles above Patna. The ancient city, which lies buried below its modern successor, was, like it, a long, narrow parallelogram, measuring about 9 miles in length and 1½ miles in breadth. It was defended by a massive",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "note": "450-DPI close-up reading of letters no transliteration uses (SŁn -> Sōn); applied offline from stored zoom reads. Checked on the scan before import, 2026-11-15.",
+      "created_at": "2026-11-15T01:59:38.777588+00:00"
+    },
+    {
+      "correction_id": "surg-hotspots-v1-p0187-b0003-impossible",
+      "page_number": 187,
+      "block_id_hint": "p0187-b0003",
+      "anchor_text": "attempts to transcribe the Sanskrit epithet Amitraghāta, ‘Slayer of foes,’1—a title which indicates that he was a conqueror. The friendly relations between Indi",
+      "op": "set_text",
+      "replacement_tagged_text": "attempts to transcribe the Sanskrit epithet Amitraghāta, ‘Slayer of foes,’<sup>1</sup>—a title which indicates that he was a conqueror. The friendly relations between India and the Hellenistic powers, which had been initiated by Chandragupta and Seleukos, continued unbroken throughout the reign of Bindusāra, at whose court Megasthenes was replaced by Deīmachos, as ambassador. The new envoy followed his predecessor’s example by recording notes on the country to which he was accredited, but unfortunately very few of his observations have been preserved. When the aged founder of the Seleukidan monarchy was assassinated in 280 <sc>b. c.</sc>, his place was taken by his son and colleague Antiochos Soter, who continued to follow his father’s policy in regard to India.",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "note": "Scan check: printed Deīmachos (close-up misread the macron as a diaeresis); garbled Deĥmachos replaced. Checked on the scan before import, 2026-11-15.",
+      "created_at": "2026-11-15T01:59:38.778900+00:00"
+    },
+    {
+      "correction_id": "surg-hotspots-v1-p0207-b0005-impossible",
+      "page_number": 207,
+      "block_id_hint": "p0207-b0005",
+      "anchor_text": "These stately buildings have all vanished, and their remains lie buried for the most part beyond hope of recovery deep below the silt of the Ganges and SŁn rive",
+      "op": "set_text",
+      "replacement_tagged_text": "These stately buildings have all vanished, and their remains lie buried for the most part beyond hope of recovery deep below the silt of the Ganges and Sōn rivers, overlaid by the East India Railway, the city of Patna, and the civil station of Bankipore. The excavations in progress have already revealed enough to attest the substantial truth of the pilgrim’s enthusiastic description, and I myself have seen two huge and finely carved sandstone capitals—one with the acanthus-leaf ornament—dug up near Bankipore.",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "note": "450-DPI close-up reading of letters no transliteration uses (SŁn -> Sōn); applied offline from stored zoom reads. Checked on the scan before import, 2026-11-15.",
+      "created_at": "2026-11-15T01:59:38.781130+00:00"
+    },
+    {
+      "correction_id": "surg-hotspots-v1-p0227-b0010-impossible",
+      "page_number": 227,
+      "block_id_hint": "p0227-b0010",
+      "anchor_text": "Special attention was devoted to the needs of travellers, who have at all times evoked the sympathy of pious Indians. The provision made for wayfarers, includin",
+      "op": "set_text",
+      "replacement_tagged_text": "Special attention was devoted to the needs of travellers, who have at all times evoked the sympathy of pious Indians. The provision made for wayfarers, including the dumb animals, which were never forgotten by Asoka, is best described in the monarch’s own words: ‘On the roads,’ he says, ‘I have had banyan-trees planted to give shade to man and beast; I have had groves of mango-trees planted; and at every half <i>kōs</i> I have had wells dug; rest-houses have been erected; and numerous watering-places have been prepared here and there for the enjoyment of man and",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "note": "450-DPI close-up reading of letters no transliteration uses (kŁs -> kōs); applied offline from stored zoom reads. Checked on the scan before import, 2026-11-15.",
+      "created_at": "2026-11-15T01:59:38.782549+00:00"
+    },
+    {
+      "correction_id": "surg-hotspots-v1-p0338-b0005-impossible",
+      "page_number": 338,
+      "block_id_hint": "p0338-b0005",
+      "anchor_text": "Certain it is that Chandra-gupta was raised by his Lichchhavi connexion from the rank of a local chief, as enjoyed by his father and grandfather,1 to such digni",
+      "op": "set_text",
+      "replacement_tagged_text": "Certain it is that Chandra-gupta was raised by his Lichchhavi connexion from the rank of a local chief, as enjoyed by his father and grandfather,<sup>1</sup> to such dignity that he felt justified in assuming the lofty title of ‘ Sovereign of Mahārājas ’, usually associated with a claim to the rank of lord paramount. He struck coins in the joint names of himself, his queen, and the Lichchhavis ; and his son and successor habitually described himself with pride as the son of the daughter of the Lichchhavis. Chandra-gupta, designated as the First, to distinguish him from his grandson of the same name, extended his dominion along the Gangetic valley as far as the junction of the Ganges and Jumna, where Allāhābād now stands ; and ruled during his brief tenure of the throne a populous and fertile territory, which included Tirhūt, South Bihār, Oudh, and certain adjoining districts. His political importance was sufficient to warrant him in establishing, after the Oriental manner, a new era dating from his formal consecration or coronation, when he was proclaimed as heir to the imperial power associated by venerable tradition with the possession of Pātaliputra. The first year of the Gupta era, which continued in use for several centuries, and in countries widely separated, ran from February 26, <sc>A.D.</sc> 320, to March 13, 321 ; of which dates the former may be taken as that of the coronation of Chandra-gupta I.<sup>2</sup>",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "note": "450-DPI close-up reading of letters no transliteration uses (Tirhšt -> Tirhūt); applied offline from stored zoom reads. Checked on the scan before import, 2026-11-15.",
+      "created_at": "2026-11-15T01:59:38.790839+00:00"
+    },
+    {
+      "correction_id": "surg-hotspots-v1-p0360-b0003-impossible",
+      "page_number": 360,
+      "block_id_hint": "p0360-b0003",
+      "anchor_text": "The city of Gayā, we are informed, was empty and desolate ; the holy places of BŃdh-Gayā, 6 miles to the south, were surrounded by jungle ; and an extensive tra",
+      "op": "set_text",
+      "replacement_tagged_text": "The city of Gayā, we are informed, was empty and desolate ; the holy places of Bōdh-Gayā, 6 miles to the south, were surrounded by jungle ; and an extensive tract of country near the foot of the mountains, which had been the seat of a large population in the fifth century <sc>B. C.</sc>, was now sparsely inhabited. The great city of Srāvastī, on the upper course of the Rāptī, was occupied by only two hundred families ; and the holy towns of Kapilavastu and Kusinagara were waste and deserted, save for a scanty remnant of monks and their lay attendants, who clung to the sacred spots, and derived a meagre subsistence from the alms of rare pilgrims. The causes of this decay are unknown.<sup>1</sup>",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "note": "450-DPI close-up reading of letters no transliteration uses (BŃdh -> Bōdh); applied offline from stored zoom reads. Checked on the scan before import, 2026-11-15.",
+      "created_at": "2026-11-15T01:59:38.793803+00:00"
+    },
+    {
+      "correction_id": "surg-hotspots-v1-p0417-b0005-impossible",
+      "page_number": 417,
+      "block_id_hint": "p0417-b0005",
+      "anchor_text": "Excepting the purely local incursions of the Arabs in Sind and Gujarāt during the eighth century, interior India was exempt from serious foreign aggression for ",
+      "op": "set_text",
+      "replacement_tagged_text": "Excepting the purely local incursions of the Arabs in Sind and Gujarāt during the eighth century, interior India was exempt from serious foreign aggression for nearly five hundred years, from the defeat of Mihiragula in <sc>a. d.</sc> 528 until the raids of Mahmūd of Ghazni at the beginning of the eleventh century, and was left free to work out her destiny in her own fashion.",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "note": "450-DPI close-up reading of letters no transliteration uses (Mahmšd -> Mahmūd); applied offline from stored zoom reads. Checked on the scan before import, 2026-11-15.",
+      "created_at": "2026-11-15T01:59:38.796210+00:00"
+    },
+    {
+      "correction_id": "surg-hotspots-v1-p0459-b0003-impossible",
+      "page_number": 459,
+      "block_id_hint": "p0459-b0003",
+      "anchor_text": "uncle, he cultivated with equal assiduity the arts of peace and war. Although his fights with the neighbouring powers, including one of the Muhammadan armies of",
+      "op": "set_text",
+      "replacement_tagged_text": "uncle, he cultivated with equal assiduity the arts of peace and war. Although his fights with the neighbouring powers, including one of the Muhammadan armies of Mahmūd of Ghaznī, are now forgotten, his fame as an enlightened patron of learning and a skilled author remains undimmed, and his name has become proverbial as that of the model king according to the Hindu standard. Works on astronomy, architecture, the art of poetry, and other subjects are attributed to him, and there is no doubt that he was a prince, like Samudragupta, of very uncommon ability. A mosque at Dhārā now occupies the site of Bhoja's Sanskrit college, which seems to have been held in a temple dedicated appropriately to Sarasvatī, the goddess of learning.<sup>1</sup>",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "note": "450-DPI close-up reading of letters no transliteration uses (Mahmšd -> Mahmūd); applied offline from stored zoom reads. Checked on the scan before import, 2026-11-15.",
+      "created_at": "2026-11-15T01:59:38.799904+00:00"
+    },
+    {
+      "correction_id": "surg-hotspots-v1-p0459-b0004-impossible",
+      "page_number": 459,
+      "block_id_hint": "p0459-b0004",
+      "anchor_text": "BhŁjpur lake.",
+      "op": "set_text",
+      "replacement_tagged_text": "Bhōjpur lake.",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "note": "450-DPI close-up reading of letters no transliteration uses (BhŁjpur -> Bhōjpur); applied offline from stored zoom reads. Checked on the scan before import, 2026-11-15.",
+      "created_at": "2026-11-15T01:59:38.799965+00:00"
+    },
+    {
+      "correction_id": "surg-hotspots-v1-p0459-b0005-impossible",
+      "page_number": 459,
+      "block_id_hint": "p0459-b0005",
+      "anchor_text": "The great BhŁjpur lake, a beautiful sheet of water to the south-east of Bhopāl, covering an area of more than 250 square miles, formed by massive embankments cl",
+      "op": "set_text",
+      "replacement_tagged_text": "The great Bhōjpur lake, a beautiful sheet of water to the south-east of Bhopāl, covering an area of more than 250 square miles, formed by massive embankments closing the outlet in a circle of hills, was his noblest monument, and continued to testify to the skill of his engineers until the fifteenth century, when the dam was cut by order of a Muhammadan king, and the water drained off. The bed of the lake is now a fertile plain intersected by the Indian Midland Railway.<sup>2</sup>",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "note": "450-DPI close-up reading of letters no transliteration uses (BhŁjpur -> Bhōjpur); applied offline from stored zoom reads. Checked on the scan before import, 2026-11-15.",
+      "created_at": "2026-11-15T01:59:38.800121+00:00"
+    },
+    {
+      "correction_id": "surg-hotspots-v1-p0465-b0008-impossible",
+      "page_number": 465,
+      "block_id_hint": "p0465-b0008",
+      "anchor_text": "The reigns of Dharmapāla and Devapāla, extending over more than a century, from about a. d. 780 to 892, were a period of marked intellectual and artistic activi",
+      "op": "set_text",
+      "replacement_tagged_text": "The reigns of Dharmapāla and Devapāla, extending over more than a century, from about <sc>a. d.</sc> 780 to 892, were a period of marked intellectual and artistic activity. Two artists of that time, Dhīmān and his son Bitpālo (Vitapāla), acquired the highest fame for their skill as painters, sculptors, and bronze-founders. Some works of their school are believed to be extant.<sup>3</sup> No building of Pāla age",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "note": "450-DPI close-up reading of letters no transliteration uses (Dhĥmān -> Dhīmān); applied offline from stored zoom reads. Checked on the scan before import, 2026-11-15.",
+      "created_at": "2026-11-15T01:59:38.801226+00:00"
+    },
+    {
+      "correction_id": "surg-hotspots-v1-p0465-b0013-impossible",
+      "page_number": 465,
+      "block_id_hint": "p0465-b0013",
+      "anchor_text": "3 History of Fine Art in India and Ceylon, pp. 305–7. The Varendra Research Society at Rājshāhi has devoted special study to the schools of Dhĥmān and Bitpālo.",
+      "op": "set_text",
+      "replacement_tagged_text": "<sup>3</sup> <i>History of Fine Art in India and Ceylon</i>, pp. 305–7. The Varendra Research Society at Rājshāhi has devoted special study to the schools of Dhīmān and Bitpālo.",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "note": "450-DPI close-up reading of letters no transliteration uses (Dhĥmān -> Dhīmān); applied offline from stored zoom reads. Checked on the scan before import, 2026-11-15.",
+      "created_at": "2026-11-15T01:59:38.801315+00:00"
+    },
+    {
+      "correction_id": "surg-hotspots-v1-p0472-b0003-impossible",
+      "page_number": 472,
+      "block_id_hint": "p0472-b0003",
+      "anchor_text": "than the Brahmans.1 The fact probably is that from very remote days ruling clans of Kshatriyas, essentially similar to the Rājpšts of later days, existed and we",
+      "op": "set_text",
+      "replacement_tagged_text": "than the Brahmans.<sup>1</sup> The fact probably is that from very remote days ruling clans of Kshatriyas, essentially similar to the Rājpūts of later days, existed and were continually forming new states, just in the same way as in the mediaeval period. But their records have perished, and only a few exceptionally conspicuous dynasties are at all remembered, and so stand out on the page of history in a manner that does not fully represent the truth. The term Kshatriya was, I believe, always one of very vague meaning, simply denoting the Hindu ruling classes which did not claim Brahman descent. Similarly all persons performing priestly functions could be regarded by Hindus only as Brahmans. Occasionally a Rāja might be a Brahman by caste, but the Brahman's natural place at court was that of minister rather than that of king.<sup>2</sup> Chandragupta Maurya presumably was considered to be a Kshatriya—his minister Chānakya or Kautilya certainly was a Brahman.",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "note": "450-DPI close-up reading of letters no transliteration uses (Rājpšts -> Rājpūts); applied offline from stored zoom reads. Checked on the scan before import, 2026-11-15.",
+      "created_at": "2026-11-15T01:59:38.802180+00:00"
+    },
+    {
+      "correction_id": "surg-hotspots-v1-p0473-b0005-impossible",
+      "page_number": 473,
+      "block_id_hint": "p0473-b0005",
+      "anchor_text": "The earliest foreign immigration within the limits of the historical period which can be verified is that of the Sakas in the second century b. c. (ante, pp. 24",
+      "op": "set_text",
+      "replacement_tagged_text": "The earliest foreign immigration within the limits of the historical period which can be verified is that of the Sakas in the second century <sc>b. c.</sc> (<i>ante</i>, pp. 240, 265); and the next is that of the Y0e-chi or Kushāns in the first century after Christ (<i>ante</i>, p. 267). Probably none of the existing Rājpūt clans can carry back their genuine pedigrees nearly so far. I have no doubt that the ruling families of both the Sakas and the Kushāns when they became Hinduized were admitted to rank as Kshatriyas in the Hindu caste system, but the fact can be inferred only from the analogy of what is ascertained to have happened in later ages—it cannot be proved.",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "note": "450-DPI close-up reading of letters no transliteration uses (Rājpšt -> Rājpūt); applied offline from stored zoom reads. Checked on the scan before import, 2026-11-15.",
+      "created_at": "2026-11-15T01:59:38.802630+00:00"
+    },
+    {
+      "correction_id": "surg-hotspots-v1-p0473-b0006-impossible",
+      "page_number": 473,
+      "block_id_hint": "p0473-b0006",
+      "anchor_text": "The Hšnas.",
+      "op": "set_text",
+      "replacement_tagged_text": "The Hūnas.",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "note": "450-DPI close-up reading of letters no transliteration uses (Hšnas -> Hūnas); applied offline from stored zoom reads. Checked on the scan before import, 2026-11-15.",
+      "created_at": "2026-11-15T01:59:38.802678+00:00"
+    },
+    {
+      "correction_id": "surg-hotspots-v1-p0473-b0007-impossible",
+      "page_number": 473,
+      "block_id_hint": "p0473-b0007",
+      "anchor_text": "The third recorded great irruption of foreign barbarians occurred during the fifth century and the early part of the sixth. There are indications that the immig",
+      "op": "set_text",
+      "replacement_tagged_text": "The third recorded great irruption of foreign barbarians occurred during the fifth century and the early part of the sixth. There are indications that the immigration from Central Asia had continued during the third century (<i>ante</i>, p. 289), but, if it did, no distinct record of the event has been preserved, and, so far as positive knowledge goes, only three certain irruptions of foreigners on a large scale through the northern and north-western passes can be proved to have taken place within the historical period anterior to the Muhammadan invasions of the tenth and eleventh centuries. The first and second, as above observed, were those of the Sakas and Y0e-chi respectively, and the third was that of the Hūnas, or White Huns. These names, Saka, Y0e-chi, and Hūna, merely indicate the predominant elements in the invading swarms, which included many various races. The tradition of descent from the first and second swarms has been lost for ages. The Turkī Shāhiya kings of Kabul, who were displaced by the Hindu Shāhiyas in the ninth century, boasted their descent from the great Kushān king, Kanishka, but I do not know of any later claim on the part of an Indian ruling family to relationship with the Y0e-chi.",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "note": "450-DPI close-up reading of letters no transliteration uses (Hšnas -> Hūnas, Hšna -> Hūna); applied offline from stored zoom reads. Checked on the scan before import, 2026-11-15.",
+      "created_at": "2026-11-15T01:59:38.803106+00:00"
+    },
+    {
+      "correction_id": "surg-hotspots-v1-p0541-b0004-impossible",
+      "page_number": 541,
+      "block_id_hint": "p0541-b0004",
+      "anchor_text": "was a daughter of the famous Gaṅgaikoṇḇa Chola, was the son of the Eastern Chalukya prince of Veṅgi who had died in 1062. But Rājendra had preferred to remain a",
+      "op": "set_text",
+      "replacement_tagged_text": "was a daughter of the famous Gangaikonda Chola, was the son of the Eastern Chalukya prince of Veṅgi who had died in 1062. But Rājendra had preferred to remain at the Chola court, and had allowed his uncle to rule Veṅgi for some years. In 1070<sup>1</sup> Rājendra was crowned as lord of Veṅgi, and four years later, when Adhirājendra was murdered, he assumed the government of the whole Chola territory. He thus founded a new Chalukya-Chola dynasty, taking the title of Kulottuṅga Chola. He was worthy of his position and ruled his extensive dominions successfully for forty-nine years. He reconquered Kalinga, defeating the Eastern Gaṅga king, Anantavarman Chola. His internal administration was distinguished by the execution of an elaborate revision of the revenue survey in <sc>A. D.</sc> 1086, the year of the survey for Domesday Book.",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "note": "Scan check: printed Gangaikonda, unmarked; garbled and over-marked Gaṅgaikoṇḇa replaced. Checked on the scan before import, 2026-11-15. Checked on the scan by the fidelity lead, 2026-11-15: Choḇa -> Chola (recalled CSX mojibake; printed forms).",
+      "created_at": "2026-11-15T01:59:38.807466+00:00"
+    },
+    {
+      "correction_id": "scan-check-2026-11-15-p0070-b0005",
+      "page_number": 70,
+      "block_id_hint": "p0070-b0005",
+      "anchor_text": "Chronology of the Őaiőunāga and Nanda Dynasties.",
+      "op": "set_text",
+      "replacement_tagged_text": "<i>Chronology of the Śaiśunāga and Nanda Dynasties.</i>",
+      "reviewer": "scan-check:fidelity-lead",
+      "note": "Checked on the scan by the fidelity lead, 2026-11-15: Őaiőunāga -> Śaiśunāga (recalled CSX mojibake; printed forms).",
+      "created_at": "2026-11-15T02:07:29.360974+00:00"
+    },
+    {
+      "correction_id": "scan-check-2026-11-15-p0070-b0007",
+      "page_number": 70,
+      "block_id_hint": "p0070-b0007",
+      "anchor_text": "Although the discrepant traditionary materials available do not permit the determination with accuracy of the chronology of the Őaiőunāga and Nanda dynasties, i",
+      "op": "set_text",
+      "replacement_tagged_text": "Although the discrepant traditionary materials available do not permit the determination with accuracy of the chronology of the Śaiśunāga and Nanda dynasties, it is, I venture to think, possible to attain a tolerably close approximation to the truth,",
+      "reviewer": "scan-check:fidelity-lead",
+      "note": "Checked on the scan by the fidelity lead, 2026-11-15: Őaiőunāga -> Śaiśunāga (recalled CSX mojibake; printed forms).",
+      "created_at": "2026-11-15T02:07:29.360974+00:00"
+    },
+    {
+      "correction_id": "scan-check-2026-11-15-p0187-b0006",
+      "page_number": 187,
+      "block_id_hint": "p0187-b0006",
+      "anchor_text": "1 For the Maurya chronology see Asoka, the Buddhist Emperor of India (Clarendon Press, 3rd ed., 1909), pp. 72, 73, 74. The name Bindusāra is attested by the Hin",
+      "op": "set_text",
+      "replacement_tagged_text": "<sup>1</sup> For the Maurya chronology see <i>Asoka, the Buddhist Emperor of</i> <i>India</i> (Clarendon Press, 3rd ed., 1909), pp. 72, 73, 74. The name Bindusāra is attested by the Hindū <i>Vishṇu Purāṇa</i>, the Jain <i>Pariśishṭaparvan</i>, and the Buddhist <i>Mahāvaṁśa</i> and <i>Dīpavaṁśa</i>. The variants in other Purāṇas seem to be merely clerical errors. Ἐπέμφθησαν μὲν γὰρ εἰς τὰ Παλίμβοθρα, ὁ μὲν Μεγασθένης πρὸς ᾿Ανδρόκοττον, ὁ δὲ Δηΐμαχος πρὸς ᾿Αμιτροχάδην τὸν ἐκείνου υἱὸν κατὰ πρεσβείαν (Strabo, ii, 1, 9). The more corrupt form Allitrochades occurs in some texts, and evidently is due to confusion between ΑΛΛΙ and ΑΜΙ. Hegesandros, quoted by Athenaios (Müller, <i>Frag. Hist. Graec.</i>, vol. iv, p. 421),",
+      "reviewer": "scan-check:fidelity-lead",
+      "note": "Checked on the scan by the fidelity lead, 2026-11-15: Pariŕishṭaparvan -> Pariśishṭaparvan, Mahāvaṃőa -> Mahāvaṁśa, Dĥpavaṃőa -> Dīpavaṁśa (recalled CSX mojibake; printed forms). Checked on the scan by the fidelity lead, 2026-11-15: printed Greek capitals without macrons",
+      "created_at": "2026-11-15T02:07:29.360974+00:00"
+    },
+    {
+      "correction_id": "scan-check-2026-11-15-p0326-b0005",
+      "page_number": 326,
+      "block_id_hint": "p0326-b0005",
+      "anchor_text": "shā Śāstra (No. 1263 of Nanjio's Catal.), ascribed to the time of Kanishka, was an elaborate commentary on the Jñānaprasthāna Śāstra, the fundamental work of th",
+      "op": "set_text",
+      "replacement_tagged_text": "<i>shā Śāstra</i> (No. 1263 of Nanjio's Catal.), ascribed to the time of Kanishka, was an elaborate commentary on the <i>Jñānaprasthāna</i> <i>Śāstra</i>, the fundamental work of the Sarvāstivādin school (Takakusu; I-tsing, <i>Buddhist Practices</i>, p. xxi). The Mongolians represent the council as engaged in the collection of the sayings of Buddha. It met at Jālandhar, which was in Kashmīr, according to the <i>Śāstra</i> <i>Chingola kereglegchi</i>, and in the kingdom of Gatchiin Kunasana, according to the history of Sanang Setsen (Klaproth, in Laidlay's <i>Fa-hian</i>, p. 249). The Tibetan <i>Kah-gyur</i> represents the work of the council as being the third compilation of the doctrine of Buddha (Csoma Körösi, <i>As Res.</i>, vol. xx, quoted in <i>Eastern Monachism</i>, p. 188). Wassiljew (Schiefner, p. 298) observes that the <i>Bu-ston</i> refuses to acknowledge Kanishka's council; that the <i>Tangyur</i> describes the council in 400 <i>anno Buddhae</i> (one",
+      "reviewer": "scan-check:fidelity-lead",
+      "note": "Checked on the scan by the fidelity lead, 2026-11-15: Kőrösi -> Körösi (recalled CSX mojibake; printed forms).",
+      "created_at": "2026-11-15T02:07:29.360974+00:00"
+    },
+    {
+      "correction_id": "scan-check-2026-11-15-p0395-b0007",
+      "page_number": 395,
+      "block_id_hint": "p0395-b0007",
+      "anchor_text": "Recovery of Rājyaŕrī.",
+      "op": "set_text",
+      "replacement_tagged_text": "Recovery of Rājyaśrī.",
+      "reviewer": "scan-check:fidelity-lead",
+      "note": "Checked on the scan by the fidelity lead, 2026-11-15: Rājyaŕrī -> Rājyaśrī (recalled CSX mojibake; printed forms).",
+      "created_at": "2026-11-15T02:07:29.360974+00:00"
+    },
+    {
+      "correction_id": "scan-check-2026-11-15-p0472-b0007",
+      "page_number": 472,
+      "block_id_hint": "p0472-b0007",
+      "anchor_text": "Tod and the other older writers perceived long ago that the Rājpšt clans are in large part of foreign, or, as they called it, ‘Scythian’ descent. The more exact",
+      "op": "set_text",
+      "replacement_tagged_text": "Tod and the other older writers perceived long ago that the Rājpūt clans are in large part of foreign, or, as they called it, ‘Scythian’ descent. The more exact researches of recent times have fully confirmed this opinion, and it is now possible to indicate with a considerable degree of precision the source of the foreign blood in several of the",
+      "reviewer": "scan-check:fidelity-lead",
+      "note": "Checked on the scan by the fidelity lead, 2026-11-15: Rājpšt -> Rājpūt (recalled CSX mojibake; printed forms).",
+      "created_at": "2026-11-15T02:07:29.360974+00:00"
+    },
+    {
+      "correction_id": "scan-check-2026-11-15-p0473-b0003",
+      "page_number": 473,
+      "block_id_hint": "p0473-b0003",
+      "anchor_text": "principal clans, and at the same time to recognize the closeness of their relationship with castes which occupy a social position lower than that of the Rājpšts",
+      "op": "set_text",
+      "replacement_tagged_text": "principal clans, and at the same time to recognize the closeness of their relationship with castes which occupy a social position lower than that of the Rājpūts.",
+      "reviewer": "scan-check:fidelity-lead",
+      "note": "Checked on the scan by the fidelity lead, 2026-11-15: Rājpšts -> Rājpūts (recalled CSX mojibake; printed forms).",
+      "created_at": "2026-11-15T02:07:29.360974+00:00"
+    },
+    {
+      "correction_id": "scan-check-2026-11-15-p0507-b0011",
+      "page_number": 507,
+      "block_id_hint": "p0507-b0011",
+      "anchor_text": "4 Pope, ‘Extracts from the Tamil Purra-poruḷ Veṇba-Mālai, and the Purra-nānnšrru (J. R. A. S., 1899, p. 242). Pope was not so decided in opinion concerning the ",
+      "op": "set_text",
+      "replacement_tagged_text": "<sup>4</sup> Pope, ‘Extracts from the Tamil <i>Purra-poruḷ Veṇba-Mālai</i>, and the <i>Purra-nānnūrru</i> (<i>J. R. A. S.</i>, 1899, p. 242). Pope was not so decided in opinion concerning the early date of the literature as South Indian scholars are, but subsequent discussion seems to establish the high antiquity of the great classical works in Tamil.",
+      "reviewer": "scan-check:fidelity-lead",
+      "note": "Checked on the scan by the fidelity lead, 2026-11-15: nānnšrru -> nānnūrru (recalled CSX mojibake; printed forms).",
+      "created_at": "2026-11-15T02:07:29.360974+00:00"
+    },
+    {
+      "correction_id": "scan-check-2026-11-15-p0093-b0005",
+      "page_number": 93,
+      "block_id_hint": "p0093-b0005",
+      "anchor_text": "Then, when it was too late, the son of the Indian king came hurrying up with 2,000 horse and 120 chariots. This inadequate force was speedily routed with the lo",
+      "op": "set_text",
+      "replacement_tagged_text": "Then, when it was too late, the son of the Indian king came hurrying up with 2,000 horse and 120 chariots. This inadequate force was speedily routed with the loss of 400 killed, and of all the chariots. Fugitives carried the disastrous news to the camp of Pōros, who moved out with the bulk of his army to give battle, leaving a guard to protect his baggage against Krateros, who lay in wait on the opposite bank. The Indian army deployed on the only ground available, the plain now known as Karrī, girdled on the north and east by low hills, and about 5 miles in width at its broadest part. The surface was a firm sandy soil well adapted for military movements even in the rainy season.",
+      "reviewer": "scan-check:fidelity-lead",
+      "note": "Checked on the scan by the fidelity lead, 2026-11-15: printed Karrī",
+      "created_at": "2026-11-15T02:58:26.305070+00:00"
+    },
+    {
+      "correction_id": "scan-check-2026-11-15-p0313-b0012",
+      "page_number": 313,
+      "block_id_hint": "p0313-b0012",
+      "anchor_text": "the Kashmir chronicle is as follows: 'Then there were in this land three kings, called Hushka, Jushka, and Kanishka, who built three towns named after them. Tha",
+      "op": "set_text",
+      "replacement_tagged_text": "the Kashmir chronicle is as follows: 'Then there were in this land three kings, called Hushka, Jushka, and Kanishka, who built three towns named after them. That wise king Jushka, who built Jushkapura with its Vihāra, was also the founder of Jayasvāmipura. These kings, who were given to acts of piety, though descended from the Turushka race, built at Śushkaletra and other places <i>mathas</i>, <i>chaityas</i>, and similar [structures]' (Stein, transl. <i>Rājatar.</i>, Bk. I, vv. 168–71). Kalhaṇa adds that during the rule of those powerful princes Kashmīr to a large extent was in the possession of the Buddhists. He dates them 150 years after the Nirvāṇa, which is, of course, absurd. Jushka suggests an alternative form of the name to be Juvishka. His reality is attested by the continued existence of his town, now the large village of Zukur, to the north of Srīnagar. There is no sufficient",
+      "reviewer": "scan-check:fidelity-lead",
+      "note": "Checked on the scan by the fidelity lead, 2026-11-15: printed Srīnagar",
+      "created_at": "2026-11-15T02:58:26.305070+00:00"
+    },
+    {
+      "correction_id": "scan-check-2026-11-15-p0320-b0009",
+      "page_number": 320,
+      "block_id_hint": "p0320-b0009",
+      "anchor_text": "Hiuen Tsang (Yuan Chwang), Records, in Watters, I, 124, and Beal I, 57, for Kapiśa; ibid., in Watters, I, 292, and Beal, I, 173 for Chinabhukti; and Life, p. 54",
+      "op": "set_text",
+      "replacement_tagged_text": "Hiuen Tsang (Yuan Chwang), <i>Records</i>, in Watters, I, 124, and Beal I, 57, for Kapiśa; ibid., in Watters, I, 292, and Beal, I, 173 for Chīnabhukti; and <i>Life</i>, p. 54, for Kapiśa. The story has been discussed by O. Franke, <i>Beiträge . . . zur Kenntnis der Türkvölker</i>, &c., Berlin (<i>Königl. Akad. d. Wissensch.</i>), 1904, pp. 80 foll. For identification of the Sītā river, see Stein, <i>Ancient Khotan</i> (1907), pp. 27, 35, 42. The correct transcription, <i>Chīnabhukti</i>, is due to Watters. The town lay to the SW. of Jālandhar, and must be sought in the Fīrōzpur District.",
+      "reviewer": "scan-check:fidelity-lead",
+      "note": "Checked on the scan by the fidelity lead, 2026-11-15: printed Chīnabhukti",
+      "created_at": "2026-11-15T02:58:26.305070+00:00"
+    },
+    {
+      "correction_id": "scan-check-2026-11-15-p0561-b0046",
+      "page_number": 561,
+      "block_id_hint": "p0561-b0046",
+      "anchor_text": "Bhitari, pillar at, 327 : seal from,\n297 n., 329 n., 330.",
+      "op": "set_text",
+      "replacement_tagged_text": "Bhitarī, pillar at, 327 : seal from,\n297 <i>n.</i>, 329 <i>n.</i>, 330.",
+      "reviewer": "scan-check:fidelity-lead",
+      "note": "Checked on the scan by the fidelity lead, 2026-11-15: printed Bhitarī",
+      "created_at": "2026-11-15T02:58:26.305070+00:00"
+    },
+    {
+      "correction_id": "scan-check-2026-11-15-p0562-b0011",
+      "page_number": 562,
+      "block_id_hint": "p0562-b0011",
+      "anchor_text": "Brahmanism, popular in W. India\nunder the Andhras, 224.",
+      "op": "set_text",
+      "replacement_tagged_text": "Brahmanism, popular in W. India\nunder the Āndhras, 224.",
+      "reviewer": "scan-check:fidelity-lead",
+      "note": "Checked on the scan by the fidelity lead, 2026-11-15: printed Āndhras",
+      "created_at": "2026-11-15T02:58:26.305070+00:00"
+    },
+    {
+      "correction_id": "scan-check-2026-11-15-p0478-b0010",
+      "page_number": 478,
+      "block_id_hint": "p0478-b0010",
+      "anchor_text": "2 Bom. Gaz., vol. i, part i (1896), p. 465, &c. Contra, Ojha, Early History of the Solankīs (in Hindi), pp. 12–14.",
+      "op": "set_text",
+      "replacement_tagged_text": "<sup>2</sup> <i>Bom. Gaz.</i>, vol. i, part i (1896), p. 465, &c. <i>Contra</i>, Ojha, <i>Early History of the Solankīs</i> (in Hindī), pp. 12–14.",
+      "reviewer": "scan-check:fidelity-lead",
+      "note": "Checked on the scan by the fidelity lead, 2026-11-15: printed Hindī",
+      "created_at": "2026-11-15T02:58:26.305070+00:00"
+    },
+    {
+      "correction_id": "scan-check-2026-11-15-p0483-b0007",
+      "page_number": 483,
+      "block_id_hint": "p0483-b0007",
+      "anchor_text": "‘We have already seen that a Chāṭsū inscription speaks of a Guhilot king Bhartṛibhaṭṭa as Brahma-Kshatr-ānvita, which I have translated by “possessed of both pr",
+      "op": "set_text",
+      "replacement_tagged_text": "‘We have already seen that a Chāṭsū inscription speaks of a Guhilot king Bhartṛibhaṭṭa as <i>Brahma-Kshatr-ānvita</i>, which I have translated by “possessed of both priestly and martial energy”, but a footnote has been added below saying that what is also implied is that Bhartṛibhaṭṭa was a Brahmakshatrī, i. e. belonged to the Brahmakshatrī caste. Bhartṛibhaṭṭa is not the only ancient king of India who is so called. In the Deopārā inscription of Vijayasena, of the well-known Sena dynasty of Bengal, Sāmantasena is described as <i>Brahma-kshatriyānāṁ kula-śiro</i>-<i>dāma</i>, which expression was rendered by Prof. Kielhorn by “head-garland of the clans of the Brahmans and Kshatriyas”, but which ought to have been rendered, I think, by “head-garland of the Brahma-kshatrī family”. That the latter is the correct translation is shown by the term <i>Brahma-kshatra</i> used with reference to the Sena kings in the <i>Ballālacharita</i> [<i>Bibl. Ind.</i>].",
+      "reviewer": "scan-check:fidelity-lead",
+      "note": "Checked on the scan by the fidelity lead, 2026-11-15: printed kshatriyānāṁ (plain n, dot above m)",
+      "created_at": "2026-11-15T02:58:26.305070+00:00"
+    },
+    {
+      "correction_id": "scan-check-2026-11-15-p0020-b0007",
+      "page_number": 20,
+      "block_id_hint": "p0020-b0007",
+      "anchor_text": "5 | Kadphises I. | ΧΟΡΑΝCY ΖΑΟΟΥ\nΚΟΖΟΛΑ\nΚΑΔΑΦΕϹ.\nHead of the king r., diademed, and closely resembling that of Augustus. | Not figured. | ibid., Pl. XXV, 5.",
+      "op": "set_cells",
+      "reviewer": "scan-check:fidelity-lead",
+      "note": "Checked on the scan by the fidelity lead, 2026-11-15 (converted to set_cells in M6b R2 B4): Greek coin legend prints lunate sigma (Ϲ) and upsilon (Υ): ΧΟΡΑΝϹΥ.",
+      "created_at": "2026-11-15T02:58:26.305070+00:00",
+      "replacement_cells": [
+        {
+          "text": "5",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "Kadphises I.",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "ΧΟΡΑΝϹΥ ΖΑΟΟΥ\nΚΟΖΟΛΑ\nΚΑΔΑΦΕϹ.\nHead of the king r., diademed, and closely resembling that of Augustus.",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "Not figured.",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "ibid., Pl. XXV, 5.",
+          "colspan": 1,
+          "rowspan": 1
+        }
+      ]
+    },
+    {
+      "correction_id": "scan-check-2026-11-15-p0284-b0010",
+      "page_number": 284,
+      "block_id_hint": "p0284-b0010",
+      "anchor_text": "3 Syriac—Sandarūk, or Sanadrūk; Greek—᾿Aνδράπολις; Latin —Andranopolis, Andranobolys, Andronopolis, or Adrianopolis.",
+      "op": "set_text",
+      "replacement_tagged_text": "<sup>3</sup> Syriac—Sandarūk, or Sanadrūk; Greek—Ἀνδράπολις; Latin —Andranopolis, Andranobolys, Andronopolis, or Adrianopolis.",
+      "reviewer": "scan-check:fidelity-lead",
+      "note": "Checked on the scan by the fidelity lead, 2026-11-15: Greek word: capital alpha with smooth breathing, not Latin A",
+      "created_at": "2026-11-15T02:58:26.305070+00:00"
+    },
+    {
+      "correction_id": "scan-check-2026-11-15-p0351-b0006",
+      "page_number": 351,
+      "block_id_hint": "p0351-b0006",
+      "anchor_text": "1 M. M. Haraprasad Shastri seems to be right in identifying Chandra of the Iron Pillar with Chandravarman, king of Pushkaraᅆa, Rājputāna, in the fourth century,",
+      "op": "set_text",
+      "replacement_tagged_text": "<sup>1</sup> M. M. Haraprasad Shastri seems to be right in identifying Chandra of the Iron Pillar with Chandravarman, king of Pushkaraṇa, Rājputāna, in the fourth century, who was contemporary with Samudragupta, and was brother of Naravarman (Mandasor inscr. of v. s. 461 = <sc>a. d.</sc> 404–5). The brothers were kings of Mālwā (<i>Ep. Ind.</i>, xii, 317). Pushkaraṇa (Pokharan or Pokurna), in 26° 55′ N. and 71° 55′ E. long., is a well-known town, and in Tod's time was still ‘the most wealthy and powerful of the baronies of",
+      "reviewer": "scan-check:fidelity-lead",
+      "note": "Checked on the scan by the fidelity lead, 2026-11-15: printed Pushkaraṇa (both occurrences)",
+      "created_at": "2026-11-15T02:58:26.305070+00:00"
+    },
+    {
+      "correction_id": "scan-check-2026-11-15-p0054-b0009",
+      "page_number": 54,
+      "block_id_hint": "p0054-b0009",
+      "anchor_text": "1 The complete list will be found in Rhys Davids's Buddhist India, p. 23. The first two chapters of that work furnish full references to the Pāli texts which gi",
+      "reviewer": "scan-check:fidelity-lead",
+      "created_at": "2026-11-15T03:05:32.281502+00:00",
+      "op": "set_text",
+      "replacement_tagged_text": "<sup>1</sup> The complete list will be found in Rhys Davids's <i>Buddhist India</i>, p. 23. The first two chapters of that work furnish full references to the Pāli texts which give information about the clans and states in the fifth and sixth centuries. Professor Rhys Davids is inclined to attribute higher antiquity to the Pāli Buddhist scriptures than some other scholars can admit.",
+      "note": "Checked on the scan, 2026-11-15: note 1 finishes at the head of the right column ('some other scholars can admit.'); moved back from note 2."
+    },
+    {
+      "correction_id": "scan-check-2026-11-15-p0054-b0010",
+      "page_number": 54,
+      "block_id_hint": "p0054-b0010",
+      "anchor_text": "some other scholars can admit. 2 The Sākya territory, to the north of the modern Bastī and Gorakhpur Districts, was a dependency of Kosala. ‘The Blessed One als",
+      "reviewer": "scan-check:fidelity-lead",
+      "created_at": "2026-11-15T03:05:32.281502+00:00",
+      "op": "set_text",
+      "replacement_tagged_text": "<sup>2</sup> The Sākya territory, to the north of the modern Bastī and Gorakhpur Districts, was a dependency of Kosala. ‘The Blessed One also is of <i>Kosala</i>’ (Rockhill, <i>Life of the Buddha</i>, p. 114). See also <i>Jātaka</i> No. 465 (Cambridge transl., iv, 92).",
+      "note": "Checked on the scan, 2026-11-15: note 2 begins at its number; the sentence before it ends note 1."
+    },
+    {
+      "correction_id": "scan-check-2026-11-15-p0150-b0007",
+      "page_number": 150,
+      "block_id_hint": "p0150-b0007",
+      "anchor_text": "1. Max. Graf Yorck v. Wartenburg, Kurze Uebersicht der Feldzüge Alexanders des Grossen, Berlin, Mittler and Son, 1897. The author adopts the erroneous theory th",
+      "reviewer": "scan-check:fidelity-lead",
+      "created_at": "2026-11-15T03:05:32.281502+00:00",
+      "op": "set_type",
+      "replacement_type": "footnote",
+      "replacement_note_label": null,
+      "note": "Checked on the scan, 2026-11-15: a numbered item of the reading list inside note 1 (Bevan's list), not a separate footnote."
+    },
+    {
+      "correction_id": "scan-check-2026-11-15-p0150-b0009",
+      "page_number": 150,
+      "block_id_hint": "p0150-b0009",
+      "anchor_text": "2. C. Schubert, ‘Die Porusschlacht’ (Rheinisches Museum für Philologie, Band lxvi (1901), pp. 543–62). Some of the author’s views differ from mine. I do not bel",
+      "reviewer": "scan-check:fidelity-lead",
+      "created_at": "2026-11-15T03:05:32.281502+00:00",
+      "op": "set_type",
+      "replacement_type": "footnote",
+      "replacement_note_label": null,
+      "note": "Checked on the scan, 2026-11-15: a numbered item of the reading list inside note 1 (Bevan's list), not a separate footnote."
+    },
+    {
+      "correction_id": "scan-check-2026-11-15-p0150-b0010",
+      "page_number": 150,
+      "block_id_hint": "p0150-b0010",
+      "anchor_text": "3. Hans Delbrück, Geschichte der Kriegskunst u. a., erster Teil, 2te Auflage (Stilke, Berlin, 1908), pp. 214–25. I agree that Alexander probably did not bring 1",
+      "reviewer": "scan-check:fidelity-lead",
+      "created_at": "2026-11-15T03:05:32.281502+00:00",
+      "op": "set_type",
+      "replacement_type": "footnote",
+      "replacement_note_label": null,
+      "note": "Checked on the scan, 2026-11-15: a numbered item of the reading list inside note 1 (Bevan's list), not a separate footnote."
+    },
+    {
+      "correction_id": "eh-p0332-split-fn1-fn2",
+      "page_number": 332,
+      "block_id_hint": "p0332-b0008",
+      "anchor_text": "(1918), p. 36).",
+      "op": "split_block",
+      "split_blocks": [
+        {
+          "type": "footnote",
+          "note_label": null,
+          "tagged_text": "(1918), p. 36)."
+        },
+        {
+          "type": "footnote",
+          "note_label": "2",
+          "tagged_text": "<sup>2</sup> Cunningham, <i>Num. Chron.</i>, 1893, pp. 169–77, who seems to be right in identifying the Chionitai of Ammianus Marcellinus with the Kushāns; Drouin, ‘<i>Monnaies des</i> <i>Grands Kouchans</i>’, in <i>Rev. Num.</i>,"
+        }
+      ],
+      "reviewer": "codex-audit",
+      "note": "Split fn 1 continuation `(1918), p. 36).` from fn 2.",
+      "created_at": "2026-11-18T05:45:00Z"
+    },
+    {
+      "correction_id": "eh-p0398-split-fn1-fn2",
+      "page_number": 398,
+      "block_id_hint": "p0398-b0011",
+      "anchor_text": "a.d. 606–48; Louvain, 1906.",
+      "op": "split_block",
+      "split_blocks": [
+        {
+          "type": "footnote",
+          "note_label": null,
+          "tagged_text": "<sc>a.d.</sc> 606–48; Louvain, 1906."
+        },
+        {
+          "type": "footnote",
+          "note_label": "2",
+          "tagged_text": "<sup>2</sup> Sylvain Lévi and Ettinghausen (pp. 47, 184) deny the conquest of Nepāl by Harsha and the use of his era in that country; but, I think, without adequate reason. See <i>Ind. Ant.</i>, xiii, 421; Kielhorn, <i>List of Northern Inscriptions</i>, <i>Ep. Ind.</i>, vol. v, App. p. 75."
+        }
+      ],
+      "reviewer": "codex-audit",
+      "note": "Split fn 1 continuation `a.d. 606–48; Louvain, 1906.` from fn 2.",
+      "created_at": "2026-11-18T05:45:00Z"
+    },
+    {
+      "correction_id": "eh-p0461-split-fn-cont-fn1",
+      "page_number": 461,
+      "block_id_hint": "p0461-b0009",
+      "anchor_text": "Lakhnauti (E. India, iii, 72).",
+      "op": "split_block",
+      "split_blocks": [
+        {
+          "type": "footnote",
+          "note_label": null,
+          "tagged_text": "Lakhnauti (<i>E. India</i>, iii, 72)."
+        },
+        {
+          "type": "footnote",
+          "note_label": "1",
+          "tagged_text": "<sup>1</sup> Rāshtrakūta grants (<i>Ind. Ant.</i>, xi, 136, 160; xii, 164; <i>Ep. Ind.</i>, vi, 240). Mr. R. D. Banerji places the accession of Gopāla forty or fifty years later, but I am not satisfied that he is right."
+        }
+      ],
+      "reviewer": "codex-audit",
+      "note": "Split carried-over note tail `Lakhnauti (E. India, iii, 72).` from fn 1.",
+      "created_at": "2026-11-18T05:45:00Z"
+    },
+    {
+      "correction_id": "eh-p0535-split-bib-fn1",
+      "page_number": 535,
+      "block_id_hint": "p0535-b0011",
+      "anchor_text": "The author sometimes spells his name Aiyangar.",
+      "op": "split_block",
+      "split_blocks": [
+        {
+          "type": "footnote",
+          "note_label": null,
+          "tagged_text": "The author sometimes spells his name Aiyangar. V. Venkayya, ‘Irrigation in Southern India in Ancient Times’ (<i>Archaeol. Survey Annual Rep.</i>, 1903–4, pp. 203–11). R. D. Mukharji, <i>Local Government in Ancient India</i>, 1919; and R. C. Majumdar, <i>Corporate Life in Ancient India</i>, Calcutta, 1918."
+        },
+        {
+          "type": "footnote",
+          "note_label": "1",
+          "tagged_text": "<sup>1</sup> <i>Ep. Ind.</i>, vol. xii, July, 1913, pp. 123, 124."
+        }
+      ],
+      "reviewer": "codex-audit",
+      "note": "Split unlabelled bibliographic note before fn 1 (`Ep. Ind., vol. xii`).",
+      "created_at": "2026-11-18T05:45:00Z"
+    },
+    {
+      "correction_id": "ehi-p0368-b0003-ajanta",
+      "page_number": 368,
+      "block_id_hint": "p0368-b0003",
+      "anchor_text": "kinds. The personal patronage of the kings no doubt had much effect, but deeper causes must have been at work to produce such results. Experience proves that th",
+      "op": "set_text",
+      "replacement_tagged_text": "kinds. The personal patronage of the kings no doubt had much effect, but deeper causes must have been at work to produce such results. Experience proves that the contact or collision of diverse modes of civilization is the most potent stimulus to intellectual and artistic progress, and, in my opinion, the eminent achievements of the Gupta period are mainly due to such contact with foreign civilizations, both on the east and on the west. The evidence as to the constant interchange of communications with China is abundant, and although the external testimony to intercourse with the Roman empire is less copious, the fact of such intercourse is indisputable. The conquest of Mālwā and Surāshtra or Kāthiāwār by Chandra-gupta II Vikramāditya, towards the close of the fourth century, opened up ways of communication between Upper India and western lands which gave facilities for the reception of European ideas. The influence of the Alexandrian schools on the astronomy of Āryabhata is undoubted, and the imitation of Roman coins by Gupta kings is equally obvious. In art and literature the proof of the action of foreign influence is necessarily more difficult, but in my judgement the reality of that action is well established. It is difficult, for instance, to deny the relationship between the sculpture of the Sleeping Vishnu at Deogarh and the class of Graeco-Roman works represented by the Endymion at Stockholm. It is impossible to pursue the subject further in this place, but the references in the note will enable any inquirer interested to follow up the cumulative proofs that the remarkable intellectual and artistic output of the Gupta period was produced in large measure by reason of the contact between the civilization of India and that of the Roman empire. Some critics have thought that Chinese ideas may be traced in the Ajantā frescoes, and they may be right.<sup>1</sup>",
+      "reviewer": "scan-check:visual-audit",
+      "note": "Verified on scan p. 368: Tai Le U+1955 slip in 'Ajantā' (printed without underdot on t).",
+      "created_at": "2026-11-18T10:35:00+00:00"
+    },
+    {
+      "correction_id": "d48-p0473-b0004-yuechi-scan",
+      "page_number": 473,
+      "block_id_hint": "p0473-b0004",
+      "anchor_text": "The Sakas and Y0e-chi.",
+      "op": "set_text",
+      "replacement_tagged_text": "The Sakas and Yüe-chi.",
+      "note": "300-DPI scan verification of leaf 473 (folio 429) margin note confirms 'The Sakas and Yüe-chi.'"
+    },
+    {
+      "correction_id": "d48-p0473-b0005-yuechi-scan",
+      "page_number": 473,
+      "block_id_hint": "p0473-b0005",
+      "anchor_text": "Y0e-chi or Kushāns",
+      "op": "set_text",
+      "replacement_tagged_text": "The earliest foreign immigration within the limits of the historical period which can be verified is that of the Sakas in the second century <sc>b. c.</sc> (<i>ante</i>, pp. 240, 265); and the next is that of the Yüe-chi or Kushāns in the first century after Christ (<i>ante</i>, p. 267). Probably none of the existing Rājpūt clans can carry back their genuine pedigrees nearly so far. I have no doubt that the ruling families of both the Sakas and the Kushāns when they became Hinduized were admitted to rank as Kshatriyas in the Hindu caste system, but the fact can be inferred only from the analogy of what is ascertained to have happened in later ages—it cannot be proved.",
+      "note": "300-DPI scan ehi_p473_rajput.png confirms 'Yüe-chi or Kushāns' and 'Rājpūt clans'."
+    },
+    {
+      "correction_id": "d48-p0473-b0007-yuechi-huna-scan",
+      "page_number": 473,
+      "block_id_hint": "p0473-b0007",
+      "anchor_text": "Sakas and Y0e-chi respectively",
+      "op": "set_text",
+      "replacement_tagged_text": "The third recorded great irruption of foreign barbarians occurred during the fifth century and the early part of the sixth. There are indications that the immigration from Central Asia had continued during the third century (<i>ante</i>, p. 289), but, if it did, no distinct record of the event has been preserved, and, so far as positive knowledge goes, only three certain irruptions of foreigners on a large scale through the northern and north-western passes can be proved to have taken place within the historical period anterior to the Muhammadan invasions of the tenth and eleventh centuries. The first and second, as above observed, were those of the Sakas and Yüe-chi respectively, and the third was that of the Hūnas, or White Huns. These names, Saka, Yüe-chi, and Hūna, merely indicate the predominant elements in the invading swarms, which included many various races. The tradition of descent from the first and second swarms has been lost for ages. The Turkī Shāhiya kings of Kabul, who were displaced by the Hindu Shāhiyas in the ninth century, boasted their descent from the great Kushān king, Kanishka, but I do not know of any later claim on the part of an Indian ruling family to relationship with the Yüe-chi.",
+      "note": "300-DPI scan verification of leaf 473 (folio 429) confirms 'Yüe-chi' (x3) and 'Hūna'."
+    },
+    {
+      "correction_id": "scan-check-2026-11-23-p0265-b0011",
+      "page_number": 265,
+      "block_id_hint": "p0265-b0011",
+      "anchor_text": "the book, which he denounced as ‘ quite late ’ and ‘ worthless ’. But he gave no reason fo",
+      "op": "set_type",
+      "replacement_type": "footnote",
+      "replacement_note_label": null,
+      "reviewer": "scan-check:claude-sonnet (AI)",
+      "note": "Checked p. 229 on the scan: lower half of the page is set in the smaller note type in two columns; the left column ('the book, which he denounced as ‘ quite late ’ …') completes note 1 of p. 228 ('… censured the author for using'). Was typed as body.",
+      "created_at": "2026-11-23T09:00:00+00:00"
+    },
+    {
+      "correction_id": "scan-check-2026-11-23-p0265-b0012",
+      "page_number": 265,
+      "block_id_hint": "p0265-b0012",
+      "anchor_text": "Yavana leader appears to have been lost owing to corruption of the text. As to Menander’s ",
+      "op": "set_type",
+      "replacement_type": "footnote",
+      "replacement_note_label": null,
+      "reviewer": "scan-check:claude-sonnet (AI)",
+      "note": "Checked p. 229 on the scan: right column of the same small-type note continuing from the left column ('The name of the' / 'Yavana leader appears to have been lost…'), ending 'may date from Menander's siege.' above the page's own note 1.",
+      "created_at": "2026-11-23T09:00:00+00:00"
+    },
+    {
+      "correction_id": "scan-check-2026-11-23-p0389-b0029",
+      "page_number": 389,
+      "block_id_hint": "p0389-b0029",
+      "anchor_text": "senting P‘i-lo-mo-lo, the capital of Kü-che-lo (Gūjara), the Gurjara kingdom of Rājputāna;",
+      "op": "set_type",
+      "replacement_type": "footnote",
+      "replacement_note_label": null,
+      "reviewer": "scan-check:claude-sonnet (AI)",
+      "note": "Checked p. 345 on the scan: left column below the table is in the smaller note type and completes note 2 of p. 344 ('…also called Śrmal), repre-' / 'senting P‘i-lo-mo-lo'). Was typed as body.",
+      "created_at": "2026-11-23T09:00:00+00:00"
+    },
+    {
+      "correction_id": "scan-check-2026-11-23-p0389-b0030",
+      "page_number": 389,
+      "block_id_hint": "p0389-b0030",
+      "anchor_text": "prefer to identify it with Kachchh (Cutch), and I am disposed to agree with them. The iden",
+      "op": "set_type",
+      "replacement_type": "footnote",
+      "replacement_note_label": null,
+      "reviewer": "scan-check:claude-sonnet (AI)",
+      "note": "Checked p. 345 on the scan: right column of the same continued note ('prefer to identify it with Kachchh…' to 'see ‘Itinerary’ in Watters, ii, 335.'), above the page's own note 1.",
+      "created_at": "2026-11-23T09:00:00+00:00"
+    },
+    {
+      "correction_id": "scan-check-2026-11-23-p0483-b0010",
+      "page_number": 483,
+      "block_id_hint": "p0483-b0010",
+      "anchor_text": "eleventh and beginning of the twelfth century, and probably",
+      "op": "set_type",
+      "replacement_type": "footnote",
+      "replacement_note_label": null,
+      "reviewer": "scan-check:claude-opus-5.5 (AI), found by Gemini review",
+      "note": "Checked page 483 on the scan: two small-type columns above note 1 continue note 2 of p. 482 ('contemporary with Vijayasena in the' / 'eleventh and beginning of the twelfth century ... Ka-|nauj'). Missed by the first spill detector, which stopped at the page's other unnumbered note.",
+      "created_at": "2026-11-23T09:50:22.030370+00:00"
+    },
+    {
+      "correction_id": "scan-check-2026-11-23-p0483-b0011",
+      "page_number": 483,
+      "block_id_hint": "p0483-b0011",
+      "anchor_text": "nauj (Monmohan Chakravarti in J. & Proc. A. S. B., 1915",
+      "op": "set_type",
+      "replacement_type": "footnote",
+      "replacement_note_label": null,
+      "reviewer": "scan-check:claude-opus-5.5 (AI), found by Gemini review",
+      "note": "Checked page 483 on the scan: two small-type columns above note 1 continue note 2 of p. 482 ('contemporary with Vijayasena in the' / 'eleventh and beginning of the twelfth century ... Ka-|nauj'). Missed by the first spill detector, which stopped at the page's other unnumbered note.",
+      "created_at": "2026-11-23T09:50:22.030370+00:00"
+    },
+    {
+      "correction_id": "plate-orient-p0323-b0001",
+      "page_number": 323,
+      "block_id_hint": "p0323-b0001",
+      "anchor_text": "Carved stone relief showing Buddha seated on a pedestal flanked by standing attendants, with an inscription along the lower pedestal band.",
+      "op": "set_type",
+      "replacement_type": "illustration",
+      "replacement_orientation": "rotated_ccw_90",
+      "reviewer": "fidelity-lead:plate-audit",
+      "note": "Visual scan & WebP inspection confirmed plate p.323 top points left in PDF; rotated_ccw_90 renders upright (D63).",
+      "created_at": "2026-11-23T23:25:00+00:00"
+    },
+    {
+      "correction_id": "plate-orient-p0434-b0001",
+      "page_number": 434,
+      "block_id_hint": "p0434-b0001",
+      "anchor_text": "Ruins of the Sun Temple at Mārtaṇḍa, Kashmir, viewed from an elevation with landscape in the background.",
+      "op": "set_type",
+      "replacement_type": "illustration",
+      "replacement_orientation": "rotated_ccw_90",
+      "reviewer": "fidelity-lead:plate-audit",
+      "note": "Visual scan & WebP inspection confirmed plate p.434 top points left in PDF; rotated_ccw_90 renders upright (D63).",
+      "created_at": "2026-11-23T23:25:00+00:00"
+    },
+    {
+      "correction_id": "plate-orient-p0494-b0001",
+      "page_number": 494,
+      "block_id_hint": "p0494-b0001",
+      "anchor_text": "Photograph of the rock-cut Kailāsa temple at Elūra from the north-west.",
+      "op": "set_type",
+      "replacement_type": "illustration",
+      "replacement_orientation": "rotated_ccw_90",
+      "reviewer": "fidelity-lead:plate-audit",
+      "note": "Visual scan & WebP inspection confirmed plate p.494 top points left in PDF; rotated_ccw_90 renders upright (D63).",
+      "created_at": "2026-11-23T23:25:00+00:00"
+    },
+    {
+      "correction_id": "plate-orient-p0537-b0001",
+      "page_number": 537,
+      "block_id_hint": "p0537-b0001",
+      "anchor_text": "Photograph showing the Great Temple at Tanjore seen from outside the fort wall, featuring the towering gopuram and surrounding trees.",
+      "op": "set_type",
+      "replacement_type": "illustration",
+      "replacement_orientation": "rotated_ccw_90",
+      "reviewer": "fidelity-lead:plate-audit",
+      "note": "Visual scan & WebP inspection confirmed plate p.537 top points left in PDF; rotated_ccw_90 renders upright (D63).",
+      "created_at": "2026-11-23T23:25:00+00:00"
+    },
+    {
+      "correction_id": "plate-orient-p0549-b0001",
+      "page_number": 549,
+      "block_id_hint": "p0549-b0001",
+      "anchor_text": "Photograph of the Gaṇēśa Ratha monolithic temple at Māmallapuram (Seven Pagodas), viewed from the side, showing the tiered roof with finials and the pillared portico.",
+      "op": "set_type",
+      "replacement_type": "illustration",
+      "replacement_orientation": "rotated_ccw_90",
+      "reviewer": "fidelity-lead:plate-audit",
+      "note": "Visual scan & WebP inspection confirmed plate p.549 top points left in PDF; rotated_ccw_90 renders upright (D63).",
+      "created_at": "2026-11-23T23:25:00+00:00"
+    },
+    {
+      "correction_id": "scan-check-2026-11-24-p0068-b0010-note",
+      "page_number": 68,
+      "block_id_hint": "p0068-b0010",
+      "anchor_text": "Sir G. Grierson informs me that the Nandas were reputed to be bitter enemies of the Brahmans, and that their reign was therefore excluded fr",
+      "op": "set_type",
+      "replacement_type": "footnote",
+      "replacement_note_label": null,
+      "reviewer": "scan-check:claude-opus (AI)",
+      "note": "Checked PDF p. 68 on the scan: right-hand column of the two-column note area: a later paragraph of note 2. Was typed body and published as main text (D73).",
+      "created_at": "2026-11-24T12:00:00+00:00"
+    },
+    {
+      "correction_id": "scan-check-2026-11-24-p0070-b0011-note",
+      "page_number": 70,
+      "block_id_hint": "p0070-b0011",
+      "anchor_text": "‘Nine months have over us\npassed since that sad day\nMy father perished.’",
+      "op": "set_type",
+      "replacement_type": "footnote",
+      "replacement_note_label": null,
+      "reviewer": "scan-check:claude-opus (AI)",
+      "note": "Checked PDF p. 70 on the scan: verse that ends note 2's quotation, in note type. Was typed verse and published as main text; its printed lines are kept (D73).",
+      "created_at": "2026-11-24T12:00:00+00:00",
+      "replacement_keeps_lines": true
+    },
+    {
+      "correction_id": "scan-check-2026-11-24-p0150-b0005-note",
+      "page_number": 150,
+      "block_id_hint": "p0150-b0005",
+      "anchor_text": "‘The East bowed low before the\nblast\nIn patient, deep disdain ;\nShe let the legions thunder past,\nAnd plunged in thought again.",
+      "op": "set_type",
+      "replacement_type": "footnote",
+      "replacement_note_label": null,
+      "reviewer": "scan-check:claude-opus (AI)",
+      "note": "Checked PDF p. 150 on the scan: Matthew Arnold verse quoted inside note 1. Was typed verse and published as main text; its printed lines are kept (D73).",
+      "created_at": "2026-11-24T12:00:00+00:00",
+      "replacement_keeps_lines": true
+    },
+    {
+      "correction_id": "m6b-ehi-p0536-b0011-gangai-konda",
+      "page_number": 536,
+      "block_id_hint": "p0536-b0011",
+      "anchor_text": "Rājendra-Choladeva I, surnamed Gaṅgai-koṇḍa, son and successor of Rājarāja, continued his father's ambitious career, with added vigour and even more conspicuous success. His fleet, crossing the Bay of Bengal, attacked and captured Kaḍāram (Kidāram), the ancient capital of the kingdom of Prome or Pegu, and also the seaports of Takkolam and Matama, or Martaban, on the same coast. The fall of these towns involved the temporary annexation of the whole kingdom of Pegu to the Chola empire.4 Two granite pillars still",
+      "op": "set_text",
+      "replacement_tagged_text": "Rājendra-Choladeva I, surnamed Gangai-konda, son and successor of Rājarāja, continued his father's ambitious career, with added vigour and even more conspicuous success. His fleet, crossing the Bay of Bengal, attacked and captured Kadāram (Kidāram), the ancient capital of the kingdom of Prome or Pegu, and also the seaports of Takkolam and Matama, or Martaban, on the same coast. The fall of these towns involved the temporary annexation of the whole kingdom of Pegu to the Chola empire.<sup>4</sup> Two granite pillars still",
+      "reviewer": "scan-check:builder-m6b (AI)",
+      "note": "Checked 450-DPI p. 536 scan (M6b + R2 N8): body prints plain Gangai-konda and plain Kadāram (no underdot on d) per AGENTS.md §D4.",
+      "created_at": "2026-11-26T06:28:00+00:00"
+    },
+    {
+      "correction_id": "m6b-ehi-p0536-b0010-margin-konda",
+      "page_number": 536,
+      "block_id_hint": "p0536-b0010",
+      "anchor_text": "Rājendra I, Gaṅgaikoṇḍa, acc. A. D. 1018.3",
+      "op": "set_text",
+      "replacement_tagged_text": "Rājendra I, Gaṅgai-konda, <i>acc.</i> A. D. 1018.<sup>3</sup>",
+      "reviewer": "scan-check:builder-m6b (AI)",
+      "note": "Checked 450-DPI p. 536 scan: margin note prints Gaṅgai-/konda with dot over n and no underdots on nd; removed model-added underdots per AGENTS.md §D4.",
+      "created_at": "2026-11-26T06:28:00+00:00"
+    },
+    {
+      "correction_id": "m6b-e3a-ehi-p0054-b0003-malwa",
+      "page_number": 54,
+      "block_id_hint": "p0054-b0003",
+      "anchor_text": "time, enumerate sixteen of such states or powers, extending from Gandhāra, on the extreme north-west of the Panjāb, comprising the modern districts of Peshāwar and Rāwalpindi, to Avanti or Mālwa, with its capital Ujjain, which still retains its ancient name unchanged.1",
+      "op": "set_text",
+      "replacement_tagged_text": "time, enumerate sixteen of such states or powers, extending from Gandhāra, on the extreme north-west of the Panjāb, comprising the modern districts of Peshāwar and Rāwalpindi, to Avanti or Mālwā, with its capital Ujjain, which still retains its ancient name unchanged.<sup>1</sup>",
+      "reviewer": "scan-check:builder-m6b-e3a (AI)",
+      "note": "E3a 300-DPI scan: printed Mālwā carries macron on final ā.",
+      "created_at": "2026-11-26T06:55:00+00:00"
+    },
+    {
+      "correction_id": "m6b-e3a-ehi-p0054-b0010-sakya",
+      "page_number": 54,
+      "block_id_hint": "p0054-b0010",
+      "anchor_text": "2 The Sākya territory, to the north of the modern Bastī and Gorakhpur Districts, was a dependency of Kosala. ‘The Blessed One also is of Kosala’ (Rockhill, Life of the Buddha, p. 114). See also Jātaka No. 465 (Cambridge transl., iv, 92).",
+      "op": "set_text",
+      "replacement_tagged_text": "<sup>2</sup> The Śākya territory, to the north of the modern Bastī and Gorakhpur Districts, was a dependency of Kosala. ‘The Blessed One also is of Kosala’ (Rockhill, <i>Life of the Buddha</i>, p. 114). See also Jātaka No. 465 (Cambridge transl., iv, 92).",
+      "reviewer": "scan-check:builder-m6b-e3a (AI)",
+      "note": "E3a 300-DPI + R2 450-DPI scan verified: footnote 2 prints Śākya with acute Ś, and roman Kosala and Jātaka.",
+      "created_at": "2026-11-26T06:55:00+00:00"
+    },
+    {
+      "correction_id": "m6b-e3a-ehi-p0455-b0010-afghanistan",
+      "page_number": 455,
+      "block_id_hint": "p0455-b0010",
+      "anchor_text": "1 Raverty, Notes on Afghānistan, p. 320.",
+      "op": "set_text",
+      "replacement_tagged_text": "<sup>1</sup> Raverty, <i>Notes on Afghanistan</i>, p. 320.",
+      "reviewer": "scan-check:builder-m6b-e3a (AI)",
+      "note": "E3a 300-DPI scan: footnote 1 prints Afghanistan without macron.",
+      "created_at": "2026-11-26T06:55:00+00:00"
+    },
+    {
+      "correction_id": "m6b-e3b-p1-early-p0047-b0014",
+      "page_number": 47,
+      "block_id_hint": "p0047-b0014",
+      "anchor_text": "1 Sachau’s translation, vol. i, iii, p. 205. pp. 130, 131, 264.",
+      "op": "set_text",
+      "replacement_tagged_text": "<sup>1</sup> Sachau’s translation, vol. i, pp. 130, 131, 264.",
+      "reviewer": "builder",
+      "created_at": "2026-11-26T02:09:10.001739+00:00",
+      "note": "E3b-P1 (m6b-e3b-hot-books-v1) 350/600-DPI scan verified: remove displaced fn 3 tail"
+    },
+    {
+      "correction_id": "m6b-e3b-p1-early-p0047-b0016",
+      "page_number": 47,
+      "block_id_hint": "p0047-b0016",
+      "anchor_text": "3 Trans. VIIth Or. Congress, vol.",
+      "op": "set_text",
+      "replacement_tagged_text": "<sup>3</sup> <i>Trans. VIth Or. Congress</i>, vol. iii, p. 205.",
+      "reviewer": "builder",
+      "created_at": "2026-11-26T02:09:10.001739+00:00",
+      "note": "E3b-P1 (m6b-e3b-hot-books-v1) 350/600-DPI scan verified: fix 'VIth' and restore fn 3 tail 'iii, p. 205.'"
+    },
+    {
+      "correction_id": "m6b-e3b-p1-early-p0056-b0006",
+      "page_number": 56,
+      "block_id_hint": "p0056-b0006",
+      "anchor_text": "In the Purānic lists the earliest dynasty which can claim historical reality is that known as the Saiśunāga, from the name of its founder Śiśunāga, or Śiśunāka.2",
+      "op": "set_text",
+      "replacement_tagged_text": "In the Purānic lists the earliest dynasty which can claim historical reality is that known as the Saisunāga, from the name of its founder Sisunāga, or Sisunāka.<sup>2</sup>",
+      "reviewer": "builder",
+      "created_at": "2026-11-26T02:09:10.001739+00:00",
+      "note": "E3b-P1 (m6b-e3b-hot-books-v1) 350/600-DPI scan verified: body prints plain 's' in Saisunāga/Sisunāga/Sisunāka"
+    },
+    {
+      "correction_id": "m6b-e3b-p1-early-p0072-b0011",
+      "page_number": 72,
+      "block_id_hint": "p0072-b0011",
+      "anchor_text": "1 The subject has been re-examined by S. V. Venkatesvara Aiyar in 'The Ancient History of Magadha' (Ind. Ant., 1915, pp. 41 et seq.). He suggests that the nine Nandas are simply the last nine Saiśunāgas, and agrees that Darśaka is a real figure, and that the dynasty began about 600 b. c. He, however, rejects Kālāśoka,",
+      "op": "set_text",
+      "replacement_tagged_text": "<sup>1</sup> The subject has been re-examined by S. V. Venkatesvara Aiyar in 'The Ancient History of Magadha' (<i>Ind. Ant.</i>, 1915, pp. 41 <i>et seq.</i>). He suggests that the nine Nandas are simply the last nine Saisunāgas, and agrees that Darśaka is a real figure, and that the dynasty began about 600 <sc>b. c.</sc> He, however, rejects Kālāśoka,",
+      "reviewer": "builder",
+      "created_at": "2026-11-26T02:09:10.001739+00:00",
+      "note": "E3b-P1 (m6b-e3b-hot-books-v1) 350/600-DPI scan verified: scan prints plain 'Saisunāgas'"
+    },
+    {
+      "correction_id": "m6b-e3b-p1-early-p0199-b0014",
+      "page_number": 199,
+      "block_id_hint": "p0199-b0014",
+      "anchor_text": "5 In Nepāl, beyond the first range of hills (J. R. A. S., Jan., 1902), as I still think. H. H. General Khadga Shamsher Jang Bahādur agrees with me in placing Kuśinagara in Nepāl, and believes the site to be at the junction of the Little, or Eastern, Rāpti (Achiravatī) with the Gandak (Hiraṇyavatī). His position is farther west than that which I had selected, but almost in the same latitude, and is very likely to be correct (Pioneer Mail, Allahābād, Feb. 26,",
+      "op": "set_text",
+      "replacement_tagged_text": "<sup>5</sup> In Nepāl, beyond the first range of hills (<i>J. R. A. S.</i>, Jan., 1902), as I still think. H. H. General Khadga Shamsher Jang Bahādur agrees with me in placing Kuśinagara in Nepāl, and believes the site to be at the junction of the Little, or Eastern, Rāptī (Achiravatī) with the Gandak (Hiraṇyavatī). His position is farther west than that which I had selected, but almost in the same latitude, and is very likely to be correct (<i>Pioneer Mail</i>, Allahābād, Feb. 26,",
+      "reviewer": "builder",
+      "created_at": "2026-11-26T02:09:10.001739+00:00",
+      "note": "E3b-P1 (m6b-e3b-hot-books-v1) 350/600-DPI scan verified: scan prints macron 'Rāptī'"
+    },
+    {
+      "correction_id": "m6b-e3b-p1-early-p0251-b0006",
+      "page_number": 251,
+      "block_id_hint": "p0251-b0006",
+      "anchor_text": "The plot which cost the royal debauchee, Devabhūti, his throne and life was contrived by his Brahman minister Vasudeva, who seems to have controlled the state even during the lifetime of his nominal master.2 Mitradeva, the slayer of Prince Sumitra, probably belonged to the same powerful family, which is known to history as that of the Kāṇvas, or Kāṇvāyanas. The distinct testimony of both the Purāṇas and Bāṇa that Devabhūti, the tenth and last Śuṅga, was the person slain by Vasudeva, the first Kāṇva, forbids the acceptance of Professor Bhandarkar's theory that the Kāṇva dynasty should be regarded as contemporary with the Śuṅga.3",
+      "op": "set_text",
+      "replacement_tagged_text": "The plot which cost the royal debauchee, Devabhūti, his throne and life was contrived by his Brahman minister Vasudeva, who seems to have controlled the state even during the lifetime of his nominal master.<sup>2</sup> Mitradeva, the slayer of Prince Sumitra, probably belonged to the same powerful family, which is known to history as that of the Kānvas, or Kānvāyanas. The distinct testimony of both the Purānas and Bāna that Devabhūti, the tenth and last Sunga, was the person slain by Vasudeva, the first Kānva, forbids the acceptance of Professor Bhandarkar's theory that the Kānva dynasty should be regarded as contemporary with the Sunga.<sup>3</sup>",
+      "reviewer": "builder",
+      "created_at": "2026-11-26T02:09:10.001739+00:00",
+      "note": "E3b-P1 + R2 450-DPI scan verified: body prints plain 'Sunga' (2x) and plain 'n' (no underdot) in Kānvas, Kānvāyanas, Purānas, Bāna, Kānva (2x)."
+    },
+    {
+      "correction_id": "m6b-e3b-p1-early-p0258-b0007",
+      "page_number": 258,
+      "block_id_hint": "p0258-b0007",
+      "anchor_text": "Rudradāman I, a learned and accomplished prince, who thus raised his house to the position of the leading power in the West, was the grandson of the great Satrap Chashtana, whose coins in silver and copper, inscribed with Greek, Brahmī, and Kharoshṭhī legends, are found in Gujarāt. The events of Chashtana's reign are not on record, but his approximate date is easily ascertained from the facts that his grandson is known to have been reigning in A. D. 130 and 150. Chashtana, therefore, may be placed in the period from about A. D. 80 to 110. These dates imply that Chashtana held his office as Great Satrap under the Kushān dynasty, that is to say, under Kadphises II, according to my chronology.2 The Saka satraps of Surāshtra and Mālwa",
+      "op": "set_text",
+      "replacement_tagged_text": "Rudradāman I, a learned and accomplished prince, who thus raised his house to the position of the leading power in the West, was the grandson of the great Satrap Chashtana, whose coins in silver and copper, inscribed with Greek, Brahmī, and Kharoshṭhī legends, are found in Gujarāt. The events of Chashtana's reign are not on record, but his approximate date is easily ascertained from the facts that his grandson is known to have been reigning in <sc>A. D.</sc> 130 and 150. Chashtana, therefore, may be placed in the period from about <sc>A. D.</sc> 80 to 110. These dates imply that Chashtana held his office as Great Satrap under the Kushān dynasty, that is to say, under Kadphises II, according to my chronology.<sup>2</sup> The Saka satraps of Surāshtra and Mālwā",
+      "reviewer": "builder",
+      "created_at": "2026-11-26T02:09:10.001739+00:00",
+      "note": "E3b-P1 (m6b-e3b-hot-books-v1) 350/600-DPI scan verified: scan prints 'Mālwā'"
+    },
+    {
+      "correction_id": "m6b-e3b-p1-early-p0260-b0008",
+      "page_number": 260,
+      "block_id_hint": "p0260-b0008",
+      "anchor_text": "1 Catal. Coins I. M., vol. i, p. 209 ; Rapson, Catal. of Coins of the Āndhra Dynasty, &c. (1908), pp. 30–3. Rapson is inclined to assign an earlier date to these coins. D. R. Bhandarkar (‘ Dekkan of the Sātavāhana Period ’, Ind. Ant., xlvii (1918), p. 149 ff.) states that Vāsishtīputra Pulumāyi was succeeded by his brothers Śiva-Śrī-Sātakarṇi and Srī- Chandra-Sāti in turn, and that Gauta-",
+      "op": "set_text",
+      "replacement_tagged_text": "<sup>1</sup> <i>Catal. Coins I. M.</i>, vol. i, p. 209 ; Rapson, <i>Catal. of Coins of the Āndhra Dynasty, &c.</i> (1908), pp. 30–3. Rapson is inclined to assign an earlier date to these coins. D. R. Bhandarkar (‘ Dekkan of the Sātavāhana Period ’, <i>Ind. Ant.</i>, xlvii (1918), p. 149 ff.) states that Vāsishtīputra Pulumāyi was succeeded by his brothers Śiva-Śrī-Sātakarṇi and Sri-Chandra-Sātī in turn, and that Gauta-",
+      "reviewer": "builder",
+      "created_at": "2026-11-26T02:09:10.001739+00:00",
+      "note": "E3b-P1 (m6b-e3b-hot-books-v1) 350/600-DPI scan verified: scan prints 'Sri-Chandra-Sātī'"
+    },
+    {
+      "correction_id": "m6b-e3b-p1-early-p0266-b0009",
+      "page_number": 266,
+      "block_id_hint": "p0266-b0009",
+      "anchor_text": "The list of Āndhra kings is taken from Pargiter, pp. 38–43, 71. The Purāṇas give the name of the first king as Śiśuka (Mt.), Sindhuka (Vā, Bd), or Śipraka (Vṣ), and state that ‘ the Āndhra S., with his fellow tribesmen, the servants of Suśarman, will assail the Kāṇvāyanas and him (Suśarman), and destroy the remains of the Śuṅgas’ power and will obtain this earth ’. He is identified with Simuka of the Nānāghāṭ inscription, No. 1113, incised in script of about 200 b. c.",
+      "op": "set_text",
+      "replacement_tagged_text": "The list of Āndhra kings is taken from Pargiter, pp. 38–43, 71. The Purāṇas give the name of the first king as Śiśuka (<i>Mt.</i>), Sindhuka (<i>Vā</i>, <i>Bḍ</i>), or Śipraka (<i>Vṣ</i>), and state that ‘ the Āndhra S., with his fellow tribesmen, the servants of Suśarman, will assail the Kāṇvāyanas and him (Suśarman), and destroy the remains of the Śuṅgas’ power and will obtain this earth ’. He is identified with Simuka of the Nānāghāṭ inscription, No. 1113, incised in script of about 200 <sc>b. c.</sc>",
+      "reviewer": "builder",
+      "created_at": "2026-11-26T02:09:10.001739+00:00",
+      "note": "E3b-P1 (m6b-e3b-hot-books-v1) 350/600-DPI scan verified: scan prints 'Bḍ' with underdot"
+    },
+    {
+      "correction_id": "m6b-e3b-p1-early-p0394-b0005",
+      "page_number": 394,
+      "block_id_hint": "p0394-b0005",
+      "anchor_text": "A courier brought the distressing intelligence that king Grahavarman Maukhari, husband of Rājyaśrī, sister of the princes, had been slain by the king of Mālwā,1 who cruelly misused the princess, ‘confining her like a brigand’s wife, with a pair of iron fetters kissing her feet’, at Kanauj. Rājya-vardhana, resolute to avenge his sister’s wrongs, started at once with a mobile force of 10,000 cavalry; leaving the elephants and heavy troops behind in his brother’s charge. The king of Mālwā was defeated with little effort, but the joy of victory was turned into sorrow by the receipt of intelligence that the victor had been treacherously slain by the vanquished king’s ally, Saśānka, king of Central Bengal,2 who had inveigled Rājya-vardhana by fair promises to a conference, and had assassinated him when off his guard. Harsha was further informed that his widowed sister had escaped from confinement, and fled to the Vindhyan forests for refuge; but no certain news of her hidingplace could be obtained.",
+      "op": "set_text",
+      "replacement_tagged_text": "A courier brought the distressing intelligence that king Grahavarman Maukhari, husband of Rājyasrī, sister of the princes, had been slain by the king of Mālwā,<sup>1</sup> who cruelly misused the princess, ‘confining her like a brigand’s wife, with a pair of iron fetters kissing her feet’, at Kanauj. Rājya-vardhana, resolute to avenge his sister’s wrongs, started at once with a mobile force of 10,000 cavalry; leaving the elephants and heavy troops behind in his brother’s charge. The king of Mālwā was defeated with little effort, but the joy of victory was turned into sorrow by the receipt of intelligence that the victor had been treacherously slain by the vanquished king’s ally, Sasānka, king of Central Bengal,<sup>2</sup> who had inveigled Rājya-vardhana by fair promises to a conference, and had assassinated him when off his guard. Harsha was further informed that his widowed sister had escaped from confinement, and fled to the Vindhyan forests for refuge; but no certain news of her hidingplace could be obtained.",
+      "reviewer": "builder",
+      "created_at": "2026-11-26T02:09:10.001739+00:00",
+      "note": "E3b-P1 (m6b-e3b-hot-books-v1) 350/600-DPI scan verified: scan prints plain 's' in Rājyasrī/Sasānka"
+    },
+    {
+      "correction_id": "m6b-e3b-p1-early-p0447-b0005",
+      "page_number": 447,
+      "block_id_hint": "p0447-b0005",
+      "anchor_text": "The Gaharwār dynasty, subsequently known as Rāthōr,5 thus founded by Chandradeva, lasted until the subjugation of the Kanauj kingdom by Shihāb-ud-dīn, in A. D. 1194",
+      "op": "set_text",
+      "replacement_tagged_text": "The Gaharwār dynasty, subsequently known as Rāṭhōr,<sup>5</sup> thus founded by Chandradeva, lasted until the subjugation of the Kanauj kingdom by Shihāb-ud-dīn, in <sc>A. D.</sc> 1194",
+      "reviewer": "builder",
+      "created_at": "2026-11-26T02:09:10.001739+00:00",
+      "note": "E3b-P1 (m6b-e3b-hot-books-v1) 350/600-DPI scan verified: scan prints Rāṭhōr (3x), Haḳḳ, Gahaḍavāla"
+    },
+    {
+      "correction_id": "m6b-e3b-p1-early-p0447-b0009",
+      "page_number": 447,
+      "block_id_hint": "p0447-b0009",
+      "anchor_text": "4 Notes on Afghanistan, p. 320. Raverty informed me that his authority for the date was the Zain-ul-Akbar by Abū S'aīd-i-Abū-l Hakk, who wrote his history in the time of Sultan Mahmūd and his sons, not many years after the date stated. Another more",
+      "op": "set_text",
+      "replacement_tagged_text": "<sup>4</sup> <i>Notes on Afghanistan</i>, p. 320. Raverty informed me that his authority for the date was the <i>Zain-ul-Akbar</i> by Abū S'aīd-i-Abū-l Haḳḳ, who wrote his history in the time of Sultan Mahmūd and his sons, not many years after the date stated. Another more",
+      "reviewer": "builder",
+      "created_at": "2026-11-26T02:09:10.001739+00:00",
+      "note": "E3b-P1 (m6b-e3b-hot-books-v1) 350/600-DPI scan verified: scan prints Rāṭhōr (3x), Haḳḳ, Gahaḍavāla"
+    },
+    {
+      "correction_id": "m6b-e3b-p1-early-p0447-b0011",
+      "page_number": 447,
+      "block_id_hint": "p0447-b0011",
+      "anchor_text": "5 The ‘Rāthōr dynasty of Kanauj’ commonly mentioned in books is a myth. The Rājas belonged to the Gahadavāla or Gaharwār clan, as is expressly affirmed in the Basāhi copperplate grant of Govindachandra dated 1161 v. E. = A. D. 1104 (No. 77 of List; Ind. Ant., xiv, 103), and recognized by the traditions of the Gautam clan (J. A. S. B., part i, vol. liv (1885), p. 160). The appellation ‘Rāthōr’ applied to the Kanauj Rājas is due solely to",
+      "op": "set_text",
+      "replacement_tagged_text": "<sup>5</sup> The ‘Rāṭhōr dynasty of Kanauj’ commonly mentioned in books is a myth. The Rājas belonged to the Gahaḍavāla or Gaharwār clan, as is expressly affirmed in the Basāhi copperplate grant of Govindachandra dated 1161 v. E. = <sc>A. D.</sc> 1104 (No. 77 of <i>List</i>; <i>Ind. Ant.</i>, xiv, 103), and recognized by the traditions of the Gautam clan (<i>J. A. S. B.</i>, part i, vol. liv (1885), p. 160). The appellation ‘Rāṭhōr’ applied to the Kanauj Rājas is due solely to",
+      "reviewer": "builder",
+      "created_at": "2026-11-26T02:09:10.001739+00:00",
+      "note": "E3b-P1 (m6b-e3b-hot-books-v1) 350/600-DPI scan verified: scan prints Rāṭhōr (3x), Haḳḳ, Gahaḍavāla"
+    },
+    {
+      "correction_id": "m6b-e3b-p1-early-p0451-b0003",
+      "page_number": 451,
+      "block_id_hint": "p0451-b0003",
+      "anchor_text": "Battle of Tarāin or Talāwarī.",
+      "op": "set_text",
+      "replacement_tagged_text": "Battle of Tarāīn or Talāwarī.",
+      "reviewer": "builder",
+      "created_at": "2026-11-26T02:09:10.001739+00:00",
+      "note": "E3b-P1 (m6b-e3b-hot-books-v1) 350/600-DPI scan verified: margin note prints 'Tarāīn'"
+    },
+    {
+      "correction_id": "m6b-e3b-p1-early-p0482-b0003",
+      "page_number": 482,
+      "block_id_hint": "p0482-b0003",
+      "anchor_text": "years. But it does not appear what authority the Munshi had for his statement. Another argument on the same side is that Muhammad died in a. h. 602, and according to certain historians had reigned or ruled for twelve years in Lakhnautī or Gaur. Twelve years back from a. h. 602 bring us to a. h. 590. It is possible, however, as Bābū Monmohan Chakravarti suggests, that the rule of Muhammad may have been reckoned from a time prior to the attack on Nūdīah. On reconsideration, I agree with Blochmann in rejecting both the alleged eighty years' reign and the date a. h. 590 for the attack on Nūdīah.",
+      "op": "set_text",
+      "replacement_tagged_text": "years. But it does not appear what authority the Munshi had for his statement. Another argument on the same side is that Muhammad died in <sc>a. h.</sc> 602, and according to certain historians had reigned or ruled for twelve years in Lakhnautī or Gauṛ. Twelve years back from <sc>a. h.</sc> 602 bring us to <sc>a. h.</sc> 590. It is possible, however, as Bābū Monmohan Chakravarti suggests, that the rule of Muhammad may have been reckoned from a time prior to the attack on Nūdīah. On reconsideration, I agree with Blochmann in rejecting both the alleged eighty years' reign and the date <sc>a. h.</sc> 590 for the attack on Nūdīah.",
+      "reviewer": "builder",
+      "created_at": "2026-11-26T02:09:10.001739+00:00",
+      "note": "E3b-P1 (m6b-e3b-hot-books-v1) 350/600-DPI scan verified: scan prints 'Gauṛ.' and 'Choṛagaṅga' (3x)"
+    },
+    {
+      "correction_id": "m6b-e3b-p1-early-p0482-b0008",
+      "page_number": 482,
+      "block_id_hint": "p0482-b0008",
+      "anchor_text": "For Vijayasena we have three synchronisms. He is described as 'the friend of Choḍagaṅga (Choḍagaṅga sakhaḥ)'. Choḍagaṅga had an exceptionally long reign of more than seventy-one years, from a. d. 1076 to 1147. The earlier part of it coincides with thirty-eight years of the reign of Vijayasena, according to the chronology followed by R. D. Banerji, which seems to me now to be correct. The other two synchronisms are vague and imperfect. An inscription records that Vijayasena made captive four kings, namely, Nānya, Vīra, Rāghava, and Vardhana. We are also told that he 'impetuously assailed the lord of Gauḍa, put down the prince of Kāmarūpa, and defeated the Kalinga'. Unluckily, the record does not join the names of the kings and the countries. Nānya may mean Nānyadeva of Tirhūt, who, according to tradition, founded Simraun in a. d. 1097 and afterwards established the Karṇāṭaka dynasty in the valley of Nepāl.2 I cannot positively",
+      "op": "set_text",
+      "replacement_tagged_text": "For Vijayasena we have three synchronisms. He is described as 'the friend of Choṛagaṅga (<i>Choṛagaṅga sakhaḥ</i>)'. Choṛagaṅga had an exceptionally long reign of more than seventy-one years, from <sc>a. d.</sc> 1076 to 1147. The earlier part of it coincides with thirty-eight years of the reign of Vijayasena, according to the chronology followed by R. D. Banerji, which seems to me now to be correct. The other two synchronisms are vague and imperfect. An inscription records that Vijayasena made captive four kings, namely, Nānya, Vīra, Rāghava, and Vardhana. We are also told that he 'impetuously assailed the lord of Gauḍa, put down the prince of Kāmarūpa, and defeated the Kalinga'. Unluckily, the record does not join the names of the kings and the countries. Nānya may mean Nānyadeva of Tirhūt, who, according to tradition, founded Simraun in <sc>a. d.</sc> 1097 and afterwards established the Karṇāṭaka dynasty in the valley of Nepāl.<sup>2</sup> I cannot positively",
+      "reviewer": "builder",
+      "created_at": "2026-11-26T02:09:10.001739+00:00",
+      "note": "E3b-P1 (m6b-e3b-hot-books-v1) 350/600-DPI scan verified: scan prints 'Gauṛ.' and 'Choṛagaṅga' (3x)"
+    },
+    {
+      "correction_id": "m6b-e3b-p1-early-p0485-b0012",
+      "page_number": 485,
+      "block_id_hint": "p0485-b0012",
+      "anchor_text": "Godāgāri is a busy mart on the Ganges, where the Calcutta and Mālda road crosses the river. Gauda is the Sanskrit way of writing Gaur.",
+      "op": "set_text",
+      "replacement_tagged_text": "Godāgāri is a busy mart on the Ganges, where the Calcutta and Mālda road crosses the river. Gauḍa is the Sanskrit way of writing Gaur.",
+      "reviewer": "builder",
+      "created_at": "2026-11-26T02:09:10.001739+00:00",
+      "note": "E3b-P1 (m6b-e3b-hot-books-v1) 350/600-DPI scan verified: scan prints 'Gauḍa'"
+    },
+    {
+      "correction_id": "m6b-e3b-p1-early-p0495-b0008",
+      "page_number": 495,
+      "block_id_hint": "p0495-b0008",
+      "anchor_text": "Govinda III, son of Dhruva, may justly claim to be the most remarkable prince of his vigorous dynasty. He extended his power from the Vindhya mountains and Mālwa on the north to Kānchī on the south; while his direct rule was carried at least as far as the Tungabhadrā. He created his brother Indrarāja viceroy of Lāta, or Southern Gujarāt.",
+      "op": "set_text",
+      "replacement_tagged_text": "Govinda III, son of Dhruva, may justly claim to be the most remarkable prince of his vigorous dynasty. He extended his power from the Vindhya mountains and Mālwā on the north to Kānchī on the south; while his direct rule was carried at least as far as the Tungabhadrā. He created his brother Indrarāja viceroy of Lāta, or Southern Gujarāt.",
+      "reviewer": "builder",
+      "created_at": "2026-11-26T02:09:10.001739+00:00",
+      "note": "E3b-P1 (m6b-e3b-hot-books-v1) 350/600-DPI scan verified: scan prints 'Mālwā'"
+    },
+    {
+      "correction_id": "m6b-e3b-p1-early-p0503-b0016",
+      "page_number": 503,
+      "block_id_hint": "p0503-b0016",
+      "anchor_text": "1 Only the main lines are shown, App. ii (1906), and begin with the collateral and local branches being real founder of each dynasty, not omitted. The lists now given are with the semi-mythical names abstracted from those published heading the genealogies. by Kielhorn in Ep. Ind., viii,",
+      "op": "set_text",
+      "replacement_tagged_text": "<sup>1</sup> Only the main lines are shown, collateral and local branches being omitted. The lists now given are abstracted from those published by Kielhorn in <i>Ep. Ind.</i>, viii, App. ii (1906), and begin with the real founder of each dynasty, not with the semi-mythical names heading the genealogies.",
+      "reviewer": "builder",
+      "created_at": "2026-11-26T02:09:10.001739+00:00",
+      "note": "E3b-P1 (m6b-e3b-hot-books-v1) 350/600-DPI scan verified: unscramble 2-column footnote read across columns"
+    },
+    {
+      "correction_id": "m6b-e3b-p1-early-p0543-b0003",
+      "page_number": 543,
+      "block_id_hint": "p0543-b0003",
+      "anchor_text": "or Nedumuḍi Kiḷḷi, the Chola king, then moved his capital to Uraiyūr.1 Quite recently, Mr. Mudaliyar C. Rasanayagam of Colombo,2 on the strength of a further study of these Tamil epics, asserts that this Chola king had a liaison with a Nāga princess, daughter of Vaḷaivānam, the Nāga king of Maṇipallavam, which can be identified with the Jaffna peninsula, at that early date an island off the coast of Ceylon. Of this union was born a son, known as Toṇḍaimān Iḷantirāyan,3 who some time in the latter half of the second century A. D. was created by his father (Kiḷḷi Vaḷavan) king of Toṇḍaimandalam, as distinct from Cholamandalam, with his capital at Kāñchī. The dynasty, of which Toṇḍaimān Iḷantirāyan thus became the first representative, took its title from the second half of the word Maṇipallavam, the home of his Nāga mother, who was regarded as inferior in rank to his Chola father. According to this view, therefore, the Pallavas, who were a dynasty rather than a tribe or clan, were descended on one side from the Chola family of Uraiyūr and on the other from the Nāga rulers of what is now the Jaffna peninsula in Ceylon.4 The persistent hostility of the Pallavas to the territorial Tamil states and the fact that tradition does not assign any recognized territorial",
+      "op": "set_text",
+      "replacement_tagged_text": "or Nedumudi Kiḷḷi, the Chola king, then moved his capital to Uraiyūr.<sup>1</sup> Quite recently, Mr. Mudaliyar C. Rasanayagam of Colombo,<sup>2</sup> on the strength of a further study of these Tamil epics, asserts that this Chola king had a <i>liaison</i> with a Nāga princess, daughter of Vaḷaivānam, the Nāga king of Maṇipallavam, which can be identified with the Jaffna peninsula, at that early date an island off the coast of Ceylon. Of this union was born a son, known as Toṇḍaimān Iḷantirāyan,<sup>3</sup> who some time in the latter half of the second century <sc>A. D.</sc> was created by his father (Kiḷḷi Vaḷavan) king of <i>Toṇḍaimandalam</i>, as distinct from <i>Cholamandalam</i>, with his capital at Kāñchī. The dynasty, of which Toṇḍaimān Iḷantirāyan thus became the first representative, took its title from the second half of the word Maṇipallavam, the home of his Nāga mother, who was regarded as inferior in rank to his Chola father. According to this view, therefore, the Pallavas, who were a dynasty rather than a tribe or clan, were descended on one side from the Chola family of Uraiyūr and on the other from the Nāga rulers of what is now the Jaffna peninsula in Ceylon.<sup>4</sup> The persistent hostility of the Pallavas to the territorial Tamil states and the fact that tradition does not assign any recognized territorial",
+      "reviewer": "builder",
+      "created_at": "2026-11-26T02:09:10.001739+00:00",
+      "note": "E3b-P1 (m6b-e3b-hot-books-v1) 350/600-DPI scan verified: scan prints plain 'Nedumudi'"
+    },
+    {
+      "correction_id": "m6b-e3b-p1-early-p0560-b0053",
+      "page_number": 560,
+      "block_id_hint": "p0560-b0053",
+      "anchor_text": "Bāhlīka, tribe, 290; see Vāhlika.",
+      "op": "set_text",
+      "replacement_tagged_text": "Bāhlīka, tribe, 290; <i>see</i> Vāhlīka.",
+      "reviewer": "builder",
+      "created_at": "2026-11-26T02:09:10.001739+00:00",
+      "note": "E3b-P1 (m6b-e3b-hot-books-v1) 350/600-DPI scan verified: scan prints 'Vāhlīka.' and 'Balharās—Rāshṭrakūṭa'"
+    },
+    {
+      "correction_id": "m6b-e3b-p1-early-p0560-b0066",
+      "page_number": 560,
+      "block_id_hint": "p0560-b0066",
+      "anchor_text": "Balharās = Rāshtrakūṭa kings, 447.",
+      "op": "set_text",
+      "replacement_tagged_text": "Balharās—Rāshṭrakūṭa kings, 447.",
+      "reviewer": "builder",
+      "created_at": "2026-11-26T02:09:10.001739+00:00",
+      "note": "E3b-P1 (m6b-e3b-hot-books-v1) 350/600-DPI scan verified: scan prints 'Vāhlīka.' and 'Balharās—Rāshṭrakūṭa'"
+    },
+    {
+      "correction_id": "m6b-e3b-p1-early-p0562-b0019",
+      "page_number": 562,
+      "block_id_hint": "p0562-b0019",
+      "anchor_text": "Bronze vessels from the Nilgiris,\n463.",
+      "op": "set_text",
+      "replacement_tagged_text": "Bronze vessels from the Nīlgiris,\n463.",
+      "reviewer": "builder",
+      "created_at": "2026-11-26T02:09:10.001739+00:00",
+      "note": "E3b-P1 (m6b-e3b-hot-books-v1) 350/600-DPI scan verified: scan prints 'Nīlgiris' and 'Hiuen Tsang'"
+    },
+    {
+      "correction_id": "m6b-e3b-p1-early-p0562-b0021",
+      "page_number": 562,
+      "block_id_hint": "p0562-b0021",
+      "anchor_text": "Buddha (Gautama), relics of, at\nPiprāwā, 17: birth and life of,\n30: preceded by 'former Buddhas', 165: visited by Ajātaśatru,\n34–6: belonged to Śākya clan,\n38: death of, 38, 49–50: birth-place of, 167: area of personal\nministry of, 197: on coins of\nKanishka, 281: deified, 282,\n359: footprints of, 360: Harsha's\ngolden image of, 362: Hieun\nTsang's relics of, 365: Harsha\nseized tooth of, 386.",
+      "op": "set_text",
+      "replacement_tagged_text": "Buddha (Gautama), relics of, at\nPiprāwā, 17: birth and life of,\n30: preceded by 'former Buddhas', 165: visited by Ajātaśatru,\n34–6: belonged to Śākya clan,\n38: death of, 38, 49–50: birth-place of, 167: area of personal\nministry of, 197: on coins of\nKanishka, 281: deified, 282,\n359: footprints of, 360: Harsha's\ngolden image of, 362: Hiuen\nTsang's relics of, 365: Harsha\nseized tooth of, 386.",
+      "reviewer": "builder",
+      "created_at": "2026-11-26T02:09:10.001739+00:00",
+      "note": "E3b-P1 (m6b-e3b-hot-books-v1) 350/600-DPI scan verified: scan prints 'Nīlgiris' and 'Hiuen Tsang'"
+    },
+    {
+      "correction_id": "m6b-e3b-p1-early-p0564-b0013",
+      "page_number": 564,
+      "block_id_hint": "p0564-b0013",
+      "anchor_text": "Chōṟagaṅga, king of Orissa, 43 n., 418.",
+      "op": "set_text",
+      "replacement_tagged_text": "Choṛaganga, king of Orissa, 43 <i>n.</i>, 418.",
+      "reviewer": "builder",
+      "created_at": "2026-11-26T02:09:10.001739+00:00",
+      "note": "E3b-P1 (m6b-e3b-hot-books-v1) 350/600-DPI scan verified: scan prints 'Choṛaganga'"
+    },
+    {
+      "correction_id": "m6b-e3b-p1-early-p0568-b0035",
+      "page_number": 568,
+      "block_id_hint": "p0568-b0035",
+      "anchor_text": "Hazabbar-ud-dīn Hasan Arnāl, governor, 409.",
+      "op": "set_text",
+      "replacement_tagged_text": "Hazabbar-ud-dīn Ḥasan Arnāl, governor, 409.",
+      "reviewer": "builder",
+      "created_at": "2026-11-26T02:09:10.001739+00:00",
+      "note": "E3b-P1 (m6b-e3b-hot-books-v1) 350/600-DPI scan verified: scan prints 'Ḥasan'"
+    },
+    {
+      "correction_id": "m6b-e3b-p1-early-p0571-b0029",
+      "page_number": 571,
+      "block_id_hint": "p0571-b0029",
+      "anchor_text": "Julien, Stanislas, translator of Hieun Tsang, 26.",
+      "op": "set_text",
+      "replacement_tagged_text": "Julien, Stanislas, translator of Hiuen Tsang, 26.",
+      "reviewer": "builder",
+      "created_at": "2026-11-26T02:09:10.001739+00:00",
+      "note": "E3b-P1 (m6b-e3b-hot-books-v1) 350/600-DPI scan verified: scan prints 'Hiuen Tsang'"
+    },
+    {
+      "correction_id": "m6b-e3b-p1-early-p0573-b0005",
+      "page_number": 573,
+      "block_id_hint": "p0573-b0005",
+      "anchor_text": "Khottiga, Rāshtrakūṭa king, 454.",
+      "op": "set_text",
+      "replacement_tagged_text": "Khoṭṭiga, Rāshtrakūṭa king, 454.",
+      "reviewer": "builder",
+      "created_at": "2026-11-26T02:09:10.001739+00:00",
+      "note": "E3b-P1 (m6b-e3b-hot-books-v1) 350/600-DPI scan verified: scan prints 'Khoṭṭiga'"
+    },
+    {
+      "correction_id": "m6b-e3b-p1-early-p0574-b0018",
+      "page_number": 574,
+      "block_id_hint": "p0574-b0018",
+      "anchor_text": "Kusinagara, site of, 167 : deserted in time of Fa-hien, 316.",
+      "op": "set_text",
+      "replacement_tagged_text": "Kuśinagara, site of, 167 : deserted in time of Fa-hien, 316.",
+      "reviewer": "builder",
+      "created_at": "2026-11-26T02:09:10.001739+00:00",
+      "note": "E3b-P1 (m6b-e3b-hot-books-v1) 350/600-DPI scan verified: 600-DPI confirmed 'Kuśinagara'"
+    },
+    {
+      "correction_id": "m6b-e3b-p1-early-p0577-b0018",
+      "page_number": 577,
+      "block_id_hint": "p0577-b0018",
+      "anchor_text": "Mukhalingam = Kaliṅganagaram, 498.",
+      "op": "set_text",
+      "replacement_tagged_text": "Mukhaliṅgam = Kaliṅganagaram, 498.",
+      "reviewer": "builder",
+      "created_at": "2026-11-26T02:09:10.001739+00:00",
+      "note": "E3b-P1 (m6b-e3b-hot-books-v1) 350/600-DPI scan verified: scan prints 'Mukhaliṅgam'"
+    },
+    {
+      "correction_id": "m6b-e3b-p1-early-p0579-b0017",
+      "page_number": 579,
+      "block_id_hint": "p0579-b0017",
+      "anchor_text": "Paramāra (see Pāwār), dynasty of Mālwa, 410.",
+      "op": "set_text",
+      "replacement_tagged_text": "Paramāra (<i>see</i> Pāwār), dynasty of Mālwā, 410.",
+      "reviewer": "builder",
+      "created_at": "2026-11-26T02:09:10.001739+00:00",
+      "note": "E3b-P1 (m6b-e3b-hot-books-v1) 350/600-DPI scan verified: scan prints 'Mālwā'"
+    },
+    {
+      "correction_id": "m6b-e3b-p1-early-p0581-b0013",
+      "page_number": 581,
+      "block_id_hint": "p0581-b0013",
+      "anchor_text": "Proxénoi, Maurya officials corresponding to, 134 n., 253 n.",
+      "op": "set_text",
+      "replacement_tagged_text": "<i>Proxenoi</i>, Maurya officials corresponding to, 134 <i>n.</i>, 253 <i>n.</i>",
+      "reviewer": "builder",
+      "created_at": "2026-11-26T02:09:10.001739+00:00",
+      "note": "E3b-P1 (m6b-e3b-hot-books-v1) 350/600-DPI scan verified: scan prints Proxenoi, Pudukoṭṭai, Rājataraṅgiṇī"
+    },
+    {
+      "correction_id": "m6b-e3b-p1-early-p0581-b0015",
+      "page_number": 581,
+      "block_id_hint": "p0581-b0015",
+      "anchor_text": "Pudukottai, town and state, 17, 465,\n480, 492.",
+      "op": "set_text",
+      "replacement_tagged_text": "Pudukoṭṭai, town and state, 17, 465,\n480, 492.",
+      "reviewer": "builder",
+      "created_at": "2026-11-26T02:09:10.001739+00:00",
+      "note": "E3b-P1 (m6b-e3b-hot-books-v1) 350/600-DPI scan verified: scan prints Proxenoi, Pudukoṭṭai, Rājataraṅgiṇī"
+    },
+    {
+      "correction_id": "m6b-e3b-p1-early-p0581-b0057",
+      "page_number": 581,
+      "block_id_hint": "p0581-b0057",
+      "anchor_text": "Rājātaraṅgiṇī, chronicle of Kashmīr, 10.",
+      "op": "set_text",
+      "replacement_tagged_text": "<i>Rājataraṅgiṇī</i>, chronicle of Kashmīr, 10.",
+      "reviewer": "builder",
+      "created_at": "2026-11-26T02:09:10.001739+00:00",
+      "note": "E3b-P1 (m6b-e3b-hot-books-v1) 350/600-DPI scan verified: scan prints Proxenoi, Pudukoṭṭai, Rājataraṅgiṇī"
+    },
+    {
+      "correction_id": "m6b-e3b-p1-early-p0582-b0062",
+      "page_number": 582,
+      "block_id_hint": "p0582-b0062",
+      "anchor_text": "Sākala = Siālkōṭ, not = Sangala,\n78 n. : capital of Mihiragula, 335,\n368.",
+      "op": "set_text",
+      "replacement_tagged_text": "Sākala = Siālkoṭ, not = Sangala,\n78 <i>n.</i> : capital of Mihiragula, 335,\n368.",
+      "reviewer": "builder",
+      "created_at": "2026-11-26T02:09:10.001739+00:00",
+      "note": "E3b-P1 (m6b-e3b-hot-books-v1) 350/600-DPI scan verified: scan prints plain 'o' in 'Siālkoṭ'"
+    },
+    {
+      "correction_id": "m6b-e3b-p1-early-p0587-b0029",
+      "page_number": 587,
+      "block_id_hint": "p0587-b0029",
+      "anchor_text": "Ujjain, capital of Mālwa, 30, 172,\n321: administration of, 135:\nAsoka viceroy of, 163, 172:\ncapital of Chashṭana, 232, 308:\nSīlāditya not king of, 344:\nBrahman king of, 344.",
+      "op": "set_text",
+      "replacement_tagged_text": "Ujjain, capital of Mālwa, 30, 172,\n321: administration of, 135:\nAsoka viceroy of, 163, 172:\ncapital of Chashṭana, 232, 308:\nŚīlāditya not king of, 344:\nBrahman king of, 344.",
+      "reviewer": "builder",
+      "created_at": "2026-11-26T02:09:10.001739+00:00",
+      "note": "E3b-P1 (m6b-e3b-hot-books-v1) 350/600-DPI scan verified: scan prints 'Śīlāditya'"
+    },
+    {
+      "correction_id": "m6b-ehi-p0536-b0016-kadaram",
+      "page_number": 536,
+      "block_id_hint": "p0536-b0016",
+      "anchor_text": "4 V. Kanakasabhai, ‘The Conquest of Bengal and Burma by the Tamils’ (Madras Review, 1902, p. 251). Kidāram or Kaḍāram is supposed to be Tharekhettra, 8 miles west of Prome (Ind. Ant.,",
+      "op": "set_text",
+      "replacement_tagged_text": "<sup>4</sup> V. Kanakasabhai, ‘The Conquest of Bengal and Burma by the Tamils’ (<i>Madras Review</i>, 1902, p. 251). Kidāram or Kadāram is supposed to be Tharekhettra, 8 miles west of Prome (<i>Ind. Ant.</i>,",
+      "reviewer": "scan-check:builder-m6b-r2 (AI)",
+      "note": "Checked 450-DPI p. 536 scan (R2 N8): footnote 4 prints plain Kadāram (no underdot on d).",
+      "created_at": "2026-11-26T09:00:00+00:00"
+    }
+  ]
+}

@@ -5,20 +5,24 @@
 - **Imprint**: London: T. Cadell and W. Davies (By Authority of the East India Company)
 - **Collection**: `indian-economic-history`
 - **Edition Tier**: `community` (**81.8 / 100**)
+- **Read Online**: https://akshara.ink/books/journey-from-madras-vol-i/
+- **Proofreading Desk**: https://proof.akshara.ink/#book/journey-from-madras-vol-i
 - **Internet Archive Source**: https://archive.org/details/journeyfrommadra01hami_2
 
 ## Files in This Folder
 
+- `audit/` — Raw proofreading & provenance trail (`book.toml`, `dossier.md`, `scan_record.json`, `proof_ledger.json`, `corrections/`, `scan_checks/`)
 - `EDITORIAL_NOTE.md` — Source scan provenance, what was normalized vs. preserved verbatim
 - `EDITION_REPORT.md` — Machine audit, spend telemetry, and validator summary
 - `PROOFING_BRIEFING.md` — Open verification notes and hotspots for proofreaders
-- `epub/journey-from-madras-vol-i.epub` — Typeset EPUB 3 edition
 - `html/journey-from-madras-vol-i.html` — Single-page Gutenberg-style HTML edition
 - `markdown/journey-from-madras-vol-i.md` — Complete Scholarly Markdown
 - `tei/journey-from-madras-vol-i.tei.xml` — TEI P5 XML archival master
 - `datasets/` — Diplomatic 2D & Tidy unpivoted statistical CSV/JSON datasets (`datapackage.json`)
-- `figures/` — 38 cropped archival plates/maps
+- `figures/` — 45 cropped archival plates/maps
 
-## Binary Release Assets
+## Binary Release Assets (`edition-journey-from-madras-vol-i`)
 
-Typeset Print PDF (`journey-from-madras-vol-i.pdf`) and the de-blotted original camera scan (`journey-from-madras-vol-i.originals.pdf`) are attached to GitHub Release `edition-journey-from-madras-vol-i`.
+- **EPUB 3**: [journey-from-madras-vol-i.epub](https://github.com/bebhuvan/akshara-library/releases/download/edition-journey-from-madras-vol-i/journey-from-madras-vol-i.epub)
+- **Typeset Print PDF**: [journey-from-madras-vol-i.pdf](https://github.com/bebhuvan/akshara-library/releases/download/edition-journey-from-madras-vol-i/journey-from-madras-vol-i.pdf)
+- **Original Camera Scan PDF**: [journey-from-madras-vol-i.originals.pdf](https://github.com/bebhuvan/akshara-library/releases/download/edition-journey-from-madras-vol-i/journey-from-madras-vol-i.originals.pdf)

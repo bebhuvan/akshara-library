@@ -1,0 +1,24 @@
+[book]
+book_id = "english-factories-india-1655-1660-vol-10"
+title = "The English Factories in India, 1655\u20131660"
+subtitle = "A Calendar of Documents in the India Office, British Museum and Public Record Office"
+authors = ["William Foster"]
+publication_year = 1921
+imprint = "Oxford: Clarendon Press"
+collection = "indian-economic-history"
+language = "en"
+declared_scripts = ["Latin"]
+active_run_id = "g38-batch-v1"
+
+[source]
+archive_id = "englishfactories10fost"
+source_pdf = "sources/english-factories-india-1655-1660-vol-10.originals.pdf"
+source_pdf_sha256 = "6740bc9eb5a2e408f68c22ef3978533349a9a4117c138ef694123a172efbe9a0"
+
+[taxonomy]
+period_covered = "1655-1660"
+regions = ["Surat", "Madras", "Hugli", "Kasimbazar", "Patna", "Balasore"]
+subjects = ["factory_records", "kasimbazar_silk", "patna_saltpetre", "mughal_war_of_succession", "mir_jumla"]
+
+[extraction]
+reader_profile = "english_prose"

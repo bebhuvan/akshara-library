@@ -1,0 +1,24 @@
+[book]
+book_id = "english-factories-india-1646-1650-vol-08"
+title = "The English Factories in India, 1646\u20131650"
+subtitle = "A Calendar of Documents in the India Office, Etc."
+authors = ["William Foster"]
+publication_year = 1914
+imprint = "Oxford: Clarendon Press"
+collection = "indian-economic-history"
+language = "en"
+declared_scripts = ["Latin"]
+active_run_id = "g38-batch-v1"
+
+[source]
+archive_id = "englishfactories08fost"
+source_pdf = "sources/english-factories-india-1646-1650-vol-08.originals.pdf"
+source_pdf_sha256 = "c77a1c59f952c47ed224a73ee7f8f6aeeac3a6e693dcef042f235fa9c4e3c06f"
+
+[taxonomy]
+period_covered = "1646-1650"
+regions = ["Surat", "Agra", "Madras", "Masulipatam", "Balasore"]
+subjects = ["factory_records", "coromandel_famine", "cloth_investments", "bullion_supplies"]
+
+[extraction]
+reader_profile = "english_prose"

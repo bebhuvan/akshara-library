@@ -1,0 +1,24 @@
+[book]
+book_id = "english-factories-india-1622-1623-vol-02"
+title = "The English Factories in India, 1622\u20131623"
+subtitle = "A Calendar of Documents in the India Office and British Museum"
+authors = ["William Foster"]
+publication_year = 1908
+imprint = "Oxford: Clarendon Press"
+collection = "indian-economic-history"
+language = "en"
+declared_scripts = ["Latin"]
+active_run_id = "g38-batch-v1"
+
+[source]
+archive_id = "tdl.46404-the-english-factories-in-india-1622-1623-a-calendar-of-documents-in-th"
+source_pdf = "sources/english-factories-india-1622-1623-vol-02.originals.pdf"
+source_pdf_sha256 = "4abe331a932239c545fea4eb62b3ea9664bbdf37cd5387056a4857875bacdf26"
+
+[taxonomy]
+period_covered = "1622-1623"
+regions = ["Surat", "Agra", "Ahmadabad", "Broach", "Masulipatam", "Pulicat"]
+subjects = ["factory_records", "ormuz_capture", "textile_prices", "coral_and_bullion", "mughal_customs"]
+
+[extraction]
+reader_profile = "english_prose"

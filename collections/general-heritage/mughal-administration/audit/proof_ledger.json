@@ -1,0 +1,174 @@
+{
+  "version": "proof-ledger-v3",
+  "book_id": "mughal-administration",
+  "pages": {
+    "35": {
+      "page_number": 35,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "b27d1e1a141365dc0cfe160beed17673ac74748eacff8c9aa3afe1715d00487f",
+      "page_text_sha256": "055ed47e49ba2582e030479b85017d8ea6aebcab775038a0f3a3fcdd2895497a",
+      "reviewer": "ai-fidelity-lead:claude-opus-4-6",
+      "verified_at": "2026-11-18T11:30:00+00:00",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "scan-check-2026-11-18",
+        "base_run_id": "g4-hydrogen-batch-v1",
+        "verifications_sha256": "c8f92b72db077bc7cc702e5818f983ab3bcde7480b7c6b0237fb311fea9facaa",
+        "reread_block_ids": [
+          "p0035-b0007"
+        ],
+        "confirmed_block_ids": [
+          "p0035-b0007"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ]
+      }
+    },
+    "46": {
+      "page_number": 46,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "435b50eeead0b5fc486c1756285b7f670e4cfbcf629d7902aa5f151e0080108d",
+      "page_text_sha256": "c0302562dc6be4fc9b84881a00ce5f1ad7fe346757ffb8d6beb219bc1cb82d5b",
+      "reviewer": "ai-fidelity-lead:claude-opus-4-6",
+      "verified_at": "2026-11-18T11:30:00+00:00",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "scan-check-2026-11-18",
+        "base_run_id": "g4-hydrogen-batch-v1",
+        "verifications_sha256": "c8f92b72db077bc7cc702e5818f983ab3bcde7480b7c6b0237fb311fea9facaa",
+        "reread_block_ids": [
+          "p0046-b0013"
+        ],
+        "confirmed_block_ids": [
+          "p0046-b0013"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ]
+      }
+    },
+    "48": {
+      "page_number": 48,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "43b6929b73a3fe8def57adf23f124e5b3804c83d10f365f2ed897f1670070232",
+      "page_text_sha256": "1649a33ae59d917fdec0d9df95131de0d070f9c4cf0f01012536d32735f348c7",
+      "reviewer": "ai-fidelity-lead:claude-opus-4-6",
+      "verified_at": "2026-11-18T11:30:00+00:00",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "scan-check-2026-11-18",
+        "base_run_id": "g4-hydrogen-batch-v1",
+        "verifications_sha256": "c8f92b72db077bc7cc702e5818f983ab3bcde7480b7c6b0237fb311fea9facaa",
+        "reread_block_ids": [
+          "p0048-b0007"
+        ],
+        "confirmed_block_ids": [
+          "p0048-b0007"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ]
+      }
+    },
+    "64": {
+      "page_number": 64,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "991253c2fded72a279242d51b90ea1405d9c85716dcece2d055f101a651f4ca8",
+      "page_text_sha256": "af0e6a595fe2981f87df12b3e61efdd06ec5c4cdf56f9a5bff333cef7618db44",
+      "reviewer": "ai-fidelity-lead:claude-opus-4-6",
+      "verified_at": "2026-11-18T11:30:00+00:00",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "scan-check-2026-11-18",
+        "base_run_id": "g4-hydrogen-batch-v1",
+        "verifications_sha256": "c8f92b72db077bc7cc702e5818f983ab3bcde7480b7c6b0237fb311fea9facaa",
+        "reread_block_ids": [
+          "p0064-b0007"
+        ],
+        "confirmed_block_ids": [
+          "p0064-b0007"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ]
+      }
+    },
+    "70": {
+      "page_number": 70,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "959740506948ef8230b22bc24bfe6e70ba630d3a8b38499fb047c6b04602c783",
+      "page_text_sha256": "d454c16d3fc9e45a81000be642bdc7bb07678dafe891c56328c5305df7b64281",
+      "reviewer": "ai-fidelity-lead:claude-opus-4-6",
+      "verified_at": "2026-11-18T11:30:00+00:00",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "scan-check-2026-11-18",
+        "base_run_id": "g4-hydrogen-batch-v1",
+        "verifications_sha256": "c8f92b72db077bc7cc702e5818f983ab3bcde7480b7c6b0237fb311fea9facaa",
+        "reread_block_ids": [
+          "p0070-b0006"
+        ],
+        "confirmed_block_ids": [
+          "p0070-b0006"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ]
+      }
+    },
+    "74": {
+      "page_number": 74,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "23bfe5684dfff110e7059d560b6ba90ac8152e7521ca41ea2fe487fdaff12bd0",
+      "page_text_sha256": "5e1136404f9339f829fcaf40a7711418081919665924df32ea05c4a2185f2990",
+      "reviewer": "ai-fidelity-lead:claude-opus-4-6",
+      "verified_at": "2026-11-18T11:30:00+00:00",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "scan-check-2026-11-18",
+        "base_run_id": "g4-hydrogen-batch-v1",
+        "verifications_sha256": "c8f92b72db077bc7cc702e5818f983ab3bcde7480b7c6b0237fb311fea9facaa",
+        "reread_block_ids": [
+          "p0074-b0006"
+        ],
+        "confirmed_block_ids": [
+          "p0074-b0006"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ]
+      }
+    },
+    "83": {
+      "page_number": 83,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "69e45cb9e488384c3da151cfab637600d7a13bef5ba6f1dc4edad8b64018df0e",
+      "page_text_sha256": "6eac6dc53506d540de7745168f8405721e5b65016c0c2c61d4ecfc903918e1fe",
+      "reviewer": "ai-fidelity-lead:claude-opus-4-6",
+      "verified_at": "2026-11-18T11:30:00+00:00",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "scan-check-2026-11-18",
+        "base_run_id": "g4-hydrogen-batch-v1",
+        "verifications_sha256": "c8f92b72db077bc7cc702e5818f983ab3bcde7480b7c6b0237fb311fea9facaa",
+        "reread_block_ids": [
+          "p0083-b0006"
+        ],
+        "confirmed_block_ids": [
+          "p0083-b0006"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ]
+      }
+    }
+  }
+}

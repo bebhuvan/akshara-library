@@ -1,0 +1,24 @@
+[book]
+book_id = "english-factories-india-1651-1654-vol-09"
+title = "The English Factories in India, 1651\u20131654"
+subtitle = "A Calendar of Documents in the India Office, Etc."
+authors = ["William Foster"]
+publication_year = 1915
+imprint = "Oxford: Clarendon Press"
+collection = "indian-economic-history"
+language = "en"
+declared_scripts = ["Latin"]
+active_run_id = "g38-batch-v1"
+
+[source]
+archive_id = "englishfactories09fost"
+source_pdf = "sources/english-factories-india-1651-1654-vol-09.originals.pdf"
+source_pdf_sha256 = "0a357db85b4370ae633e342a36d74c522dc740389c6887f4633dc7b87623c37b"
+
+[taxonomy]
+period_covered = "1651-1654"
+regions = ["Surat", "Hugli", "Bengal", "Madras", "Masulipatam"]
+subjects = ["factory_records", "hugli_factory", "bengal_silk_and_saltpetre", "anglo_dutch_war"]
+
+[extraction]
+reader_profile = "english_prose"

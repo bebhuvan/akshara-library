@@ -1,0 +1,39 @@
+{
+  "version": "correction-v2",
+  "book_id": "mughal-administration",
+  "corrections": [
+    {
+      "correction_id": "mughal-p0040-b0003-arzi",
+      "page_number": 40,
+      "block_id_hint": "p0040-b0003",
+      "anchor_text": "Jafar Khan's office-procedure was the following :—First he drafted the farmans and urgent letters. Then he read the papers of the <i>tankha</i> office, applications (<i>aṛzi</i>) and orders (<i>parwánahs</i>.) Next he immediately took into consideration any paper of the <i>Khalsa</i> department, or any <i>naqdi</i> or abstract-memo, etc., that any one submitted to him, disposed of it, and applied himself to other business.",
+      "op": "set_text",
+      "replacement_tagged_text": "Jafar Khan's office-procedure was the following :—First he drafted the farmans and urgent letters. Then he read the papers of the <i>tankha</i> office, applications (<i>arzi</i>) and orders (<i>parwánahs</i>.) Next he immediately took into consideration any paper of the <i>Khalsa</i> department, or any <i>naqdi</i> or abstract-memo, etc., that any one submitted to him, disposed of it, and applied himself to other business.",
+      "reviewer": "scan-check:visual-audit",
+      "note": "350-DPI scan crop confirmed plain italic '(arzi)' with minor ink fleck below baseline, not vocalic r-underdot.",
+      "created_at": "2026-11-18T11:30:00+00:00"
+    },
+    {
+      "correction_id": "mughal-p0047-b0007-karkhanahs",
+      "page_number": 47,
+      "block_id_hint": "p0047-b0007",
+      "anchor_text": "(18) Long sheets of letters from the <i>k<unclear>a</unclear>rkhanahs</i>.",
+      "op": "set_text",
+      "replacement_tagged_text": "(18) Long sheets of letters from the <i>karkhanahs</i>.",
+      "reviewer": "scan-check:visual-audit",
+      "note": "350-DPI scan crop confirmed italic 'karkhanahs' with slightly worn left bowl on first 'a'.",
+      "created_at": "2026-11-18T11:30:00+00:00"
+    },
+    {
+      "correction_id": "m4-p0050-b0006-village-life",
+      "page_number": 50,
+      "block_id_hint": "p0050-b0006",
+      "anchor_text": "The administration was concentrated in the provincial capital. It was city-government, not in the Greek sense of the term, but rather as a g",
+      "op": "set_text",
+      "replacement_tagged_text": "The administration was concentrated in the provincial capital. It was city-government, not in the Greek sense of the term, but rather as a government living and working in cities and mainly concerning itself with the inhabitants of the cities and their immediate neighbourhood. The Mughals— after due allowance has been made for their love of hunting and laying out pleasure gardens and their frequent marches,— were essentially an urban people in India, and so were their courtiers, officials, and generally speaking the upper and middle classes of the Muhammadan population here. The villages were neglected and despised, and village-life was dreaded by them as a punishment. No doubt, the villages were the places from which their food and income came ; but that was their only connection with them. Life in a village was as intolerable to them as residence on ‘ the Getic and Sarmatian shores ’ away from ‘ the seat of empire and of the gods ’ was to a cultured poet of imperial Rome. This feeling comes out very clearly in a Persian couplet :",
+      "reviewer": "builder:scan-check-m4",
+      "note": "300-DPI scan mughal_p050_villagelife.png confirms printed 'village-life' wrapped at line end.",
+      "created_at": "2026-11-25T08:05:00+00:00"
+    }
+  ]
+}

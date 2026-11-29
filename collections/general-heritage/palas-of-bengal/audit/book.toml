@@ -1,0 +1,30 @@
+[book]
+book_id = "palas-of-bengal"
+title = "The P\u0101las of Bengal"
+subtitle = "Memoirs of the Asiatic Society of Bengal, Vol. V, No. 3"
+authors = ["R. D. Banerji"]
+publication_year = 1915
+imprint = "Calcutta: The Baptist Mission Press / Asiatic Society of Bengal"
+collection = "general-heritage"
+language = "en"
+declared_scripts = ["Latin", "Devanagari", "Bengali"]
+active_run_id = "g38-canonical-v1"
+
+[source]
+archive_id = "cu31924096224476"
+source_pdf = "sources/palas-of-bengal.originals.pdf"
+source_pdf_sha256 = "1f1fb550222e61521e2de3820b498d44dbf6d94bc234071682e0e2e36736f225"
+
+[taxonomy]
+period_covered = "750-1175"
+regions = ["Bengal", "Bihar", "Magadha", "Gauda"]
+subjects = ["Pala Dynasty", "Sanskrit Epigraphy", "Copper-Plate Grants", "Medieval Indian History"]
+
+[extraction]
+# Reader profile (DECISIONS.md D15): 12.1% of words carry diacritics (IAST, Sanskrit verse). Rule of thumb: >=0.5% marked words or non-Latin script ->
+# transliteration/indic_script (Hydrogen); tables on >=15% of pages -> tables (Hydrogen, no note; D28); else english_prose.
+reader_profile = "transliteration"
+
+[reading]
+# The Society's list of its Memoirs, printed twice in the issue; the reading forms put it at the end (D60).
+original_volume = ["09-memoirs-of-the-asiatic-society-of-bengal", "12-memoirs-of-the-asiatic-society-of-bengal"]

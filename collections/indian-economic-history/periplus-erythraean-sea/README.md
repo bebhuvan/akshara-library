@@ -5,20 +5,24 @@
 - **Imprint**: New York: Longmans, Green, and Co.
 - **Collection**: `indian-economic-history`
 - **Edition Tier**: `machine_checked` (**100.0 / 100**)
+- **Read Online**: https://akshara.ink/books/periplus-erythraean-sea/
+- **Proofreading Desk**: https://proof.akshara.ink/#book/periplus-erythraean-sea
 - **Internet Archive Source**: https://archive.org/details/b29353051
 
 ## Files in This Folder
 
+- `audit/` — Raw proofreading & provenance trail (`book.toml`, `dossier.md`, `scan_record.json`, `proof_ledger.json`, `corrections/`, `scan_checks/`)
 - `EDITORIAL_NOTE.md` — Source scan provenance, what was normalized vs. preserved verbatim
 - `EDITION_REPORT.md` — Machine audit, spend telemetry, and validator summary
 - `PROOFING_BRIEFING.md` — Open verification notes and hotspots for proofreaders
-- `epub/periplus-erythraean-sea.epub` — Typeset EPUB 3 edition
 - `html/periplus-erythraean-sea.html` — Single-page Gutenberg-style HTML edition
 - `markdown/periplus-erythraean-sea.md` — Complete Scholarly Markdown
 - `tei/periplus-erythraean-sea.tei.xml` — TEI P5 XML archival master
 - `datasets/` — Diplomatic 2D & Tidy unpivoted statistical CSV/JSON datasets (`datapackage.json`)
 - `figures/` — 34 cropped archival plates/maps
 
-## Binary Release Assets
+## Binary Release Assets (`edition-periplus-erythraean-sea`)
 
-Typeset Print PDF (`periplus-erythraean-sea.pdf`) and the de-blotted original camera scan (`periplus-erythraean-sea.originals.pdf`) are attached to GitHub Release `edition-periplus-erythraean-sea`.
+- **EPUB 3**: [periplus-erythraean-sea.epub](https://github.com/bebhuvan/akshara-library/releases/download/edition-periplus-erythraean-sea/periplus-erythraean-sea.epub)
+- **Typeset Print PDF**: [periplus-erythraean-sea.pdf](https://github.com/bebhuvan/akshara-library/releases/download/edition-periplus-erythraean-sea/periplus-erythraean-sea.pdf)
+- **Original Camera Scan PDF**: [periplus-erythraean-sea.originals.pdf](https://github.com/bebhuvan/akshara-library/releases/download/edition-periplus-erythraean-sea/periplus-erythraean-sea.originals.pdf)
