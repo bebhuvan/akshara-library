@@ -167,8 +167,8 @@
     "validation_summary": {
       "critical": 0,
       "review": 0,
-      "informational": 16,
-      "total": 16
+      "informational": 13,
+      "total": 13
     },
     "corrections": {
       "applied": 10,
@@ -293,15 +293,6 @@
         "block_id": "p0211-b0004"
       },
       {
-        "page_number": 213,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Mahmud' appears without diacritics here, whereas this volume consistently prints 'Mahmūd' (13 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0213-b0003"
-      },
-      {
         "page_number": 214,
         "severity": "informational",
         "category": "orthographic_compositor_variant",
@@ -347,15 +338,6 @@
         "block_id": "p0319-b0003"
       },
       {
-        "page_number": 328,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Mahmud' appears without diacritics here, whereas this volume consistently prints 'Mahmūd' (13 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0328-b0003"
-      },
-      {
         "page_number": 342,
         "severity": "informational",
         "category": "rare_character",
@@ -363,15 +345,6 @@
         "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
         "validator": "rare_characters",
         "block_id": "p0342-b0007"
-      },
-      {
-        "page_number": 360,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Shahbandar' appears without diacritics here, whereas this volume consistently prints 'Shāhbandar' (14 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0360-b0009"
       },
       {
         "page_number": 362,

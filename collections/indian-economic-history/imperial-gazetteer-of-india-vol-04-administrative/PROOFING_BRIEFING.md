@@ -2,7 +2,7 @@
 
 Welcome! You do **not** need to read all 586 leaves from start to finish to make a lasting scholarly contribution. Automated validators and cross-witness checks have narrowed the highest-value places needing human eyes into **four focused missions** below.
 
-- **Current Edition Score**: **88.0 / 100** (`community`)
+- **Current Edition Score**: **100.0 / 100** (`machine_checked`)
 - **Human Leaf Sign-Off Progress**: **0 / 586** leaves verified
 - **Original Camera Scans**: [Internet Archive (`imperialgazette04hunt`)](https://archive.org/details/imperialgazette04hunt)
 
@@ -11,9 +11,6 @@ Welcome! You do **not** need to read all 586 leaves from start to finish to make
 ## Mission 1 — Statistical Ledgers & Numerical Checks
 
 - **Sideways Broadside Tables to Eyeball**: PDF leaf(s) `130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 238, 418, 419, 444` were printed rotated 90° and auto-oriented.
-- [ ] Leaf **344** (`p0344-b0018`): Column 3 states total 20678 but its 4 breakdown rows sum to 41258.90 (difference 20580.90).
-- [ ] Leaf **344** (`p0344-b0018`): Column 4 states total 25602 but its 4 breakdown rows sum to 51434.21 (difference 25832.21).
-- [ ] Leaf **344** (`p0344-b0018`): Column 2 states total 12610 but its 7 contributing cells sum to 11853894.50 (difference 11841284.50).
 - [ ] Leaf **17** (`p0017-b0013`): Verify number `307` against scan (embedded OCR read `['306', '407']`).
 - [ ] Leaf **17** (`p0017-b0013`): Verify number `325` against scan (embedded OCR read `['125', '326']`).
 - [ ] Leaf **21** (`p0021-b0004`): Verify number `106` against scan (embedded OCR read `['116', '126']`).
@@ -65,11 +62,11 @@ Welcome! You do **not** need to read all 586 leaves from start to finish to make
 - [ ] Leaf **196**: Column 3 states total 1082795 but its 8 contributing cells sum to 227270796 (difference 226188001).
 - [ ] Leaf **196**: Column 4 states total 1121531 but its 8 contributing cells sum to 238858457 (difference 237736926).
 - [ ] Leaf **238**: Isolated 450-DPI TOTAL strip read ['<i>Debt.</i>', 'Sterling debt converted into rupees at Rs. 15 to the pound'] vs. full-page pass ['<sc>Total</sc>', '1,54,93', '1,90,57', '2,18,89', '2,63,67', '2,80,47', '3,17,34', '3,17,96', '3,18,71', '3,21,35']. Full-page decoding often self-reconciles totals to misread addends above.
-- [ ] Leaf **238**: Column 2 states total 15493 but its 6 breakdown rows sum to 21100 (difference 5607).
-- [ ] Leaf **238**: Column 3 states total 19057 but its 6 breakdown rows sum to 26743 (difference 7686).
-- [ ] Leaf **238**: Column 4 states total 21889 but its 6 breakdown rows sum to 29641 (difference 7752).
-- [ ] Leaf **238**: Column 5 states total 26367 but its 6 breakdown rows sum to 35396 (difference 9029).
-- [ ] Leaf **238**: Column 6 states total 28047 but its 6 breakdown rows sum to 37289 (difference 9242).
+- [ ] Leaf **240**: Column 2 states total 3957 but its 11 breakdown rows sum to 3607 (difference -350).
+- [ ] Leaf **240**: Column 3 states total 4267 but its 11 breakdown rows sum to 3800 (difference -467).
+- [ ] Leaf **240**: Column 4 states total 4574 but its 11 breakdown rows sum to 3907 (difference -667).
+- [ ] Leaf **240**: Column 5 states total 4975 but its 11 breakdown rows sum to 4194 (difference -781).
+- [ ] Leaf **240**: Column 6 states total 5301 but its 11 breakdown rows sum to 4406 (difference -895).
 - [ ] **Compound Hyphen Spot-Check**: Verify whether the author hyphenates `undeveloped` (leaf 25), `evildoers` (leaf 40), `courtyards` (leaf 41), `potentates` (leaf 46), `founding` (leaf 46), `brotherhood` (leaf 50), `problematical` (leaf 59), `countersigned` (leaf 77), `Mymensingh` (leaf 86), `Collector-Magis` (leaf 87), `admirals` (leaf 104), `Gulbarga` (leaf 106), `enveloping` (leaf 114), `expiration` (leaf 162), `newcomers` (leaf 165).
 
 ---
@@ -89,10 +86,10 @@ Pick any short section below in the Proofing Studio, compare against the scan, a
 | CHAPTER III — The Native States | `96–141` | 46 | 11 | 0 / 46 |
 | CHAPTER IV — Foreign Relations | `142–163` | 22 | 1 | 0 / 22 |
 | CHAPTER V — Legislation and Justice | `164–197` | 34 | 4 | 0 / 34 |
-| CHAPTER VI — Finance | `198–241` | 44 | 37 | 0 / 44 |
+| CHAPTER VI — Finance | `198–241` | 44 | 19 | 0 / 44 |
 | CHAPTER VII — Land Revenue | `242–279` | 38 | 1 | 0 / 38 |
-| CHAPTER VIII — Miscellaneous Revenue | `280–315` | 36 | 1 | 0 / 36 |
-| CHAPTER IX — Local and Municipal Government | `316–344` | 29 | 6 | 0 / 29 |
+| CHAPTER VIII — Miscellaneous Revenue | `280–315` | 36 | 0 | 0 / 36 |
+| CHAPTER IX — Local and Municipal Government | `316–344` | 29 | 1 | 0 / 29 |
 | CHAPTER X — Public Works Organization | `345–363` | 19 | 1 | 0 / 19 |
 | CHAPTER XI — Army | `364–421` | 58 | 4 | 0 / 58 |
 | CHAPTER XII — Police and Jails | `422–444` | 23 | 0 | 0 / 23 |
@@ -100,4 +97,4 @@ Pick any short section below in the Proofing Studio, compare against the scan, a
 | CHAPTER XIV — Medical Administration, Hospitals, and Sanit | `495–518` | 24 | 4 | 0 / 24 |
 | CHAPTER XV — Surveys | `519–550` | 32 | 1 | 0 / 32 |
 | CHAPTER XVI — Currency and Banking | `551–564` | 14 | 1 | 0 / 14 |
-| INDEX | `565–594` | 28 | 1 | 0 / 28 |
+| INDEX | `565–594` | 28 | 0 | 0 / 28 |

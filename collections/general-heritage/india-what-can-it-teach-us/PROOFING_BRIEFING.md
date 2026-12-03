@@ -108,5 +108,5 @@ Pick any short section below in the Proofing Studio, compare against the scan, a
 | Note H (p. 194). On Parganya in German | `311–312` | 2 | 3 | 0 / 2 |
 | Note I (p. 227). On the Pitris or Fathers | `313–315` | 3 | 1 | 0 / 3 |
 | Note K (p. 242). On Srâddhas | `316–318` | 3 | 10 | 0 / 3 |
-| Index | `319–337` | 19 | 18 | 0 / 19 |
+| Index | `319–337` | 19 | 17 | 0 / 19 |
 | Publisher’s Advertisements | `339–350` | 10 | 3 | 0 / 10 |

@@ -51,10 +51,7 @@ All footnote callouts and cross-page continuations linked cleanly!
 - [ ] Leaf **212**: Token 'Puranas' appears without diacritics here, whereas this volume consistently prints 'Purānas' (7 occurrences).
 - [ ] Leaf **236**: 'ṭ' (U+1E6D LATIN SMALL LETTER T WITH DOT BELOW) appears only 1 time(s) in this book, here in 'Jaṭāyu,'.
 - [ ] Leaf **265**: 'ṅ' (U+1E45 LATIN SMALL LETTER N WITH DOT ABOVE) appears only 2 time(s) in this book, here in 'Gaṅgā-Sāgar'.
-- [ ] Leaf **291**: Token 'Pandyas' appears without diacritics here, whereas this volume consistently prints 'Pāndyas' (4 occurrences).
-- [ ] Leaf **291**: Token 'Cheras' appears without diacritics here, whereas this volume consistently prints 'Chēras' (3 occurrences).
 - [ ] Leaf **306**: 'ʼ' (U+02BC MODIFIER LETTER APOSTROPHE) appears only 1 time(s) in this book, here in 'ʼAm'.
-- [ ] Leaf **306**: Token 'Uraiyur' appears without diacritics here, whereas this volume consistently prints 'Uraiyūr' (5 occurrences).
 - [ ] Leaf **309**: 'õ' (U+00F5 LATIN SMALL LETTER O WITH TILDE) appears only 2 time(s) in this book, here in 'Camões,'.
 - [ ] Leaf **318**: 'ã' (U+00E3 LATIN SMALL LETTER A WITH TILDE) appears only 2 time(s) in this book, here in 'João'.
 - [ ] Leaf **237** (`p0237-b0007`): Faded ink `<unclear>India and</unclear>` in *"…he thinks sea-trade between India and…"*
@@ -75,9 +72,9 @@ Pick any short section below in the Proofing Studio, compare against the scan, a
 | DATE AND AUTHORSHIP OF THE PERIPLUS | `17–26` | 10 | 1 | 0 / 10 |
 | BIBLIOGRAPHY OF THE PERIPLUS | `27–31` | 5 | 0 | 0 / 5 |
 | THE PERIPLUS OF THE ERYTHRÆAN SEA | `32–59` | 28 | 0 | 0 / 28 |
-| NOTES | `60–293` | 234 | 15 | 0 / 234 |
+| NOTES | `60–293` | 234 | 13 | 0 / 234 |
 | ARTICLES OF TRADE MENTIONED IN THE PERIPLUS | `294–298` | 5 | 0 | 0 / 5 |
 | ARTICLES SUBJECT TO DUTY AT ALEXANDRIA | `299–299` | 1 | 0 | 0 / 1 |
 | DATE OF THE PERIPLUS AS DETERMINED BY VARIOUS COMMENTATORS | `300–303` | 4 | 0 | 0 / 4 |
 | RULERS MENTIONED IN THE PERIPLUS | `304–304` | 1 | 0 | 0 / 1 |
-| INDEX | `305–342` | 31 | 4 | 0 / 31 |
+| INDEX | `305–342` | 31 | 3 | 0 / 31 |

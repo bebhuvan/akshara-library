@@ -21,7 +21,7 @@
       "max": 25.0,
       "deductions": [
         "-5.0: 1 Blind Totals Strip disagreement(s)",
-        "-12.0: 12 column total arithmetic mismatch(es)"
+        "-12.0: 8 column total arithmetic mismatch(es)"
       ]
     },
     "orthographic_fidelity": {
@@ -34,7 +34,7 @@
   },
   "issue_counts_by_code": {
     "unclear_ink_span": 6,
-    "table_total_mismatch": 12,
+    "table_total_mismatch": 8,
     "table_blind_total_disagreement": 1,
     "orthographic_compositor_variant": 26,
     "rare_character": 4

@@ -43,7 +43,6 @@ Welcome! You do **not** need to read all 400 leaves from start to finish to make
 - [ ] Leaf **147**: '̲' (U+0332 COMBINING LOW LINE) appears only 2 time(s) in this book, here in 'Gog̲h̲ā'.
 - [ ] Leaf **262**: Token 'Shiraz' appears without diacritics here, whereas this volume consistently prints 'Shīrāz' (4 occurrences).
 - [ ] Leaf **290**: Token 'Mahmud' appears without diacritics here, whereas this volume consistently prints 'Mahmūd' (7 occurrences).
-- [ ] Leaf **296**: Token 'Mahmud' appears without diacritics here, whereas this volume consistently prints 'Mahmūd' (7 occurrences).
 - [ ] Leaf **374**: 'œ' (U+0153 LATIN SMALL LIGATURE OE) appears only 1 time(s) in this book, here in 'manœuvre,'.
 - [ ] Leaf **77** (`p0077-b0003`): Faded ink `<unclear>n</unclear>` in *"…ed to the laughter of our ennemies, whose gaine consists…"*
 - [ ] **Compound Hyphen Spot-Check**: Verify whether the author hyphenates `acknowledging` (leaf 11), `ambitions` (leaf 11), `a-bounding` (leaf 12), `absorbed` (leaf 16), `adventurous` (leaf 20), `conjoint` (leaf 28), `brightened` (leaf 33), `commendably` (leaf 41), `spoiltrade` (leaf 43), `commendations` (leaf 47), `undergone` (leaf 48), `flyboat` (leaf 60), `composition` (leaf 64), `pretendeing` (leaf 66), `acknowledgeth` (leaf 75).
@@ -62,7 +61,7 @@ Pick any short section below in the Proofing Studio, compare against the scan, a
 | The English Factories in India, 1646 | `39–106` | 68 | 3 | 0 / 68 |
 | The English Factories in India, 1647 | `106–215` | 110 | 2 | 0 / 110 |
 | The English Factories in India, 1648 | `215–264` | 50 | 1 | 0 / 50 |
-| The English Factories in India, 1649 | `264–311` | 48 | 2 | 0 / 48 |
+| The English Factories in India, 1649 | `264–311` | 48 | 1 | 0 / 48 |
 | The English Factories in India, 1650 | `311–381` | 71 | 1 | 0 / 71 |
 | INDEX | `383–400` | 18 | 0 | 0 / 18 |
 | CORRIGENDA | `400–406` | 4 | 0 | 0 / 4 |

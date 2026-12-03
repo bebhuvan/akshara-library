@@ -14,7 +14,7 @@
 | :--- | ---: | :--- |
 | **1. Structural & Page Completeness** | **25.0 / 25.0** | Clean (0 deductions) |
 | **2. Scholarly Apparatus & Continuation** | **25.0 / 25.0** | Clean (0 deductions) |
-| **3. Tabular & Numerical Accuracy** | **8.0 / 25.0** | -5.0: 1 Blind Totals Strip disagreement(s); -12.0: 23 column total arithmetic mismatch(es) |
+| **3. Tabular & Numerical Accuracy** | **8.0 / 25.0** | -5.0: 1 Blind Totals Strip disagreement(s); -12.0: 19 column total arithmetic mismatch(es) |
 | **4. Orthographic, Script & Diacritics** | **17.6 / 25.0** | -6.0: 2 script/codepoint anomaly(ies); -1.4: 7 `<unclear>` ink span(s) awaiting scan check |
 
 ### Recommended Operator Next Actions

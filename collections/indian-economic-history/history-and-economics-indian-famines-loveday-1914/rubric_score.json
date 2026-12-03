@@ -2,9 +2,9 @@
   "version": "rubric-v2",
   "book_id": "history-and-economics-indian-famines-loveday-1914",
   "run_id": "g38-batch-v1",
-  "total_score": 85.0,
+  "total_score": 100.0,
   "max_score": 100.0,
-  "recommended_gate": "community",
+  "recommended_gate": "machine_checked",
   "pillars": {
     "structural_completeness": {
       "score": 25.0,
@@ -12,11 +12,9 @@
       "deductions": []
     },
     "apparatus_fidelity": {
-      "score": 10.0,
+      "score": 25.0,
       "max": 25.0,
-      "deductions": [
-        "-15.0: 38 unresolved footnote callout/body mismatch(es)"
-      ]
+      "deductions": []
     },
     "tabular_accuracy": {
       "score": 25.0,
@@ -30,13 +28,11 @@
     }
   },
   "issue_counts_by_code": {
-    "footnote_marker_mismatch": 38,
-    "footnote_compositor_variant": 24,
     "rare_character": 7
   },
   "human_proof_coverage": 0.0,
   "scan_audit_coverage": 0.1977,
   "next_actions": [
-    "Resolve 38 unmatched footnote marker(s) via anchor-matched corrections."
+    "Ready to ship as Machine-Checked Edition (no open validator hotspots; 19.8% of pages re-read; 0.0% verified by a person toward Source-Certified)."
   ]
 }

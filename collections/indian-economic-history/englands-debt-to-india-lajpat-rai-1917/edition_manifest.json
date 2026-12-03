@@ -417,7 +417,7 @@
         "page_number": 355,
         "severity": "informational",
         "category": "table_compositor_arithmetic_variant",
-        "message": "Column 2 states total 85207175 but its 10 breakdown rows sum to 84908535 (difference -298640).",
+        "message": "Column 2 states total 85207175 but its 9 contributing cells sum to 31179789 (difference -54027386).",
         "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
         "validator": "table_arithmetic",
         "block_id": "p0355-b0009"

@@ -73,8 +73,8 @@
       {
         "id": "tables:arithmetic",
         "axis": "provenance",
-        "label": "Tables: 17/17 Arithmetic-Checked",
-        "detail": "17 of 17 tables pass arithmetic & column checks; 25 printed compositor discrepancy(ies) confirmed on scan"
+        "label": "Tables: 16/17 Arithmetic-Checked",
+        "detail": "16 of 17 tables pass arithmetic & column checks; 21 printed compositor discrepancy(ies) confirmed on scan; 1 flagged for scan review"
       }
     ],
     "diplomatic_and_script_tags": [
@@ -179,8 +179,8 @@
     "validation_summary": {
       "critical": 0,
       "review": 4,
-      "informational": 92,
-      "total": 96
+      "informational": 80,
+      "total": 84
     },
     "corrections": {
       "applied": 86,
@@ -1413,42 +1413,6 @@
         "block_id": "p0529-b0010"
       },
       {
-        "page_number": 532,
-        "severity": "informational",
-        "category": "table_compositor_arithmetic_variant",
-        "message": "Column 2 states total 23117 but its 4 breakdown rows sum to 6979428 (difference 6956311).",
-        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
-        "validator": "table_arithmetic",
-        "block_id": "p0532-b0052"
-      },
-      {
-        "page_number": 532,
-        "severity": "informational",
-        "category": "table_compositor_arithmetic_variant",
-        "message": "Column 3 states total 26900 but its 4 breakdown rows sum to 8021850 (difference 7994950).",
-        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
-        "validator": "table_arithmetic",
-        "block_id": "p0532-b0052"
-      },
-      {
-        "page_number": 532,
-        "severity": "informational",
-        "category": "table_compositor_arithmetic_variant",
-        "message": "Column 4 states total 19815 but its 4 breakdown rows sum to 5634665 (difference 5614850).",
-        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
-        "validator": "table_arithmetic",
-        "block_id": "p0532-b0052"
-      },
-      {
-        "page_number": 532,
-        "severity": "informational",
-        "category": "table_compositor_arithmetic_variant",
-        "message": "Column 5 states total 23544 but its 4 breakdown rows sum to 6528253 (difference 6504709).",
-        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
-        "validator": "table_arithmetic",
-        "block_id": "p0532-b0052"
-      },
-      {
         "page_number": 568,
         "severity": "informational",
         "category": "table_compositor_arithmetic_variant",
@@ -1575,78 +1539,6 @@
         "block_id": "p0569-b0028"
       },
       {
-        "page_number": 574,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Apabhramsa' appears without diacritics here, whereas this volume consistently prints 'Apabhraṁśa' (9 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0574-b0018"
-      },
-      {
-        "page_number": 581,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Kangra' appears without diacritics here, whereas this volume consistently prints 'Kāngra' (9 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0581-b0017"
-      },
-      {
-        "page_number": 586,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Himalayan' appears without diacritics here, whereas this volume consistently prints 'Himālayan' (151 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0586-b0016"
-      },
-      {
-        "page_number": 587,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Hindi' appears without diacritics here, whereas this volume consistently prints 'Hindī' (66 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0587-b0006"
-      },
-      {
-        "page_number": 590,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Kodagu' appears without diacritics here, whereas this volume consistently prints 'Koḍagu' (3 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0590-b0020"
-      },
-      {
-        "page_number": 591,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Apabhramsa' appears without diacritics here, whereas this volume consistently prints 'Apabhraṁśa' (9 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0591-b0018"
-      },
-      {
-        "page_number": 598,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Apabhramsa' appears without diacritics here, whereas this volume consistently prints 'Apabhraṁśa' (9 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0598-b0004"
-      },
-      {
-        "page_number": 602,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Pamir' appears without diacritics here, whereas this volume consistently prints 'Pāmīr' (4 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0602-b0004"
-      },
-      {
         "page_number": 605,
         "severity": "informational",
         "category": "rare_character",
@@ -1691,8 +1583,8 @@
         {
           "id": "tables:arithmetic",
           "axis": "provenance",
-          "label": "Tables: 17/17 Arithmetic-Checked",
-          "detail": "17 of 17 tables pass arithmetic & column checks; 25 printed compositor discrepancy(ies) confirmed on scan"
+          "label": "Tables: 16/17 Arithmetic-Checked",
+          "detail": "16 of 17 tables pass arithmetic & column checks; 21 printed compositor discrepancy(ies) confirmed on scan; 1 flagged for scan review"
         }
       ],
       "diplomatic_and_script_tags": [

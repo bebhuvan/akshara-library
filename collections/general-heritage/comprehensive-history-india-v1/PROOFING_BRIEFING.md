@@ -41,9 +41,7 @@ Welcome! You do **not** need to read all 733 leaves from start to finish to make
 
 ## Mission 3 — Faded Ink (`<unclear>`), Diacritics & Hyphenation
 
-- [ ] Leaf **313**: Column 2 states total 185589 but its 22 contributing cells sum to 557764 (difference 372175).
-- [ ] Leaf **313**: Column 3 states total 7 but its 22 contributing cells sum to 71 (difference 64).
-- [ ] Leaf **313**: Column 4 states total 0 but its 22 contributing cells sum to 24 (difference 24).
+- [ ] Leaf **313**: Compound GBP_s_d columns 2..4 state a total of £ 185589-7-0, but the 13 contributing rows sum to £ 186588-19-0.
 - [ ] Leaf **368**: 'ô' (U+00F4 LATIN SMALL LETTER O WITH CIRCUMFLEX) appears only 1 time(s) in this book, here in 'entrepôt'.
 - [ ] Leaf **404**: 'ü' (U+00FC LATIN SMALL LETTER U WITH DIAERESIS) appears only 2 time(s) in this book, here in 'Lüneburg,'.
 - [ ] Leaf **405**: 'ü' (U+00FC LATIN SMALL LETTER U WITH DIAERESIS) appears only 2 time(s) in this book, here in 'Lüneburg'.
@@ -85,7 +83,7 @@ Pick any short section below in the Proofing Studio, compare against the scan, a
 | Book I, Chapter X — The First English East India Charter | `258–271` | 14 | 0 | 0 / 14 |
 | Book II, Chapter I — Early Company Voyages and Sir Thomas  | `272–291` | 20 | 0 | 0 / 20 |
 | Book II, Chapter II — Persian Gulf Trade and the Massacre  | `292–301` | 10 | 0 | 0 / 10 |
-| Book II, Chapter III — Rival Companies and Settlement unde | `301–315` | 15 | 3 | 0 / 15 |
+| Book II, Chapter III — Rival Companies and Settlement unde | `301–315` | 15 | 1 | 0 / 15 |
 | Book II, Chapter IV — Shah Jehan, the Mahrattas, and Aurun | `315–342` | 28 | 0 | 0 / 28 |
 | Book II, Chapter V — Charters of Charles II and Company Pr | `343–358` | 16 | 0 | 0 / 16 |
 | Book II, Chapter VI — Administration and Progress of Bomba | `358–374` | 17 | 1 | 0 / 17 |

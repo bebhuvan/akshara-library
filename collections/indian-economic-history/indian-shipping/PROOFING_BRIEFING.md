@@ -88,10 +88,10 @@ Pick any short section below in the Proofing Studio, compare against the scan, a
 | III. Epochs | `43–49` | 7 | 1 | 0 / 7 |
 | Book I, Part I, Chapter I.—Direct Evidences from Sanskrit  | `51–65` | 14 | 11 | 0 / 14 |
 | Book I, Part I, Chapter II.—Direct Evidences from Indian S | `66–104` | 30 | 5 | 0 / 30 |
-| Book I, Part I, Chapter III.—Indirect Evidences: Sanskrit  | `105–130` | 26 | 19 | 0 / 26 |
-| Book I, Part II, Chapter I.—The Pre-Mauryan Period | `131–151` | 20 | 1 | 0 / 20 |
+| Book I, Part I, Chapter III.—Indirect Evidences: Sanskrit  | `105–130` | 26 | 18 | 0 / 26 |
+| Book I, Part II, Chapter I.—The Pre-Mauryan Period | `131–151` | 20 | 0 | 0 / 20 |
 | Book I, Part II, Chapter II.—The Maurya Period | `152–167` | 16 | 1 | 0 / 16 |
-| Book I, Part II, Chapter III.—The Andhra-Kushan Period: In | `168–193` | 26 | 3 | 0 / 26 |
+| Book I, Part II, Chapter III.—The Andhra-Kushan Period: In | `168–193` | 26 | 2 | 0 / 26 |
 | Book I, Part II, Chapter IV.—The Period of Hindu Imperiali | `194–199` | 6 | 0 | 0 / 6 |
 | Book I, Part II, Chapter V.—The Colonization of Java | `200–206` | 7 | 1 | 0 / 7 |
 | Book I, Part II, Chapter VI.—The Maritime Activity of the  | `207–214` | 8 | 13 | 0 / 8 |
@@ -104,5 +104,5 @@ Pick any short section below in the Proofing Studio, compare against the scan, a
 | Book II, Chapter III.—The Mogul Period (continued): Akbar  | `276–299` | 22 | 1 | 0 / 22 |
 | Book II, Chapter IV.—Later Times | `301–323` | 17 | 1 | 0 / 17 |
 | Conclusion | `325–328` | 4 | 0 | 0 / 4 |
-| Index I.—Subjects | `329–340` | 12 | 3 | 0 / 12 |
-| Index II.—Proper Names | `341–358` | 17 | 12 | 0 / 17 |
+| Index I.—Subjects | `329–340` | 12 | 2 | 0 / 12 |
+| Index II.—Proper Names | `341–358` | 17 | 10 | 0 / 17 |

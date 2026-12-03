@@ -11,6 +11,7 @@ Welcome! You do **not** need to read all 466 leaves from start to finish to make
 ## Mission 1 — Statistical Ledgers & Numerical Checks
 
 - **Sideways Broadside Tables to Eyeball**: PDF leaf(s) `325, 428, 429, 430, 431` were printed rotated 90° and auto-oriented.
+- [ ] Leaf **259** (`p0259-b0005`): Table row p0259-b0005 collapses/jams multiple rows or numeric values inside cells (suspected collapsed table).
 - [ ] Leaf **13** (`p0013-b0004`): Verify number `1793` against scan (embedded OCR read `['1798']`).
 - [ ] Leaf **27** (`p0027-b0009`): Verify number `1763` against scan (embedded OCR read `['1765', '1793']`).
 - [ ] Leaf **27** (`p0027-b0011`): Verify number `135` against scan (embedded OCR read `['185']`).
@@ -39,19 +40,10 @@ Welcome! You do **not** need to read all 466 leaves from start to finish to make
 
 ## Mission 3 — Faded Ink (`<unclear>`), Diacritics & Hyphenation
 
-- [ ] Leaf **259**: Table row p0259-b0005 collapses/jams multiple rows or numeric values inside cells (suspected collapsed table).
 - [ ] Leaf **7**: 'Ü' (U+00DC LATIN CAPITAL LETTER U WITH DIAERESIS) appears only 1 time(s) in this book, here in 'TRÜBNER'.
 - [ ] Leaf **35**: 'œ' (U+0153 LATIN SMALL LIGATURE OE) appears only 1 time(s) in this book, here in 'manœuvres,'.
 - [ ] Leaf **141**: Column 4 states total 897642 but its 12 contributing cells sum to 901636 (difference 3994).
 - [ ] Leaf **164**: Column 2 states total 33.75 but its 3 contributing cells sum to 133.75 (difference 100).
-- [ ] Leaf **251**: Column 2 states total 2 but its 7 contributing cells sum to 0 (difference -2).
-- [ ] Leaf **251**: Column 3 states total 3 but its 7 contributing cells sum to 40 (difference 37).
-- [ ] Leaf **251**: Column 4 states total 5.50 but its 7 contributing cells sum to 41.50 (difference 36).
-- [ ] Leaf **251**: Column 2 states total 3 but its 6 contributing cells sum to 1 (difference -2).
-- [ ] Leaf **251**: Column 3 states total 10 but its 6 contributing cells sum to 48 (difference 38).
-- [ ] Leaf **251**: Column 4 states total 8.75 but its 6 contributing cells sum to 32.75 (difference 24).
-- [ ] Leaf **389**: Column 2 states total 12 but its 8 contributing cells sum to 8 (difference -4).
-- [ ] Leaf **389**: Column 3 states total 2 but its 8 contributing cells sum to 82 (difference 80).
 - [ ] Leaf **416**: 'ê' (U+00EA LATIN SMALL LETTER E WITH CIRCUMFLEX) appears only 1 time(s) in this book, here in 'd’être'.
 - [ ] Leaf **428**: Isolated 450-DPI TOTAL strip read ['ven', '931\n182\n480', '593', '694\n804\n596', '994', '906\n828\n937', '171', '141'] vs. full-page pass ['Total . . .', '4,197,137', '8,026,193', '6,567,808']. Full-page decoding often self-reconciles totals to misread addends above.
 - [ ] Leaf **428**: Isolated 450-DPI TOTAL strip read ['38', '', 'Gr', 'F'] vs. full-page pass ['Total . . .', '4,123,982', '7,866,094', '6,888,997']. Full-page decoding often self-reconciles totals to misread addends above.
@@ -63,7 +55,10 @@ Welcome! You do **not** need to read all 466 leaves from start to finish to make
 - [ ] Leaf **429**: Isolated 450-DPI TOTAL strip read ['1806-7. · · ·', '4,880,433', '15,403,409', '17,421,41<unclear>1</unclear>'] vs. full-page pass ['Total . . .', '4,480,128', '13,271,385', '14,395,405']. Full-page decoding often self-reconciles totals to misread addends above.
 - [ ] Leaf **429**: Isolated 450-DPI TOTAL strip read ['<unclear>...</unclear>al · · · ·', '3,729,098', '9,971,695', '7,760,92<unclear>...</unclear>'] vs. full-page pass ['Total . . .', '4,604,025', '14,949,395', '16,115,183']. Full-page decoding often self-reconciles totals to misread addends above.
 - [ ] Leaf **429**: Isolated 450-DPI TOTAL strip read ['1809-10. · · · 5,35,789', '15,525,055', '15,392,88'] vs. full-page pass ['Total . . .', '4,880,433', '15,403,409', '17,421,418']. Full-page decoding often self-reconciles totals to misread addends above.
-- [ ] Leaf **433**: Column 3 states total 20858820 but its 176 breakdown rows sum to 1478359217 (difference 1457500397).
+- [ ] Leaf **432**: Column 3 states total 22383497 but its 3 contributing cells sum to 23383497 (difference 1000000).
+- [ ] Leaf **433**: Column 2 states total 12671743 but its 7 breakdown rows sum to 50322958 (difference 37651215).
+- [ ] Leaf **433**: Column 3 states total 20858820 but its 7 breakdown rows sum to 88862722 (difference 68003902).
+- [ ] Leaf **433**: Column 4 states total 17553525 but its 7 breakdown rows sum to 67596193 (difference 50042668).
 - [ ] **Compound Hyphen Spot-Check**: Verify whether the author hyphenates `disables` (leaf 13), `Governors-General` (leaf 18), `Salisbury` (leaf 21), `adjudication` (leaf 24), `needful` (leaf 25), `insufficiency` (leaf 26), `conspiracy` (leaf 32), `interview` (leaf 39), `arresting` (leaf 42), `attitude` (leaf 48), `inveterate` (leaf 49), `narrowsighted` (leaf 58), `proportionable` (leaf 64), `ordering` (leaf 68), `donations` (leaf 69).
 
 ---
@@ -88,7 +83,7 @@ Pick any short section below in the Proofing Studio, compare against the scan, a
 | CHAPTER IX: Munro and the Ryotwari Settlement in Madras, 1 | `181–199` | 19 | 0 | 0 / 19 |
 | CHAPTER X: Lord Wellesley and Conquests in Northern India, | `200–212` | 13 | 0 | 0 / 13 |
 | CHAPTER XI: Lord Hastings and the Mahalwari Settlement in  | `213–222` | 10 | 0 | 0 / 10 |
-| CHAPTER XII: Economic Condition of Southern India, 1800 | `223–259` | 37 | 7 | 0 / 37 |
+| CHAPTER XII: Economic Condition of Southern India, 1800 | `223–259` | 37 | 1 | 0 / 37 |
 | CHAPTER XIII: Economic Condition of Northern India, 1808–1 | `260–283` | 24 | 0 | 0 / 24 |
 | CHAPTER XIV: Decline of Industries, 1793–1813 | `284–297` | 14 | 0 | 0 / 14 |
 | CHAPTER XV: State of Industries, 1813–35 | `298–318` | 21 | 0 | 0 / 21 |
@@ -96,9 +91,9 @@ Pick any short section below in the Proofing Studio, compare against the scan, a
 | CHAPTER XVII: INTERNAL TRADE, CANALS AND RAILROADS, 1813–3 | `331–340` | 10 | 0 | 0 / 10 |
 | CHAPTER XVIII: ADMINISTRATIVE FAILURES, 1793–1815 | `341–353` | 13 | 0 | 0 / 13 |
 | CHAPTER XIX: ADMINISTRATIVE REFORMS AND LORD WILLIAM BENTI | `354–372` | 19 | 0 | 0 / 19 |
-| CHAPTER XX: ELPHINSTONE IN BOMBAY, 1817–27 | `373–395` | 23 | 2 | 0 / 23 |
+| CHAPTER XX: ELPHINSTONE IN BOMBAY, 1817–27 | `373–395` | 23 | 0 | 0 / 23 |
 | CHAPTER XXI: WINGATE AND THE RYOTWARI SETTLEMENT IN BOMBAY | `396–411` | 16 | 0 | 0 / 16 |
 | CHAPTER XXII: BIRD AND THE NEW SETTLEMENT IN NORTHERN INDI | `412–425` | 14 | 1 | 0 / 14 |
-| CHAPTER XXIII: FINANCE AND THE ECONOMIC DRAIN, 1793–1837 | `426–448` | 23 | 13 | 0 / 23 |
+| CHAPTER XXIII: FINANCE AND THE ECONOMIC DRAIN, 1793–1837 | `426–448` | 23 | 14 | 0 / 23 |
 | CHAPTER XXIV: ACCESSION OF QUEEN VICTORIA—FAMINE OF 1837 | `449–460` | 12 | 0 | 0 / 12 |
 | INDEX | `461–468` | 7 | 0 | 0 / 7 |

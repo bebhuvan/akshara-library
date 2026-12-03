@@ -11,6 +11,7 @@ Welcome! You do **not** need to read all 691 leaves from start to finish to make
 ## Mission 1 — Statistical Ledgers & Numerical Checks
 
 - **Sideways Broadside Tables to Eyeball**: PDF leaf(s) `186, 187, 191, 217, 345, 500, 501, 542, 543, 544, 545` were printed rotated 90° and auto-oriented.
+- [ ] Leaf **171** (`p0171-b0038`): Table row p0171-b0038 collapses/jams multiple rows or numeric values inside cells (suspected collapsed table).
 - [ ] Leaf **189** (`p0189-b0009`): Table row p0189-b0009 expands to 2 columns vs. table body width 4 (even after accounting for colspan/rowspan).
 - [ ] Leaf **344** (`p0344-b0012`): Table row p0344-b0012 expands to 11 columns vs. table body width 9 (even after accounting for colspan/rowspan).
 - [ ] Leaf **7** (`p0007-b0004`): Verify number `110` against scan (embedded OCR read `['100', '114', '116']`).
@@ -50,7 +51,6 @@ Welcome! You do **not** need to read all 691 leaves from start to finish to make
 ## Mission 3 — Faded Ink (`<unclear>`), Diacritics & Hyphenation
 
 - [ ] Leaf **55**: Uncertain glyph reading marked <unclear>o</unclear>.
-- [ ] Leaf **171**: Table row p0171-b0038 collapses/jams multiple rows or numeric values inside cells (suspected collapsed table).
 - [ ] Leaf **359**: Uncertain glyph reading marked <unclear>3</unclear>.
 - [ ] Leaf **581**: Uncertain glyph reading marked <unclear>y</unclear>.
 - [ ] Leaf **581**: Uncertain glyph reading marked <unclear>t</unclear>.
@@ -63,9 +63,6 @@ Welcome! You do **not** need to read all 691 leaves from start to finish to make
 - [ ] Leaf **40**: Column 5 states total 59835748 but its 8 contributing cells sum to 91986071 (difference 32150323).
 - [ ] Leaf **40**: Column 2 states total 4906070 but its 8 contributing cells sum to 5714332 (difference 808262).
 - [ ] Leaf **40**: Column 5 states total 73754269 but its 8 contributing cells sum to 93542924 (difference 19788655).
-- [ ] Leaf **41**: Column 2 states total 504013 but its 8 breakdown rows sum to 1176286 (difference 672273).
-- [ ] Leaf **41**: Column 5 states total 22124406 but its 8 breakdown rows sum to 58141189 (difference 36016783).
-- [ ] Leaf **41**: Column 3 states total 539253600 but its 5 contributing cells sum to 605045700 (difference 65792100).
 - [ ] Leaf **47**: Column 2 states total 5 but its 7 contributing cells sum to 2 (difference -3).
 - [ ] Leaf **47**: Column 3 states total 2 but its 7 contributing cells sum to 49 (difference 47).
 - [ ] Leaf **47**: Column 4 states total 10 but its 7 contributing cells sum to 22 (difference 12).
@@ -74,6 +71,10 @@ Welcome! You do **not** need to read all 691 leaves from start to finish to make
 - [ ] Leaf **48**: Column 3 states total 7 but its 6 contributing cells sum to 5 (difference -2).
 - [ ] Leaf **48**: Column 4 states total 10 but its 6 contributing cells sum to 42 (difference 32).
 - [ ] Leaf **49**: Column 3 states total 8 but its 21 contributing cells sum to 9 (difference 1).
+- [ ] Leaf **148**: Column 2 states total 667085481 but its 6 contributing cells sum to 667092481 (difference 7000).
+- [ ] Leaf **157**: Column 3 states total 372200263 but its 6 breakdown rows sum to 2044154513 (difference 1671954250).
+- [ ] Leaf **169**: Isolated 450-DPI TOTAL strip read ['Total . .', '708,699', '796', '564,054,551', '20·42', '2,76,17,270'] vs. full-page pass ['Total', '708,699', 'Average\n796', '564,054,551', 'Average\n20·42', '2,76,17,270']. Full-page decoding often self-reconciles totals to misread addends above.
+- [ ] Leaf **170**: Isolated 450-DPI TOTAL strip read ['Total . .', '6,609,497', 'Average 840·4', '5,555,014,081', 'Average 53·48', '10,38,75,022'] vs. full-page pass ['Total', '6,609,497', 'Average\n840.4', '5,555,014,081', 'Average\n53.48', '10,38,75,022']. Full-page decoding often self-reconciles totals to misread addends above.
 - [ ] Leaf **55** (`p0055-b0002`): Faded ink `<unclear>o</unclear>` in *"…ts, as will be seen further o from the official opinions…"*
 - [ ] Leaf **359** (`p0359-b0002`): Faded ink `<unclear>3</unclear>` in *"…341…"*
 - [ ] Leaf **581** (`p0581-b0005`): Faded ink `<unclear>y</unclear>` in *"…he Anglo-Indian a clear reply that he will do nothing of…"*
@@ -94,16 +95,16 @@ Pick any short section below in the Proofing Studio, compare against the scan, a
 | Frontmatter | `5–5` | 1 | 0 | 0 / 1 |
 | CONTENTS | `7–8` | 2 | 0 | 0 / 2 |
 | INTRODUCTION | `9–18` | 10 | 0 | 0 / 10 |
-| POVERTY OF INDIA | `19–145` | 126 | 27 | 0 / 126 |
-| MR. DADABHAI NAOROJI'S REPLY TO CRITICISMS ON "THE POVERTY | `146–165` | 19 | 3 | 0 / 19 |
-| PREFATORY NOTE | `165–190` | 26 | 20 | 0 / 26 |
-| PUNJAB, 1876-7 | `191–223` | 33 | 14 | 0 / 33 |
+| POVERTY OF INDIA | `19–145` | 126 | 18 | 0 / 126 |
+| MR. DADABHAI NAOROJI'S REPLY TO CRITICISMS ON "THE POVERTY | `146–165` | 19 | 2 | 0 / 19 |
+| PREFATORY NOTE | `165–190` | 26 | 18 | 0 / 26 |
+| PUNJAB, 1876-7 | `191–223` | 33 | 12 | 0 / 33 |
 | MEMORANDUM No. 2 | `223–240` | 18 | 0 | 0 / 18 |
 | MEMORANDUM ON A FEW STATEMENTS IN THE REPORT OF THE INDIAN | `240–250` | 11 | 0 | 0 / 11 |
 | Sir M. E. Grant Duff's Views about India | `251–270` | 19 | 0 | 0 / 19 |
 | Poverty of India, 233—Trade Statistics of India | `271–293` | 23 | 2 | 0 / 23 |
 | East India Revenue Account, 275—Amendment to the Address | `295–415` | 121 | 6 | 0 / 121 |
-| APPENDIX. | `415–577` | 163 | 10 | 0 / 163 |
+| APPENDIX. | `415–577` | 163 | 7 | 0 / 163 |
 | APPENDIX B. | `577–580` | 4 | 0 | 0 / 4 |
 | APPENDIX C: INDIA, July 1st, 1893.—THE CURRENCY QUESTION. | `580–680` | 100 | 7 | 0 / 100 |
-| INDEX. | `681–700` | 18 | 2 | 0 / 18 |
+| INDEX. | `681–700` | 18 | 0 | 0 / 18 |

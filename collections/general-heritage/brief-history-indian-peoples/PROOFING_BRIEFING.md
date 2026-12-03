@@ -58,7 +58,6 @@ All footnote callouts and cross-page continuations linked cleanly!
 - [ ] Leaf **227**: Token 'Herat' appears without diacritics here, whereas this volume consistently prints 'Herát' (3 occurrences).
 - [ ] Leaf **233**: 'â' (U+00E2 LATIN SMALL LETTER A WITH CIRCUMFLEX) appears only 1 time(s) in this book, here in 'viâ'.
 - [ ] Leaf **244**: Token 'Rahman' appears without diacritics here, whereas this volume consistently prints 'Rahmán' (4 occurrences).
-- [ ] Leaf **259**: Token 'Sakuntala' appears without diacritics here, whereas this volume consistently prints 'Sakuntalá' (5 occurrences).
 - [ ] Leaf **84** (`p0084-b0004`): Faded ink `<unclear>r</unclear>` in *"…scene, Buddhism as a popular faith had almost disappeare…"*
 - [ ] Leaf **123** (`p0123-b0004`): Faded ink `<unclear>t</unclear>` in *"…of Khiljí, 1290–1320.—In that year, Jalál-ud-dín, a ruler…"*
 - [ ] Leaf **263** (`p0263-b0007`): Faded ink `<unclear>g</unclear>` in *"…(b) Results after trying a few places gives up write…"*
@@ -98,4 +97,4 @@ Pick any short section below in the Proofing Studio, compare against the scan, a
 | Chapter XIV. The Consolidation of British India | `202–239` | 22 | 2 | 0 / 22 |
 | Chapter XV. The Sepoy Mutiny of 1857 | `240–215` | 8 | 0 | 0 / 8 |
 | Chapter XVI. India under the British Crown | `216–246` | 15 | 9 | 0 / 15 |
-| Index | `247–266` | 19 | 1 | 0 / 19 |
+| Index | `247–266` | 19 | 0 | 0 / 19 |

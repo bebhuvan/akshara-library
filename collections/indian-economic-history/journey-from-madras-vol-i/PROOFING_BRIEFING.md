@@ -16,14 +16,10 @@ Welcome! You do **not** need to read all 457 leaves from start to finish to make
 - [ ] Leaf **182** (`p0182-b0013`): Column 5 states total 2 but its 6 contributing cells sum to 4 (difference 2).
 - [ ] Leaf **182** (`p0182-b0013`): Column 6 states total 11 but its 6 contributing cells sum to 31 (difference 20).
 - [ ] Leaf **185** (`p0185-b0011`): Column 3 states total 4 but its 3 contributing cells sum to 16 (difference 12).
-- [ ] Leaf **216** (`p0216-b0011`): Column 2 states total 1004 but its 5 contributing cells sum to 6676 (difference 5672).
 - [ ] Leaf **217** (`p0217-b0023`): Column 2 states total 565 but its 4 contributing cells sum to 6666 (difference 6101).
 - [ ] Leaf **310** (`p0310-b0021`): Column 2 states total 169 but its 4 contributing cells sum to 120 (difference -49).
 - [ ] Leaf **345** (`p0345-b0021`): Isolated 450-DPI TOTAL strip read ['<i>Sēers</i>', '51'] vs. full-page pass ['<i>Seers</i>', '51']. Full-page decoding often self-reconciles totals to misread addends above.
-- [ ] Leaf **424** (`p0424-b0009`): Column 4 states total 33736542 but its 3 contributing cells sum to 29338269 (difference -4398273).
-- [ ] Leaf **425** (`p0425-b0008`): Column 4 states total 2776642 but its 2 contributing cells sum to 27766420 (difference 24989778).
-- [ ] Leaf **430** (`p0430-b0011`): Column 2 states total 1481 but its 2 contributing cells sum to 14810 (difference 13329).
-- [ ] Leaf **430** (`p0430-b0011`): Column 4 states total 26655384 but its 2 contributing cells sum to 22258111 (difference -4397273).
+- [ ] Leaf **425** (`p0425-b0008`): Column 4 states total 2776642 but its 2 contributing cells sum to 27.77 (difference -2776614.23).
 - [ ] Leaf **20** (`p0020-b0002`): Verify number `160` against scan (embedded OCR read `['162']`).
 - [ ] Leaf **235** (`p0235-b0024`): Verify number `160` against scan (embedded OCR read `['100', '120']`).
 - [ ] Leaf **237** (`p0237-b0008`): Verify number `130` against scan (embedded OCR read `['131']`).
@@ -98,7 +94,7 @@ Pick any short section below in the Proofing Studio, compare against the scan, a
 | CONTENTS | `19–21` | 3 | 1 | 0 / 3 |
 | CHAPTER I: From Madras to Conjeveram, Arcot, Vellore, Pali | `23–85` | 61 | 3 | 0 / 61 |
 | CHAPTER II: Seringapatam, and its Vicinity | `86–170` | 81 | 7 | 0 / 81 |
-| CHAPTER III: From Seringapatam to Bangalore | `171–232` | 59 | 8 | 0 / 59 |
+| CHAPTER III: From Seringapatam to Bangalore | `171–232` | 59 | 7 | 0 / 59 |
 | CHAPTER IV: Bangalore | `233–308` | 74 | 7 | 0 / 74 |
 | CHAPTER V: From Bangalore to Doda Bala-pura | `309–393` | 83 | 16 | 0 / 83 |
-| CHAPTER VI: From Doda Bala-pura to Sira | `394–476` | 81 | 7 | 0 / 81 |
+| CHAPTER VI: From Doda Bala-pura to Sira | `394–476` | 81 | 4 | 0 / 81 |

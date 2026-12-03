@@ -43,18 +43,12 @@ Welcome! You do **not** need to read all 400 leaves from start to finish to make
 
 - [ ] Leaf **111**: 'ó' (U+00F3 LATIN SMALL LETTER O WITH ACUTE) appears only 2 time(s) in this book, here in 'Mór,'.
 - [ ] Leaf **141**: 'à' (U+00E0 LATIN SMALL LETTER A WITH GRAVE) appears only 2 time(s) in this book, here in 'Sà'.
-- [ ] Leaf **165**: Token 'Mahmud' appears without diacritics here, whereas this volume consistently prints 'Mahmūd' (15 occurrences).
 - [ ] Leaf **200**: Token 'Daman' appears without diacritics here, whereas this volume consistently prints 'Damān' (14 occurrences).
 - [ ] Leaf **227**: 'æ' (U+00E6 LATIN SMALL LETTER AE) appears only 1 time(s) in this book, here in 'Fædera,'.
 - [ ] Leaf **230**: 'û' (U+00FB LATIN SMALL LETTER U WITH CIRCUMFLEX) appears only 2 time(s) in this book, here in 'flûte,'.
-- [ ] Leaf **274**: Token 'Mirza' appears without diacritics here, whereas this volume consistently prints 'Mīrzā' (21 occurrences).
 - [ ] Leaf **279**: 'ē' (U+0113 LATIN SMALL LETTER E WITH MACRON) appears only 2 time(s) in this book, here in '[Komminēni'.
 - [ ] Leaf **292**: 'á' (U+00E1 LATIN SMALL LETTER A WITH ACUTE) appears only 1 time(s) in this book, here in 'Páo','.
-- [ ] Leaf **330**: Token 'Mahmud' appears without diacritics here, whereas this volume consistently prints 'Mahmūd' (15 occurrences).
-- [ ] Leaf **331**: Token 'Mirza' appears without diacritics here, whereas this volume consistently prints 'Mīrzā' (21 occurrences).
-- [ ] Leaf **345**: Token 'Mahmud' appears without diacritics here, whereas this volume consistently prints 'Mahmūd' (15 occurrences).
 - [ ] Leaf **366**: 'ï' (U+00EF LATIN SMALL LETTER I WITH DIAERESIS) appears only 1 time(s) in this book, here in 'Kutaïs.'.
-- [ ] Leaf **369**: Token 'Biana' appears without diacritics here, whereas this volume consistently prints 'Biāna' (7 occurrences).
 - [ ] Leaf **381**: 'ó' (U+00F3 LATIN SMALL LETTER O WITH ACUTE) appears only 2 time(s) in this book, here in 'Mór,'.
 - [ ] Leaf **384**: 'à' (U+00E0 LATIN SMALL LETTER A WITH GRAVE) appears only 2 time(s) in this book, here in 'Sà,'.
 - [ ] Leaf **385**: 'û' (U+00FB LATIN SMALL LETTER U WITH CIRCUMFLEX) appears only 2 time(s) in this book, here in 'Flûte,'.
@@ -73,8 +67,8 @@ Pick any short section below in the Proofing Studio, compare against the scan, a
 | Frontmatter | `1–8` | 5 | 0 | 0 / 5 |
 | PREFACE | `9–10` | 2 | 0 | 0 / 2 |
 | INTRODUCTION | `11–46` | 36 | 0 | 0 / 36 |
-| THE ENGLISH FACTORIES IN INDIA, 1630 | `47–179` | 133 | 3 | 0 / 133 |
+| THE ENGLISH FACTORIES IN INDIA, 1630 | `47–179` | 133 | 2 | 0 / 133 |
 | THE ENGLISH FACTORIES IN INDIA, 1631 | `180–233` | 54 | 3 | 0 / 54 |
-| THE ENGLISH FACTORIES IN INDIA, 1632 | `233–301` | 69 | 3 | 0 / 69 |
-| THE ENGLISH FACTORIES IN INDIA, 1633 | `301–377` | 77 | 5 | 0 / 77 |
+| THE ENGLISH FACTORIES IN INDIA, 1632 | `233–301` | 69 | 2 | 0 / 69 |
+| THE ENGLISH FACTORIES IN INDIA, 1633 | `301–377` | 77 | 1 | 0 / 77 |
 | INDEX | `378–404` | 26 | 5 | 0 / 26 |

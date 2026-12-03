@@ -12,6 +12,7 @@ Welcome! You do **not** need to read all 607 leaves from start to finish to make
 
 - **Sideways Broadside Tables to Eyeball**: PDF leaf(s) `453, 454, 458, 478` were printed rotated 90° and auto-oriented.
 - [ ] Leaf **76** (`p0076-b0028`): Isolated 450-DPI TOTAL strip read ['16,090,262'] vs. full-page pass ['', '£238,874,540(<i>a</i>)', '', '', '(<i>See preceding page</i>).']. Full-page decoding often self-reconciles totals to misread addends above.
+- [ ] Leaf **77** (`p0077-b0009`): Table row p0077-b0009 collapses/jams multiple rows or numeric values inside cells (suspected collapsed table).
 - [ ] Leaf **451** (`p0451-b0036`): Isolated 450-DPI TOTAL strip read ['Total.', '391,630', 'Average 646', '253,012,132', 'Average 6·34', '3,97,74,378', 'for lbs. 252,142,616 excluding the 2 quantities marked ‡'] vs. full-page pass ['Total.', '391,630', 'Average\n646', '253,012,132', 'Average\n6·34', '3,97,74,378', 'for lbs.\n252,142,616 ex.\ncluding the 2 quantities marked ‡']. Full-page decoding often self-reconciles totals to misread addends above.
 - [ ] Leaf **601** (`p0601-b0005`): Table row p0601-b0005 expands to 3 columns vs. table body width 5 (even after accounting for colspan/rowspan).
 
@@ -29,7 +30,6 @@ Welcome! You do **not** need to read all 607 leaves from start to finish to make
 
 ## Mission 3 — Faded Ink (`<unclear>`), Diacritics & Hyphenation
 
-- [ ] Leaf **77**: Table row p0077-b0009 collapses/jams multiple rows or numeric values inside cells (suspected collapsed table).
 - [ ] Leaf **167**: Uncertain glyph reading marked <unclear>n</unclear>.
 - [ ] Leaf **167**: Uncertain glyph reading marked <unclear>p</unclear>.
 - [ ] Leaf **175**: Uncertain glyph reading marked <unclear>count</unclear>.
@@ -43,17 +43,18 @@ Welcome! You do **not** need to read all 607 leaves from start to finish to make
 - [ ] Leaf **32**: 'ü' (U+00FC LATIN SMALL LETTER U WITH DIAERESIS) appears only 2 time(s) in this book, here in 'Müller'.
 - [ ] Leaf **73**: Isolated 450-DPI TOTAL strip read ['<b>Total... £818,276,000</b>', '<b>£116,047,000</b>'] vs. full-page pass ['Total...', '£818,276,000', '£116,047,000']. Full-page decoding often self-reconciles totals to misread addends above.
 - [ ] Leaf **73**: Isolated 450-DPI TOTAL strip read ['Total... ...', '£488,331,000', '{ Rough estimate of the wealth deriv-ed by England during the last thirty-six years.'] vs. full-page pass ['Total... ...', '£488,331,000', '{ Rough estimate of the wealth derived by England during the last thirty-six years.']. Full-page decoding often self-reconciles totals to misread addends above.
-- [ ] Leaf **73**: Column 2 states total 488331000 but its 4 breakdown rows sum to 1408891000 (difference 920560000).
+- [ ] Leaf **73**: Column 2 states total 488331000 but its 3 contributing cells sum to 590615000 (difference 102284000).
 - [ ] Leaf **74**: Isolated 450-DPI TOTAL strip read ['Total ...', '£ 596,528,000', '(One-tenth for <unclear>...</unclear>'] vs. full-page pass ['Total ...', '£596,528,000', '']. Full-page decoding often self-reconciles totals to misread addends above.
 - [ ] Leaf **74**: Isolated 450-DPI TOTAL strip read ['1647,983,000', '} Rough estimate of the amount of benefit derived by England from India as the result of English rule.'] vs. full-page pass ['', '1647,983,000', 'Rough estimate of the amount of benefit\nderived by England from India as the\nresult of English rule.']. Full-page decoding often self-reconciles totals to misread addends above.
-- [ ] Leaf **74**: Column 2 states total 1647983000 but its 5 breakdown rows sum to 2244511000 (difference 596528000).
-- [ ] Leaf **77**: Column 4 states total 9360000 but its 3 breakdown rows sum to 18080000 (difference 8720000).
 - [ ] Leaf **173**: Isolated 450-DPI TOTAL strip read ['<b>Total...</b>', '<b>5,875,879</b>', '<b>144,500,000</b>', '<b>0 9¾ average</b>'] vs. full-page pass ['Total...', '5,875,879', '144,500,000', '0', '9¾average']. Full-page decoding often self-reconciles totals to misread addends above.
 - [ ] Leaf **173**: Column 4 states total 0 but its 7 contributing cells sum to 3 (difference 3).
 - [ ] Leaf **179**: Isolated 450-DPI TOTAL strip read ['Total...... 35 27', 'Total...... 29 77'] vs. full-page pass ['Total', '35', '27', 'Total', '29', '77']. Full-page decoding often self-reconciles totals to misread addends above.
 - [ ] Leaf **179**: Column 2 states total 35 but its 7 contributing cells sum to 34 (difference -1).
 - [ ] Leaf **179**: Column 3 states total 27 but its 7 contributing cells sum to 37 (difference 10).
 - [ ] Leaf **179**: Column 5 states total 29 but its 7 contributing cells sum to 28 (difference -1).
+- [ ] Leaf **179**: Column 6 states total 77 but its 7 contributing cells sum to 42 (difference -35).
+- [ ] Leaf **184**: Isolated 450-DPI TOTAL strip read ['<b>Total.....11,790,011</b>', '<b>13,95,56,983</b>'] vs. full-page pass ['Total......', '11,790,011', '13,95,56,983']. Full-page decoding often self-reconciles totals to misread addends above.
+- [ ] Leaf **188**: Column 2 states total 3836518 but its 10 contributing cells sum to 3836458 (difference -60).
 - [ ] Leaf **167** (`p0167-b0018`): Faded ink `<unclear>n</unclear>` in *"…same standing, ability, and ntegrity ? A word of persuasi…"*
 - [ ] Leaf **167** (`p0167-b0018`): Faded ink `<unclear>p</unclear>` in *"…e from a native of official position will, in the nature…"*
 - [ ] Leaf **175** (`p0175-b0006`): Faded ink `<unclear>count</unclear>` in *"…very important element from count. He is well aware that, wha…"*
@@ -85,22 +86,22 @@ Pick any short section below in the Proofing Studio, compare against the scan, a
 | Press Notices (1886) | `17–19` | 3 | 0 | 0 / 3 |
 | Biographical Sketch | `20–27` | 8 | 0 | 0 / 8 |
 | Chapter I: I.—The European and Asiatic Races | `28–52` | 25 | 2 | 0 / 25 |
-| II.—England's Duties to India | `53–77` | 25 | 9 | 0 / 25 |
+| II.—England's Duties to India | `53–77` | 25 | 7 | 0 / 25 |
 | III.—Expenses of the Abyssinian War | `78–84` | 7 | 0 | 0 / 7 |
 | IV.—Mysore | `85–99` | 15 | 0 | 0 / 15 |
 | Chapter II: V.—Admission of Educated Natives into the Indi | `100–121` | 22 | 0 | 0 / 22 |
 | VI.—The Wants and Means of India | `122–136` | 15 | 0 | 0 / 15 |
 | VII.—On the Commerce of India | `137–159` | 23 | 0 | 0 / 23 |
 | VIII.—Financial Administration of India | `160–180` | 21 | 12 | 0 / 21 |
-| Chapter III: IX.—Poverty of India, Part I | `181–234` | 54 | 32 | 0 / 54 |
+| Chapter III: IX.—Poverty of India, Part I | `181–234` | 54 | 25 | 0 / 54 |
 | Poverty of India, Part II | `235–293` | 59 | 1 | 0 / 59 |
-| Reply to Criticisms | `293–308` | 16 | 4 | 0 / 16 |
+| Reply to Criticisms | `293–308` | 16 | 3 | 0 / 16 |
 | Chapter IV: I.—India's Interest in the General Election (1 | `309–319` | 11 | 0 | 0 / 11 |
 | II.—The Election Speeches in England | `319–335` | 17 | 0 | 0 / 17 |
 | III.—The National Congresses (1885–1886) | `335–364` | 30 | 1 | 0 / 30 |
 | IV.—Miscellaneous Speeches and Addresses | `364–400` | 37 | 0 | 0 / 37 |
 | Chapter V: I.—The Baroda Administration in 1874 | `401–432` | 32 | 4 | 0 / 32 |
-| II.—Condition of India (Correspondence with the Secretary  | `433–509` | 77 | 29 | 0 / 77 |
+| II.—Condition of India (Correspondence with the Secretary  | `433–509` | 77 | 26 | 0 / 77 |
 | Chapter VI: III.—Admission of Educated Natives into the In | `509–519` | 11 | 1 | 0 / 11 |
 | IV.—The Indian Civil Service (1884) | `519–524` | 6 | 0 | 0 / 6 |
 | V.—Indian Exchanges | `524–536` | 13 | 0 | 0 / 13 |

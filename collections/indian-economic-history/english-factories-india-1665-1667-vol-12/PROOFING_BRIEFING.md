@@ -56,7 +56,6 @@ Welcome! You do **not** need to read all 368 leaves from start to finish to make
 - [ ] Leaf **351**: 'À' (U+00C0 LATIN CAPITAL LETTER A WITH GRAVE) appears only 2 time(s) in this book, here in 'À'.
 - [ ] Leaf **356**: 'û' (U+00FB LATIN SMALL LETTER U WITH CIRCUMFLEX) appears only 2 time(s) in this book, here in 'Goût,'.
 - [ ] Leaf **360**: 'ṇ' (U+1E47 LATIN SMALL LETTER N WITH DOT BELOW) appears only 2 time(s) in this book, here in 'nahīṇ,'.
-- [ ] Leaf **361**: Token 'Neknam' appears without diacritics here, whereas this volume consistently prints 'Neknām' (11 occurrences).
 - [ ] Leaf **362**: 'ê' (U+00EA LATIN SMALL LETTER E WITH CIRCUMFLEX) appears only 2 time(s) in this book, here in 'Mercê,'.
 - [ ] Leaf **364**: 'ó' (U+00F3 LATIN SMALL LETTER O WITH ACUTE) appears only 2 time(s) in this book, here in 'Mór,'.
 - [ ] **Compound Hyphen Spot-Check**: Verify whether the author hyphenates `terminated` (leaf 10), `proselytizing` (leaf 12), `conveighing` (leaf 23), `disperse` (leaf 28), `stigmatized` (leaf 29), `uncerteyne` (leaf 32), `competition` (leaf 45), `Commandere` (leaf 47), `camphire` (leaf 48), `encorougement` (leaf 60), `instrumentall` (leaf 62), `mainteynance` (leaf 63), `dispatcher` (leaf 65), `abovementioned` (leaf 66), `accomplised` (leaf 67).
@@ -86,4 +85,4 @@ Pick any short section below in the Proofing Studio, compare against the scan, a
 | Events at Bombay | `301–327` | 27 | 3 | 0 / 27 |
 | The Coast and Bay | `327–346` | 20 | 0 | 0 / 20 |
 | References to India Office Documents Quoted | `347–350` | 4 | 0 | 0 / 4 |
-| Index | `351–374` | 21 | 6 | 0 / 21 |
+| Index | `351–374` | 21 | 5 | 0 / 21 |

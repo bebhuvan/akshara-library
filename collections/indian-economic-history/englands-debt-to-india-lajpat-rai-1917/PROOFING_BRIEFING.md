@@ -51,7 +51,7 @@ Welcome! You do **not** need to read all 403 leaves from start to finish to make
 - [ ] Leaf **315**: Isolated 450-DPI TOTAL strip read ['188,145', '13,116'] vs. full-page pass ['Average: less than 8%']. Full-page decoding often self-reconciles totals to misread addends above.
 - [ ] Leaf **346**: Isolated 450-DPI TOTAL strip read ['Total number institutions', '23,394'] vs. full-page pass ['Total number pupils .....................................', '490,504']. Full-page decoding often self-reconciles totals to misread addends above.
 - [ ] Leaf **346**: Column 5 states total 490504 but its 3 contributing cells sum to 27366 (difference -463138).
-- [ ] Leaf **355**: Column 2 states total 85207175 but its 10 breakdown rows sum to 84908535 (difference -298640).
+- [ ] Leaf **355**: Column 2 states total 85207175 but its 9 contributing cells sum to 31179789 (difference -54027386).
 - [ ] Leaf **355**: Column 2 states total 95107348 but its 3 breakdown rows sum to 178285036 (difference 83177688).
 - [ ] Leaf **364**: 'œ' (U+0153 LATIN SMALL LIGATURE OE) appears only 1 time(s) in this book, here in 'manœuvres'.
 - [ ] Leaf **366**: 'ô' (U+00F4 LATIN SMALL LETTER O WITH CIRCUMFLEX) appears only 2 time(s) in this book, here in 'rôle'.

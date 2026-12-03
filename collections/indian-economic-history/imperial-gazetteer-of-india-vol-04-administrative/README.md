@@ -4,7 +4,7 @@
 - **Publication Year**: 1907
 - **Imprint**: Oxford: Clarendon Press
 - **Collection**: `indian-economic-history`
-- **Edition Tier**: `community` (**88.0 / 100**)
+- **Edition Tier**: `machine_checked` (**100.0 / 100**)
 - **Read Online**: https://akshara.ink/books/imperial-gazetteer-of-india-vol-04-administrative/
 - **Proofreading Desk**: https://proof.akshara.ink/#book/imperial-gazetteer-of-india-vol-04-administrative
 - **Internet Archive Source**: https://archive.org/details/imperialgazette04hunt

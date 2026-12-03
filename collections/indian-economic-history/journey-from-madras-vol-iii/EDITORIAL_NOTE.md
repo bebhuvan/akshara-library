@@ -23,13 +23,13 @@ This digital edition was produced by transcribing a scanned copy of the original
 
 - **Models**: `gemini-3.6-flash` (2 pp.), `gemini-4-hydrogen` (568 pp.).
 - **Reader**: Read by gemini-4-hydrogen on 568 of 570 pages, gemini-3.6-flash on 2 of 570 pages. Declared reader profile: transliteration (new readings use gemini-4-hydrogen).
-- **Human Proofing**: 151 replayed correction(s). Automated reading (173 open review items); 37 of 570 pages had flagged passages re-read against the scan; no pages yet checked by a person.
+- **Human Proofing**: 151 replayed correction(s). Automated reading (154 open review items); 37 of 570 pages had flagged passages re-read against the scan; no pages yet checked by a person.
 
 Rather than pretend machine transcription is infallible, here is what our validators still flag:
 
 - **83 finding(s) across 10 leaf(s)** (pp. 79, 274, 318, 420, 509, 537, 538, 539, 540, 551): faded or blotted `<unclear>` passages awaiting human scan inspection.
-- **82 finding(s) across 15 leaf(s)** (pp. 11, 13, 17, 22, 121, 216, 218, 219, 269, 271 (+5 more)): statistical table columns whose printed total disagrees with the sum of extracted cells above.
-- **42 finding(s) across 34 leaf(s)** (pp. 30, 106, 117, 119, 138, 186, 187, 198, 208, 255 (+24 more)): attested compositor spelling variants preserved diplomatically from the scan.
+- **63 finding(s) across 14 leaf(s)** (pp. 11, 13, 17, 22, 121, 216, 218, 219, 271, 272 (+4 more)): statistical table columns whose printed total disagrees with the sum of extracted cells above.
+- **23 finding(s) across 21 leaf(s)** (pp. 30, 106, 117, 119, 138, 186, 187, 198, 208, 255 (+11 more)): attested compositor spelling variants preserved diplomatically from the scan.
 - **10 finding(s) across 4 leaf(s)** (pp. 71, 127, 176, 237): rare character.
 - **8 finding(s) across 8 leaf(s)** (pp. 15, 17, 342, 525, 529, 550, 553, 557): tables where one or more rows have inconsistent column width relative to the header.
 - **5 finding(s) across 3 leaf(s)** (pp. 224, 275, 493): table compositor arithmetic variant.

@@ -1,7 +1,7 @@
 # Edition Verification & Run Audit — *The Imperial Gazetteer of India: The Indian Empire, Vol. IV — Administrative*
 
 - **Book ID**: `imperial-gazetteer-of-india-vol-04-administrative` | **Run ID**: `g38-batch-v1` | **Collection**: `indian-economic-history`
-- **Edition Tier**: **`community`** | **Rubric Score**: **`88.0 / 100`** (`community`)
+- **Edition Tier**: **`machine_checked`** | **Rubric Score**: **`100.0 / 100`** (`machine_checked`)
 - **Reader**: Read by gemini-3.8-flash on 584 of 586 pages, gemini-3.6-flash on 2 of 586 pages. Declared reader profile: english_prose (new readings use gemini-3.8-flash, with the book spelling note on prose pages).
 - **Pages**: `586` extracted, `8` blank/tissue, `0` failed (of `594` PDF leaves)
 - **Tracked API Spend**: **`$3.0384`** (`73.2%` cached input tokens: `4,866,239` / `6,646,414` in, `1,062,304` out, `2,612` thoughts)
@@ -14,11 +14,11 @@
 | :--- | ---: | :--- |
 | **1. Structural & Page Completeness** | **25.0 / 25.0** | Clean (0 deductions) |
 | **2. Scholarly Apparatus & Continuation** | **25.0 / 25.0** | Clean (0 deductions) |
-| **3. Tabular & Numerical Accuracy** | **13.0 / 25.0** | -12.0: 3 column total arithmetic mismatch(es) |
+| **3. Tabular & Numerical Accuracy** | **25.0 / 25.0** | Clean (0 deductions) |
 | **4. Orthographic, Script & Diacritics** | **25.0 / 25.0** | Clean (0 deductions) |
 
 ### Recommended Operator Next Actions
-- Inspect flagged statistical table cells via akshara review-sheets or Akshara Proofing Studio.
+- Ready to ship as Machine-Checked Edition (no open validator hotspots; 3.9% of pages re-read; 0.0% verified by a person toward Source-Certified).
 
 ---
 

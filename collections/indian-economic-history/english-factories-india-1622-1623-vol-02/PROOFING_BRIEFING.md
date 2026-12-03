@@ -26,17 +26,12 @@ All statistical tables and numerical witnesses currently reconcile cleanly!
 ## Mission 3 — Faded Ink (`<unclear>`), Diacritics & Hyphenation
 
 - [ ] Leaf **30**: Token 'Pasha' appears without diacritics here, whereas this volume consistently prints 'Pāshā' (11 occurrences).
-- [ ] Leaf **50**: Token 'Samana' appears without diacritics here, whereas this volume consistently prints 'Samāna' (18 occurrences).
 - [ ] Leaf **114**: Token 'Gurdas' appears without diacritics here, whereas this volume consistently prints 'Gurdās' (8 occurrences).
 - [ ] Leaf **117**: 'ï' (U+00EF LATIN SMALL LETTER I WITH DIAERESIS) appears only 1 time(s) in this book, here in 'followïnge'.
-- [ ] Leaf **137**: Token 'Handia' appears without diacritics here, whereas this volume consistently prints 'Handiā' (4 occurrences).
-- [ ] Leaf **143**: Token 'Thome' appears without diacritics here, whereas this volume consistently prints 'Thomé' (4 occurrences).
-- [ ] Leaf **152**: Token 'Mahmud' appears without diacritics here, whereas this volume consistently prints 'Mahmūd' (41 occurrences).
 - [ ] Leaf **163**: 'ç' (U+00E7 LATIN SMALL LETTER C WITH CEDILLA) appears only 2 time(s) in this book, here in 'mestiço,'.
 - [ ] Leaf **166**: Token 'Gurdas' appears without diacritics here, whereas this volume consistently prints 'Gurdās' (8 occurrences).
 - [ ] Leaf **169**: 'à' (U+00E0 LATIN SMALL LETTER A WITH GRAVE) appears only 1 time(s) in this book, here in 'càrry'.
 - [ ] Leaf **174**: 'ē' (U+0113 LATIN SMALL LETTER E WITH MACRON) appears only 2 time(s) in this book, here in 'Puthushēri'.
-- [ ] Leaf **222**: Token 'Shiraz' appears without diacritics here, whereas this volume consistently prints 'Shīrāz' (5 occurrences).
 - [ ] Leaf **272**: 'á' (U+00E1 LATIN SMALL LETTER A WITH ACUTE) appears only 2 time(s) in this book, here in 'páo'.
 - [ ] Leaf **313**: 'ũ' (U+0169 LATIN SMALL LETTER U WITH TILDE) appears only 1 time(s) in this book, here in 'dodarũ,'.
 - [ ] Leaf **318**: Page 318 has inline note callout(s) [] vs. labelled footnote(s) ['1'].
@@ -60,7 +55,7 @@ Pick any short section below in the Proofing Studio, compare against the scan, a
 | Frontmatter | `3–5` | 3 | 0 | 0 / 3 |
 | PREFACE | `6–7` | 2 | 0 | 0 / 2 |
 | INTRODUCTION | `8–41` | 34 | 1 | 0 / 34 |
-| The English Factories in India, 1622 | `42–220` | 179 | 10 | 0 / 179 |
-| The English Factories in India, 1623 | `220–388` | 169 | 6 | 0 / 169 |
+| The English Factories in India, 1622 | `42–220` | 179 | 6 | 0 / 179 |
+| The English Factories in India, 1623 | `220–388` | 169 | 5 | 0 / 169 |
 | ADDENDUM TO PREVIOUS VOLUME | `389–389` | 1 | 0 | 0 / 1 |
 | INDEX | `390–434` | 43 | 5 | 0 / 43 |

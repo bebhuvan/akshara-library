@@ -41,7 +41,7 @@
 ## 3. High-Attention Verification Signals
 
 - **Sideways Broadside Leaves Auto-Rotated**: `220`
-- **Surgical Table Adjudications (`gemini-4-argon` / complex rescue)**:
+- **Surgical Table Adjudications (`gemini-4-neon` / complex rescue)**:
   - Leaf `149` (`gemini-4-argon`): accepted=`True`, mismatches `1` -> `1`
 - **Secondary OCR Witness 1-Digit Numeric Near-Misses (`6` — catches smudged dates/figures in prose)**:
   - Leaf `45` `p0045-b0009`: VLM read `520` vs PDF OCR witness `['620']`

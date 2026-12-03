@@ -188,8 +188,8 @@
     "validation_summary": {
       "critical": 0,
       "review": 0,
-      "informational": 20,
-      "total": 20
+      "informational": 17,
+      "total": 17
     },
     "corrections": {
       "applied": 64,
@@ -773,24 +773,6 @@
         "block_id": "p0265-b0005"
       },
       {
-        "page_number": 291,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Pandyas' appears without diacritics here, whereas this volume consistently prints 'Pāndyas' (4 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0291-b0009"
-      },
-      {
-        "page_number": 291,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Cheras' appears without diacritics here, whereas this volume consistently prints 'Chēras' (3 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0291-b0009"
-      },
-      {
         "page_number": 306,
         "severity": "informational",
         "category": "rare_character",
@@ -798,15 +780,6 @@
         "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
         "validator": "rare_characters",
         "block_id": "p0306-b0006"
-      },
-      {
-        "page_number": 306,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Uraiyur' appears without diacritics here, whereas this volume consistently prints 'Uraiyūr' (5 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0306-b0077"
       },
       {
         "page_number": 309,

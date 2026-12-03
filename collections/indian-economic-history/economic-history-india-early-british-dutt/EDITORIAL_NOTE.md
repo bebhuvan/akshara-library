@@ -23,13 +23,13 @@ This digital edition was produced by transcribing a scanned copy of the original
 
 - **Models**: `gemini-3.8-flash` (466 pp.).
 - **Reader**: Read by gemini-3.8-flash on 466 of 466 pages. Declared reader profile: english_prose (new readings use gemini-3.8-flash, with the book spelling note on prose pages).
-- **Human Proofing**: 24 replayed correction(s). Automated reading (1 open review item); 8 of 466 pages had flagged passages re-read against the scan; no pages yet checked by a person.
+- **Human Proofing**: 24 replayed correction(s). Automated reading (1 open review item); 9 of 466 pages had flagged passages re-read against the scan; no pages yet checked by a person.
 
 Rather than pretend machine transcription is infallible, here is what our validators still flag:
 
-- **13 finding(s) across 5 leaf(s)** (pp. 141, 164, 251, 389, 433): table compositor arithmetic variant.
 - **10 finding(s) across 2 leaf(s)** (pp. 428, 429): table blind total confirmed.
+- **6 finding(s) across 4 leaf(s)** (pp. 141, 164, 432, 433): table compositor arithmetic variant.
 - **3 finding(s) across 3 leaf(s)** (pp. 7, 35, 416): rare character.
-- **1 finding(s) across 1 leaf(s)** (pp. 259): table collapsed rows.
+- **1 finding(s) across 1 leaf(s)** (pp. 259): tables where multiple printed rows appear jammed into a single extracted row.
 
 If you spot an error, the scan identified above is the final authority. We would rather be corrected than merely trusted.

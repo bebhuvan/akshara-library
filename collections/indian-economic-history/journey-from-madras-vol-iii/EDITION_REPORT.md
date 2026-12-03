@@ -14,7 +14,7 @@
 | :--- | ---: | :--- |
 | **1. Structural & Page Completeness** | **25.0 / 25.0** | Clean (0 deductions) |
 | **2. Scholarly Apparatus & Continuation** | **25.0 / 25.0** | Clean (0 deductions) |
-| **3. Tabular & Numerical Accuracy** | **8.0 / 25.0** | -12.0: 82 column total arithmetic mismatch(es); -5.0: 8 ragged table geometry warning(s) |
+| **3. Tabular & Numerical Accuracy** | **8.0 / 25.0** | -12.0: 63 column total arithmetic mismatch(es); -5.0: 8 ragged table geometry warning(s) |
 | **4. Orthographic, Script & Diacritics** | **20.0 / 25.0** | -5.0: 83 `<unclear>` ink span(s) awaiting scan check |
 
 ### Recommended Operator Next Actions

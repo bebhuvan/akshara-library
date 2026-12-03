@@ -29,7 +29,7 @@ Rather than pretend machine transcription is infallible, here is what our valida
 
 - **13 finding(s) across 2 leaf(s)** (pp. 311, 312): faded or blotted `<unclear>` passages awaiting human scan inspection.
 - **8 finding(s) across 5 leaf(s)** (pp. 7, 257, 258, 259, 278): rare character.
-- **5 finding(s) across 3 leaf(s)** (pp. 310, 312, 314): table compositor arithmetic variant.
+- **4 finding(s) across 2 leaf(s)** (pp. 312, 314): table compositor arithmetic variant.
 - **2 finding(s) across 2 leaf(s)** (pp. 59, 316): pages where a footnote marker and note body could not be paired automatically.
 - **2 finding(s) across 2 leaf(s)** (pp. 314, 317): table blind total confirmed.
 - **1 finding(s) across 1 leaf(s)** (pp. 225): multi-column pages flagged for reading-order verification.

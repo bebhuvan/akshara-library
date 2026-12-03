@@ -38,7 +38,6 @@ Welcome! You do **not** need to read all 614 leaves from start to finish to make
 ## Mission 3 — Faded Ink (`<unclear>`), Diacritics & Hyphenation
 
 - [ ] Leaf **142**: Uncertain glyph reading marked <unclear>t</unclear>.
-- [ ] Leaf **22**: Token 'Sutras' appears without diacritics here, whereas this volume consistently prints 'Sūtras' (43 occurrences).
 - [ ] Leaf **114**: Page 114 has inline note callout(s) ['1'] vs. labelled footnote(s) [].
 - [ ] Leaf **129**: Token 'Amaravati' appears without diacritics here, whereas this volume consistently prints 'Amarāvati' (24 occurrences).
 - [ ] Leaf **129**: Token 'Stupas' appears without diacritics here, whereas this volume consistently prints 'Stūpas' (14 occurrences).
@@ -62,6 +61,7 @@ Welcome! You do **not** need to read all 614 leaves from start to finish to make
 - [ ] Leaf **182**: 'β' (U+03B2 GREEK SMALL LETTER BETA) appears only 2 time(s) in this book, here in 'βασιλεὺς'.
 - [ ] Leaf **182**: 'ω' (U+03C9 GREEK SMALL LETTER OMEGA) appears only 1 time(s) in this book, here in 'βασιλέων,'.
 - [ ] Leaf **182**: 'ὺ' (U+1F7A GREEK SMALL LETTER UPSILON WITH VARIA) appears only 1 time(s) in this book, here in 'βασιλεὺς'.
+- [ ] Leaf **184**: Token 'Mahoba' appears without diacritics here, whereas this volume consistently prints 'Mahobā' (4 occurrences).
 - [ ] Leaf **142** (`p0142-b0009`): Faded ink `<unclear>t</unclear>` in *"…Evans, The Ancient Stone Implements, &c., of G…"*
 - [ ] **Compound Hyphen Spot-Check**: Verify whether the author hyphenates `introducing` (leaf 47), `apocryphal` (leaf 48), `Vardhamāna-Mahāvīra` (leaf 50), `Tiruvārūr` (leaf 54), `Dīgha-Nikāya` (leaf 59), `Pravachanaparīkshā` (leaf 64), `Śrīvallabha` (leaf 64), `deciphering` (leaf 66), `Rāwalpiṇḍī` (leaf 67), `Shōlāpūr` (leaf 69), `Pallavamalla-Nandivarman` (leaf 71), `Nāgabhaṭṭa` (leaf 73), `signmanual` (leaf 75), `spoonshaped` (leaf 75), `Duṁdubhisara` (leaf 78).
 
@@ -76,12 +76,12 @@ Pick any short section below in the Proofing Studio, compare against the scan, a
 | Frontmatter | `6–8` | 3 | 0 | 0 / 3 |
 | PREFACE | `9–10` | 2 | 0 | 0 / 2 |
 | INTRODUCTORY NOTES | `11–14` | 4 | 0 | 0 / 4 |
-| TABLE OF CONTENTS | `15–41` | 27 | 1 | 0 / 27 |
+| TABLE OF CONTENTS | `15–41` | 27 | 0 | 0 / 27 |
 | CHAPTER I — Epigraphy | `43–130` | 88 | 7 | 0 / 88 |
 | CHAPTER II — Prehistoric Antiquities | `131–142` | 12 | 2 | 0 / 12 |
 | CHAPTER III — Archaeology of Historical Period | `143–176` | 34 | 6 | 0 / 34 |
-| CHAPTER IV — Numismatics | `177–196` | 20 | 14 | 0 / 20 |
-| CHAPTER V — Architecture | `197–247` | 51 | 35 | 0 / 51 |
+| CHAPTER IV — Numismatics | `177–196` | 20 | 13 | 0 / 20 |
+| CHAPTER V — Architecture | `197–247` | 51 | 28 | 0 / 51 |
 | CHAPTER VI — Sanskrit Literature | `248–311` | 64 | 2 | 0 / 64 |
 | CHAPTER VII — Early History of Northern India, from 600 B. | `312–344` | 33 | 4 | 0 / 33 |
 | CHAPTER VIII — Mediaeval History of Northern India: The Hi | `345–362` | 18 | 7 | 0 / 18 |
@@ -91,4 +91,4 @@ Pick any short section below in the Proofing Studio, compare against the scan, a
 | CHAPTER XII — The Marāthās | `481–487` | 7 | 1 | 0 / 7 |
 | CHAPTER XIII — The Early European Settlements | `488–511` | 24 | 1 | 0 / 24 |
 | CHAPTER XIV — History of British Rule | `512–572` | 61 | 1 | 0 / 61 |
-| INDEX | `573–622` | 46 | 6 | 0 / 46 |
+| INDEX | `573–622` | 46 | 0 | 0 / 46 |

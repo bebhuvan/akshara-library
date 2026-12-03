@@ -97,4 +97,4 @@ Pick any short section below in the Proofing Studio, compare against the scan, a
 | 1612–16. NICHOLAS WITHINGTON | `224–269` | 46 | 0 | 0 / 46 |
 | 1612–17. THOMAS CORYAT | `270–325` | 55 | 27 | 0 / 55 |
 | 1616–19. EDWARD TERRY | `326–372` | 46 | 8 | 0 / 46 |
-| INDEX | `373–396` | 21 | 4 | 0 / 21 |
+| INDEX | `373–396` | 21 | 3 | 0 / 21 |

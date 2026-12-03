@@ -27,7 +27,6 @@ Welcome! You do **not** need to read all 570 leaves from start to finish to make
 - [ ] Leaf **17** (`p0017-b0129`): Column 3 states total 7 but its 123 contributing cells sum to 3 (difference -4).
 - [ ] Leaf **17** (`p0017-b0129`): Column 4 states total 13 but its 123 contributing cells sum to 2 (difference -11).
 - [ ] Leaf **17** (`p0017-b0129`): Column 5 states total 7328 but its 123 contributing cells sum to 30.25 (difference -7297.75).
-- [ ] Leaf **17** (`p0017-b0129`): Column 9 states total 2 but its 123 contributing cells sum to 0 (difference -2).
 - [ ] Leaf **17** (`p0017-b0129`): Column 16 states total 14 but its 123 contributing cells sum to 818 (difference 804).
 - [ ] Leaf **22** (`p0022-b0011`): Column 3 states total 79856 but its 122 contributing cells sum to 79622 (difference -234).
 - [ ] Leaf **22** (`p0022-b0011`): Column 4 states total 141681 but its 122 contributing cells sum to 141232 (difference -449).
@@ -35,12 +34,13 @@ Welcome! You do **not** need to read all 570 leaves from start to finish to make
 - [ ] Leaf **22** (`p0022-b0011`): Column 6 states total 140302 but its 122 contributing cells sum to 139846 (difference -456).
 - [ ] Leaf **22** (`p0022-b0011`): Column 7 states total 49737 but its 122 contributing cells sum to 49586 (difference -151).
 - [ ] Leaf **22** (`p0022-b0011`): Column 8 states total 396672 but its 122 contributing cells sum to 395262 (difference -1410).
-- [ ] Leaf **121** (`p0121-b0016`): Compound GBP_s_d columns 15..17 state a total of £ 30-11-5.25, but the 7 contributing rows sum to £ 59-2-11.
+- [ ] Leaf **121** (`p0121-b0016`): Compound GBP_s_d columns 15..17 state a total of £ 30-11-5.25, but the 5 contributing rows sum to £ 38-18-11.
 - [ ] Leaf **121** (`p0121-b0016`): Compound GBP_s_d columns 21..23 state a total of £ 1-8-7.50, but the 7 contributing rows sum to £ 9-17-4.25.
-- [ ] Leaf **121** (`p0121-b0016`): Column 3 states total 26076 but its 4 breakdown rows sum to 41022 (difference 14946).
-- [ ] Leaf **121** (`p0121-b0016`): Column 5 states total 32311875 but its 4 breakdown rows sum to 22769416 (difference -9542459).
-- [ ] Leaf **121** (`p0121-b0016`): Column 7 states total 124 but its 4 breakdown rows sum to 29309 (difference 29185).
-- [ ] Leaf **121** (`p0121-b0016`): Column 9 states total 717552 but its 4 breakdown rows sum to 1229083 (difference 511531).
+- [ ] Leaf **121** (`p0121-b0016`): Column 3 states total 26.08 but its 4 breakdown rows sum to 41.02 (difference 14.95).
+- [ ] Leaf **121** (`p0121-b0016`): Column 5 states total 32.31 but its 4 breakdown rows sum to 47.94 (difference 15.63).
+- [ ] Leaf **121** (`p0121-b0016`): Column 9 states total 717.55 but its 4 breakdown rows sum to 1229.08 (difference 511.53).
+- [ ] Leaf **121** (`p0121-b0016`): Column 11 states total 296.33 but its 4 breakdown rows sum to 505.25 (difference 208.91).
+- [ ] Leaf **121** (`p0121-b0016`): Column 12 states total 71 but its 4 breakdown rows sum to 120 (difference 49).
 - [ ] Leaf **6** (`p0006-b0020`): Verify number `1000` against scan (embedded OCR read `['1800']`).
 - [ ] Leaf **7** (`p0007-b0007`): Verify number `111,` against scan (embedded OCR read `['181']`).
 - [ ] Leaf **19** (`p0019-b0014`): Verify number `161` against scan (embedded OCR read `['111', '151', '160']`).
@@ -124,12 +124,12 @@ Pick any short section below in the Proofing Studio, compare against the scan, a
 | :--- | :---: | ---: | ---: | ---: |
 | Frontmatter | `3–3` | 1 | 0 | 0 / 1 |
 | CONTENTS | `5–6` | 2 | 0 | 0 / 2 |
-| CHAPTER XIV. Journey through the Southern Parts of Canara | `7–76` | 65 | 26 | 0 / 65 |
-| CHAPTER XV. Journey from Mangalore to Beiduru | `77–149` | 71 | 50 | 0 / 71 |
+| CHAPTER XIV. Journey through the Southern Parts of Canara | `7–76` | 65 | 25 | 0 / 65 |
+| CHAPTER XV. Journey from Mangalore to Beiduru | `77–149` | 71 | 40 | 0 / 71 |
 | CHAPTER XVI. Journey through the Northern Parts of Canara | `150–224` | 73 | 14 | 0 / 73 |
-| CHAPTER XVII. Journey from the Entrance into Karnata to Hy | `225–308` | 83 | 13 | 0 / 83 |
-| CHAPTER XVIII. Journey from Hyder-nagara to Heriuru, throu | `309–396` | 82 | 14 | 0 / 82 |
-| CHAPTER XIX. Journey from Heriuru to Seringapatam, through | `397–460` | 62 | 8 | 0 / 62 |
-| CHAPTER XX. Journey from Seringapatam to Madras | `461–527` | 64 | 7 | 0 / 64 |
+| CHAPTER XVII. Journey from the Entrance into Karnata to Hy | `225–308` | 83 | 11 | 0 / 83 |
+| CHAPTER XVIII. Journey from Hyder-nagara to Heriuru, throu | `309–396` | 82 | 8 | 0 / 82 |
+| CHAPTER XIX. Journey from Heriuru to Seringapatam, through | `397–460` | 62 | 9 | 0 / 62 |
+| CHAPTER XX. Journey from Seringapatam to Madras | `461–527` | 64 | 6 | 0 / 64 |
 | APPENDIX: REPORT of the PRODUCTIONS, COMMERCE, and MANUFAC | `529–559` | 31 | 81 | 0 / 31 |
-| GENERAL INDEX. | `561–596` | 34 | 19 | 0 / 34 |
+| GENERAL INDEX. | `561–596` | 34 | 0 | 0 / 34 |

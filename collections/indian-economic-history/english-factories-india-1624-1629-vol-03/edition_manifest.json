@@ -169,8 +169,8 @@
     "validation_summary": {
       "critical": 0,
       "review": 1,
-      "informational": 22,
-      "total": 23
+      "informational": 17,
+      "total": 18
     },
     "corrections": {
       "applied": 16,
@@ -310,15 +310,6 @@
         "block_id": "p0076-b0003"
       },
       {
-        "page_number": 76,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Shiraz' appears without diacritics here, whereas this volume consistently prints 'Shīrāz' (11 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0076-b0003"
-      },
-      {
         "page_number": 100,
         "severity": "informational",
         "category": "rare_character",
@@ -326,24 +317,6 @@
         "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
         "validator": "rare_characters",
         "block_id": "p0100-b0004"
-      },
-      {
-        "page_number": 147,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Nadir' appears without diacritics here, whereas this volume consistently prints 'Nādir' (3 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0147-b0005"
-      },
-      {
-        "page_number": 147,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Zaman' appears without diacritics here, whereas this volume consistently prints 'Zamān' (9 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0147-b0005"
       },
       {
         "page_number": 150,
@@ -418,15 +391,6 @@
         "block_id": "p0328-b0009"
       },
       {
-        "page_number": 329,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Mirza' appears without diacritics here, whereas this volume consistently prints 'Mīrzā' (25 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0329-b0007"
-      },
-      {
         "page_number": 331,
         "severity": "informational",
         "category": "overlong_heading",
@@ -470,15 +434,6 @@
         "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
         "validator": "rare_characters",
         "block_id": "p0421-b0045"
-      },
-      {
-        "page_number": 431,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Razzaq' appears without diacritics here, whereas this volume consistently prints 'Razzāq' (3 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0431-b0033"
       },
       {
         "page_number": 433,

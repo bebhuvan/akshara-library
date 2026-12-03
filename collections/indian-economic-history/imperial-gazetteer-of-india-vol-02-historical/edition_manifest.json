@@ -185,8 +185,8 @@
     "validation_summary": {
       "critical": 0,
       "review": 1,
-      "informational": 112,
-      "total": 113
+      "informational": 97,
+      "total": 98
     },
     "corrections": {
       "applied": 8,
@@ -259,15 +259,6 @@
         "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
         "validator": "unclear_detector",
         "block_id": "p0142-b0009"
-      },
-      {
-        "page_number": 22,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Sutras' appears without diacritics here, whereas this volume consistently prints 'Sūtras' (43 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0022-b0044"
       },
       {
         "page_number": 114,
@@ -489,15 +480,6 @@
         "page_number": 196,
         "severity": "informational",
         "category": "orthographic_compositor_variant",
-        "message": "Token 'Malwa' appears without diacritics here, whereas this volume consistently prints 'Mālwā' (83 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0196-b0004"
-      },
-      {
-        "page_number": 196,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
         "message": "Token 'Hindustan' appears without diacritics here, whereas this volume consistently prints 'Hindustān' (31 occurrences).",
         "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
         "validator": "orthographic_drift",
@@ -588,15 +570,6 @@
         "page_number": 243,
         "severity": "informational",
         "category": "orthographic_compositor_variant",
-        "message": "Token 'Mandu' appears without diacritics here, whereas this volume consistently prints 'Māndu' (19 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0243-b0008"
-      },
-      {
-        "page_number": 243,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
         "message": "Token 'Malwa' appears without diacritics here, whereas this volume consistently prints 'Mālwā' (83 occurrences).",
         "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
         "validator": "orthographic_drift",
@@ -675,24 +648,6 @@
         "block_id": "p0244-b0006"
       },
       {
-        "page_number": 244,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Berar' appears without diacritics here, whereas this volume consistently prints 'Berār' (32 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0244-b0012"
-      },
-      {
-        "page_number": 245,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Bhopal' appears without diacritics here, whereas this volume consistently prints 'Bhōpāl' (5 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0245-b0005"
-      },
-      {
         "page_number": 245,
         "severity": "informational",
         "category": "orthographic_compositor_variant",
@@ -718,24 +673,6 @@
         "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
         "validator": "orthographic_drift",
         "block_id": "p0245-b0023"
-      },
-      {
-        "page_number": 245,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Rajputana' appears without diacritics here, whereas this volume consistently prints 'Rājputāna' (44 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0245-b0024"
-      },
-      {
-        "page_number": 246,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Wazir' appears without diacritics here, whereas this volume consistently prints 'Wazīr' (36 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0246-b0006"
       },
       {
         "page_number": 246,
@@ -781,24 +718,6 @@
         "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
         "validator": "orthographic_drift",
         "block_id": "p0247-b0005"
-      },
-      {
-        "page_number": 247,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Afghanistan' appears without diacritics here, whereas this volume consistently prints 'Afghānistān' (42 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0247-b0011"
-      },
-      {
-        "page_number": 247,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Kalpi' appears without diacritics here, whereas this volume consistently prints 'Kālpī' (4 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0247-b0012"
       },
       {
         "page_number": 247,
@@ -1213,60 +1132,6 @@
         "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
         "validator": "orthographic_drift",
         "block_id": "p0516-b0006"
-      },
-      {
-        "page_number": 589,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Ganjam' appears without diacritics here, whereas this volume consistently prints 'Gañjām' (6 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0589-b0024"
-      },
-      {
-        "page_number": 596,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Chalukyan' appears without diacritics here, whereas this volume consistently prints 'Chālukyan' (34 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0596-b0004"
-      },
-      {
-        "page_number": 599,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Durrani' appears without diacritics here, whereas this volume consistently prints 'Durrāni' (4 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0599-b0004-s2"
-      },
-      {
-        "page_number": 607,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Herat' appears without diacritics here, whereas this volume consistently prints 'Herāt' (5 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0607-b0020"
-      },
-      {
-        "page_number": 609,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Afghan' appears without diacritics here, whereas this volume consistently prints 'Afghān' (39 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0609-b0016"
-      },
-      {
-        "page_number": 613,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Vaiseshika' appears without diacritics here, whereas this volume consistently prints 'Vaiśeshika' (6 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0613-b0019"
       }
     ],
     "taxonomy": {

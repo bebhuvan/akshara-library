@@ -56,8 +56,6 @@ Welcome! You do **not** need to read all 450 leaves from start to finish to make
 - [ ] Leaf **358**: Token 'Mahmud' appears without diacritics here, whereas this volume consistently prints 'Mahmūd' (13 occurrences).
 - [ ] Leaf **366**: Page 366 has inline note callout(s) ['1', '2', '3', '4', '5', '6'] vs. labelled footnote(s) ['2', '3', '4', '5', '6'].
 - [ ] Leaf **381**: Token 'Daman' appears without diacritics here, whereas this volume consistently prints 'Damān' (3 occurrences).
-- [ ] Leaf **437**: Token 'Virji' appears without diacritics here, whereas this volume consistently prints 'Vīrji' (11 occurrences).
-- [ ] Leaf **443**: Token 'Janjira' appears without diacritics here, whereas this volume consistently prints 'Janjīra' (4 occurrences).
 - [ ] **Compound Hyphen Spot-Check**: Verify whether the author hyphenates `thoroughness` (leaf 16), `Adverting` (leaf 33), `disinterred` (leaf 36), `unemployed` (leaf 45), `unchristianlike` (leaf 47), `Worshipfull` (leaf 49), `opentraders` (leaf 69), `Nasserpore` (leaf 90), `inconvenienced` (leaf 90), `Mountacute` (leaf 97), `phisitions` (leaf 99), `fortefieing` (leaf 103), `insolencyes` (leaf 107), `proportionate` (leaf 126), `ensureance` (leaf 128).
 
 ---
@@ -100,4 +98,4 @@ Pick any short section below in the Proofing Studio, compare against the scan, a
 | Addendum | `422–422` | 1 | 0 | 0 / 1 |
 | Appendix. Some Bengal Farmāns, 1633–60 | `423–428` | 6 | 0 | 0 / 6 |
 | References to Documents Quoted | `429–434` | 6 | 0 | 0 / 6 |
-| Index | `435–456` | 20 | 2 | 0 / 20 |
+| Index | `435–456` | 20 | 0 | 0 / 20 |

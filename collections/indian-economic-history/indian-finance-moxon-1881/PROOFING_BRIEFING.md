@@ -22,7 +22,7 @@ All footnote callouts and cross-page continuations linked cleanly!
 
 ## Mission 3 — Faded Ink (`<unclear>`), Diacritics & Hyphenation
 
-- [ ] Leaf **13**: Column 4 states total 45369356 but its 5 contributing cells sum to 42619705 (difference -2749651).
+- [ ] Leaf **13**: Column 4 states total 45369356 but its 2 contributing cells sum to 2749651 (difference -42619705).
 - [ ] Leaf **17**: Column 5 states total 42365027 but its 38 contributing cells sum to 118027590 (difference 75662563).
 - [ ] Leaf **22**: 'é' (U+00E9 LATIN SMALL LETTER E WITH ACUTE) appears only 2 time(s) in this book, here in 'résumé'.
 - [ ] Leaf **23**: 'â' (U+00E2 LATIN SMALL LETTER A WITH CIRCUMFLEX) appears only 1 time(s) in this book, here in 'ratâ,'.

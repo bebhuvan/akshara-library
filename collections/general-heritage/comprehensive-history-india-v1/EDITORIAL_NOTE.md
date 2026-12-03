@@ -28,7 +28,7 @@ This digital edition was produced by transcribing a scanned copy of the original
 Rather than pretend machine transcription is infallible, here is what our validators still flag:
 
 - **5 finding(s) across 5 leaf(s)** (pp. 368, 404, 405, 626, 678): rare character.
-- **3 finding(s) across 1 leaf(s)** (pp. 313): table compositor arithmetic variant.
+- **1 finding(s) across 1 leaf(s)** (pp. 313): table compositor arithmetic variant.
 - **1 finding(s) across 1 leaf(s)** (pp. 640): attested compositor spelling variants preserved diplomatically from the scan.
 
 If you spot an error, the scan identified above is the final authority. We would rather be corrected than merely trusted.

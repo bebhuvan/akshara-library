@@ -50,11 +50,9 @@ Welcome! You do **not** need to read all 402 leaves from start to finish to make
 - [ ] Leaf **237**: 'æ' (U+00E6 LATIN SMALL LETTER AE) appears only 1 time(s) in this book, here in ''arseffætida','.
 - [ ] Leaf **244**: 'ṭ' (U+1E6D LATIN SMALL LETTER T WITH DOT BELOW) appears only 2 time(s) in this book, here in 'sampaṭī,'.
 - [ ] Leaf **246**: 'Ū' (U+016A LATIN CAPITAL LETTER U WITH MACRON) appears only 1 time(s) in this book, here in 'NŪR-UDDĪN'S'.
-- [ ] Leaf **250**: Token 'Hakim' appears without diacritics here, whereas this volume consistently prints 'Hakīm' (9 occurrences).
 - [ ] Leaf **263**: Token 'Daman' appears without diacritics here, whereas this volume consistently prints 'Damān' (79 occurrences).
 - [ ] Leaf **268**: Token 'Daman' appears without diacritics here, whereas this volume consistently prints 'Damān' (79 occurrences).
 - [ ] Leaf **288**: Token 'Mirza' appears without diacritics here, whereas this volume consistently prints 'Mīrzā' (18 occurrences).
-- [ ] Leaf **308**: Token 'Mirza' appears without diacritics here, whereas this volume consistently prints 'Mīrzā' (18 occurrences).
 - [ ] Leaf **334**: Page 334 has inline note callout(s) ['1', '1'] vs. labelled footnote(s) ['1', '2'].
 - [ ] Leaf **350**: Token 'Viara' appears without diacritics here, whereas this volume consistently prints 'Viāra' (3 occurrences).
 - [ ] Leaf **383**: 'ó' (U+00F3 LATIN SMALL LETTER O WITH ACUTE) appears only 2 time(s) in this book, here in 'Mór,'.
@@ -74,6 +72,6 @@ Pick any short section below in the Proofing Studio, compare against the scan, a
 | INTRODUCTION | `11–46` | 36 | 1 | 0 / 36 |
 | The English Factories in India, 1634 | `47–133` | 87 | 1 | 0 / 87 |
 | The English Factories in India, 1635 | `133–182` | 50 | 2 | 0 / 50 |
-| The English Factories in India, 1636 | `182–378` | 197 | 12 | 0 / 197 |
+| The English Factories in India, 1636 | `182–378` | 197 | 10 | 0 / 197 |
 | INDEX | `379–401` | 23 | 2 | 0 / 23 |
 | ADDENDUM TO PREVIOUS VOLUME | `401–406` | 5 | 0 | 0 / 5 |

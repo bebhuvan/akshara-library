@@ -42,18 +42,13 @@ Welcome! You do **not** need to read all 393 leaves from start to finish to make
 
 - [ ] Leaf **314**: Page 314: the reader's output held invisible control characters, which were removed.
 - [ ] Leaf **65**: 'Ã' (U+00C3 LATIN CAPITAL LETTER A WITH TILDE) appears only 1 time(s) in this book, here in 'REIMÃO'.
-- [ ] Leaf **151**: Token 'Mirza' appears without diacritics here, whereas this volume consistently prints 'Mīrzā' (18 occurrences).
-- [ ] Leaf **151**: Token 'Darab' appears without diacritics here, whereas this volume consistently prints 'Dārāb' (5 occurrences).
 - [ ] Leaf **156**: Page 156 has inline note callout(s) ['1', '2'] vs. labelled footnote(s) ['1'].
 - [ ] Leaf **158**: Token 'Sharif' appears without diacritics here, whereas this volume consistently prints 'Sharīf' (7 occurrences).
 - [ ] Leaf **158**: Token 'Sharif' appears without diacritics here, whereas this volume consistently prints 'Sharīf' (7 occurrences).
 - [ ] Leaf **178**: 'á' (U+00E1 LATIN SMALL LETTER A WITH ACUTE) appears only 1 time(s) in this book, here in 'Sávta,'.
-- [ ] Leaf **200**: Token 'Mahmud' appears without diacritics here, whereas this volume consistently prints 'Mahmūd' (31 occurrences).
-- [ ] Leaf **202**: Token 'Mahmud' appears without diacritics here, whereas this volume consistently prints 'Mahmūd' (31 occurrences).
 - [ ] Leaf **216**: Token 'Mahmud' appears without diacritics here, whereas this volume consistently prints 'Mahmūd' (31 occurrences).
 - [ ] Leaf **251**: Token 'Sehwan' appears without diacritics here, whereas this volume consistently prints 'Sehwān' (6 occurrences).
 - [ ] Leaf **291**: 'Ī' (U+012A LATIN CAPITAL LETTER I WITH MACRON) appears only 1 time(s) in this book, here in 'BĪJĀPUR'.
-- [ ] Leaf **359**: Token 'Mirza' appears without diacritics here, whereas this volume consistently prints 'Mīrzā' (18 occurrences).
 - [ ] Leaf **374**: 'ó' (U+00F3 LATIN SMALL LETTER O WITH ACUTE) appears only 2 time(s) in this book, here in 'Mór.'.
 - [ ] Leaf **377**: 'ó' (U+00F3 LATIN SMALL LETTER O WITH ACUTE) appears only 2 time(s) in this book, here in 'Mór'.
 - [ ] Leaf **386**: 'Ō' (U+014C LATIN CAPITAL LETTER O WITH MACRON) appears only 1 time(s) in this book, here in 'Ōlai,'.
@@ -73,7 +68,7 @@ Pick any short section below in the Proofing Studio, compare against the scan, a
 | INTRODUCTION | `11–52` | 42 | 0 | 0 / 42 |
 | The English Factories in India, 1637 | `53–87` | 34 | 1 | 0 / 34 |
 | The English Factories in India, 1638 | `88–146` | 59 | 0 | 0 / 59 |
-| The English Factories in India, 1639 | `146–277` | 132 | 10 | 0 / 132 |
+| The English Factories in India, 1639 | `146–277` | 132 | 6 | 0 / 132 |
 | The English Factories in India, 1640 | `277–351` | 75 | 2 | 0 / 75 |
-| The English Factories in India, 1641 | `351–370` | 20 | 1 | 0 / 20 |
+| The English Factories in India, 1641 | `351–370` | 20 | 0 | 0 / 20 |
 | INDEX | `371–398` | 27 | 3 | 0 / 27 |

@@ -73,8 +73,8 @@
       {
         "id": "tables:arithmetic",
         "axis": "provenance",
-        "label": "Tables: 5/16 Arithmetic-Checked",
-        "detail": "5 of 16 tables pass arithmetic & column checks; 11 flagged for scan review"
+        "label": "Tables: 8/16 Arithmetic-Checked",
+        "detail": "8 of 16 tables pass arithmetic & column checks; 8 flagged for scan review"
       }
     ],
     "diplomatic_and_script_tags": [
@@ -139,7 +139,7 @@
       "machine_checked_ready": false,
       "source_certified_ready": false,
       "critical_blockers": 0,
-      "open_hotspots": 19,
+      "open_hotspots": 15,
       "extracted_page_count": 457,
       "p1_proofed_page_count": 0,
       "reread_page_count": 22,
@@ -173,13 +173,13 @@
       ],
       "human_verified_pages": [],
       "stale_proof_page_count": 0,
-      "provenance_statement": "Automated reading (19 open review items); 22 of 457 pages had flagged passages re-read against the scan; no pages yet checked by a person."
+      "provenance_statement": "Automated reading (15 open review items); 22 of 457 pages had flagged passages re-read against the scan; no pages yet checked by a person."
     },
     "validation_summary": {
       "critical": 0,
-      "review": 19,
+      "review": 15,
       "informational": 30,
-      "total": 49
+      "total": 45
     },
     "corrections": {
       "applied": 9,
@@ -324,15 +324,6 @@
         "block_id": "p0185-b0011"
       },
       {
-        "page_number": 216,
-        "severity": "review",
-        "category": "table_total_mismatch",
-        "message": "Column 2 states total 1004 but its 5 contributing cells sum to 6676 (difference 5672).",
-        "expected_action": "Compare column cells and total row against the source scan.",
-        "validator": "table_arithmetic",
-        "block_id": "p0216-b0011"
-      },
-      {
         "page_number": 217,
         "severity": "review",
         "category": "table_total_mismatch",
@@ -387,40 +378,13 @@
         "block_id": "p0345-b0021"
       },
       {
-        "page_number": 424,
-        "severity": "review",
-        "category": "table_total_mismatch",
-        "message": "Column 4 states total 33736542 but its 3 contributing cells sum to 29338269 (difference -4398273).",
-        "expected_action": "Compare column cells and total row against the source scan.",
-        "validator": "table_arithmetic",
-        "block_id": "p0424-b0009"
-      },
-      {
         "page_number": 425,
         "severity": "review",
         "category": "table_total_mismatch",
-        "message": "Column 4 states total 2776642 but its 2 contributing cells sum to 27766420 (difference 24989778).",
+        "message": "Column 4 states total 2776642 but its 2 contributing cells sum to 27.77 (difference -2776614.23).",
         "expected_action": "Compare column cells and total row against the source scan.",
         "validator": "table_arithmetic",
         "block_id": "p0425-b0008"
-      },
-      {
-        "page_number": 430,
-        "severity": "review",
-        "category": "table_total_mismatch",
-        "message": "Column 2 states total 1481 but its 2 contributing cells sum to 14810 (difference 13329).",
-        "expected_action": "Compare column cells and total row against the source scan.",
-        "validator": "table_arithmetic",
-        "block_id": "p0430-b0011"
-      },
-      {
-        "page_number": 430,
-        "severity": "review",
-        "category": "table_total_mismatch",
-        "message": "Column 4 states total 26655384 but its 2 contributing cells sum to 22258111 (difference -4397273).",
-        "expected_action": "Compare column cells and total row against the source scan.",
-        "validator": "table_arithmetic",
-        "block_id": "p0430-b0011"
       },
       {
         "page_number": 47,
@@ -728,8 +692,8 @@
         {
           "id": "tables:arithmetic",
           "axis": "provenance",
-          "label": "Tables: 5/16 Arithmetic-Checked",
-          "detail": "5 of 16 tables pass arithmetic & column checks; 11 flagged for scan review"
+          "label": "Tables: 8/16 Arithmetic-Checked",
+          "detail": "8 of 16 tables pass arithmetic & column checks; 8 flagged for scan review"
         }
       ],
       "diplomatic_and_script_tags": [

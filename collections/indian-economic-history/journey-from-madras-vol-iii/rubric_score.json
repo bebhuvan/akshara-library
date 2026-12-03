@@ -20,7 +20,7 @@
       "score": 8.0,
       "max": 25.0,
       "deductions": [
-        "-12.0: 82 column total arithmetic mismatch(es)",
+        "-12.0: 63 column total arithmetic mismatch(es)",
         "-5.0: 8 ragged table geometry warning(s)"
       ]
     },
@@ -33,10 +33,10 @@
     }
   },
   "issue_counts_by_code": {
-    "table_total_mismatch": 82,
+    "table_total_mismatch": 63,
     "table_ragged_columns": 8,
     "unclear_ink_span": 83,
-    "orthographic_compositor_variant": 42,
+    "orthographic_compositor_variant": 23,
     "rare_character": 10,
     "table_blind_total_confirmed": 2,
     "table_compositor_arithmetic_variant": 5

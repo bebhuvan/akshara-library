@@ -204,8 +204,8 @@
     "validation_summary": {
       "critical": 0,
       "review": 0,
-      "informational": 85,
-      "total": 85
+      "informational": 79,
+      "total": 79
     },
     "corrections": {
       "applied": 2,
@@ -571,24 +571,6 @@
         "block_id": "p0126-b0004"
       },
       {
-        "page_number": 127,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Valahassa' appears without diacritics here, whereas this volume consistently prints 'Vālahassa' (4 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0127-b0004"
-      },
-      {
-        "page_number": 142,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Jatakas' appears without diacritics here, whereas this volume consistently prints 'Jātakas' (13 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0142-b0002"
-      },
-      {
         "page_number": 158,
         "severity": "informational",
         "category": "rare_character",
@@ -596,15 +578,6 @@
         "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
         "validator": "rare_characters",
         "block_id": "p0158-b0003"
-      },
-      {
-        "page_number": 171,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Yajna' appears without diacritics here, whereas this volume consistently prints 'Yajña' (4 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0171-b0005"
       },
       {
         "page_number": 181,
@@ -859,15 +832,6 @@
         "block_id": "p0308-b0005"
       },
       {
-        "page_number": 335,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Dirgha' appears without diacritics here, whereas this volume consistently prints 'Dīrghā' (6 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0335-b0015"
-      },
-      {
         "page_number": 336,
         "severity": "informational",
         "category": "script_character_confirmed",
@@ -931,15 +895,6 @@
         "block_id": "p0351-b0059"
       },
       {
-        "page_number": 352,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Sagara' appears without diacritics here, whereas this volume consistently prints 'Sāgara' (5 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0352-b0024"
-      },
-      {
         "page_number": 353,
         "severity": "informational",
         "category": "script_character_confirmed",
@@ -974,15 +929,6 @@
         "expected_action": "Confirmed against scan as authentic printed glyph (preserved per AGENTS.md §D4).",
         "validator": "script_validator",
         "block_id": "p0353-b0012"
-      },
-      {
-        "page_number": 354,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Unnata' appears without diacritics here, whereas this volume consistently prints 'Unnatā' (4 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0354-b0056"
       },
       {
         "page_number": 355,

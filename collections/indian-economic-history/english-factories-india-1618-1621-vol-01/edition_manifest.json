@@ -168,8 +168,8 @@
     "validation_summary": {
       "critical": 0,
       "review": 0,
-      "informational": 25,
-      "total": 25
+      "informational": 23,
+      "total": 23
     },
     "corrections": {
       "applied": 19,
@@ -447,15 +447,6 @@
         "block_id": "p0222-b0003"
       },
       {
-        "page_number": 235,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Samana' appears without diacritics here, whereas this volume consistently prints 'Samāna' (17 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0235-b0006"
-      },
-      {
         "page_number": 246,
         "severity": "informational",
         "category": "rare_character",
@@ -508,15 +499,6 @@
         "expected_action": "Confirmed against scan as original compositor apparatus discrepancy (preserved per AGENTS.md §D4).",
         "validator": "apparatus_parity",
         "block_id": "p0392-b0005"
-      },
-      {
-        "page_number": 400,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Samana' appears without diacritics here, whereas this volume consistently prints 'Samāna' (17 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0400-b0003"
       },
       {
         "page_number": 424,

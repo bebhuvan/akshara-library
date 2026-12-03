@@ -84,13 +84,13 @@ Pick any short section below in the Proofing Studio, compare against the scan, a
 | VI. The Prayers of the Aryans | `149–165` | 17 | 1 | 0 / 17 |
 | VII. The Message of the Rig-Veda | `166–183` | 18 | 3 | 0 / 18 |
 | Readings from the Veda | `185–255` | 71 | 13 | 0 / 71 |
-| Appendix I. Traditions concerning the Origin of the Vedas | `256–270` | 15 | 6 | 0 / 15 |
-| Appendix II. The Metres of the Vedas | `271–275` | 5 | 4 | 0 / 5 |
+| Appendix I. Traditions concerning the Origin of the Vedas | `256–270` | 15 | 3 | 0 / 15 |
+| Appendix II. The Metres of the Vedas | `271–275` | 5 | 3 | 0 / 5 |
 | Appendix III. Vedic Sanskrit | `276–277` | 2 | 0 | 0 / 2 |
 | Appendix IV. The Contents of the Rig-Veda | `278–282` | 5 | 0 | 0 / 5 |
 | Appendix V. Contents of the Sama-Veda | `283–283` | 1 | 0 | 0 / 1 |
 | Appendix VI. The Contents of the Yajur-Veda | `284–285` | 2 | 0 | 0 / 2 |
 | Appendix VII. The Contents of the Atharva-Veda | `286–287` | 2 | 0 | 0 / 2 |
 | Bibliography | `288–290` | 3 | 1 | 0 / 3 |
-| Index | `291–304` | 14 | 9 | 0 / 14 |
+| Index | `291–304` | 14 | 4 | 0 / 14 |
 | Publisher’s Catalogue (Christian Literature Society) | `305–312` | 7 | 0 | 0 / 7 |

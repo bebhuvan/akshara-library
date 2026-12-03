@@ -163,8 +163,8 @@
     "validation_summary": {
       "critical": 0,
       "review": 1,
-      "informational": 13,
-      "total": 14
+      "informational": 11,
+      "total": 12
     },
     "corrections": {
       "applied": 101,
@@ -987,24 +987,6 @@
         "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
         "validator": "orthographic_drift",
         "block_id": "p0381-b0005"
-      },
-      {
-        "page_number": 437,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Virji' appears without diacritics here, whereas this volume consistently prints 'Vīrji' (11 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0437-b0032"
-      },
-      {
-        "page_number": 443,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Janjira' appears without diacritics here, whereas this volume consistently prints 'Janjīra' (4 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0443-b0029"
       }
     ],
     "taxonomy": {

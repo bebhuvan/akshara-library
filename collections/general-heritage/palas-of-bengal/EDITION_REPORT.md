@@ -15,10 +15,10 @@
 | **1. Structural & Page Completeness** | **25.0 / 25.0** | Clean (0 deductions) |
 | **2. Scholarly Apparatus & Continuation** | **25.0 / 25.0** | Clean (0 deductions) |
 | **3. Tabular & Numerical Accuracy** | **25.0 / 25.0** | Clean (0 deductions) |
-| **4. Orthographic, Script & Diacritics** | **11.4 / 25.0** | -3.0: 1 script/codepoint anomaly(ies); -10.0: 23 intra-book diacritic drift cluster(s); -0.6: 3 `<unclear>` ink span(s) awaiting scan check |
+| **4. Orthographic, Script & Diacritics** | **11.4 / 25.0** | -3.0: 1 script/codepoint anomaly(ies); -10.0: 15 intra-book diacritic drift cluster(s); -0.6: 3 `<unclear>` ink span(s) awaiting scan check |
 
 ### Recommended Operator Next Actions
-- Standardize or verify 23 proper-noun diacritic drift cluster(s).
+- Standardize or verify 15 proper-noun diacritic drift cluster(s).
 
 ---
 
@@ -62,7 +62,7 @@
 
 ## 4. Structural Stitches, Flyleaf Filtering & Line-Wrap Audit
 
-- **Cross-Page Assembly**: `34` prose joins, `0` split footnotes stitched, `0` multi-page tables unified, `277` total footnotes.
+- **Cross-Page Assembly**: `35` prose joins, `0` split footnotes stitched, `0` multi-page tables unified, `277` total footnotes.
 - **Suppressed Non-Authorial / Scanner Residue Blocks (`32` — verify no epigraph/dedication was caught)**:
   - Leaf `1` `p0001-b0001` (`scanner_residue`): *"ASIA DS 485 .B41 B21 1915a ++"*
   - Leaf `2` `p0002-b0001` (`scanner_residue`): *"Asia DS 425 B41 B21 1915a ++"*

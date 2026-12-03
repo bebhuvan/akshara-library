@@ -74,7 +74,7 @@
         "id": "tables:arithmetic",
         "axis": "provenance",
         "label": "Tables: 21/33 Arithmetic-Checked",
-        "detail": "21 of 33 tables pass arithmetic & column checks; 3 printed compositor discrepancy(ies) confirmed on scan; 12 flagged for scan review"
+        "detail": "21 of 33 tables pass arithmetic & column checks; 2 printed compositor discrepancy(ies) confirmed on scan; 12 flagged for scan review"
       }
     ],
     "diplomatic_and_script_tags": [
@@ -146,7 +146,7 @@
       "machine_checked_ready": false,
       "source_certified_ready": false,
       "critical_blockers": 0,
-      "open_hotspots": 33,
+      "open_hotspots": 29,
       "extracted_page_count": 584,
       "p1_proofed_page_count": 0,
       "reread_page_count": 24,
@@ -182,13 +182,13 @@
       ],
       "human_verified_pages": [],
       "stale_proof_page_count": 0,
-      "provenance_statement": "Automated reading (33 open review items); 24 of 584 pages had flagged passages re-read against the scan; no pages yet checked by a person."
+      "provenance_statement": "Automated reading (29 open review items); 24 of 584 pages had flagged passages re-read against the scan; no pages yet checked by a person."
     },
     "validation_summary": {
       "critical": 0,
-      "review": 33,
-      "informational": 41,
-      "total": 74
+      "review": 29,
+      "informational": 38,
+      "total": 67
     },
     "corrections": {
       "applied": 17,
@@ -320,46 +320,10 @@
         "page_number": 156,
         "severity": "review",
         "category": "table_total_mismatch",
-        "message": "Column 2 states total 2101.33 but its 3 breakdown rows sum to 3840 (difference 1738.67).",
+        "message": "Column 2 states total 2101.33 but its 2 contributing cells sum to 2091.67 (difference -9.67).",
         "expected_action": "Compare column cells and total row against the source scan.",
         "validator": "table_arithmetic",
         "block_id": "p0156-b0016"
-      },
-      {
-        "page_number": 334,
-        "severity": "review",
-        "category": "table_total_mismatch",
-        "message": "Column 2 states total 9.50 but its 3 breakdown rows sum to 19 (difference 9.50).",
-        "expected_action": "Compare column cells and total row against the source scan.",
-        "validator": "table_arithmetic",
-        "block_id": "p0334-b0016"
-      },
-      {
-        "page_number": 334,
-        "severity": "review",
-        "category": "table_total_mismatch",
-        "message": "Column 3 states total 2546 but its 3 breakdown rows sum to 5092 (difference 2546).",
-        "expected_action": "Compare column cells and total row against the source scan.",
-        "validator": "table_arithmetic",
-        "block_id": "p0334-b0016"
-      },
-      {
-        "page_number": 334,
-        "severity": "review",
-        "category": "table_total_mismatch",
-        "message": "Column 4 states total 5 but its 3 breakdown rows sum to 10 (difference 5).",
-        "expected_action": "Compare column cells and total row against the source scan.",
-        "validator": "table_arithmetic",
-        "block_id": "p0334-b0016"
-      },
-      {
-        "page_number": 334,
-        "severity": "review",
-        "category": "table_total_mismatch",
-        "message": "Column 5 states total 12.75 but its 3 breakdown rows sum to 25.50 (difference 12.75).",
-        "expected_action": "Compare column cells and total row against the source scan.",
-        "validator": "table_arithmetic",
-        "block_id": "p0334-b0016"
       },
       {
         "page_number": 339,
@@ -374,26 +338,26 @@
         "page_number": 344,
         "severity": "review",
         "category": "table_total_mismatch",
-        "message": "Column 2 states total 1 but its 11 breakdown rows sum to 7 (difference 6).",
+        "message": "Column 2 states total 1 but its 3 breakdown rows sum to 2 (difference 1).",
         "expected_action": "Compare column cells and total row against the source scan.",
         "validator": "table_arithmetic",
-        "block_id": "p0344-b0023"
+        "block_id": "p0344-b0015"
       },
       {
         "page_number": 344,
         "severity": "review",
         "category": "table_total_mismatch",
-        "message": "Column 3 states total 8 but its 11 breakdown rows sum to 60 (difference 52).",
+        "message": "Column 3 states total 7 but its 3 breakdown rows sum to 23 (difference 16).",
         "expected_action": "Compare column cells and total row against the source scan.",
         "validator": "table_arithmetic",
-        "block_id": "p0344-b0023"
+        "block_id": "p0344-b0015"
       },
       {
         "page_number": 344,
         "severity": "review",
         "category": "table_total_mismatch",
-        "message": "Column 4 states total 1.50 but its 11 breakdown rows sum to 15 (difference 13.50).",
-        "expected_action": "Compare column cells and total row against the source scan.",
+        "message": "Compound GBP_s_d columns 2..4 state a total of £ 1-8-1.50, but the 3 contributing rows sum to £ 3-4-8.25.",
+        "expected_action": "Compare compound colonial unit digits against the source scan.",
         "validator": "table_arithmetic",
         "block_id": "p0344-b0023"
       },
@@ -500,7 +464,7 @@
         "page_number": 468,
         "severity": "review",
         "category": "table_total_mismatch",
-        "message": "Column 2 states total 44827 but its 8 breakdown rows sum to 518426 (difference 473599).",
+        "message": "Column 2 states total 44827 but its 6 breakdown rows sum to 355425 (difference 310598).",
         "expected_action": "Compare column cells and total row against the source scan.",
         "validator": "table_arithmetic",
         "block_id": "p0468-b0017"
@@ -545,7 +509,7 @@
         "page_number": 506,
         "severity": "review",
         "category": "table_total_mismatch",
-        "message": "Column 3 states total 396448 but its 6 contributing cells sum to 288013 (difference -108435).",
+        "message": "Column 3 states total 39.64 but its 6 contributing cells sum to 36.64 (difference -3).",
         "expected_action": "Compare column cells and total row against the source scan.",
         "validator": "table_arithmetic",
         "block_id": "p0506-b0024"
@@ -590,10 +554,10 @@
         "page_number": 537,
         "severity": "review",
         "category": "table_total_mismatch",
-        "message": "Column 2 states total 1410 but its 5 breakdown rows sum to 20355 (difference 18945).",
+        "message": "Column 2 states total 18945 but its 5 contributing cells sum to 18035 (difference -910).",
         "expected_action": "Compare column cells and total row against the source scan.",
         "validator": "table_arithmetic",
-        "block_id": "p0537-b0019"
+        "block_id": "p0537-b0013"
       },
       {
         "page_number": 589,
@@ -612,24 +576,6 @@
         "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
         "validator": "unclear_detector",
         "block_id": "p0589-b0022"
-      },
-      {
-        "page_number": 7,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Kaveri' appears without diacritics here, whereas this volume consistently prints 'Káverí' (17 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0007-b0005"
-      },
-      {
-        "page_number": 7,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Panyani' appears without diacritics here, whereas this volume consistently prints 'Panyáni' (16 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0007-b0008"
       },
       {
         "page_number": 8,
@@ -657,15 +603,6 @@
         "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
         "validator": "orthographic_drift",
         "block_id": "p0042-b0008"
-      },
-      {
-        "page_number": 53,
-        "severity": "informational",
-        "category": "table_compositor_arithmetic_variant",
-        "message": "Column 2 states total 25 but its 6 contributing cells sum to 30 (difference 5).",
-        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
-        "validator": "table_arithmetic",
-        "block_id": "p0053-b0014"
       },
       {
         "page_number": 53,
@@ -1019,7 +956,7 @@
           "id": "tables:arithmetic",
           "axis": "provenance",
           "label": "Tables: 21/33 Arithmetic-Checked",
-          "detail": "21 of 33 tables pass arithmetic & column checks; 3 printed compositor discrepancy(ies) confirmed on scan; 12 flagged for scan review"
+          "detail": "21 of 33 tables pass arithmetic & column checks; 2 printed compositor discrepancy(ies) confirmed on scan; 12 flagged for scan review"
         }
       ],
       "diplomatic_and_script_tags": [

@@ -1,7 +1,7 @@
 # Edition Verification & Run Audit — *The Early History of India*
 
 - **Book ID**: `early-history-of-india-1924` | **Run ID**: `g38-batch-v1` | **Collection**: `general-heritage`
-- **Edition Tier**: **`community`** | **Rubric Score**: **`84.3 / 100`** (`community`)
+- **Edition Tier**: **`community`** | **Rubric Score**: **`86.3 / 100`** (`community`)
 - **Reader**: Read by gemini-3.8-flash on 559 of 575 pages, gemini-3.6-flash on 16 of 575 pages. Declared reader profile: transliteration (new readings use gemini-3.8-flash).
 - **Pages**: `575` extracted, `21` blank/tissue, `0` failed (of `596` PDF leaves)
 - **Tracked API Spend**: **`$3.2674`** (`71.3%` cached input tokens: `4,551,700` / `6,381,268` in, `1,190,120` out, `0` thoughts)
@@ -15,12 +15,12 @@
 | **1. Structural & Page Completeness** | **25.0 / 25.0** | Clean (0 deductions) |
 | **2. Scholarly Apparatus & Continuation** | **22.0 / 25.0** | -3.0: 1 unresolved footnote callout/body mismatch(es) |
 | **3. Tabular & Numerical Accuracy** | **20.5 / 25.0** | -4.5: 3 ragged table geometry warning(s) |
-| **4. Orthographic, Script & Diacritics** | **16.8 / 25.0** | -8.0: 4 intra-book diacritic drift cluster(s); -0.2: 1 `<unclear>` ink span(s) awaiting scan check |
+| **4. Orthographic, Script & Diacritics** | **18.8 / 25.0** | -6.0: 3 intra-book diacritic drift cluster(s); -0.2: 1 `<unclear>` ink span(s) awaiting scan check |
 
 ### Recommended Operator Next Actions
 - Inspect flagged statistical table cells via akshara review-sheets or Akshara Proofing Studio.
 - Resolve 1 unmatched footnote marker(s) via anchor-matched corrections.
-- Standardize or verify 4 proper-noun diacritic drift cluster(s).
+- Standardize or verify 3 proper-noun diacritic drift cluster(s).
 
 ---
 
@@ -92,4 +92,4 @@
 
 - **Detected Scripts**: `latin`: 1,011,293 chars, `greek`: 4,023 chars, `hangul`: 2 chars, `other`: 1 chars
 - **Distinct Non-ASCII Glyphs (`196` across `533` leaves)**: · Ç É Ü à á â ä ç è é ê ë î ï ñ ó ô ö û ü Ā ā ă č Ē ē ġ ĥ Ī ī Ł Ń Ō ō Ő ő Œ œ ŕ Ś ś š Ū ū ŭ ʻ ̄ ΐ Α Β Γ Δ Ε Ζ Η Ι Κ Λ Μ
-- **Corrections Replayed**: `121` applied, `0` orphaned/unmatched
+- **Corrections Replayed**: `122` applied, `0` orphaned/unmatched

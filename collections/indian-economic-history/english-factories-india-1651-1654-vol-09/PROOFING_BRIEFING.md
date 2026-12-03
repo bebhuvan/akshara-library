@@ -49,7 +49,6 @@ Welcome! You do **not** need to read all 368 leaves from start to finish to make
 - [ ] Leaf **227**: Token 'Sultan' appears without diacritics here, whereas this volume consistently prints 'Sultān' (11 occurrences).
 - [ ] Leaf **264**: 'Ø' (U+00D8 LATIN CAPITAL LETTER O WITH STROKE) appears only 1 time(s) in this book, here in 'Dansk-Østindiske'.
 - [ ] Leaf **264**: 'ö' (U+00F6 LATIN SMALL LETTER O WITH DIAERESIS) appears only 2 time(s) in this book, here in 'Korsörs:'.
-- [ ] Leaf **283**: Token 'Thome' appears without diacritics here, whereas this volume consistently prints 'Thomé' (21 occurrences).
 - [ ] Leaf **285**: 'ṛ' (U+1E5B LATIN SMALL LETTER R WITH DOT BELOW) appears only 1 time(s) in this book, here in 'Bṛaminee'.
 - [ ] Leaf **286**: Token 'Kanappa' appears without diacritics here, whereas this volume consistently prints 'Kānappa' (23 occurrences).
 - [ ] Leaf **321**: 'â' (U+00E2 LATIN SMALL LETTER A WITH CIRCUMFLEX) appears only 1 time(s) in this book, here in 'chhâp,'.
@@ -70,5 +69,5 @@ Pick any short section below in the Proofing Studio, compare against the scan, a
 | The English Factories in India, 1651 | `47–127` | 81 | 1 | 0 / 81 |
 | The English Factories in India, 1652 | `128–193` | 66 | 2 | 0 / 66 |
 | The English Factories in India, 1653 | `193–265` | 73 | 3 | 0 / 73 |
-| The English Factories in India, 1654 | `265–351` | 87 | 4 | 0 / 87 |
+| The English Factories in India, 1654 | `265–351` | 87 | 3 | 0 / 87 |
 | INDEX | `352–374` | 21 | 1 | 0 / 21 |

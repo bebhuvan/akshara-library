@@ -19,7 +19,7 @@
 - `markdown/eic-first-letter-book-1600-1619.md` — Complete Scholarly Markdown
 - `tei/eic-first-letter-book-1600-1619.tei.xml` — TEI P5 XML archival master
 - `datasets/` — Diplomatic 2D & Tidy unpivoted statistical CSV/JSON datasets (`datapackage.json`)
-- `figures/` — 29 cropped archival plates/maps
+- `figures/` — 13 cropped archival plates/maps
 
 ## Binary Release Assets (`edition-eic-first-letter-book-1600-1619`)
 

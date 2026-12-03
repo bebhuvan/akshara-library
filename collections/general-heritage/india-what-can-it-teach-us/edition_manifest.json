@@ -195,8 +195,8 @@
     "validation_summary": {
       "critical": 0,
       "review": 0,
-      "informational": 120,
-      "total": 120
+      "informational": 119,
+      "total": 119
     },
     "corrections": {
       "applied": 17,
@@ -1214,15 +1214,6 @@
         "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
         "validator": "rare_characters",
         "block_id": "p0318-b0004"
-      },
-      {
-        "page_number": 319,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Apastamba' appears without diacritics here, whereas this volume consistently prints 'Âpastamba' (13 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0319-b0066"
       },
       {
         "page_number": 320,

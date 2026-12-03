@@ -12,7 +12,9 @@ Welcome! You do **not** need to read all 607 leaves from start to finish to make
 
 - **Sideways Broadside Tables to Eyeball**: PDF leaf(s) `93, 192, 193, 528, 533, 536` were printed rotated 90° and auto-oriented.
 - [ ] Leaf **431** (`p0431-b0016`): Table row p0431-b0016 expands to 4 columns vs. table body width 5 (even after accounting for colspan/rowspan).
+- [ ] Leaf **546** (`p0546-b0007`): Table row p0546-b0007 collapses/jams multiple rows or numeric values inside cells (suspected collapsed table).
 - [ ] Leaf **564** (`p0564-b0008`): Table row p0564-b0008 expands to 5 columns vs. table body width 9 (even after accounting for colspan/rowspan).
+- [ ] Leaf **567** (`p0567-b0011`): Table row p0567-b0011 collapses/jams multiple rows or numeric values inside cells (suspected collapsed table).
 - [ ] Leaf **11** (`p0011-b0003`): Verify number `1901` against scan (embedded OCR read `['1900']`).
 - [ ] Leaf **24** (`p0024-b0011`): Verify number `101` against scan (embedded OCR read `['100', '102', '104']`).
 - [ ] Leaf **24** (`p0024-b0012`): Verify number `101` against scan (embedded OCR read `['100', '102', '104']`).
@@ -41,8 +43,6 @@ Welcome! You do **not** need to read all 607 leaves from start to finish to make
 
 ## Mission 3 — Faded Ink (`<unclear>`), Diacritics & Hyphenation
 
-- [ ] Leaf **546**: Table row p0546-b0007 collapses/jams multiple rows or numeric values inside cells (suspected collapsed table).
-- [ ] Leaf **567**: Table row p0567-b0011 collapses/jams multiple rows or numeric values inside cells (suspected collapsed table).
 - [ ] Leaf **31**: 'ṟ' (U+1E5F LATIN SMALL LETTER R WITH LINE BELOW) appears only 1 time(s) in this book, here in 'Pahāṟī'.
 - [ ] Leaf **93**: Token 'PURANA' appears without diacritics here, whereas this volume consistently prints 'Purāna' (45 occurrences).
 - [ ] Leaf **141**: Token 'Baluchistan' appears without diacritics here, whereas this volume consistently prints 'Baluchistān' (130 occurrences).
@@ -66,6 +66,8 @@ Welcome! You do **not** need to read all 607 leaves from start to finish to make
 - [ ] Leaf **393**: 'ς' (U+03C2 GREEK SMALL LETTER FINAL SIGMA) appears only 2 time(s) in this book, here in 'Πάκτυες'.
 - [ ] Leaf **393**: 'Ἀ' (U+1F08 GREEK CAPITAL LETTER ALPHA WITH PSILI) appears only 1 time(s) in this book, here in 'Ἀπάρυται'.
 - [ ] Leaf **394**: 'γ' (U+03B3 GREEK SMALL LETTER GAMMA) appears only 2 time(s) in this book, here in 'ὠμοφάγοι,'.
+- [ ] Leaf **394**: 'μ' (U+03BC GREEK SMALL LETTER MU) appears only 1 time(s) in this book, here in 'ὠμοφάγοι,'.
+- [ ] Leaf **394**: 'ὠ' (U+1F60 GREEK SMALL LETTER OMEGA WITH PSILI) appears only 1 time(s) in this book, here in 'ὠμοφάγοι,'.
 - [ ] Leaf **221** (`p0221-b0014`): Faded ink `<unclear>{</unclear>` in *"…10. { Malvaceae. Rubiaceae. Acant…"*
 - [ ] **Compound Hyphen Spot-Check**: Verify whether the author hyphenates `nomination` (leaf 12), `undesirable` (leaf 15), `onwards` (leaf 17), `rockyserrated` (leaf 46), `countermarch` (leaf 47), `unconnected` (leaf 48), `deepcleft` (leaf 53), `cropproducing` (leaf 60), `siltcharged` (leaf 62), `flatroofed` (leaf 62), `benevolent` (leaf 62), `dustpowdered` (leaf 62), `thenceforward` (leaf 65), `abutting` (leaf 75), `roundness` (leaf 78).
 
@@ -88,7 +90,7 @@ Pick any short section below in the Proofing Studio, compare against the scan, a
 | CHAPTER VI — Ethnology and Caste | `321–386` | 66 | 9 | 0 / 66 |
 | CHAPTER VII — Languages | `387–439` | 53 | 35 | 0 / 53 |
 | CHAPTER VIII — Religions | `440–484` | 45 | 4 | 0 / 45 |
-| CHAPTER IX — Population | `485–537` | 53 | 13 | 0 / 53 |
+| CHAPTER IX — Population | `485–537` | 53 | 9 | 0 / 53 |
 | CHAPTER X — Public Health and Vital Statistics | `538–573` | 36 | 17 | 0 / 36 |
-| INDEX | `574–606` | 33 | 9 | 0 / 33 |
+| INDEX | `574–606` | 33 | 1 | 0 / 33 |
 | MAP OF THE INDIAN EMPIRE | `609–612` | 4 | 0 | 0 / 4 |

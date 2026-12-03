@@ -1,6 +1,6 @@
 # Akshara Public-Domain Digital Library (`akshara-library`)
 
-**67 full scholarly editions · 1308 structured CSV/JSON statistical tables · CC BY 4.0**
+**68 full scholarly editions · 1308 structured CSV/JSON statistical tables · CC BY 4.0**
 
 Every edition in this repository is compiled from camera-original Archive.org JP2 scans with 100% diplomatic orthographic fidelity.
 
@@ -57,12 +57,13 @@ Typeset EPUB 3 (`<book_id>.epub`), Print PDF (`<book_id>.pdf`), and de-blotted `
 | [Modern Religious Movements in India](collections/general-heritage/modern-religious-movements-india/README.md) | John Nicol Farquhar | 1915 | `machine_checked` | 100.0 | 5 |
 | [Musalmans and Money-Lenders in the Punjab](collections/indian-economic-history/musalmans-and-money-lenders/README.md) | Septimus Smet Thorburn | 1886 | `community` | 96.4 | 13 |
 | [Poverty and Un-British Rule in India](collections/indian-economic-history/poverty-and-un-british-rule/README.md) | Dadabhai Naoroji | 1901 | `community` | 71.6 | 169 |
-| [Recent Economic Developments in the Punjab](collections/indian-economic-history/recent-economic-developments-punjab-wilson-1910/README.md) | James Wilson | 1910 | `community` | 88.0 | 15 |
+| [Recent Economic Developments in the Punjab](collections/indian-economic-history/recent-economic-developments-punjab-wilson-1910/README.md) | James Wilson | 1910 | `machine_checked` | 100.0 | 15 |
 | [Report on Past Famines in the Bombay Presidency](collections/indian-economic-history/report-past-famines-bombay-etheridge-1868/README.md) | A. T. Etheridge | 1868 | `community` | 88.5 | 62 |
+| [Romantic Tales from the Panjab, with Indian Nights' Entertainment](collections/general-heritage/romantic-tales-panjab-swynnerton-1908/README.md) | Charles Swynnerton | 1908 | `community` | 97.0 | 0 |
 | [Some Aspects of Indian Commerce and Industry](collections/indian-economic-history/some-aspects-indian-commerce-industry-shirras-1911/README.md) | G. Findlay Shirras | 1911 | `machine_checked` | 100.0 | 2 |
 | [Speeches and Writings of Dadabhai Naoroji](collections/indian-economic-history/speeches-and-writings-naoroji-1918/README.md) | Dadabhai Naoroji | 1918 | `community` | 92.4 | 39 |
 | [Speeches and Writings of Sarojini Naidu](collections/general-heritage/speeches-writings-sarojini-naidu/README.md) | Sarojini Naidu | 1925 | `machine_checked` | 100.0 | 0 |
-| [The Early History of India](collections/general-heritage/early-history-of-india-1924/README.md) | Vincent A. Smith | 1924 | `community` | 84.3 | 15 |
+| [The Early History of India](collections/general-heritage/early-history-of-india-1924/README.md) | Vincent A. Smith | 1924 | `community` | 86.3 | 15 |
 | [The Early History of the Tea Industry in North-East India](collections/indian-economic-history/early-history-tea-industry/README.md) | Harold H. Mann | 1918 | `community` | 97.0 | 3 |
 | [The East India Trade in the XVIIth Century, in Its Political and Economic Aspects](collections/indian-economic-history/east-india-trade-17th-century-khan/README.md) | Shafaat Ahmad Khan | 1923 | `community` | 92.0 | 13 |
 | [The Economic History of India in the Victorian Age](collections/indian-economic-history/economic-history-india-victorian-age-dutt/README.md) | Romesh Chunder Dutt | 1904 | `community` | 98.5 | 74 |
@@ -80,11 +81,11 @@ Typeset EPUB 3 (`<book_id>.epub`), Print PDF (`<book_id>.pdf`), and de-blotted `
 | [The English Factories in India, 1655–1660](collections/indian-economic-history/english-factories-india-1655-1660-vol-10/README.md) | William Foster | 1921 | `community` | 100.0 | 0 |
 | [The English Factories in India, 1661–1664](collections/indian-economic-history/english-factories-india-1661-1664-vol-11/README.md) | William Foster | 1923 | `community` | 97.0 | 0 |
 | [The English Factories in India, 1665–1667](collections/indian-economic-history/english-factories-india-1665-1667-vol-12/README.md) | Sir William Foster | 1925 | `community` | 100.0 | 2 |
-| [The History & Economics of Indian Famines](collections/indian-economic-history/history-and-economics-indian-famines-loveday-1914/README.md) | Alexander Loveday | 1914 | `community` | 85.0 | 9 |
+| [The History & Economics of Indian Famines](collections/indian-economic-history/history-and-economics-indian-famines-loveday-1914/README.md) | Alexander Loveday | 1914 | `machine_checked` | 100.0 | 9 |
 | [The Imperial Gazetteer of India: The Indian Empire, Vol. I — Descriptive](collections/indian-economic-history/imperial-gazetteer-of-india-vol-01-descriptive/README.md) | Great Britain. India Office | 1907 | `community` | 89.0 | 81 |
 | [The Imperial Gazetteer of India: The Indian Empire, Vol. II — Historical](collections/indian-economic-history/imperial-gazetteer-of-india-vol-02-historical/README.md) | Great Britain. India Office | 1908 | `community` | 99.8 | 0 |
-| [The Imperial Gazetteer of India: The Indian Empire, Vol. III — Economic](collections/indian-economic-history/imperial-gazetteer-of-india-vol-03-economic/README.md) | Great Britain. India Office | 1907 | `community` | 84.0 | 96 |
-| [The Imperial Gazetteer of India: The Indian Empire, Vol. IV — Administrative](collections/indian-economic-history/imperial-gazetteer-of-india-vol-04-administrative/README.md) | Great Britain. India Office | 1907 | `community` | 88.0 | 60 |
+| [The Imperial Gazetteer of India: The Indian Empire, Vol. III — Economic](collections/indian-economic-history/imperial-gazetteer-of-india-vol-03-economic/README.md) | Great Britain. India Office | 1907 | `community` | 96.0 | 96 |
+| [The Imperial Gazetteer of India: The Indian Empire, Vol. IV — Administrative](collections/indian-economic-history/imperial-gazetteer-of-india-vol-04-administrative/README.md) | Great Britain. India Office | 1907 | `machine_checked` | 100.0 | 60 |
 | [The Indian Craftsman](collections/general-heritage/the-indian-craftsman/README.md) | Ananda K. Coomaraswamy | 1909 | `machine_checked` | 100.0 | 0 |
 | [The Mughal Administration: Six Lectures](collections/general-heritage/mughal-administration/README.md) | Jadunath Sarkar | 1920 | `machine_checked` | 100.0 | 0 |
 | [The People of India](collections/general-heritage/people-of-india/README.md) | Sir Herbert Hope Risley | 1915 | `machine_checked` | 100.0 | 44 |

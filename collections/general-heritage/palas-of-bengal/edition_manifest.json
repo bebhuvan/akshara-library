@@ -137,7 +137,7 @@
       "machine_checked_ready": false,
       "source_certified_ready": false,
       "critical_blockers": 0,
-      "open_hotspots": 27,
+      "open_hotspots": 19,
       "extracted_page_count": 105,
       "p1_proofed_page_count": 0,
       "reread_page_count": 5,
@@ -154,13 +154,13 @@
       ],
       "human_verified_pages": [],
       "stale_proof_page_count": 0,
-      "provenance_statement": "Automated reading (27 open review items); 5 of 105 pages had flagged passages re-read against the scan; no pages yet checked by a person."
+      "provenance_statement": "Automated reading (19 open review items); 5 of 105 pages had flagged passages re-read against the scan; no pages yet checked by a person."
     },
     "validation_summary": {
       "critical": 0,
-      "review": 27,
-      "informational": 22,
-      "total": 49
+      "review": 19,
+      "informational": 20,
+      "total": 39
     },
     "corrections": {
       "applied": 139,
@@ -1188,24 +1188,6 @@
         "block_id": "p0030-b0005"
       },
       {
-        "page_number": 31,
-        "severity": "review",
-        "category": "orthographic_diacritic_drift",
-        "message": "Token 'Sahitya' appears without diacritics here, whereas this volume consistently prints 'Sāhitya' (4 occurrences).",
-        "expected_action": "Check scan to see whether diacritics were printed or dropped by the model.",
-        "validator": "orthographic_drift",
-        "block_id": "p0031-b0007"
-      },
-      {
-        "page_number": 31,
-        "severity": "review",
-        "category": "orthographic_diacritic_drift",
-        "message": "Token 'Patrika' appears without diacritics here, whereas this volume consistently prints 'Patrikā' (3 occurrences).",
-        "expected_action": "Check scan to see whether diacritics were printed or dropped by the model.",
-        "validator": "orthographic_drift",
-        "block_id": "p0031-b0007"
-      },
-      {
         "page_number": 32,
         "severity": "review",
         "category": "orthographic_diacritic_drift",
@@ -1249,15 +1231,6 @@
         "expected_action": "Check scan to see whether diacritics were printed or dropped by the model.",
         "validator": "orthographic_drift",
         "block_id": "p0043-b0007"
-      },
-      {
-        "page_number": 62,
-        "severity": "review",
-        "category": "orthographic_diacritic_drift",
-        "message": "Token 'Ramapala' appears without diacritics here, whereas this volume consistently prints 'Rāmapāla' (105 occurrences).",
-        "expected_action": "Check scan to see whether diacritics were printed or dropped by the model.",
-        "validator": "orthographic_drift",
-        "block_id": "p0062-b0013"
       },
       {
         "page_number": 65,
@@ -1314,24 +1287,6 @@
         "block_id": "p0076-b0004"
       },
       {
-        "page_number": 86,
-        "severity": "review",
-        "category": "orthographic_diacritic_drift",
-        "message": "Token 'Ramacarita' appears without diacritics here, whereas this volume consistently prints 'Rāmacarita' (27 occurrences).",
-        "expected_action": "Check scan to see whether diacritics were printed or dropped by the model.",
-        "validator": "orthographic_drift",
-        "block_id": "p0086-b0016"
-      },
-      {
-        "page_number": 86,
-        "severity": "review",
-        "category": "orthographic_diacritic_drift",
-        "message": "Token 'Sandhyakara' appears without diacritics here, whereas this volume consistently prints 'Sandhyākara' (6 occurrences).",
-        "expected_action": "Check scan to see whether diacritics were printed or dropped by the model.",
-        "validator": "orthographic_drift",
-        "block_id": "p0086-b0016"
-      },
-      {
         "page_number": 105,
         "severity": "review",
         "category": "unclear_ink_span",
@@ -1357,33 +1312,6 @@
         "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
         "validator": "unclear_detector",
         "block_id": "p0105-b0007"
-      },
-      {
-        "page_number": 117,
-        "severity": "review",
-        "category": "orthographic_diacritic_drift",
-        "message": "Token 'Kambojas' appears without diacritics here, whereas this volume consistently prints 'Kāmbojas' (8 occurrences).",
-        "expected_action": "Check scan to see whether diacritics were printed or dropped by the model.",
-        "validator": "orthographic_drift",
-        "block_id": "p0117-b0074"
-      },
-      {
-        "page_number": 118,
-        "severity": "review",
-        "category": "orthographic_diacritic_drift",
-        "message": "Token 'Umapati' appears without diacritics here, whereas this volume consistently prints 'Umāpati' (4 occurrences).",
-        "expected_action": "Check scan to see whether diacritics were printed or dropped by the model.",
-        "validator": "orthographic_drift",
-        "block_id": "p0118-b0052"
-      },
-      {
-        "page_number": 120,
-        "severity": "review",
-        "category": "orthographic_diacritic_drift",
-        "message": "Token 'Devagrama' appears without diacritics here, whereas this volume consistently prints 'Devagrāma' (7 occurrences).",
-        "expected_action": "Check scan to see whether diacritics were printed or dropped by the model.",
-        "validator": "orthographic_drift",
-        "block_id": "p0120-b0005"
       },
       {
         "page_number": 19,
@@ -1555,24 +1483,6 @@
         "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
         "validator": "rare_characters",
         "block_id": "p0122-b0004"
-      },
-      {
-        "page_number": 122,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Ramacarita' appears without diacritics here, whereas this volume consistently prints 'Rāmacarita' (27 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0122-b0016"
-      },
-      {
-        "page_number": 122,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Sandhyakara' appears without diacritics here, whereas this volume consistently prints 'Sandhyākara' (6 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0122-b0016"
       },
       {
         "page_number": 122,

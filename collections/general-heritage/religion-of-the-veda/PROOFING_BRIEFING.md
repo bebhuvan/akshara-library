@@ -39,7 +39,6 @@ Welcome! You do **not** need to read all 322 leaves from start to finish to make
 
 - [ ] Leaf **16**: Page 16 extracted 0 alphabetic chars vs. 597 in the embedded OCR witness (0%).
 - [ ] Leaf **17**: Page 17 extracted 0 alphabetic chars vs. 687 in the embedded OCR witness (0%).
-- [ ] Leaf **21**: Token 'Brahmana' appears without diacritics here, whereas this volume consistently prints 'Brāhmaṇa' (29 occurrences).
 - [ ] Leaf **45**: 'ἶ' (U+1F36 GREEK SMALL LETTER IOTA WITH PSILI AND PERISPOMENI) appears only 2 time(s) in this book, here in '(F)οἶδα,'.
 - [ ] Leaf **52**: 'ï' (U+00EF LATIN SMALL LETTER I WITH DIAERESIS) appears only 2 time(s) in this book, here in 'naïveté'.
 - [ ] Leaf **70**: 'ṣ' (U+1E63 LATIN SMALL LETTER S WITH DOT BELOW) appears only 2 time(s) in this book, here in '[rohiṇīṣ]—in'.
@@ -62,6 +61,7 @@ Welcome! You do **not** need to read all 322 leaves from start to finish to make
 - [ ] Leaf **137**: 'ἅ' (U+1F05 GREEK SMALL LETTER ALPHA WITH DASIA AND OXIA) appears only 1 time(s) in this book, here in 'ἅζομαι,'.
 - [ ] Leaf **138**: 'ῦ' (U+1FE6 GREEK SMALL LETTER UPSILON WITH PERISPOMENI) appears only 2 time(s) in this book, here in '(Διὸσκοῦροι),'.
 - [ ] Leaf **138**: 'Γ' (U+0393 GREEK CAPITAL LETTER GAMMA) appears only 2 time(s) in this book, here in 'Γῆν,'.
+- [ ] Leaf **138**: 'ζ' (U+03B6 GREEK SMALL LETTER ZETA) appears only 2 time(s) in this book, here in 'νομίζοντες'.
 - [ ] **Compound Hyphen Spot-Check**: Verify whether the author hyphenates `amplification` (leaf 13), `Columbia` (leaf 19), `chromophotographic` (leaf 21), `ascetiism` (leaf 27), `supply` (leaf 31), `corrosive` (leaf 33), `cultivators` (leaf 35), `emancipated` (leaf 36), `latitudinarian` (leaf 36), `burning` (leaf 37), `frenzying` (leaf 37), `Artaphernes` (leaf 40), `artaof` (leaf 40), `Palestine` (leaf 42), `Drangiana` (leaf 42).
 
 ---
@@ -74,7 +74,7 @@ Pick any short section below in the Proofing Studio, compare against the scan, a
 | :--- | :---: | ---: | ---: | ---: |
 | Frontmatter | `10–12` | 3 | 0 | 0 / 3 |
 | Preface | `13–14` | 2 | 0 | 0 / 2 |
-| Announcement | `15–21` | 7 | 3 | 0 / 7 |
+| Announcement | `15–21` | 7 | 2 | 0 / 7 |
 | Contents | `23–27` | 5 | 0 | 0 / 5 |
 | Lecture I.—India the Land of Religions.—The Veda | `29–87` | 59 | 4 | 0 / 59 |
 | Lecture II.—The Hieratic Religion.—The Pantheon of the Ved | `88–126` | 39 | 9 | 0 / 39 |

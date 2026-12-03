@@ -34,9 +34,9 @@
     "table_ragged_columns": 2,
     "table_collapsed_rows": 2,
     "rare_character": 36,
-    "orthographic_compositor_variant": 30,
+    "orthographic_compositor_variant": 22,
     "footnote_compositor_variant": 1,
-    "table_compositor_arithmetic_variant": 24,
+    "table_compositor_arithmetic_variant": 20,
     "table_blind_total_confirmed": 1
   },
   "human_proof_coverage": 0.0,

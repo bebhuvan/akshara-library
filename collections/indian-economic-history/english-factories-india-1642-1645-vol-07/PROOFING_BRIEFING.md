@@ -51,15 +51,12 @@ Welcome! You do **not** need to read all 381 leaves from start to finish to make
 - [ ] Leaf **101**: 'Ī' (U+012A LATIN CAPITAL LETTER I WITH MACRON) appears only 1 time(s) in this book, here in '[BENĪ'.
 - [ ] Leaf **188**: Token 'Mahmud' appears without diacritics here, whereas this volume consistently prints 'Mahmūd' (13 occurrences).
 - [ ] Leaf **211**: 'ṭ' (U+1E6D LATIN SMALL LETTER T WITH DOT BELOW) appears only 1 time(s) in this book, here in 'upaleṭa,'.
-- [ ] Leaf **213**: Token 'Mahmud' appears without diacritics here, whereas this volume consistently prints 'Mahmūd' (13 occurrences).
 - [ ] Leaf **214**: Token 'Itimad' appears without diacritics here, whereas this volume consistently prints 'Itimād' (13 occurrences).
 - [ ] Leaf **296**: Token 'Raybag' appears without diacritics here, whereas this volume consistently prints 'Rāybāg' (11 occurrences).
 - [ ] Leaf **299**: Token 'Raybag' appears without diacritics here, whereas this volume consistently prints 'Rāybāg' (11 occurrences).
 - [ ] Leaf **299**: Token 'Raybag' appears without diacritics here, whereas this volume consistently prints 'Rāybāg' (11 occurrences).
 - [ ] Leaf **319**: Page 319 has inline note callout(s) ['1', '2', '3'] vs. labelled footnote(s) ['1', '2'].
-- [ ] Leaf **328**: Token 'Mahmud' appears without diacritics here, whereas this volume consistently prints 'Mahmūd' (13 occurrences).
 - [ ] Leaf **342**: 'Ã' (U+00C3 LATIN CAPITAL LETTER A WITH TILDE) appears only 1 time(s) in this book, here in 'JOÃO'.
-- [ ] Leaf **360**: Token 'Shahbandar' appears without diacritics here, whereas this volume consistently prints 'Shāhbandar' (14 occurrences).
 - [ ] Leaf **362**: 'ó' (U+00F3 LATIN SMALL LETTER O WITH ACUTE) appears only 2 time(s) in this book, here in 'Mór,'.
 - [ ] Leaf **382**: 'Ś' (U+015A LATIN CAPITAL LETTER S WITH ACUTE) appears only 1 time(s) in this book, here in 'Śrī'.
 - [ ] Leaf **110** (`p0110-b0004`): Faded ink `<unclear>4</unclear>` in *"…ESIDENT AT SURAT], NOVEMBER 4/14, 1642 (O.C. 1798).…"*
@@ -78,7 +75,7 @@ Pick any short section below in the Proofing Studio, compare against the scan, a
 | INTRODUCTION | `11–43` | 33 | 0 | 0 / 33 |
 | The English Factories in India, 1642 | `45–121` | 77 | 3 | 0 / 77 |
 | The English Factories in India, 1643 | `121–176` | 56 | 0 | 0 / 56 |
-| The English Factories in India, 1644 | `176–271` | 96 | 4 | 0 / 96 |
-| The English Factories in India, 1645 | `271–357` | 87 | 6 | 0 / 87 |
-| INDEX | `358–383` | 26 | 3 | 0 / 26 |
+| The English Factories in India, 1644 | `176–271` | 96 | 3 | 0 / 96 |
+| The English Factories in India, 1645 | `271–357` | 87 | 5 | 0 / 87 |
+| INDEX | `358–383` | 26 | 2 | 0 / 26 |
 | CORRIGENDA | `383–388` | 4 | 0 | 0 / 4 |

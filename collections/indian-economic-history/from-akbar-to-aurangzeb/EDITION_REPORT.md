@@ -40,7 +40,7 @@
 ## 3. High-Attention Verification Signals
 
 - **Sideways Broadside Leaves Auto-Rotated**: `22, 39`
-- **Surgical Table Adjudications (`gemini-4-argon` / complex rescue)**:
+- **Surgical Table Adjudications (`gemini-4-neon` / complex rescue)**:
   - Leaf `151` (`gemini-4-argon`): accepted=`True`, mismatches `1` -> `1`
   - Leaf `285` (`gemini-4-argon`): accepted=`True`, mismatches `4` -> `4`
 - **450-DPI Blind Totals Strip Disagreements (`1`)**:

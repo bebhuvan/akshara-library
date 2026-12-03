@@ -27,8 +27,8 @@ This digital edition was produced by transcribing a scanned copy of the original
 
 Rather than pretend machine transcription is infallible, here is what our validators still flag:
 
-- **5 finding(s) across 3 leaf(s)** (pp. 92, 121, 162): table compositor arithmetic variant.
 - **5 finding(s) across 5 leaf(s)** (pp. 123, 155, 156, 157, 158): table blind total confirmed.
+- **3 finding(s) across 2 leaf(s)** (pp. 92, 121): table compositor arithmetic variant.
 - **2 finding(s) across 2 leaf(s)** (pp. 40, 71): rare character.
 
 If you spot an error, the scan identified above is the final authority. We would rather be corrected than merely trusted.

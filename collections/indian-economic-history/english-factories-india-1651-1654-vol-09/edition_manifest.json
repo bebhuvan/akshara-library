@@ -154,8 +154,8 @@
     "validation_summary": {
       "critical": 0,
       "review": 0,
-      "informational": 13,
-      "total": 13
+      "informational": 12,
+      "total": 12
     },
     "corrections": {
       "applied": 9,
@@ -298,15 +298,6 @@
         "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
         "validator": "rare_characters",
         "block_id": "p0264-b0007"
-      },
-      {
-        "page_number": 283,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Thome' appears without diacritics here, whereas this volume consistently prints 'Thomé' (21 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0283-b0003"
       },
       {
         "page_number": 285,

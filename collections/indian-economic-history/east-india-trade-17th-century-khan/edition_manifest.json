@@ -74,7 +74,7 @@
         "id": "tables:arithmetic",
         "axis": "provenance",
         "label": "Tables: 9/9 Arithmetic-Checked",
-        "detail": "9 of 9 tables pass arithmetic & column checks; 4 printed compositor discrepancy(ies) confirmed on scan"
+        "detail": "9 of 9 tables pass arithmetic & column checks; 1 printed compositor discrepancy(ies) confirmed on scan"
       }
     ],
     "diplomatic_and_script_tags": [
@@ -163,8 +163,8 @@
     "validation_summary": {
       "critical": 0,
       "review": 3,
-      "informational": 7,
-      "total": 10
+      "informational": 4,
+      "total": 7
     },
     "corrections": {
       "applied": 13,
@@ -319,33 +319,6 @@
         "block_id": "p0149-b0007"
       },
       {
-        "page_number": 180,
-        "severity": "informational",
-        "category": "table_compositor_arithmetic_variant",
-        "message": "Column 2 states total 1165311 but its 7 contributing cells sum to 1165309 (difference -2).",
-        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
-        "validator": "table_arithmetic",
-        "block_id": "p0180-b0013"
-      },
-      {
-        "page_number": 180,
-        "severity": "informational",
-        "category": "table_compositor_arithmetic_variant",
-        "message": "Column 3 states total 16 but its 7 contributing cells sum to 52 (difference 36).",
-        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
-        "validator": "table_arithmetic",
-        "block_id": "p0180-b0013"
-      },
-      {
-        "page_number": 180,
-        "severity": "informational",
-        "category": "table_compositor_arithmetic_variant",
-        "message": "Column 4 states total 6 but its 7 contributing cells sum to 54 (difference 48).",
-        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
-        "validator": "table_arithmetic",
-        "block_id": "p0180-b0013"
-      },
-      {
         "page_number": 190,
         "severity": "informational",
         "category": "rare_character",
@@ -391,7 +364,7 @@
           "id": "tables:arithmetic",
           "axis": "provenance",
           "label": "Tables: 9/9 Arithmetic-Checked",
-          "detail": "9 of 9 tables pass arithmetic & column checks; 4 printed compositor discrepancy(ies) confirmed on scan"
+          "detail": "9 of 9 tables pass arithmetic & column checks; 1 printed compositor discrepancy(ies) confirmed on scan"
         }
       ],
       "diplomatic_and_script_tags": [

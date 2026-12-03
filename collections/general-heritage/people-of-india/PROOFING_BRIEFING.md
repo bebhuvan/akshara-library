@@ -46,7 +46,6 @@ Welcome! You do **not** need to read all 576 leaves from start to finish to make
 
 - [ ] Leaf **14**: Token 'Charan' appears without diacritics here, whereas this volume consistently prints 'Chāran' (3 occurrences).
 - [ ] Leaf **26**: Token 'Bhandarkar' appears without diacritics here, whereas this volume consistently prints 'Bhandārkar' (3 occurrences).
-- [ ] Leaf **32**: Token 'Sabha' appears without diacritics here, whereas this volume consistently prints 'Sabhā' (6 occurrences).
 - [ ] Leaf **43**: 'θ' (U+03B8 GREEK SMALL LETTER THETA) appears only 2 time(s) in this book, here in 'θάλασσά'.
 - [ ] Leaf **43**: 'ξ' (U+03BE GREEK SMALL LETTER XI) appears only 1 time(s) in this book, here in 'μεταξύ,'.
 - [ ] Leaf **43**: 'χ' (U+03C7 GREEK SMALL LETTER CHI) appears only 1 time(s) in this book, here in 'ἠχήεσσα'.
@@ -69,6 +68,7 @@ Welcome! You do **not** need to read all 576 leaves from start to finish to make
 - [ ] Leaf **104**: 'η' (U+03B7 GREEK SMALL LETTER ETA) appears only 1 time(s) in this book, here in 'φρήτρη'.
 - [ ] Leaf **104**: 'ύ' (U+03CD GREEK SMALL LETTER UPSILON WITH TONOS) appears only 2 time(s) in this book, here in 'φύλοις.'.
 - [ ] Leaf **104**: 'ἀ' (U+1F00 GREEK SMALL LETTER ALPHA WITH PSILI) appears only 2 time(s) in this book, here in 'ἀρήγῃ,'.
+- [ ] Leaf **104**: 'ἄ' (U+1F04 GREEK SMALL LETTER ALPHA WITH PSILI AND OXIA) appears only 1 time(s) in this book, here in 'ἄνδρας'.
 - [ ] Leaf **13** (`p0013-b0002`): Faded ink `<unclear>a mosaic of</unclear>` in *"…ly fashion. It is, in fact, a mosaic of proverbs, selected from the…"*
 - [ ] Leaf **171** (`p0171-b0006`): Faded ink `<unclear>n</unclear>` in *"…change and political or eco-nomic revolution. Such prover…"*
 - [ ] Leaf **171** (`p0171-b0006`): Faded ink `<unclear>e</unclear>` in *"…e based on universal experi-ence and embody the common-se…"*
@@ -103,14 +103,14 @@ Pick any short section below in the Proofing Studio, compare against the scan, a
 | Preface to the First Edition | `13–14` | 2 | 1 | 0 / 2 |
 | Preface to the New Edition | `15–16` | 2 | 0 | 0 / 2 |
 | Introduction | `17–27` | 11 | 1 | 0 / 11 |
-| Contents | `29–34` | 6 | 1 | 0 / 6 |
+| Contents | `29–34` | 6 | 0 | 0 / 6 |
 | List of Illustrations | `35–36` | 2 | 0 | 0 / 2 |
 | Bibliography of the Anthropological Writings of Sir H. H.  | `37–40` | 3 | 0 | 0 / 3 |
 | Chapter I: The Physical Types | `43–103` | 61 | 18 | 0 / 61 |
-| Chapter II: Social Types | `104–169` | 66 | 19 | 0 / 66 |
+| Chapter II: Social Types | `104–169` | 66 | 17 | 0 / 66 |
 | Chapter III: Caste in Proverbs and Popular Sayings | `170–195` | 26 | 5 | 0 / 26 |
 | Chapter IV: Caste and Marriage | `196–257` | 62 | 4 | 0 / 62 |
-| Chapter V: Caste and Religion | `258–298` | 41 | 9 | 0 / 41 |
+| Chapter V: Caste and Religion | `258–298` | 41 | 7 | 0 / 41 |
 | Chapter VI: The Origin of Caste | `299–319` | 21 | 6 | 0 / 21 |
 | Chapter VII: Caste and Nationality | `320–343` | 24 | 0 | 0 / 24 |
 | Appendix I: Proverbs Relating to Caste | `345–375` | 30 | 0 | 0 / 30 |
@@ -120,6 +120,6 @@ Pick any short section below in the Proofing Studio, compare against the scan, a
 | Appendix V: Modern Theories of Caste | `471–486` | 16 | 10 | 0 / 16 |
 | Appendix VI: Kulin Polygamy | `487–504` | 18 | 5 | 0 / 18 |
 | Appendix VII: The Santal and Munda Tribes | `505–518` | 14 | 4 | 0 / 14 |
-| Index | `519–536` | 18 | 10 | 0 / 18 |
+| Index | `519–536` | 18 | 2 | 0 / 18 |
 | Plates I–XXXV: Ethnographic Illustrations | `538–675` | 62 | 1 | 0 / 62 |
 | Ethnological Map of India | `677–682` | 3 | 0 | 0 / 3 |

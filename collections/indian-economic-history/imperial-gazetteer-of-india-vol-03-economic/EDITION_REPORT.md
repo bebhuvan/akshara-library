@@ -1,7 +1,7 @@
 # Edition Verification & Run Audit — *The Imperial Gazetteer of India: The Indian Empire, Vol. III — Economic*
 
 - **Book ID**: `imperial-gazetteer-of-india-vol-03-economic` | **Run ID**: `g38-batch-v1` | **Collection**: `indian-economic-history`
-- **Edition Tier**: **`community`** | **Rubric Score**: **`84.0 / 100`** (`community`)
+- **Edition Tier**: **`community`** | **Rubric Score**: **`96.0 / 100`** (`community`)
 - **Reader**: Read by gemini-3.8-flash on 561 of 561 pages. Declared reader profile: english_prose (new readings use gemini-3.8-flash, with the book spelling note on prose pages).
 - **Pages**: `561` extracted, `5` blank/tissue, `0` failed (of `566` PDF leaves)
 - **Tracked API Spend**: **`$4.4444`** (`72.0%` cached input tokens: `5,170,465` / `7,181,804` in, `1,467,820` out, `194` thoughts)
@@ -14,7 +14,7 @@
 | :--- | ---: | :--- |
 | **1. Structural & Page Completeness** | **25.0 / 25.0** | Clean (0 deductions) |
 | **2. Scholarly Apparatus & Continuation** | **25.0 / 25.0** | Clean (0 deductions) |
-| **3. Tabular & Numerical Accuracy** | **9.0 / 25.0** | -12.0: 8 column total arithmetic mismatch(es); -4.0: 1 collapsed/jammed table row warning(s) |
+| **3. Tabular & Numerical Accuracy** | **21.0 / 25.0** | -4.0: 1 collapsed/jammed table row warning(s) |
 | **4. Orthographic, Script & Diacritics** | **25.0 / 25.0** | Clean (0 deductions) |
 
 ### Recommended Operator Next Actions

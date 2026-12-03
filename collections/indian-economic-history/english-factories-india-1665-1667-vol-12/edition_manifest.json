@@ -164,8 +164,8 @@
     "validation_summary": {
       "critical": 0,
       "review": 1,
-      "informational": 17,
-      "total": 18
+      "informational": 16,
+      "total": 17
     },
     "corrections": {
       "applied": 21,
@@ -455,15 +455,6 @@
         "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
         "validator": "rare_characters",
         "block_id": "p0360-b0056"
-      },
-      {
-        "page_number": 361,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Neknam' appears without diacritics here, whereas this volume consistently prints 'Neknām' (11 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0361-b0034"
       },
       {
         "page_number": 362,

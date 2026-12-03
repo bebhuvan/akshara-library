@@ -1,7 +1,7 @@
 # Edition Verification & Run Audit — *The History & Economics of Indian Famines*
 
 - **Book ID**: `history-and-economics-indian-famines-loveday-1914` | **Run ID**: `g38-batch-v1` | **Collection**: `indian-economic-history`
-- **Edition Tier**: **`community`** | **Rubric Score**: **`85.0 / 100`** (`community`)
+- **Edition Tier**: **`machine_checked`** | **Rubric Score**: **`100.0 / 100`** (`machine_checked`)
 - **Reader**: Read by gemini-3.8-flash on 177 of 177 pages. Declared reader profile: english_prose (new readings use gemini-3.8-flash, with the book spelling note on prose pages).
 - **Pages**: `177` extracted, `7` blank/tissue, `0` failed (of `184` PDF leaves)
 - **Tracked API Spend**: **`$0.6352`** (`75.0%` cached input tokens: `1,401,132` / `1,867,675` in, `217,465` out, `0` thoughts)
@@ -13,12 +13,12 @@
 | Pillar | Score | Deductions |
 | :--- | ---: | :--- |
 | **1. Structural & Page Completeness** | **25.0 / 25.0** | Clean (0 deductions) |
-| **2. Scholarly Apparatus & Continuation** | **10.0 / 25.0** | -15.0: 38 unresolved footnote callout/body mismatch(es) |
+| **2. Scholarly Apparatus & Continuation** | **25.0 / 25.0** | Clean (0 deductions) |
 | **3. Tabular & Numerical Accuracy** | **25.0 / 25.0** | Clean (0 deductions) |
 | **4. Orthographic, Script & Diacritics** | **25.0 / 25.0** | Clean (0 deductions) |
 
 ### Recommended Operator Next Actions
-- Resolve 38 unmatched footnote marker(s) via anchor-matched corrections.
+- Ready to ship as Machine-Checked Edition (no open validator hotspots; 19.8% of pages re-read; 0.0% verified by a person toward Source-Certified).
 
 ---
 

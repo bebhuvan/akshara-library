@@ -49,7 +49,6 @@ Welcome! You do **not** need to read all 386 leaves from start to finish to make
 ## Mission 3 — Faded Ink (`<unclear>`), Diacritics & Hyphenation
 
 - [ ] Leaf **178**: 'œ' (U+0153 LATIN SMALL LIGATURE OE) appears only 1 time(s) in this book, here in 'manœuvres'.
-- [ ] Leaf **218**: Token 'Mardan' appears without diacritics here, whereas this volume consistently prints 'Mardān' (4 occurrences).
 - [ ] Leaf **221**: Token 'Diwan' appears without diacritics here, whereas this volume consistently prints 'Dīwān' (5 occurrences).
 - [ ] Leaf **273**: 'ū' (U+016B LATIN SMALL LETTER U WITH MACRON) appears only 2 time(s) in this book, here in 'Mūsa],'.
 - [ ] Leaf **366**: 'Ā' (U+0100 LATIN CAPITAL LETTER A WITH MACRON) appears only 2 time(s) in this book, here in 'Āīn-i'.
@@ -77,7 +76,7 @@ Pick any short section below in the Proofing Studio, compare against the scan, a
 | CHAPTER III: Changes in the Foreign Commerce of India | `74–112` | 39 | 0 | 0 / 39 |
 | CHAPTER IV: The Establishment of New Markets in Western Eu | `113–166` | 54 | 1 | 0 / 54 |
 | CHAPTER V: The Course of Indian Markets | `167–209` | 43 | 1 | 0 / 43 |
-| CHAPTER VI: Production and Consumption | `210–226` | 17 | 2 | 0 / 17 |
+| CHAPTER VI: Production and Consumption | `210–226` | 17 | 1 | 0 / 17 |
 | CHAPTER VII: The Economic Results of Famine | `227–241` | 15 | 0 | 0 / 15 |
 | CHAPTER VIII: The Economic Influence of the Administration | `242–289` | 48 | 1 | 0 / 48 |
 | CHAPTER IX: The System of Taxation | `290–318` | 29 | 0 | 0 / 29 |

@@ -74,7 +74,7 @@
         "id": "tables:arithmetic",
         "axis": "provenance",
         "label": "Tables: 2/2 Arithmetic-Checked",
-        "detail": "2 of 2 tables pass arithmetic & column checks; 3 printed compositor discrepancy(ies) confirmed on scan"
+        "detail": "2 of 2 tables pass arithmetic & column checks; 1 printed compositor discrepancy(ies) confirmed on scan"
       }
     ],
     "diplomatic_and_script_tags": [
@@ -153,8 +153,8 @@
     "validation_summary": {
       "critical": 0,
       "review": 0,
-      "informational": 9,
-      "total": 9
+      "informational": 7,
+      "total": 7
     },
     "corrections": {
       "applied": 31,
@@ -384,25 +384,7 @@
         "page_number": 313,
         "severity": "informational",
         "category": "table_compositor_arithmetic_variant",
-        "message": "Column 2 states total 185589 but its 22 contributing cells sum to 557764 (difference 372175).",
-        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
-        "validator": "table_arithmetic",
-        "block_id": "p0313-b0033"
-      },
-      {
-        "page_number": 313,
-        "severity": "informational",
-        "category": "table_compositor_arithmetic_variant",
-        "message": "Column 3 states total 7 but its 22 contributing cells sum to 71 (difference 64).",
-        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
-        "validator": "table_arithmetic",
-        "block_id": "p0313-b0033"
-      },
-      {
-        "page_number": 313,
-        "severity": "informational",
-        "category": "table_compositor_arithmetic_variant",
-        "message": "Column 4 states total 0 but its 22 contributing cells sum to 24 (difference 24).",
+        "message": "Compound GBP_s_d columns 2..4 state a total of £ 185589-7-0, but the 13 contributing rows sum to £ 186588-19-0.",
         "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
         "validator": "table_arithmetic",
         "block_id": "p0313-b0033"
@@ -498,7 +480,7 @@
           "id": "tables:arithmetic",
           "axis": "provenance",
           "label": "Tables: 2/2 Arithmetic-Checked",
-          "detail": "2 of 2 tables pass arithmetic & column checks; 3 printed compositor discrepancy(ies) confirmed on scan"
+          "detail": "2 of 2 tables pass arithmetic & column checks; 1 printed compositor discrepancy(ies) confirmed on scan"
         }
       ],
       "diplomatic_and_script_tags": [

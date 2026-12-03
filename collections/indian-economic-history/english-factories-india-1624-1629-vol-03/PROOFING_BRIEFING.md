@@ -52,10 +52,7 @@ Welcome! You do **not** need to read all 442 leaves from start to finish to make
 
 - [ ] Leaf **64**: Page 64: the reader's output held invisible control characters, which were removed.
 - [ ] Leaf **76**: Token 'Shiraz' appears without diacritics here, whereas this volume consistently prints 'Shīrāz' (11 occurrences).
-- [ ] Leaf **76**: Token 'Shiraz' appears without diacritics here, whereas this volume consistently prints 'Shīrāz' (11 occurrences).
 - [ ] Leaf **100**: 'œ' (U+0153 LATIN SMALL LIGATURE OE) appears only 1 time(s) in this book, here in 'manœuvring.'.
-- [ ] Leaf **147**: Token 'Nadir' appears without diacritics here, whereas this volume consistently prints 'Nādir' (3 occurrences).
-- [ ] Leaf **147**: Token 'Zaman' appears without diacritics here, whereas this volume consistently prints 'Zamān' (9 occurrences).
 - [ ] Leaf **150**: Token 'Kashmir' appears without diacritics here, whereas this volume consistently prints 'Kashmīr' (6 occurrences).
 - [ ] Leaf **152**: Block p0152-b0003 is classified as a heading (241 chars) but contains multi-sentence body prose; compiler will demote to paragraph.
 - [ ] Leaf **210**: Page 210 has inline note callout(s) [] vs. labelled footnote(s) ['1'].
@@ -64,13 +61,11 @@ Welcome! You do **not** need to read all 442 leaves from start to finish to make
 - [ ] Leaf **296**: Token 'Abbas' appears without diacritics here, whereas this volume consistently prints 'Abbās' (12 occurrences).
 - [ ] Leaf **327**: Token 'Mirza' appears without diacritics here, whereas this volume consistently prints 'Mīrzā' (25 occurrences).
 - [ ] Leaf **328**: Block p0328-b0009 is classified as a heading (235 chars) but contains multi-sentence body prose; compiler will demote to paragraph.
-- [ ] Leaf **329**: Token 'Mirza' appears without diacritics here, whereas this volume consistently prints 'Mīrzā' (25 occurrences).
 - [ ] Leaf **331**: Block p0331-b0006 is classified as a heading (232 chars) but contains multi-sentence body prose; compiler will demote to paragraph.
 - [ ] Leaf **382**: Token 'Daman' appears without diacritics here, whereas this volume consistently prints 'Damān' (23 occurrences).
 - [ ] Leaf **397**: Token 'Thome' appears without diacritics here, whereas this volume consistently prints 'Thomé' (5 occurrences).
 - [ ] Leaf **405**: 'ï' (U+00EF LATIN SMALL LETTER I WITH DIAERESIS) appears only 2 time(s) in this book, here in '[Taïz],'.
 - [ ] Leaf **421**: 'º' (U+00BA MASCULINE ORDINAL INDICATOR) appears only 1 time(s) in this book, here in '‘Canº,’'.
-- [ ] Leaf **431**: Token 'Razzaq' appears without diacritics here, whereas this volume consistently prints 'Razzāq' (3 occurrences).
 - [ ] Leaf **433**: 'Ō' (U+014C LATIN CAPITAL LETTER O WITH MACRON) appears only 1 time(s) in this book, here in 'Ōlai,'.
 - [ ] Leaf **440**: 'ï' (U+00EF LATIN SMALL LETTER I WITH DIAERESIS) appears only 2 time(s) in this book, here in 'Taïz,'.
 - [ ] **Compound Hyphen Spot-Check**: Verify whether the author hyphenates `indignity` (leaf 12), `dismayed` (leaf 16), `commissioners` (leaf 27), `deputation` (leaf 31), `facilities` (leaf 34), `abstention` (leaf 43), `constructed` (leaf 53), `Masulapatan` (leaf 57), `communication` (leaf 58), `bricklayers` (leaf 64), `cacaroches` (leaf 67), `whomsoever` (leaf 84), `unaccessable` (leaf 90), `independently` (leaf 100), `severally` (leaf 100).
@@ -86,10 +81,10 @@ Pick any short section below in the Proofing Studio, compare against the scan, a
 | Frontmatter | `1–8` | 5 | 0 | 0 / 5 |
 | PREFACE | `9–10` | 2 | 0 | 0 / 2 |
 | INTRODUCTION | `11–54` | 44 | 0 | 0 / 44 |
-| The English Factories in India, 1624 | `55–94` | 40 | 3 | 0 / 40 |
-| The English Factories in India, 1625 | `95–170` | 76 | 5 | 0 / 76 |
+| The English Factories in India, 1624 | `55–94` | 40 | 2 | 0 / 40 |
+| The English Factories in India, 1625 | `95–170` | 76 | 3 | 0 / 76 |
 | The English Factories in India, 1626 | `170–222` | 53 | 1 | 0 / 53 |
 | The English Factories in India, 1627 | `222–244` | 23 | 1 | 0 / 23 |
-| The English Factories in India, 1628 | `244–369` | 126 | 6 | 0 / 126 |
+| The English Factories in India, 1628 | `244–369` | 126 | 5 | 0 / 126 |
 | The English Factories in India, 1629 | `369–416` | 48 | 3 | 0 / 48 |
-| INDEX | `417–446` | 29 | 4 | 0 / 29 |
+| INDEX | `417–446` | 29 | 3 | 0 / 29 |

@@ -61,8 +61,8 @@
       {
         "id": "audit:scan_triage",
         "axis": "provenance",
-        "label": "Scan-Triaged: 24 fixes · 8 pp. checked",
-        "detail": "24 anchored emendation(s) applied; 8 machine re-read / scan-check page(s) in proof_ledger.json"
+        "label": "Scan-Triaged: 24 fixes · 9 pp. checked",
+        "detail": "24 anchored emendation(s) applied; 9 machine re-read / scan-check page(s) in proof_ledger.json"
       },
       {
         "id": "human:0pct",
@@ -74,7 +74,7 @@
         "id": "tables:arithmetic",
         "axis": "provenance",
         "label": "Tables: 10/10 Arithmetic-Checked",
-        "detail": "10 of 10 tables pass arithmetic & column checks; 23 printed compositor discrepancy(ies) confirmed on scan"
+        "detail": "10 of 10 tables pass arithmetic & column checks; 16 printed compositor discrepancy(ies) confirmed on scan"
       }
     ],
     "diplomatic_and_script_tags": [
@@ -137,8 +137,8 @@
       "open_hotspots": 1,
       "extracted_page_count": 466,
       "p1_proofed_page_count": 0,
-      "reread_page_count": 8,
-      "machine_reread_page_count": 8,
+      "reread_page_count": 9,
+      "machine_reread_page_count": 9,
       "human_verified_page_count": 0,
       "two_person_verified_page_count": 0,
       "unevidenced_stamp_count": 0,
@@ -150,17 +150,18 @@
         389,
         428,
         429,
+        432,
         433
       ],
       "human_verified_pages": [],
       "stale_proof_page_count": 0,
-      "provenance_statement": "Automated reading (1 open review item); 8 of 466 pages had flagged passages re-read against the scan; no pages yet checked by a person."
+      "provenance_statement": "Automated reading (1 open review item); 9 of 466 pages had flagged passages re-read against the scan; no pages yet checked by a person."
     },
     "validation_summary": {
       "critical": 0,
       "review": 1,
-      "informational": 26,
-      "total": 27
+      "informational": 19,
+      "total": 20
     },
     "corrections": {
       "applied": 24,
@@ -383,78 +384,6 @@
         "block_id": "p0164-b0007"
       },
       {
-        "page_number": 251,
-        "severity": "informational",
-        "category": "table_compositor_arithmetic_variant",
-        "message": "Column 2 states total 2 but its 7 contributing cells sum to 0 (difference -2).",
-        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
-        "validator": "table_arithmetic",
-        "block_id": "p0251-b0013"
-      },
-      {
-        "page_number": 251,
-        "severity": "informational",
-        "category": "table_compositor_arithmetic_variant",
-        "message": "Column 3 states total 3 but its 7 contributing cells sum to 40 (difference 37).",
-        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
-        "validator": "table_arithmetic",
-        "block_id": "p0251-b0013"
-      },
-      {
-        "page_number": 251,
-        "severity": "informational",
-        "category": "table_compositor_arithmetic_variant",
-        "message": "Column 4 states total 5.50 but its 7 contributing cells sum to 41.50 (difference 36).",
-        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
-        "validator": "table_arithmetic",
-        "block_id": "p0251-b0013"
-      },
-      {
-        "page_number": 251,
-        "severity": "informational",
-        "category": "table_compositor_arithmetic_variant",
-        "message": "Column 2 states total 3 but its 6 contributing cells sum to 1 (difference -2).",
-        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
-        "validator": "table_arithmetic",
-        "block_id": "p0251-b0022"
-      },
-      {
-        "page_number": 251,
-        "severity": "informational",
-        "category": "table_compositor_arithmetic_variant",
-        "message": "Column 3 states total 10 but its 6 contributing cells sum to 48 (difference 38).",
-        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
-        "validator": "table_arithmetic",
-        "block_id": "p0251-b0022"
-      },
-      {
-        "page_number": 251,
-        "severity": "informational",
-        "category": "table_compositor_arithmetic_variant",
-        "message": "Column 4 states total 8.75 but its 6 contributing cells sum to 32.75 (difference 24).",
-        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
-        "validator": "table_arithmetic",
-        "block_id": "p0251-b0022"
-      },
-      {
-        "page_number": 389,
-        "severity": "informational",
-        "category": "table_compositor_arithmetic_variant",
-        "message": "Column 2 states total 12 but its 8 contributing cells sum to 8 (difference -4).",
-        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
-        "validator": "table_arithmetic",
-        "block_id": "p0389-b0015"
-      },
-      {
-        "page_number": 389,
-        "severity": "informational",
-        "category": "table_compositor_arithmetic_variant",
-        "message": "Column 3 states total 2 but its 8 contributing cells sum to 82 (difference 80).",
-        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
-        "validator": "table_arithmetic",
-        "block_id": "p0389-b0015"
-      },
-      {
         "page_number": 416,
         "severity": "informational",
         "category": "rare_character",
@@ -554,10 +483,19 @@
         "block_id": "p0429-b0024"
       },
       {
+        "page_number": 432,
+        "severity": "informational",
+        "category": "table_compositor_arithmetic_variant",
+        "message": "Column 3 states total 22383497 but its 3 contributing cells sum to 23383497 (difference 1000000).",
+        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "table_arithmetic",
+        "block_id": "p0432-b0008"
+      },
+      {
         "page_number": 433,
         "severity": "informational",
         "category": "table_compositor_arithmetic_variant",
-        "message": "Column 3 states total 20858820 but its 176 breakdown rows sum to 1478359217 (difference 1457500397).",
+        "message": "Column 2 states total 12671743 but its 7 breakdown rows sum to 50322958 (difference 37651215).",
         "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
         "validator": "table_arithmetic",
         "block_id": "p0433-b0027"
@@ -566,7 +504,7 @@
         "page_number": 433,
         "severity": "informational",
         "category": "table_compositor_arithmetic_variant",
-        "message": "Column 4 states total 17553525 but its 176 breakdown rows sum to 1407295313 (difference 1389741788).",
+        "message": "Column 3 states total 20858820 but its 7 breakdown rows sum to 88862722 (difference 68003902).",
         "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
         "validator": "table_arithmetic",
         "block_id": "p0433-b0027"
@@ -575,7 +513,7 @@
         "page_number": 433,
         "severity": "informational",
         "category": "table_compositor_arithmetic_variant",
-        "message": "Column 2 states total 12671743 but its 5 contributing cells sum to 12158666 (difference -513077).",
+        "message": "Column 4 states total 17553525 but its 7 breakdown rows sum to 67596193 (difference 50042668).",
         "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
         "validator": "table_arithmetic",
         "block_id": "p0433-b0027"
@@ -604,8 +542,8 @@
         {
           "id": "audit:scan_triage",
           "axis": "provenance",
-          "label": "Scan-Triaged: 24 fixes · 8 pp. checked",
-          "detail": "24 anchored emendation(s) applied; 8 machine re-read / scan-check page(s) in proof_ledger.json"
+          "label": "Scan-Triaged: 24 fixes · 9 pp. checked",
+          "detail": "24 anchored emendation(s) applied; 9 machine re-read / scan-check page(s) in proof_ledger.json"
         },
         {
           "id": "human:0pct",
@@ -617,7 +555,7 @@
           "id": "tables:arithmetic",
           "axis": "provenance",
           "label": "Tables: 10/10 Arithmetic-Checked",
-          "detail": "10 of 10 tables pass arithmetic & column checks; 23 printed compositor discrepancy(ies) confirmed on scan"
+          "detail": "10 of 10 tables pass arithmetic & column checks; 16 printed compositor discrepancy(ies) confirmed on scan"
         }
       ],
       "diplomatic_and_script_tags": [

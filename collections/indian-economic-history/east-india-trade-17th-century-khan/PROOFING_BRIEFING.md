@@ -10,6 +10,8 @@ Welcome! You do **not** need to read all 336 leaves from start to finish to make
 
 ## Mission 1 — Statistical Ledgers & Numerical Checks
 
+- [ ] Leaf **318** (`p0318-b0010`): Table row p0318-b0010 collapses/jams multiple rows or numeric values inside cells (suspected collapsed table).
+- [ ] Leaf **319** (`p0319-b0014`): Table row p0319-b0014 collapses/jams multiple rows or numeric values inside cells (suspected collapsed table).
 - [ ] Leaf **13** (`p0013-b0003`): Verify number `1580` against scan (embedded OCR read `['1587']`).
 - [ ] Leaf **15** (`p0015-b0005`): Verify number `101` against scan (embedded OCR read `['161']`).
 - [ ] Leaf **20** (`p0020-b0003`): Verify number `1620` against scan (embedded OCR read `['1660']`).
@@ -44,14 +46,9 @@ Welcome! You do **not** need to read all 336 leaves from start to finish to make
 ## Mission 3 — Faded Ink (`<unclear>`), Diacritics & Hyphenation
 
 - [ ] Leaf **185**: Page 185: the reader's output held invisible control characters, which were removed.
-- [ ] Leaf **318**: Table row p0318-b0010 collapses/jams multiple rows or numeric values inside cells (suspected collapsed table).
-- [ ] Leaf **319**: Table row p0319-b0014 collapses/jams multiple rows or numeric values inside cells (suspected collapsed table).
 - [ ] Leaf **40**: 'ö' (U+00F6 LATIN SMALL LETTER O WITH DIAERESIS) appears only 1 time(s) in this book, here in 'Königsberg,'.
 - [ ] Leaf **141**: Page 141 has inline note callout(s) ['1', '2', '4', '5'] vs. labelled footnote(s) ['1', '2', '3', '4', '5'].
 - [ ] Leaf **149**: Isolated 450-DPI TOTAL strip read ['Total estimate for the year will be . .', '£ 11,498 16 0'] vs. full-page pass ['Total estimate for the year will be', '£11,498', '16', '0']. Full-page decoding often self-reconciles totals to misread addends above.
-- [ ] Leaf **180**: Column 2 states total 1165311 but its 7 contributing cells sum to 1165309 (difference -2).
-- [ ] Leaf **180**: Column 3 states total 16 but its 7 contributing cells sum to 52 (difference 36).
-- [ ] Leaf **180**: Column 4 states total 6 but its 7 contributing cells sum to 54 (difference 48).
 - [ ] Leaf **190**: 'é' (U+00E9 LATIN SMALL LETTER E WITH ACUTE) appears only 1 time(s) in this book, here in 'd’état,'.
 - [ ] Leaf **319** (`p0319-b0003`): Faded ink `<unclear>East India</unclear>` in *"…East India Company in each year from 1…"*
 - [ ] **Compound Hyphen Spot-Check**: Verify whether the author hyphenates `replacement` (leaf 16), `Pinlathoes` (leaf 23), `amazement` (leaf 27), `slothful` (leaf 39), `aggressive` (leaf 41), `applicable` (leaf 48), `handicapped` (leaf 53), `ramifications` (leaf 53), `madman` (leaf 63), `participate` (leaf 72), `cheapening` (leaf 99), `distinguishing` (leaf 100), `vindicating` (leaf 106), `Remembrancia` (leaf 109), `Longman` (leaf 113).
@@ -68,7 +65,7 @@ Pick any short section below in the Proofing Studio, compare against the scan, a
 | PREFACE | `9–11` | 3 | 0 | 0 / 3 |
 | CONTENTS | `12–12` | 1 | 0 | 0 / 1 |
 | I. THE EAST INDIA TRADE UP TO 1660 | `13–104` | 92 | 1 | 0 / 92 |
-| II. THE EAST INDIA COMPANY UNDER CHARLES II | `105–204` | 100 | 7 | 0 / 100 |
+| II. THE EAST INDIA COMPANY UNDER CHARLES II | `105–204` | 100 | 4 | 0 / 100 |
 | III. THE ADMINISTRATION OF SIR JOSIAH CHILDE | `205–257` | 53 | 0 | 0 / 53 |
 | IV. THE EAST INDIA TRADE, 1680–1702 | `258–319` | 62 | 2 | 0 / 62 |
 | CONCLUSION | `320–323` | 4 | 0 | 0 / 4 |

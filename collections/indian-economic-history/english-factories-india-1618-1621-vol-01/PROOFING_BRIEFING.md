@@ -61,14 +61,12 @@ Welcome! You do **not** need to read all 435 leaves from start to finish to make
 - [ ] Leaf **199**: '̃' (U+0303 COMBINING TILDE) appears only 1 time(s) in this book, here in 'Jam̃'.
 - [ ] Leaf **215**: 'ṛ' (U+1E5B LATIN SMALL LETTER R WITH DOT BELOW) appears only 1 time(s) in this book, here in 'amṛita,'.
 - [ ] Leaf **222**: Token 'Samana' appears without diacritics here, whereas this volume consistently prints 'Samāna' (17 occurrences).
-- [ ] Leaf **235**: Token 'Samana' appears without diacritics here, whereas this volume consistently prints 'Samāna' (17 occurrences).
 - [ ] Leaf **246**: 'ē' (U+0113 LATIN SMALL LETTER E WITH MACRON) appears only 2 time(s) in this book, here in 'pēṭh'.
 - [ ] Leaf **253**: Token 'Allahabad' appears without diacritics here, whereas this volume consistently prints 'Allahābād' (3 occurrences).
 - [ ] Leaf **297**: Block p0297-b0004 is classified as a heading (273 chars) but contains multi-sentence body prose; compiler will demote to paragraph.
 - [ ] Leaf **342**: 'æ' (U+00E6 LATIN SMALL LETTER AE) appears only 1 time(s) in this book, here in 'Fælix,'.
 - [ ] Leaf **347**: 'ſ' (U+017F LATIN SMALL LETTER LONG S) appears only 1 time(s) in this book, here in 'Aſsulchan'.
 - [ ] Leaf **392**: Page 392 has inline note callout(s) ['1', '2'] vs. labelled footnote(s) ['2', '2'].
-- [ ] Leaf **400**: Token 'Samana' appears without diacritics here, whereas this volume consistently prints 'Samāna' (17 occurrences).
 - [ ] Leaf **424**: 'ç' (U+00E7 LATIN SMALL LETTER C WITH CEDILLA) appears only 2 time(s) in this book, here in 'Mestiços,'.
 - [ ] Leaf **432**: 'è' (U+00E8 LATIN SMALL LETTER E WITH GRAVE) appears only 1 time(s) in this book, here in 'Gillèsz,'.
 - [ ] **Compound Hyphen Spot-Check**: Verify whether the author hyphenates `superintendence` (leaf 10), `empowering` (leaf 12), `compliance` (leaf 13), `lastnamed` (leaf 17), `whichever` (leaf 28), `consolation` (leaf 37), `persistent` (leaf 39), `helplessly` (leaf 47), `Dansborg` (leaf 51), `weakness` (leaf 52), `Warehousekeeper` (leaf 52), `fabulousreal` (leaf 54), `Gehangier` (leaf 58), `Gulkhandah` (leaf 74), `embrodred` (leaf 75).
@@ -86,6 +84,6 @@ Pick any short section below in the Proofing Studio, compare against the scan, a
 | INTRODUCTION | `11–54` | 44 | 2 | 0 / 44 |
 | The English Factories in India, 1618 | `55–104` | 50 | 1 | 0 / 50 |
 | The English Factories in India, 1619 | `104–231` | 128 | 12 | 0 / 128 |
-| The English Factories in India, 1620 | `232–271` | 40 | 3 | 0 / 40 |
-| The English Factories in India, 1621 | `271–410` | 140 | 5 | 0 / 140 |
+| The English Factories in India, 1620 | `232–271` | 40 | 2 | 0 / 40 |
+| The English Factories in India, 1621 | `271–410` | 140 | 4 | 0 / 140 |
 | INDEX | `411–438` | 28 | 2 | 0 / 28 |

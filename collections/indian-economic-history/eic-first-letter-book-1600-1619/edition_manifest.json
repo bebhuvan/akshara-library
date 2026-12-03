@@ -61,8 +61,8 @@
       {
         "id": "audit:scan_triage",
         "axis": "provenance",
-        "label": "Scan-Triaged: 187 fixes · 13 pp. checked",
-        "detail": "187 anchored emendation(s) applied; 13 machine re-read / scan-check page(s) in proof_ledger.json"
+        "label": "Scan-Triaged: 193 fixes · 13 pp. checked",
+        "detail": "193 anchored emendation(s) applied; 13 machine re-read / scan-check page(s) in proof_ledger.json"
       },
       {
         "id": "human:0pct",
@@ -112,7 +112,7 @@
         "id": "apparatus:critical",
         "axis": "diplomatic",
         "label": "Critical Apparatus",
-        "detail": "Linked apparatus with 869 footnotes and 403 margin/shoulder notes"
+        "detail": "Linked apparatus with 869 footnotes and 404 margin/shoulder notes"
       }
     ],
     "archival_tags": {
@@ -134,7 +134,7 @@
       ],
       "artifacts": [
         "18 Statistical Tables",
-        "29 Archival Plates",
+        "13 Archival Plates",
         "869 Footnotes",
         "Linked Index"
       ]
@@ -181,7 +181,7 @@
       "total": 59
     },
     "corrections": {
-      "applied": 187,
+      "applied": 193,
       "unmatched": 0,
       "details": [
         {
@@ -1492,6 +1492,48 @@
           "matched_block_id": "p0594-b0019",
           "op": "set_text",
           "status": "applied"
+        },
+        {
+          "correction_id": "w2-eic-p0117-b0005-dropcap-a",
+          "page_number": 117,
+          "matched_block_id": "p0117-b0005",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "w2-eic-p0200-b0009-dropcap-r",
+          "page_number": 200,
+          "matched_block_id": "p0200-b0009",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "w2-eic-p0549-b0008-dropcap-i",
+          "page_number": 549,
+          "matched_block_id": "p0549-b0008",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "w2-eic-p0343-b0004-manicule-type",
+          "page_number": 343,
+          "matched_block_id": "p0343-b0004",
+          "op": "set_type",
+          "status": "applied"
+        },
+        {
+          "correction_id": "w2-eic-p0343-b0004-manicule-glyph",
+          "page_number": 343,
+          "matched_block_id": "p0343-b0004",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "w2-eic-p0343-b0005-manicule-join",
+          "page_number": 343,
+          "matched_block_id": "p0343-b0005",
+          "op": "set_type",
+          "status": "applied"
         }
       ]
     },
@@ -2051,8 +2093,8 @@
         {
           "id": "audit:scan_triage",
           "axis": "provenance",
-          "label": "Scan-Triaged: 187 fixes · 13 pp. checked",
-          "detail": "187 anchored emendation(s) applied; 13 machine re-read / scan-check page(s) in proof_ledger.json"
+          "label": "Scan-Triaged: 193 fixes · 13 pp. checked",
+          "detail": "193 anchored emendation(s) applied; 13 machine re-read / scan-check page(s) in proof_ledger.json"
         },
         {
           "id": "human:0pct",
@@ -2102,7 +2144,7 @@
           "id": "apparatus:critical",
           "axis": "diplomatic",
           "label": "Critical Apparatus",
-          "detail": "Linked apparatus with 869 footnotes and 403 margin/shoulder notes"
+          "detail": "Linked apparatus with 869 footnotes and 404 margin/shoulder notes"
         }
       ],
       "archival_tags": {
@@ -2124,7 +2166,7 @@
         ],
         "artifacts": [
           "18 Statistical Tables",
-          "29 Archival Plates",
+          "13 Archival Plates",
           "869 Footnotes",
           "Linked Index"
         ]

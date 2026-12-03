@@ -34,7 +34,6 @@ Welcome! You do **not** need to read all 254 leaves from start to finish to make
 - [ ] Leaf **11**: Token 'Mahabharata' appears without diacritics here, whereas this volume consistently prints 'Mahâbhârata' (3 occurrences).
 - [ ] Leaf **12**: 'Ā' (U+0100 LATIN CAPITAL LETTER A WITH MACRON) appears only 2 time(s) in this book, here in 'SĀNKHYA'.
 - [ ] Leaf **21**: 'Æ' (U+00C6 LATIN CAPITAL LETTER AE) appears only 1 time(s) in this book, here in 'MEDIÆVAL'.
-- [ ] Leaf **22**: Token 'Sakya' appears without diacritics here, whereas this volume consistently prints 'Sâkya' (4 occurrences).
 - [ ] Leaf **119**: Token 'Pushan' appears without diacritics here, whereas this volume consistently prints 'Pûshan' (14 occurrences).
 - [ ] Leaf **155**: Token 'Ganga' appears without diacritics here, whereas this volume consistently prints 'Gangâ' (13 occurrences).
 - [ ] **Compound Hyphen Spot-Check**: Verify whether the author hyphenates `unobtainable` (leaf 4), `adulterated` (leaf 4), `Water-Shed` (leaf 7), `paraphrases` (leaf 11), `tolerable` (leaf 11), `Unpublished` (leaf 18), `Unpublished` (leaf 18), `confined` (leaf 31), `observer` (leaf 52), `precedes` (leaf 72), `kindred` (leaf 91), `supplying` (leaf 117), `Charlemagne` (leaf 131), `lexicographer` (leaf 141), `disturb` (leaf 167).
@@ -47,7 +46,7 @@ Pick any short section below in the Proofing Studio, compare against the scan, a
 
 | Section | PDF Leaves | Leaves | Open Hotspots | Verified |
 | :--- | :---: | ---: | ---: | ---: |
-| Cover Seal & Trübner’s Oriental Series Catalogue | `1–22` | 22 | 8 | 0 / 22 |
+| Cover Seal & Trübner’s Oriental Series Catalogue | `1–22` | 22 | 7 | 0 / 22 |
 | Title Page & Dedication | `23–27` | 4 | 0 | 0 / 4 |
 | Preface | `29–34` | 6 | 0 | 0 / 6 |
 | Contents | `35–37` | 3 | 0 | 0 / 3 |

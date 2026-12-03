@@ -168,7 +168,7 @@
         "page_number": 13,
         "severity": "informational",
         "category": "table_compositor_arithmetic_variant",
-        "message": "Column 4 states total 45369356 but its 5 contributing cells sum to 42619705 (difference -2749651).",
+        "message": "Column 4 states total 45369356 but its 2 contributing cells sum to 2749651 (difference -42619705).",
         "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
         "validator": "table_arithmetic",
         "block_id": "p0013-b0037"

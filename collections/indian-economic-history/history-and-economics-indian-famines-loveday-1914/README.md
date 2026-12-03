@@ -4,7 +4,7 @@
 - **Publication Year**: 1914
 - **Imprint**: London: G. Bell and Sons
 - **Collection**: `indian-economic-history`
-- **Edition Tier**: `community` (**85.0 / 100**)
+- **Edition Tier**: `machine_checked` (**100.0 / 100**)
 - **Read Online**: https://akshara.ink/books/history-and-economics-indian-famines-loveday-1914/
 - **Proofreading Desk**: https://proof.akshara.ink/#book/history-and-economics-indian-famines-loveday-1914
 - **Internet Archive Source**: https://archive.org/details/historyeconomics00loveuoft

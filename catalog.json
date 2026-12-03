@@ -1,6 +1,6 @@
 {
   "version": "akshara-library-v1",
-  "book_count": 67,
+  "book_count": 68,
   "total_tables": 1308,
   "books": [
     {
@@ -64,7 +64,7 @@
       "publication_year": 1924,
       "collection": "general-heritage",
       "edition_tier": "community",
-      "rubric_score": 84.3,
+      "rubric_score": 86.3,
       "pages": 596,
       "tables_count": 15,
       "footnotes_count": 919,
@@ -257,6 +257,23 @@
       "footnotes_count": 236,
       "archive_id": "rigvedavedicreli00clayiala",
       "path": "collections/general-heritage/rig-veda-vedic-religion"
+    },
+    {
+      "book_id": "romantic-tales-panjab-swynnerton-1908",
+      "title": "Romantic Tales from the Panjab, with Indian Nights' Entertainment",
+      "subtitle": "",
+      "authors": [
+        "Charles Swynnerton"
+      ],
+      "publication_year": 1908,
+      "collection": "general-heritage",
+      "edition_tier": "community",
+      "rubric_score": 97.0,
+      "pages": 512,
+      "tables_count": 0,
+      "footnotes_count": 110,
+      "archive_id": "romantictalesfro00swyniala",
+      "path": "collections/general-heritage/romantic-tales-panjab-swynnerton-1908"
     },
     {
       "book_id": "speeches-writings-sarojini-naidu",
@@ -779,8 +796,8 @@
       ],
       "publication_year": 1914,
       "collection": "indian-economic-history",
-      "edition_tier": "community",
-      "rubric_score": 85.0,
+      "edition_tier": "machine_checked",
+      "rubric_score": 100.0,
       "pages": 184,
       "tables_count": 9,
       "footnotes_count": 284,
@@ -831,7 +848,7 @@
       "publication_year": 1907,
       "collection": "indian-economic-history",
       "edition_tier": "community",
-      "rubric_score": 84.0,
+      "rubric_score": 96.0,
       "pages": 566,
       "tables_count": 96,
       "footnotes_count": 141,
@@ -847,8 +864,8 @@
       ],
       "publication_year": 1907,
       "collection": "indian-economic-history",
-      "edition_tier": "community",
-      "rubric_score": 88.0,
+      "edition_tier": "machine_checked",
+      "rubric_score": 100.0,
       "pages": 594,
       "tables_count": 60,
       "footnotes_count": 218,
@@ -1068,8 +1085,8 @@
       ],
       "publication_year": 1910,
       "collection": "indian-economic-history",
-      "edition_tier": "community",
-      "rubric_score": 88.0,
+      "edition_tier": "machine_checked",
+      "rubric_score": 100.0,
       "pages": 62,
       "tables_count": 15,
       "footnotes_count": 5,

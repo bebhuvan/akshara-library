@@ -11,14 +11,10 @@ Welcome! You do **not** need to read all 584 leaves from start to finish to make
 ## Mission 1 — Statistical Ledgers & Numerical Checks
 
 - **Sideways Broadside Tables to Eyeball**: PDF leaf(s) `343, 395` were printed rotated 90° and auto-oriented.
-- [ ] Leaf **156** (`p0156-b0016`): Column 2 states total 2101.33 but its 3 breakdown rows sum to 3840 (difference 1738.67).
-- [ ] Leaf **334** (`p0334-b0016`): Column 2 states total 9.50 but its 3 breakdown rows sum to 19 (difference 9.50).
-- [ ] Leaf **334** (`p0334-b0016`): Column 3 states total 2546 but its 3 breakdown rows sum to 5092 (difference 2546).
-- [ ] Leaf **334** (`p0334-b0016`): Column 4 states total 5 but its 3 breakdown rows sum to 10 (difference 5).
-- [ ] Leaf **334** (`p0334-b0016`): Column 5 states total 12.75 but its 3 breakdown rows sum to 25.50 (difference 12.75).
-- [ ] Leaf **344** (`p0344-b0023`): Column 2 states total 1 but its 11 breakdown rows sum to 7 (difference 6).
-- [ ] Leaf **344** (`p0344-b0023`): Column 3 states total 8 but its 11 breakdown rows sum to 60 (difference 52).
-- [ ] Leaf **344** (`p0344-b0023`): Column 4 states total 1.50 but its 11 breakdown rows sum to 15 (difference 13.50).
+- [ ] Leaf **156** (`p0156-b0016`): Column 2 states total 2101.33 but its 2 contributing cells sum to 2091.67 (difference -9.67).
+- [ ] Leaf **344** (`p0344-b0015`): Column 2 states total 1 but its 3 breakdown rows sum to 2 (difference 1).
+- [ ] Leaf **344** (`p0344-b0015`): Column 3 states total 7 but its 3 breakdown rows sum to 23 (difference 16).
+- [ ] Leaf **344** (`p0344-b0023`): Compound GBP_s_d columns 2..4 state a total of £ 1-8-1.50, but the 3 contributing rows sum to £ 3-4-8.25.
 - [ ] Leaf **345** (`p0345-b0014`): Column 3 states total 7 but its 4 breakdown rows sum to 26 (difference 19).
 - [ ] Leaf **345** (`p0345-b0014`): Column 4 states total 8.50 but its 4 breakdown rows sum to 13.50 (difference 5).
 - [ ] Leaf **381** (`p0381-b0019`): Column 2 states total 21473 but its 10 contributing cells sum to 21471 (difference -2).
@@ -26,15 +22,15 @@ Welcome! You do **not** need to read all 584 leaves from start to finish to make
 - [ ] Leaf **428** (`p0428-b0009`): Column 3 states total 36.67 but its 4 contributing cells sum to 10 (difference -26.67).
 - [ ] Leaf **454** (`p0454-b0011`): Isolated 450-DPI TOTAL strip read ['<i>Porays</i>', '15 <sup><unclear>1</unclear></sup>/<sub>10</sub>'] vs. full-page pass ['<i>Porays</i>', '15 <sup>8</sup>/<sub>10</sub>']. Full-page decoding often self-reconciles totals to misread addends above.
 - [ ] Leaf **466** (`p0466-b0012`): Column 4 states total 0 but its 2 contributing cells sum to 6 (difference 6).
-- [ ] Leaf **468** (`p0468-b0017`): Column 2 states total 44827 but its 8 breakdown rows sum to 518426 (difference 473599).
+- [ ] Leaf **468** (`p0468-b0017`): Column 2 states total 44827 but its 6 breakdown rows sum to 355425 (difference 310598).
 - [ ] Leaf **504** (`p0504-b0013`): Column 3 states total 614464 but its 3 contributing cells sum to 594464 (difference -20000).
 - [ ] Leaf **506** (`p0506-b0013`): Column 4 states total 3 but its 7 contributing cells sum to 40 (difference 37).
 - [ ] Leaf **506** (`p0506-b0013`): Column 5 states total 5.50 but its 7 contributing cells sum to 41.50 (difference 36).
-- [ ] Leaf **506** (`p0506-b0024`): Column 3 states total 396448 but its 6 contributing cells sum to 288013 (difference -108435).
+- [ ] Leaf **506** (`p0506-b0024`): Column 3 states total 39.64 but its 6 contributing cells sum to 36.64 (difference -3).
 - [ ] Leaf **506** (`p0506-b0024`): Column 4 states total 3 but its 6 contributing cells sum to 1 (difference -2).
 - [ ] Leaf **506** (`p0506-b0024`): Column 5 states total 10 but its 6 contributing cells sum to 48 (difference 38).
 - [ ] Leaf **506** (`p0506-b0024`): Column 6 states total 8.75 but its 6 contributing cells sum to 32.75 (difference 24).
-- [ ] Leaf **537** (`p0537-b0019`): Column 2 states total 1410 but its 5 breakdown rows sum to 20355 (difference 18945).
+- [ ] Leaf **537** (`p0537-b0013`): Column 2 states total 18945 but its 5 contributing cells sum to 18035 (difference -910).
 - [ ] Leaf **35** (`p0035-b0004`): Verify number `106` against scan (embedded OCR read `['100']`).
 - [ ] Leaf **38** (`p0038-b0006`): Verify number `110` against scan (embedded OCR read `['150']`).
 - [ ] Leaf **115** (`p0115-b0011`): Verify number `25,073888` against scan (embedded OCR read `['25073883']`).
@@ -70,12 +66,9 @@ All footnote callouts and cross-page continuations linked cleanly!
 - [ ] Leaf **524**: Uncertain glyph reading marked <unclear>s</unclear>.
 - [ ] Leaf **589**: Uncertain glyph reading marked <unclear>en</unclear>.
 - [ ] Leaf **589**: Uncertain glyph reading marked <unclear>al</unclear>.
-- [ ] Leaf **7**: Token 'Kaveri' appears without diacritics here, whereas this volume consistently prints 'Káverí' (17 occurrences).
-- [ ] Leaf **7**: Token 'Panyani' appears without diacritics here, whereas this volume consistently prints 'Panyáni' (16 occurrences).
 - [ ] Leaf **8**: Token 'Bhawani' appears without diacritics here, whereas this volume consistently prints 'Bhawání' (33 occurrences).
 - [ ] Leaf **41**: Token 'Virika' appears without diacritics here, whereas this volume consistently prints 'Vírika' (6 occurrences).
 - [ ] Leaf **42**: Token 'Ijyamana' appears without diacritics here, whereas this volume consistently prints 'Ijyamána' (4 occurrences).
-- [ ] Leaf **53**: Column 2 states total 25 but its 6 contributing cells sum to 30 (difference 5).
 - [ ] Leaf **53**: Column 2 states total 430 but its 5 contributing cells sum to 250 (difference -180).
 - [ ] Leaf **61**: Token 'Pysachi' appears without diacritics here, whereas this volume consistently prints 'Pysáchi' (4 occurrences).
 - [ ] Leaf **68**: 'Æ' (U+00C6 LATIN CAPITAL LETTER AE) appears only 1 time(s) in this book, here in 'Æschynomene'.
@@ -86,6 +79,9 @@ All footnote callouts and cross-page continuations linked cleanly!
 - [ ] Leaf **230**: Token 'Grama' appears without diacritics here, whereas this volume consistently prints 'Gráma' (3 occurrences).
 - [ ] Leaf **286**: 'ë' (U+00EB LATIN SMALL LETTER E WITH DIAERESIS) appears only 2 time(s) in this book, here in 'Andëuru;'.
 - [ ] Leaf **289**: 'ë' (U+00EB LATIN SMALL LETTER E WITH DIAERESIS) appears only 2 time(s) in this book, here in 'Andëuru.'.
+- [ ] Leaf **325**: Token 'Pandava' appears without diacritics here, whereas this volume consistently prints 'Pándava' (3 occurrences).
+- [ ] Leaf **326**: 'à' (U+00E0 LATIN SMALL LETTER A WITH GRAVE) appears only 2 time(s) in this book, here in 'Drávidà,'.
+- [ ] Leaf **339**: 'Λ' (U+039B GREEK CAPITAL LETTER LAMDA) appears only 2 time(s) in this book, here in 'ΛVC'.
 - [ ] Leaf **371** (`p0371-b0004`): Faded ink `<unclear>já</unclear>` in *"…f the Shekhury, the Ellea Rájá succeeds to the highest dig…"*
 - [ ] Leaf **393** (`p0393-b0003`): Faded ink `<unclear>4</unclear>` in *"…CHAPTER XI. Dec. 1—4.…"*
 - [ ] Leaf **405** (`p0405-b0008`): Faded ink `<unclear>to</unclear>` in *"…t of the high land attached to it for pasture; and to this…"*
@@ -107,11 +103,11 @@ Pick any short section below in the Proofing Studio, compare against the scan, a
 | Section | PDF Leaves | Leaves | Open Hotspots | Verified |
 | :--- | :---: | ---: | ---: | ---: |
 | Frontmatter | `5–5` | 1 | 0 | 0 / 1 |
-| CONTENTS | `7–8` | 2 | 3 | 0 / 2 |
-| CHAPTER VII. From Sira to Seringapatam | `9–102` | 90 | 6 | 0 / 90 |
+| CONTENTS | `7–8` | 2 | 1 | 0 / 2 |
+| CHAPTER VII. From Sira to Seringapatam | `9–102` | 90 | 5 | 0 / 90 |
 | CHAPTER VIII. Journey through the Part of Karnata south fr | `103–200` | 98 | 2 | 0 / 98 |
 | CHAPTER IX. From the Kaveri-pura Ghat to Coimbetore | `201–290` | 90 | 6 | 0 / 90 |
-| CHAPTER X. From Coimbetore to the Frontier of Malabar | `291–364` | 72 | 15 | 0 / 72 |
+| CHAPTER X. From Coimbetore to the Frontier of Malabar | `291–364` | 72 | 11 | 0 / 72 |
 | CHAPTER XI. Journey through the South of Malabar | `365–442` | 76 | 22 | 0 / 76 |
 | CHAPTER XII. Route from Valiencodu to Coduwully, through P | `443–517` | 74 | 15 | 0 / 74 |
 | CHAPTER XIII. Journey through the Northern Part of Malabar | `518–598` | 78 | 5 | 0 / 78 |

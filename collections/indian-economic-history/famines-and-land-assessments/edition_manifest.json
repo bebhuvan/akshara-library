@@ -74,7 +74,7 @@
         "id": "tables:arithmetic",
         "axis": "provenance",
         "label": "Tables: 13/14 Arithmetic-Checked",
-        "detail": "13 of 14 tables pass arithmetic & column checks; 7 printed compositor discrepancy(ies) confirmed on scan; 1 flagged for scan review"
+        "detail": "13 of 14 tables pass arithmetic & column checks; 6 printed compositor discrepancy(ies) confirmed on scan; 1 flagged for scan review"
       }
     ],
     "diplomatic_and_script_tags": [
@@ -163,8 +163,8 @@
     "validation_summary": {
       "critical": 0,
       "review": 17,
-      "informational": 15,
-      "total": 32
+      "informational": 14,
+      "total": 31
     },
     "corrections": {
       "applied": 124,
@@ -1267,15 +1267,6 @@
         "block_id": "p0278-b0005"
       },
       {
-        "page_number": 310,
-        "severity": "informational",
-        "category": "table_compositor_arithmetic_variant",
-        "message": "Column 15 states total 2705556 but its 13 contributing cells sum to 2705560 (difference 4).",
-        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
-        "validator": "table_arithmetic",
-        "block_id": "p0310-b0017"
-      },
-      {
         "page_number": 312,
         "severity": "informational",
         "category": "table_compositor_arithmetic_variant",
@@ -1366,7 +1357,7 @@
           "id": "tables:arithmetic",
           "axis": "provenance",
           "label": "Tables: 13/14 Arithmetic-Checked",
-          "detail": "13 of 14 tables pass arithmetic & column checks; 7 printed compositor discrepancy(ies) confirmed on scan; 1 flagged for scan review"
+          "detail": "13 of 14 tables pass arithmetic & column checks; 6 printed compositor discrepancy(ies) confirmed on scan; 1 flagged for scan review"
         }
       ],
       "diplomatic_and_script_tags": [

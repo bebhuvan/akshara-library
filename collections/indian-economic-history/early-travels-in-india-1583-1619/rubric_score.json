@@ -30,7 +30,7 @@
   "issue_counts_by_code": {
     "control_characters_removed": 2,
     "rare_character": 44,
-    "orthographic_compositor_variant": 7,
+    "orthographic_compositor_variant": 6,
     "footnote_compositor_variant": 2
   },
   "human_proof_coverage": 0.0,

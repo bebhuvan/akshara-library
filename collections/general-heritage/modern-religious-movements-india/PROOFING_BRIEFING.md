@@ -85,4 +85,4 @@ Pick any short section below in the Proofing Studio, compare against the scan, a
 | Chapter VII: Significance of the Movements | `472–487` | 16 | 1 | 0 / 16 |
 | Appendix | `489–499` | 11 | 0 | 0 / 11 |
 | Glossary of Indian Terms | `501–501` | 1 | 0 | 0 / 1 |
-| Index | `503–518` | 14 | 2 | 0 / 14 |
+| Index | `503–518` | 14 | 1 | 0 / 14 |

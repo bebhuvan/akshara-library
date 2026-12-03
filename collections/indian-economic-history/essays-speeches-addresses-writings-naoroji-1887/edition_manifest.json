@@ -73,8 +73,8 @@
       {
         "id": "tables:arithmetic",
         "axis": "provenance",
-        "label": "Tables: 71/73 Arithmetic-Checked",
-        "detail": "71 of 73 tables pass arithmetic & column checks; 75 printed compositor discrepancy(ies) confirmed on scan; 2 flagged for scan review"
+        "label": "Tables: 70/73 Arithmetic-Checked",
+        "detail": "70 of 73 tables pass arithmetic & column checks; 62 printed compositor discrepancy(ies) confirmed on scan; 3 flagged for scan review"
       }
     ],
     "diplomatic_and_script_tags": [
@@ -199,8 +199,8 @@
     "validation_summary": {
       "critical": 0,
       "review": 14,
-      "informational": 84,
-      "total": 98
+      "informational": 71,
+      "total": 85
     },
     "corrections": {
       "applied": 118,
@@ -1201,7 +1201,7 @@
         "page_number": 73,
         "severity": "informational",
         "category": "table_compositor_arithmetic_variant",
-        "message": "Column 2 states total 488331000 but its 4 breakdown rows sum to 1408891000 (difference 920560000).",
+        "message": "Column 2 states total 488331000 but its 3 contributing cells sum to 590615000 (difference 102284000).",
         "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
         "validator": "table_arithmetic",
         "block_id": "p0073-b0046"
@@ -1223,24 +1223,6 @@
         "expected_action": "Confirmed against scan that full-page total row matches original print.",
         "validator": "blind_totals_strip",
         "block_id": "p0074-b0010"
-      },
-      {
-        "page_number": 74,
-        "severity": "informational",
-        "category": "table_compositor_arithmetic_variant",
-        "message": "Column 2 states total 1647983000 but its 5 breakdown rows sum to 2244511000 (difference 596528000).",
-        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
-        "validator": "table_arithmetic",
-        "block_id": "p0074-b0010"
-      },
-      {
-        "page_number": 77,
-        "severity": "informational",
-        "category": "table_compositor_arithmetic_variant",
-        "message": "Column 4 states total 9360000 but its 3 breakdown rows sum to 18080000 (difference 8720000).",
-        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
-        "validator": "table_arithmetic",
-        "block_id": "p0077-b0013"
       },
       {
         "page_number": 173,
@@ -1358,69 +1340,6 @@
         "expected_action": "Confirmed against scan that full-page total row matches original print.",
         "validator": "blind_totals_strip",
         "block_id": "p0193-b0033"
-      },
-      {
-        "page_number": 196,
-        "severity": "informational",
-        "category": "table_compositor_arithmetic_variant",
-        "message": "Column 4 states total 924 but its 4 contributing cells sum to 4620 (difference 3696).",
-        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
-        "validator": "table_arithmetic",
-        "block_id": "p0196-b0009"
-      },
-      {
-        "page_number": 196,
-        "severity": "informational",
-        "category": "table_compositor_arithmetic_variant",
-        "message": "Column 6 states total 912 but its 4 contributing cells sum to 4560 (difference 3648).",
-        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
-        "validator": "table_arithmetic",
-        "block_id": "p0196-b0009"
-      },
-      {
-        "page_number": 196,
-        "severity": "informational",
-        "category": "table_compositor_arithmetic_variant",
-        "message": "Column 7 states total 305 but its 4 contributing cells sum to 1220 (difference 915).",
-        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
-        "validator": "table_arithmetic",
-        "block_id": "p0196-b0009"
-      },
-      {
-        "page_number": 198,
-        "severity": "informational",
-        "category": "table_compositor_arithmetic_variant",
-        "message": "Column 2 states total 2715715 but its 8 contributing cells sum to 3734585 (difference 1018870).",
-        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
-        "validator": "table_arithmetic",
-        "block_id": "p0198-b0019"
-      },
-      {
-        "page_number": 198,
-        "severity": "informational",
-        "category": "table_compositor_arithmetic_variant",
-        "message": "Column 5 states total 59835748 but its 8 contributing cells sum to 91986071 (difference 32150323).",
-        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
-        "validator": "table_arithmetic",
-        "block_id": "p0198-b0019"
-      },
-      {
-        "page_number": 198,
-        "severity": "informational",
-        "category": "table_compositor_arithmetic_variant",
-        "message": "Column 2 states total 4906070 but its 8 contributing cells sum to 5714332 (difference 808262).",
-        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
-        "validator": "table_arithmetic",
-        "block_id": "p0198-b0037"
-      },
-      {
-        "page_number": 198,
-        "severity": "informational",
-        "category": "table_compositor_arithmetic_variant",
-        "message": "Column 5 states total 73754269 but its 8 contributing cells sum to 93542924 (difference 19788655).",
-        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
-        "validator": "table_arithmetic",
-        "block_id": "p0198-b0037"
       },
       {
         "page_number": 199,
@@ -1612,15 +1531,6 @@
         "block_id": "p0298-b0012"
       },
       {
-        "page_number": 303,
-        "severity": "informational",
-        "category": "table_compositor_arithmetic_variant",
-        "message": "Column 2 states total 372200263 but its 6 breakdown rows sum to 2668464513 (difference 2296264250).",
-        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
-        "validator": "table_arithmetic",
-        "block_id": "p0303-b0014"
-      },
-      {
         "page_number": 402,
         "severity": "informational",
         "category": "rare_character",
@@ -1731,15 +1641,6 @@
       {
         "page_number": 440,
         "severity": "informational",
-        "category": "table_compositor_arithmetic_variant",
-        "message": "Column 6 states total 47804330 but its 33 contributing cells sum to 95451130 (difference 47646800).",
-        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
-        "validator": "table_arithmetic",
-        "block_id": "p0440-b0038"
-      },
-      {
-        "page_number": 440,
-        "severity": "informational",
         "category": "rare_character",
         "message": "'í' (U+00ED LATIN SMALL LETTER I WITH ACUTE) appears only 1 time(s) in this book, here in 'Chína...'.",
         "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
@@ -1772,15 +1673,6 @@
         "expected_action": "Confirmed against scan that full-page total row matches original print.",
         "validator": "blind_totals_strip",
         "block_id": "p0447-b0027"
-      },
-      {
-        "page_number": 448,
-        "severity": "informational",
-        "category": "table_compositor_arithmetic_variant",
-        "message": "Column 4 states total 4070941 but its 17 contributing cells sum to 8069224 (difference 3998283).",
-        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
-        "validator": "table_arithmetic",
-        "block_id": "p0448-b0024"
       },
       {
         "page_number": 449,
@@ -1882,15 +1774,6 @@
         "block_id": "p0478-b0014"
       },
       {
-        "page_number": 478,
-        "severity": "informational",
-        "category": "table_compositor_arithmetic_variant",
-        "message": "Column 10 states total 29.34 but its 8 contributing cells sum to 0 (difference -29.34).",
-        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
-        "validator": "table_arithmetic",
-        "block_id": "p0478-b0014"
-      },
-      {
         "page_number": 479,
         "severity": "informational",
         "category": "table_blind_total_confirmed",
@@ -1953,8 +1836,8 @@
         {
           "id": "tables:arithmetic",
           "axis": "provenance",
-          "label": "Tables: 71/73 Arithmetic-Checked",
-          "detail": "71 of 73 tables pass arithmetic & column checks; 75 printed compositor discrepancy(ies) confirmed on scan; 2 flagged for scan review"
+          "label": "Tables: 70/73 Arithmetic-Checked",
+          "detail": "70 of 73 tables pass arithmetic & column checks; 62 printed compositor discrepancy(ies) confirmed on scan; 3 flagged for scan review"
         }
       ],
       "diplomatic_and_script_tags": [

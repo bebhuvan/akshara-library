@@ -69,7 +69,7 @@
 
 ## 4. Structural Stitches, Flyleaf Filtering & Line-Wrap Audit
 
-- **Cross-Page Assembly**: `347` prose joins, `28` split footnotes stitched, `5` multi-page tables unified, `869` total footnotes.
+- **Cross-Page Assembly**: `346` prose joins, `28` split footnotes stitched, `5` multi-page tables unified, `869` total footnotes.
   - Stitched cross-page footnotes: p.25->p.26 (`1`), p.36->p.37 (`1`), p.37->p.38 (`2`), p.52->p.53 (`1`), p.70->p.71 (`1`), p.105->p.106 (`1`), p.117->p.118 (`2`), p.138->p.139 (`3`), p.144->p.145 (`2`), p.159->p.160 (`2`), p.187->p.188 (`1`), p.188->p.189 (`3`), p.206->p.207 (`4`), p.212->p.213 (`3`), p.226->p.227 (`2`)
 - **Suppressed Non-Authorial / Scanner Residue Blocks (`168` — verify no epigraph/dedication was caught)**:
   - Leaf `1` `p0001-b0001` (`scanner_residue`): *"3 1761 04645257 9"*
@@ -92,4 +92,4 @@
 
 - **Detected Scripts**: `latin`: 1,081,481 chars, `greek`: 1,271 chars, `other`: 39 chars, `han`: 36 chars, `hangul`: 26 chars, `cyrillic`: 4 chars, `arabic`: 3 chars, `devanagari`: 2 chars
 - **Distinct Non-ASCII Glyphs (`187` across `488` leaves)**: · º Æ Ç á â ã æ ç é ï ñ ò ó ô õ ö ā ă ĉ č đ ē ĕ ę ģ ħ Ĩ ĩ Ī ī ł Ń ŉ ō Œ œ ũ ū ſ ƀ ȓ ȕ ȱ ə ɫ ɰ ʂ ʃ ʉ ʰ ʳ ˡ ˢ ̃ ̄ ̧ ̱ ̵ ͠
-- **Corrections Replayed**: `187` applied, `0` orphaned/unmatched
+- **Corrections Replayed**: `193` applied, `0` orphaned/unmatched

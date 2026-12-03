@@ -4,7 +4,7 @@
 - **Publication Year**: 1924
 - **Imprint**: Oxford: Clarendon Press
 - **Collection**: `general-heritage`
-- **Edition Tier**: `community` (**84.3 / 100**)
+- **Edition Tier**: `community` (**86.3 / 100**)
 - **Read Online**: https://akshara.ink/books/early-history-of-india-1924/
 - **Proofreading Desk**: https://proof.akshara.ink/#book/early-history-of-india-1924
 - **Internet Archive Source**: https://archive.org/details/earlyhistoryofin0000smit_e6k6

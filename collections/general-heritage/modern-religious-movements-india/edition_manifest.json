@@ -186,8 +186,8 @@
     "validation_summary": {
       "critical": 0,
       "review": 0,
-      "informational": 65,
-      "total": 65
+      "informational": 64,
+      "total": 64
     },
     "corrections": {
       "applied": 4,
@@ -790,15 +790,6 @@
         "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
         "validator": "orthographic_drift",
         "block_id": "p0487-b0004"
-      },
-      {
-        "page_number": 505,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Sarasvati' appears without diacritics here, whereas this volume consistently prints 'Sarasvatī' (22 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0505-b0044"
       },
       {
         "page_number": 510,

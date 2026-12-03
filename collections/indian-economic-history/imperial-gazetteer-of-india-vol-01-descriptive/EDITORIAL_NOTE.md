@@ -28,10 +28,10 @@ This digital edition was produced by transcribing a scanned copy of the original
 Rather than pretend machine transcription is infallible, here is what our validators still flag:
 
 - **36 finding(s) across 17 leaf(s)** (pp. 31, 255, 378, 379, 393, 394, 396, 403, 407, 421 (+7 more)): rare character.
-- **30 finding(s) across 20 leaf(s)** (pp. 93, 141, 386, 427, 428, 433, 434, 435, 437, 451 (+10 more)): attested compositor spelling variants preserved diplomatically from the scan.
-- **24 finding(s) across 4 leaf(s)** (pp. 527, 532, 568, 569): table compositor arithmetic variant.
+- **22 finding(s) across 12 leaf(s)** (pp. 93, 141, 386, 427, 428, 433, 434, 435, 437, 451 (+2 more)): attested compositor spelling variants preserved diplomatically from the scan.
+- **20 finding(s) across 3 leaf(s)** (pp. 527, 568, 569): table compositor arithmetic variant.
 - **2 finding(s) across 2 leaf(s)** (pp. 431, 564): tables where one or more rows have inconsistent column width relative to the header.
-- **2 finding(s) across 2 leaf(s)** (pp. 546, 567): table collapsed rows.
+- **2 finding(s) across 2 leaf(s)** (pp. 546, 567): tables where multiple printed rows appear jammed into a single extracted row.
 - **1 finding(s) across 1 leaf(s)** (pp. 163): attested compositor footnote callout/note variants preserved diplomatically from the scan.
 - **1 finding(s) across 1 leaf(s)** (pp. 569): table blind total confirmed.
 

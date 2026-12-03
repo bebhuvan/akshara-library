@@ -4,7 +4,7 @@
 - **Publication Year**: 1910
 - **Imprint**: London: Campfield Press
 - **Collection**: `indian-economic-history`
-- **Edition Tier**: `community` (**88.0 / 100**)
+- **Edition Tier**: `machine_checked` (**100.0 / 100**)
 - **Read Online**: https://akshara.ink/books/recent-economic-developments-punjab-wilson-1910/
 - **Proofreading Desk**: https://proof.akshara.ink/#book/recent-economic-developments-punjab-wilson-1910
 - **Internet Archive Source**: https://archive.org/details/recenteconomicde00wilsrich

@@ -102,11 +102,11 @@ Pick any short section below in the Proofing Studio, compare against the scan, a
 | STATEMENT. | `39–57` | 19 | 4 | 0 / 19 |
 | PRICES DURING YEARS OF SCARCITY, OR FAMINE. | `58–168` | 111 | 37 | 0 / 111 |
 | APPENDIX A | `169–173` | 5 | 0 | 0 / 5 |
-| APPENDIX B | `174–179` | 6 | 16 | 0 / 6 |
+| APPENDIX B | `174–179` | 6 | 4 | 0 / 6 |
 | APPENDIX C | `180–183` | 4 | 3 | 0 / 4 |
-| APPENDIX D | `184–193` | 10 | 9 | 0 / 10 |
+| APPENDIX D | `184–193` | 10 | 0 | 0 / 10 |
 | APPENDIX E | `194–195` | 2 | 2 | 0 / 2 |
-| APPENDIX F | `196–201` | 6 | 21 | 0 / 6 |
+| APPENDIX F | `196–201` | 6 | 15 | 0 / 6 |
 | APPENDIX G | `202–205` | 4 | 8 | 0 / 4 |
 | APPENDIX H: Minute on the Famine of 1802 in the Bombay Pre | `206–241` | 36 | 1 | 0 / 36 |
 | SEPARATE CORRESPONDENCE BETWEEN THE GOVERNOR AND MR. HENSH | `241–282` | 37 | 4 | 0 / 37 |

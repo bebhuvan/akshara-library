@@ -194,8 +194,8 @@
     "validation_summary": {
       "critical": 0,
       "review": 0,
-      "informational": 62,
-      "total": 62
+      "informational": 53,
+      "total": 53
     },
     "corrections": {
       "applied": 4,
@@ -611,33 +611,6 @@
         "block_id": "p0245-b0011"
       },
       {
-        "page_number": 259,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Jatavedas' appears without diacritics here, whereas this volume consistently prints 'Jātavedas' (8 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0259-b0014"
-      },
-      {
-        "page_number": 262,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Saman' appears without diacritics here, whereas this volume consistently prints 'Sāman' (8 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0262-b0003"
-      },
-      {
-        "page_number": 264,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Purana' appears without diacritics here, whereas this volume consistently prints 'Purāṇa' (10 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0264-b0004"
-      },
-      {
         "page_number": 265,
         "severity": "informational",
         "category": "orthographic_compositor_variant",
@@ -683,15 +656,6 @@
         "block_id": "p0273-b0006"
       },
       {
-        "page_number": 273,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Asvins' appears without diacritics here, whereas this volume consistently prints 'Aśvins' (26 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0273-b0008"
-      },
-      {
         "page_number": 275,
         "severity": "informational",
         "category": "orthographic_compositor_variant",
@@ -712,47 +676,11 @@
       {
         "page_number": 292,
         "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Bhrigus' appears without diacritics here, whereas this volume consistently prints 'Bhṛigus' (7 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0292-b0035"
-      },
-      {
-        "page_number": 292,
-        "severity": "informational",
         "category": "rare_character",
         "message": "'ú' (U+00FA LATIN SMALL LETTER U WITH ACUTE) appears only 2 time(s) in this book, here in 'Bhúta,'.",
         "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
         "validator": "rare_characters",
         "block_id": "p0292-b0037"
-      },
-      {
-        "page_number": 294,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Brahmanaspati' appears without diacritics here, whereas this volume consistently prints 'Brahmaṇaspati' (8 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0294-b0035"
-      },
-      {
-        "page_number": 295,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Sutras' appears without diacritics here, whereas this volume consistently prints 'Sūtras' (18 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0295-b0005"
-      },
-      {
-        "page_number": 295,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Satakratu' appears without diacritics here, whereas this volume consistently prints 'Śatakratu' (3 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0295-b0036"
       },
       {
         "page_number": 296,
@@ -762,15 +690,6 @@
         "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
         "validator": "rare_characters",
         "block_id": "p0296-b0062"
-      },
-      {
-        "page_number": 297,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Pancha' appears without diacritics here, whereas this volume consistently prints 'Pañcha' (4 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0297-b0039"
       },
       {
         "page_number": 297,

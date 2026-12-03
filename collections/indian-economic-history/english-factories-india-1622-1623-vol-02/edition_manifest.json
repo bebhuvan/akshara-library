@@ -166,8 +166,8 @@
     "validation_summary": {
       "critical": 0,
       "review": 0,
-      "informational": 22,
-      "total": 22
+      "informational": 17,
+      "total": 17
     },
     "corrections": {
       "applied": 7,
@@ -235,15 +235,6 @@
         "block_id": "p0030-b0004"
       },
       {
-        "page_number": 50,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Samana' appears without diacritics here, whereas this volume consistently prints 'Samāna' (18 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0050-b0006"
-      },
-      {
         "page_number": 114,
         "severity": "informational",
         "category": "orthographic_compositor_variant",
@@ -260,33 +251,6 @@
         "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
         "validator": "rare_characters",
         "block_id": "p0117-b0005"
-      },
-      {
-        "page_number": 137,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Handia' appears without diacritics here, whereas this volume consistently prints 'Handiā' (4 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0137-b0003"
-      },
-      {
-        "page_number": 143,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Thome' appears without diacritics here, whereas this volume consistently prints 'Thomé' (4 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0143-b0004"
-      },
-      {
-        "page_number": 152,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Mahmud' appears without diacritics here, whereas this volume consistently prints 'Mahmūd' (41 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0152-b0003"
       },
       {
         "page_number": 163,
@@ -323,15 +287,6 @@
         "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
         "validator": "rare_characters",
         "block_id": "p0174-b0008"
-      },
-      {
-        "page_number": 222,
-        "severity": "informational",
-        "category": "orthographic_compositor_variant",
-        "message": "Token 'Shiraz' appears without diacritics here, whereas this volume consistently prints 'Shīrāz' (5 occurrences).",
-        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
-        "validator": "orthographic_drift",
-        "block_id": "p0222-b0003"
       },
       {
         "page_number": 272,
