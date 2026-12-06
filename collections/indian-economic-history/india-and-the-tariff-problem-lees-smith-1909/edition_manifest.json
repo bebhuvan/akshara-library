@@ -1,0 +1,303 @@
+{
+  "version": "edition-manifest-v2",
+  "book_id": "india-and-the-tariff-problem-lees-smith-1909",
+  "run_id": "g4-hydrogen-batch-v1",
+  "run_kind": "canonical",
+  "is_partial_pages": false,
+  "is_preview": false,
+  "collection": "indian-economic-history",
+  "edition_tier": "machine_checked",
+  "rubric_score": 100.0,
+  "cover_archetype": "political_economy_ledger",
+  "cover_palette": "Oxblood Ledger",
+  "edition_root": "library/indian-economic-history/india-and-the-tariff-problem-lees-smith-1909",
+  "outputs": {
+    "book_ast": "library/indian-economic-history/india-and-the-tariff-problem-lees-smith-1909/book_ast.json",
+    "rubric_score": "library/indian-economic-history/india-and-the-tariff-problem-lees-smith-1909/rubric_score.json",
+    "editorial_note": "library/indian-economic-history/india-and-the-tariff-problem-lees-smith-1909/EDITORIAL_NOTE.md",
+    "edition_report": "library/indian-economic-history/india-and-the-tariff-problem-lees-smith-1909/EDITION_REPORT.md",
+    "proofing_briefing": "library/indian-economic-history/india-and-the-tariff-problem-lees-smith-1909/PROOFING_BRIEFING.md",
+    "cover_svg": "library/indian-economic-history/india-and-the-tariff-problem-lees-smith-1909/cover.svg",
+    "cover_webp": "library/indian-economic-history/india-and-the-tariff-problem-lees-smith-1909/cover.webp",
+    "web_index": "library/indian-economic-history/india-and-the-tariff-problem-lees-smith-1909/web/index.html",
+    "hugo_dir": "library/indian-economic-history/india-and-the-tariff-problem-lees-smith-1909/web/hugo",
+    "hugo_manifest": "library/indian-economic-history/india-and-the-tariff-problem-lees-smith-1909/web/hugo/hugo_manifest.json",
+    "epub3": "library/indian-economic-history/india-and-the-tariff-problem-lees-smith-1909/epub/india-and-the-tariff-problem-lees-smith-1909.epub",
+    "markdown": "library/indian-economic-history/india-and-the-tariff-problem-lees-smith-1909/markdown/india-and-the-tariff-problem-lees-smith-1909.md",
+    "tei_xml": "library/indian-economic-history/india-and-the-tariff-problem-lees-smith-1909/tei/india-and-the-tariff-problem-lees-smith-1909.tei.xml",
+    "print_source": "library/indian-economic-history/india-and-the-tariff-problem-lees-smith-1909/print/india-and-the-tariff-problem-lees-smith-1909.typ",
+    "pdf": "library/indian-economic-history/india-and-the-tariff-problem-lees-smith-1909/print/india-and-the-tariff-problem-lees-smith-1909.pdf",
+    "onepage_html": "library/indian-economic-history/india-and-the-tariff-problem-lees-smith-1909/html/india-and-the-tariff-problem-lees-smith-1909.html",
+    "datasets": "library/indian-economic-history/india-and-the-tariff-problem-lees-smith-1909/datasets/tables_manifest.json",
+    "datapackage": "library/indian-economic-history/india-and-the-tariff-problem-lees-smith-1909/datasets/datapackage.json"
+  },
+  "post_compile_validation": {
+    "ok": true,
+    "valid": true,
+    "edition_root": "library/indian-economic-history/india-and-the-tariff-problem-lees-smith-1909",
+    "error_count": 0,
+    "errors": []
+  },
+  "taxonomy": {
+    "version": "taxonomy-v1",
+    "tier": {
+      "code": "machine_checked",
+      "label": "Machine-Checked",
+      "contract": "100/100 rubric score and zero open validator hotspots across structure, apparatus, table arithmetic, and orthography; flagged anomalies resolved or confirmed on scan crops."
+    },
+    "provenance_tags": [
+      {
+        "id": "reader:gemini-4-hydrogen",
+        "axis": "provenance",
+        "label": "Read: Gemini 4 Hydrogen",
+        "detail": "Models: gemini-4-hydrogen (140/140 pp.) · reader_profile=tables"
+      },
+      {
+        "id": "source:jp2_originals",
+        "axis": "provenance",
+        "label": "Source: Camera JP2 Originals",
+        "detail": "sources/india-and-the-tariff-problem-lees-smith-1909.originals.pdf"
+      },
+      {
+        "id": "audit:scan_triage",
+        "axis": "provenance",
+        "label": "Scan-Triaged: 6 pp. checked",
+        "detail": "0 anchored emendation(s) applied; 6 machine re-read / scan-check page(s) in proof_ledger.json"
+      },
+      {
+        "id": "human:0pct",
+        "axis": "provenance",
+        "label": "Human Proofed: 0% (Machine + Scan-Crop Only)",
+        "detail": "0 of 140 extracted pages signed off by a human reviewer"
+      },
+      {
+        "id": "tables:arithmetic",
+        "axis": "provenance",
+        "label": "Tables: 1/1 Arithmetic-Checked",
+        "detail": "1 of 1 tables pass arithmetic & column checks"
+      }
+    ],
+    "diplomatic_and_script_tags": [
+      {
+        "id": "method:diplomatic",
+        "axis": "diplomatic",
+        "label": "Diplomatic Orthography",
+        "detail": "Preserves printed historical spelling, ligatures, and scan-confirmed compositor variants"
+      },
+      {
+        "id": "script:latin",
+        "axis": "diplomatic",
+        "label": "Script: Latin",
+        "detail": "Declared script: Latin"
+      },
+      {
+        "id": "apparatus:critical",
+        "axis": "diplomatic",
+        "label": "Critical Apparatus",
+        "detail": "Linked apparatus with 95 footnotes and 0 margin/shoulder notes"
+      }
+    ],
+    "archival_tags": {
+      "period_covered": "1890-1909",
+      "regions": [
+        "All-India",
+        "London"
+      ],
+      "subjects": [
+        "Tariff Policy",
+        "Imperial Preference",
+        "Protectionism",
+        "Cotton Duties",
+        "Natural Resources"
+      ],
+      "artifacts": [
+        "5 Statistical Tables",
+        "95 Footnotes",
+        "Linked Index"
+      ]
+    }
+  },
+  "quality_summary": {
+    "readiness": {
+      "eligible_tier": "machine_checked",
+      "community_edition_ready": true,
+      "machine_checked_ready": true,
+      "source_certified_ready": false,
+      "critical_blockers": 0,
+      "open_hotspots": 0,
+      "extracted_page_count": 140,
+      "p1_proofed_page_count": 0,
+      "reread_page_count": 6,
+      "machine_reread_page_count": 6,
+      "human_verified_page_count": 0,
+      "two_person_verified_page_count": 0,
+      "unevidenced_stamp_count": 0,
+      "reread_pages": [
+        86,
+        102,
+        103,
+        106,
+        108,
+        129
+      ],
+      "human_verified_pages": [],
+      "stale_proof_page_count": 0,
+      "provenance_statement": "Machine-checked; 6 of 140 pages had flagged passages re-read against the scan; no pages yet checked by a person."
+    },
+    "validation_summary": {
+      "critical": 0,
+      "review": 0,
+      "informational": 7,
+      "total": 7
+    },
+    "corrections": {
+      "applied": 0,
+      "unmatched": 0,
+      "details": []
+    },
+    "review_items": [
+      {
+        "page_number": 6,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'æ' (U+00E6 LATIN SMALL LETTER AE) appears only 2 time(s) in this book, here in 'Palæography'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0006-b0011"
+      },
+      {
+        "page_number": 8,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'æ' (U+00E6 LATIN SMALL LETTER AE) appears only 2 time(s) in this book, here in 'Palæography'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0008-b0004"
+      },
+      {
+        "page_number": 86,
+        "severity": "informational",
+        "category": "footnote_compositor_variant",
+        "message": "Page 86 has inline note callout(s) [] vs. labelled footnote(s) ['1'].",
+        "expected_action": "Confirmed against scan as original compositor apparatus discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "apparatus_parity",
+        "block_id": "p0086-b0006"
+      },
+      {
+        "page_number": 108,
+        "severity": "informational",
+        "category": "footnote_compositor_variant",
+        "message": "Page 108 has inline note callout(s) [] vs. labelled footnote(s) ['1'].",
+        "expected_action": "Confirmed against scan as original compositor apparatus discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "apparatus_parity",
+        "block_id": "p0108-b0016"
+      },
+      {
+        "page_number": 129,
+        "severity": "informational",
+        "category": "footnote_compositor_variant",
+        "message": "Page 129 has inline note callout(s) [] vs. labelled footnote(s) ['1'].",
+        "expected_action": "Confirmed against scan as original compositor apparatus discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "apparatus_parity",
+        "block_id": "p0129-b0004"
+      },
+      {
+        "page_number": 139,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'à' (U+00E0 LATIN SMALL LETTER A WITH GRAVE) appears only 1 time(s) in this book, here in 'Panjàb.'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0139-b0006"
+      },
+      {
+        "page_number": 139,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'é' (U+00E9 LATIN SMALL LETTER E WITH ACUTE) appears only 2 time(s) in this book, here in 'Réné'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0139-b0011"
+      }
+    ],
+    "taxonomy": {
+      "version": "taxonomy-v1",
+      "tier": {
+        "code": "machine_checked",
+        "label": "Machine-Checked",
+        "contract": "100/100 rubric score and zero open validator hotspots across structure, apparatus, table arithmetic, and orthography; flagged anomalies resolved or confirmed on scan crops."
+      },
+      "provenance_tags": [
+        {
+          "id": "reader:gemini-4-hydrogen",
+          "axis": "provenance",
+          "label": "Read: Gemini 4 Hydrogen",
+          "detail": "Models: gemini-4-hydrogen (140/140 pp.) · reader_profile=tables"
+        },
+        {
+          "id": "source:jp2_originals",
+          "axis": "provenance",
+          "label": "Source: Camera JP2 Originals",
+          "detail": "sources/india-and-the-tariff-problem-lees-smith-1909.originals.pdf"
+        },
+        {
+          "id": "audit:scan_triage",
+          "axis": "provenance",
+          "label": "Scan-Triaged: 6 pp. checked",
+          "detail": "0 anchored emendation(s) applied; 6 machine re-read / scan-check page(s) in proof_ledger.json"
+        },
+        {
+          "id": "human:0pct",
+          "axis": "provenance",
+          "label": "Human Proofed: 0% (Machine + Scan-Crop Only)",
+          "detail": "0 of 140 extracted pages signed off by a human reviewer"
+        },
+        {
+          "id": "tables:arithmetic",
+          "axis": "provenance",
+          "label": "Tables: 1/1 Arithmetic-Checked",
+          "detail": "1 of 1 tables pass arithmetic & column checks"
+        }
+      ],
+      "diplomatic_and_script_tags": [
+        {
+          "id": "method:diplomatic",
+          "axis": "diplomatic",
+          "label": "Diplomatic Orthography",
+          "detail": "Preserves printed historical spelling, ligatures, and scan-confirmed compositor variants"
+        },
+        {
+          "id": "script:latin",
+          "axis": "diplomatic",
+          "label": "Script: Latin",
+          "detail": "Declared script: Latin"
+        },
+        {
+          "id": "apparatus:critical",
+          "axis": "diplomatic",
+          "label": "Critical Apparatus",
+          "detail": "Linked apparatus with 95 footnotes and 0 margin/shoulder notes"
+        }
+      ],
+      "archival_tags": {
+        "period_covered": "1890-1909",
+        "regions": [
+          "All-India",
+          "London"
+        ],
+        "subjects": [
+          "Tariff Policy",
+          "Imperial Preference",
+          "Protectionism",
+          "Cotton Duties",
+          "Natural Resources"
+        ],
+        "artifacts": [
+          "5 Statistical Tables",
+          "95 Footnotes",
+          "Linked Index"
+        ]
+      }
+    }
+  }
+}

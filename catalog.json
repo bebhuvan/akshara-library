@@ -1,7 +1,7 @@
 {
   "version": "akshara-library-v1",
-  "book_count": 74,
-  "total_tables": 1316,
+  "book_count": 83,
+  "total_tables": 1389,
   "books": [
     {
       "book_id": "ancient-india-aiyangar-1911",
@@ -53,6 +53,25 @@
       "footnotes_count": 7,
       "archive_id": "briefhistoryofin00hunt",
       "path": "collections/general-heritage/brief-history-indian-peoples"
+    },
+    {
+      "book_id": "commentary-of-father-monserrate-1922",
+      "title": "The Commentary of Father Monserrate, S.J., on his Journey to the Court of Akbar",
+      "subtitle": "On his Journey to the Court of Akbar",
+      "authors": [
+        "Antonio Monserrate",
+        "John S. Hoyland",
+        "S. N. Banerjee"
+      ],
+      "publication_year": 1922,
+      "collection": "general-heritage",
+      "edition_tier": "machine_checked",
+      "rubric_score": 100.0,
+      "pages": 308,
+      "tables_count": 1,
+      "footnotes_count": 418,
+      "archive_id": "commentaryoffath00monsuoft",
+      "path": "collections/general-heritage/commentary-of-father-monserrate-1922"
     },
     {
       "book_id": "comprehensive-history-india-v1",
@@ -138,6 +157,58 @@
       "footnotes_count": 71,
       "archive_id": "earlyhistoryofva00aiyauoft",
       "path": "collections/general-heritage/early-history-vaishnavism-south-india-aiyangar-1920"
+    },
+    {
+      "book_id": "govinda-samanta-lal-behari-day-1874",
+      "title": "Govinda Sámanta, or The History of a Bengal Ráiyat",
+      "subtitle": "",
+      "authors": [
+        "Rev. Lál Behári Day"
+      ],
+      "publication_year": 1874,
+      "collection": "general-heritage",
+      "edition_tier": "community",
+      "rubric_score": 99.8,
+      "pages": 398,
+      "tables_count": 0,
+      "footnotes_count": 2,
+      "archive_id": "govindasmantao00lluoft",
+      "path": "collections/general-heritage/govinda-samanta-lal-behari-day-1874"
+    },
+    {
+      "book_id": "history-of-british-india-mill-vol-1",
+      "title": "The History of British India",
+      "subtitle": "Fourth Edition, with Notes and Continuation, by Horace Hayman Wilson, Volume I",
+      "authors": [
+        "James Mill",
+        "Horace Hayman Wilson"
+      ],
+      "publication_year": 1840,
+      "collection": "general-heritage",
+      "edition_tier": "machine_checked",
+      "rubric_score": 100.0,
+      "pages": 592,
+      "tables_count": 1,
+      "footnotes_count": 900,
+      "archive_id": "historyofbritis01mill",
+      "path": "collections/general-heritage/history-of-british-india-mill-vol-1"
+    },
+    {
+      "book_id": "history-of-the-sikhs-cunningham-1853",
+      "title": "A History of the Sikhs, from the Origin of the Nation to the Battles of the Sutlej",
+      "subtitle": "Second Edition. With the Author's Last Corrections and Additions.",
+      "authors": [
+        "Joseph Davey Cunningham"
+      ],
+      "publication_year": 1853,
+      "collection": "general-heritage",
+      "edition_tier": "machine_checked",
+      "rubric_score": 100.0,
+      "pages": 536,
+      "tables_count": 11,
+      "footnotes_count": 716,
+      "archive_id": "historyofsikhsfr00cunn_1",
+      "path": "collections/general-heritage/history-of-the-sikhs-cunningham-1853"
     },
     {
       "book_id": "india-what-can-it-teach-us",
@@ -565,6 +636,23 @@
       "path": "collections/indian-economic-history/economic-life-bengal-district-faridpur-1916"
     },
     {
+      "book_id": "economic-transition-in-india-morison-1911",
+      "title": "The Economic Transition in India",
+      "subtitle": "",
+      "authors": [
+        "Theodore Morison"
+      ],
+      "publication_year": 1911,
+      "collection": "indian-economic-history",
+      "edition_tier": "community",
+      "rubric_score": 99.8,
+      "pages": 268,
+      "tables_count": 17,
+      "footnotes_count": 84,
+      "archive_id": "economictransiti00moriuoft",
+      "path": "collections/indian-economic-history/economic-transition-in-india-morison-1911"
+    },
+    {
       "book_id": "economics-in-india-inaugural-lecture-jevons-1915",
       "title": "Economics in India",
       "subtitle": "Inaugural Lecture Delivered at the University of Allahabad",
@@ -873,6 +961,23 @@
       "path": "collections/indian-economic-history/from-akbar-to-aurangzeb"
     },
     {
+      "book_id": "gokhale-and-economic-reforms-kale-1916",
+      "title": "Gokhale and Economic Reforms",
+      "subtitle": "A Brief Account of the Patient and Persistent Constitutional Agitation Carried On by the Late Hon. Mr. G. K. Gokhale, C.I.E., for Thirty Years",
+      "authors": [
+        "Vaman Govind Kale"
+      ],
+      "publication_year": 1916,
+      "collection": "indian-economic-history",
+      "edition_tier": "community",
+      "rubric_score": 99.2,
+      "pages": 262,
+      "tables_count": 13,
+      "footnotes_count": 47,
+      "archive_id": "gokhaleeconomicr00kaleuoft",
+      "path": "collections/indian-economic-history/gokhale-and-economic-reforms-kale-1916"
+    },
+    {
       "book_id": "guide-to-india-office-records-1919",
       "title": "A Guide to the India Office Records, 1600–1858",
       "subtitle": "",
@@ -973,6 +1078,23 @@
       "footnotes_count": 218,
       "archive_id": "imperialgazette04hunt",
       "path": "collections/indian-economic-history/imperial-gazetteer-of-india-vol-04-administrative"
+    },
+    {
+      "book_id": "india-and-the-tariff-problem-lees-smith-1909",
+      "title": "India and the Tariff Problem",
+      "subtitle": "",
+      "authors": [
+        "H. B. Lees-Smith"
+      ],
+      "publication_year": 1909,
+      "collection": "indian-economic-history",
+      "edition_tier": "machine_checked",
+      "rubric_score": 100.0,
+      "pages": 150,
+      "tables_count": 5,
+      "footnotes_count": 95,
+      "archive_id": "indiatariffprobl00leesrich",
+      "path": "collections/indian-economic-history/india-and-the-tariff-problem-lees-smith-1909"
     },
     {
       "book_id": "india-at-the-death-of-akbar",
@@ -1194,6 +1316,40 @@
       "footnotes_count": 5,
       "archive_id": "recenteconomicde00wilsrich",
       "path": "collections/indian-economic-history/recent-economic-developments-punjab-wilson-1910"
+    },
+    {
+      "book_id": "reconstructing-india-visvesvaraya-1920",
+      "title": "Reconstructing India",
+      "subtitle": "",
+      "authors": [
+        "M. Visvesvaraya"
+      ],
+      "publication_year": 1920,
+      "collection": "indian-economic-history",
+      "edition_tier": "machine_checked",
+      "rubric_score": 100.0,
+      "pages": 352,
+      "tables_count": 8,
+      "footnotes_count": 7,
+      "archive_id": "reconstructingin00visvrich",
+      "path": "collections/indian-economic-history/reconstructing-india-visvesvaraya-1920"
+    },
+    {
+      "book_id": "remarks-husbandry-commerce-bengal-1804",
+      "title": "Remarks on the Husbandry and Internal Commerce of Bengal",
+      "subtitle": "",
+      "authors": [
+        "Henry Thomas Colebrooke"
+      ],
+      "publication_year": 1804,
+      "collection": "indian-economic-history",
+      "edition_tier": "machine_checked",
+      "rubric_score": 100.0,
+      "pages": 216,
+      "tables_count": 17,
+      "footnotes_count": 85,
+      "archive_id": "remarksonhusband00cole",
+      "path": "collections/indian-economic-history/remarks-husbandry-commerce-bengal-1804"
     },
     {
       "book_id": "report-past-famines-bombay-etheridge-1868",

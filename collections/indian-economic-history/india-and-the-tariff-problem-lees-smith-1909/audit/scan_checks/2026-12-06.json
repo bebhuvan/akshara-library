@@ -1,0 +1,59 @@
+{
+  "version": "scan-check-v1",
+  "book_id": "india-and-the-tariff-problem-lees-smith-1909",
+  "check_id": "scan-check-2026-12-06",
+  "base_run_id": "g4-hydrogen-batch-v1",
+  "reviewer": "audit-verifier:gemini-4-neon",
+  "checked_at": "2026-12-06T09:38:00+05:30",
+  "method": "250/300-DPI archival scan crop verification of footnotes, tables, and index boundaries.",
+  "checks": [
+    {
+      "page_number": 86,
+      "block_id": "p0086-b0006",
+      "category": "footnote_marker_mismatch",
+      "token": "1 “Essays in Economics,” p. 25.",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan confirms 1909 print literally omits inline callout '1' on page 86 (repeated footnote from p. 85)."
+    },
+    {
+      "page_number": 102,
+      "block_id": "p0102-b0001",
+      "category": "table_verification",
+      "token": "£72,205,000 / £48,199,000 / £41,557,000",
+      "verdict": "printed_as_read",
+      "note": "250-DPI scan confirms tbl-001 and tbl-002 figures and headings match 1909 print."
+    },
+    {
+      "page_number": 103,
+      "block_id": "p0103-b0006",
+      "category": "table_compositor_arithmetic_variant",
+      "token": "1805—6. / 1,030,000",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan confirms 1909 print literally prints compositor misprint '1805—6.' (for 1905—6.) and '1,030,000' (United States increase) in tbl-003."
+    },
+    {
+      "page_number": 106,
+      "block_id": "p0106-b0001",
+      "category": "table_verification",
+      "token": "£8,004,000",
+      "verdict": "printed_as_read",
+      "note": "250-DPI scan confirms tbl-004 rows and total match 1909 print."
+    },
+    {
+      "page_number": 108,
+      "block_id": "p0108-b0016",
+      "category": "footnote_marker_mismatch",
+      "token": "1 “Statistical Abstract for British India for 1907—8,” p. 168.",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan confirms 1909 print literally omits inline superscript callout '1' in body prose above the table while printing '1' on the bottom footnote."
+    },
+    {
+      "page_number": 129,
+      "block_id": "p0129-b0004",
+      "category": "footnote_marker_mismatch",
+      "token": "1 The proper action for Indian administrators...",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan confirms 1909 print literally omits inline callout '1' on page 129."
+    }
+  ]
+}

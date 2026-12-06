@@ -1,0 +1,51 @@
+{
+  "version": "scan-check-v1",
+  "book_id": "history-of-the-sikhs-cunningham-1853",
+  "check_id": "scan-check-2026-12-06-ledger-sync",
+  "base_run_id": "g38-loc1853-batch-v1",
+  "reviewer": "audit-verifier:gemini-4-neon",
+  "checked_at": "2026-12-06T09:28:00+05:30",
+  "method": "300-DPI scan crop check reconciling post-hotspot canonical corrections in proof_ledger.json.",
+  "checks": [
+    {
+      "page_number": 88,
+      "block_id": "p0088-b0003",
+      "category": "structural_reclassification",
+      "token": "[Chap. II.",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan confirms '[Chap. II.' is a top-right corner running header, matching spot-p0088-b0003-running-header."
+    },
+    {
+      "page_number": 189,
+      "block_id": "p0189-b0008",
+      "category": "orthographic_diacritic_drift",
+      "token": "Kurnal",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan confirms bare 'near Kurnal*' without macron, matching e3-p0189-b0008-kurnal."
+    },
+    {
+      "page_number": 338,
+      "block_id": "p0338-b0003",
+      "category": "structural_reclassification",
+      "token": "[Chap. IX.",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan confirms '[Chap. IX.' is a top-right corner running header, matching spot-p0338-b0003-running-header."
+    },
+    {
+      "page_number": 340,
+      "block_id": "p0340-b0004",
+      "category": "word_substitution",
+      "token": "Kotkupoora",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan confirms 'proceed to Kotkupoora, a Lahore town', matching txt-p0340-kotkupoora."
+    },
+    {
+      "page_number": 364,
+      "block_id": "p0364-b0003",
+      "category": "structural_reclassification",
+      "token": "[Chap. IX.",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan confirms '[Chap. IX.' is a top-right corner running header, matching spot-p0364-b0003-running-header."
+    }
+  ]
+}

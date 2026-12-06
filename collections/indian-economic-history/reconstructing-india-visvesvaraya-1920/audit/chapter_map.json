@@ -1,0 +1,180 @@
+{
+  "sections": [
+    {
+      "kind": "frontmatter",
+      "title": "Frontmatter",
+      "start_page": 1,
+      "end_page": 8,
+      "start_block_id": "p0001-b0001",
+      "end_block_id": "p0008-b0004"
+    },
+    {
+      "kind": "frontmatter",
+      "title": "PREFACE",
+      "start_page": 9,
+      "end_page": 10,
+      "start_block_id": "p0009-b0001",
+      "end_block_id": "p0010-b0008"
+    },
+    {
+      "kind": "frontmatter",
+      "title": "CONTENTS",
+      "start_page": 11,
+      "end_page": 12,
+      "start_block_id": "p0011-b0001",
+      "end_block_id": "p0012-b0013"
+    },
+    {
+      "kind": "chapter",
+      "title": "CHAPTER I: The Indian Problem",
+      "start_page": 13,
+      "end_page": 28,
+      "start_block_id": "p0013-b0002",
+      "end_block_id": "p0028-b0003"
+    },
+    {
+      "kind": "chapter",
+      "title": "CHAPTER II: India in Relation to Progressive Countries",
+      "start_page": 29,
+      "end_page": 49,
+      "start_block_id": "p0029-b0001",
+      "end_block_id": "p0049-b0001"
+    },
+    {
+      "kind": "chapter",
+      "title": "CHAPTER III: The Central Government",
+      "start_page": 51,
+      "end_page": 68,
+      "start_block_id": "p0051-b0001",
+      "end_block_id": "p0068-b0006"
+    },
+    {
+      "kind": "chapter",
+      "title": "CHAPTER IV: Provincial Administration",
+      "start_page": 69,
+      "end_page": 85,
+      "start_block_id": "p0069-b0001",
+      "end_block_id": "p0085-b0005"
+    },
+    {
+      "kind": "chapter",
+      "title": "CHAPTER V: Local Self-Government",
+      "start_page": 86,
+      "end_page": 106,
+      "start_block_id": "p0086-b0001",
+      "end_block_id": "p0106-b0003"
+    },
+    {
+      "kind": "chapter",
+      "title": "CHAPTER VI: Finance",
+      "start_page": 107,
+      "end_page": 127,
+      "start_block_id": "p0107-b0001",
+      "end_block_id": "p0127-b0001"
+    },
+    {
+      "kind": "chapter",
+      "title": "CHAPTER VII: Economic Activities in Advanced Countries",
+      "start_page": 129,
+      "end_page": 146,
+      "start_block_id": "p0129-b0001",
+      "end_block_id": "p0146-b0005"
+    },
+    {
+      "kind": "chapter",
+      "title": "CHAPTER VIII: Trade and Commerce",
+      "start_page": 147,
+      "end_page": 164,
+      "start_block_id": "p0147-b0001",
+      "end_block_id": "p0164-b0004"
+    },
+    {
+      "kind": "chapter",
+      "title": "CHAPTER IX: Industries",
+      "start_page": 165,
+      "end_page": 184,
+      "start_block_id": "p0165-b0001",
+      "end_block_id": "p0184-b0003"
+    },
+    {
+      "kind": "chapter",
+      "title": "CHAPTER X: Agriculture",
+      "start_page": 185,
+      "end_page": 207,
+      "start_block_id": "p0185-b0001",
+      "end_block_id": "p0207-b0004"
+    },
+    {
+      "kind": "chapter",
+      "title": "CHAPTER XI: Development of Resources and Communications",
+      "start_page": 208,
+      "end_page": 231,
+      "start_block_id": "p0208-b0001",
+      "end_block_id": "p0231-b0001"
+    },
+    {
+      "kind": "chapter",
+      "title": "CHAPTER XII: Betterment of Social Conditions",
+      "start_page": 233,
+      "end_page": 247,
+      "start_block_id": "p0233-b0001",
+      "end_block_id": "p0247-b0004"
+    },
+    {
+      "kind": "chapter",
+      "title": "CHAPTER XIII: Social Reform",
+      "start_page": 248,
+      "end_page": 267,
+      "start_block_id": "p0248-b0001",
+      "end_block_id": "p0267-b0003"
+    },
+    {
+      "kind": "chapter",
+      "title": "CHAPTER XIV: Education",
+      "start_page": 268,
+      "end_page": 283,
+      "start_block_id": "p0268-b0001",
+      "end_block_id": "p0283-b0001"
+    },
+    {
+      "kind": "chapter",
+      "title": "CHAPTER XV: Nation-Building",
+      "start_page": 285,
+      "end_page": 301,
+      "start_block_id": "p0285-b0001",
+      "end_block_id": "p0301-b0005"
+    },
+    {
+      "kind": "chapter",
+      "title": "CHAPTER XVI: Organization",
+      "start_page": 302,
+      "end_page": 321,
+      "start_block_id": "p0302-b0001",
+      "end_block_id": "p0321-b0004"
+    },
+    {
+      "kind": "chapter",
+      "title": "CHAPTER XVII: The Immediate Task",
+      "start_page": 322,
+      "end_page": 338,
+      "start_block_id": "p0322-b0001",
+      "end_block_id": "p0338-b0003"
+    },
+    {
+      "kind": "index",
+      "title": "Index",
+      "start_page": 339,
+      "end_page": 345,
+      "start_block_id": "p0339-b0001",
+      "end_block_id": "p0345-b0023"
+    },
+    {
+      "kind": "backmatter",
+      "title": "Publisher's Advertisements",
+      "start_page": 346,
+      "end_page": 351,
+      "start_block_id": "p0346-b0001",
+      "end_block_id": "p0348-b0026"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "version": "scan-check-v1",
+  "book_id": "economic-transition-in-india-morison-1911",
+  "check_id": "scan-check-2026-12-06",
+  "base_run_id": "g4-hydrogen-batch-v1",
+  "reviewer": "audit-verifier:gemini-4-neon",
+  "checked_at": "2026-12-06T09:38:00+05:30",
+  "method": "250/300-DPI archival scan crop verification of hotspots and key statistical tables.",
+  "checks": [
+    {
+      "page_number": 17,
+      "block_id": "p0017-b0004",
+      "category": "table_verification",
+      "token": "294,188,046",
+      "verdict": "printed_as_read",
+      "note": "250-DPI scan confirms multi-level header and all 24 occupation rows + total in tbl-001 match 1911 print."
+    },
+    {
+      "page_number": 65,
+      "block_id": "p0065-b0003",
+      "category": "table_verification",
+      "token": "7 7/10 / 16",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop confirms compound fraction in 1911 print."
+    },
+    {
+      "page_number": 100,
+      "block_id": "p0100-b0004",
+      "category": "footnote_marker_mismatch",
+      "token": "Lately Registrar of Co-operative Credit Societies in the Panjab.",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop confirms 1911 print omits leading numeral '2' before footnote line matching inline callout '2'."
+    },
+    {
+      "page_number": 112,
+      "block_id": "p0112-b0007",
+      "category": "footnote_verification",
+      "token": "Histoire de la Vie",
+      "verdict": "printed_as_read",
+      "note": "250-DPI scan verifies French quotation and all printed text in 2-paragraph 1911 footnote match read block (single-block AST footnote; internal break awaits multi-paragraph footnote support per D53)."
+    },
+    {
+      "page_number": 131,
+      "block_id": "p0131-b0005",
+      "category": "unclear_ink_span",
+      "token": "<unclear>i</unclear>n",
+      "verdict": "printed_as_read",
+      "note": "3-witness check (economictransiti00moriuoft, economictransiti00mori leaf 0131, dli.ernet.213103 leaf 0121) confirms '-n all the principal districts' with missing 'i' is a shared 1911 John Murray forme defect; <unclear>i</unclear>n preserved diplomatically per D4."
+    },
+    {
+      "page_number": 218,
+      "block_id": "p0218-b0001",
+      "category": "table_verification",
+      "token": "STATEMENT SHOWING EXCESS OF EXPORTS",
+      "verdict": "printed_as_read",
+      "note": "250-DPI scan confirms broadside tbl-010 figures and row values match 1911 print."
+    },
+    {
+      "page_number": 220,
+      "block_id": "p0220-b0018",
+      "category": "unlabelled_footnote",
+      "token": "Ten Yen=£1.",
+      "verdict": "printed_as_read",
+      "note": "250-DPI full-page scan confirms 'Ten Yen=£1.' is printed unlabelled below the Japanese foreign loans table with intact right margin ('London and Paris')."
+    },
+    {
+      "page_number": 233,
+      "block_id": "p0233-b0001",
+      "category": "table_verification",
+      "token": "1,73,896 14 6",
+      "verdict": "printed_as_read",
+      "note": "250-DPI scan confirms Calcutta Landing Profit & Loss Account tbl-014 matches 1911 print."
+    },
+    {
+      "page_number": 246,
+      "block_id": "p0246-b0001",
+      "category": "table_verification",
+      "token": "19,054,500",
+      "verdict": "printed_as_read",
+      "note": "250-DPI scan confirms Home Charges Budget 1910-11 tbl-016 matches 1911 print."
+    }
+  ]
+}

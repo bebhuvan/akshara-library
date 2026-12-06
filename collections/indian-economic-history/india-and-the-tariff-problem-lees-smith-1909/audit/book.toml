@@ -1,0 +1,25 @@
+[book]
+book_id = "india-and-the-tariff-problem-lees-smith-1909"
+title = "India and the Tariff Problem"
+subtitle = ""
+authors = ["H. B. Lees-Smith"]
+publication_year = 1909
+imprint = "London: Constable & Company"
+collection = "indian-economic-history"
+cover_archetype = "political_economy_ledger"
+language = "en"
+declared_scripts = ["Latin"]
+active_run_id = "g4-hydrogen-batch-v1"
+
+[source]
+archive_id = "indiatariffprobl00leesrich"
+source_pdf = "sources/india-and-the-tariff-problem-lees-smith-1909.originals.pdf"
+source_pdf_sha256 = "4dd3c7e4df798334d21893c9172e71120868e1b7135c8e2ef50b96b736d43b75"
+
+[taxonomy]
+period_covered = "1890-1909"
+regions = ["All-India", "London"]
+subjects = ["tariff_policy", "imperial_preference", "protectionism", "cotton_duties", "natural_resources"]
+
+[extraction]
+reader_profile = "tables"

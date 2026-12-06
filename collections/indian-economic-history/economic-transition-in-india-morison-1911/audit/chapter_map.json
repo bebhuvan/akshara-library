@@ -1,0 +1,100 @@
+{
+  "sections": [
+    {
+      "kind": "frontmatter",
+      "title": "Frontmatter",
+      "start_page": 1,
+      "end_page": 10,
+      "start_block_id": "p0001-b0001",
+      "end_block_id": "p0010-b0003"
+    },
+    {
+      "kind": "frontmatter",
+      "title": "CONTENTS",
+      "start_page": 11,
+      "end_page": 11,
+      "start_block_id": "p0011-b0001",
+      "end_block_id": "p0011-b0012"
+    },
+    {
+      "kind": "chapter",
+      "title": "CHAPTER I: ARCHAIC CONDITIONS OF INDUSTRY",
+      "start_page": 13,
+      "end_page": 45,
+      "start_block_id": "p0013-b0001",
+      "end_block_id": "p0045-b0004"
+    },
+    {
+      "kind": "chapter",
+      "title": "CHAPTER II: THE VILLAGE",
+      "start_page": 46,
+      "end_page": 67,
+      "start_block_id": "p0046-b0001",
+      "end_block_id": "p0067-b0004"
+    },
+    {
+      "kind": "chapter",
+      "title": "CHAPTER III: COMPETITIVE RENTS",
+      "start_page": 68,
+      "end_page": 81,
+      "start_block_id": "p0068-b0001",
+      "end_block_id": "p0081-b0004"
+    },
+    {
+      "kind": "chapter",
+      "title": "CHAPTER IV: INDEBTEDNESS",
+      "start_page": 82,
+      "end_page": 103,
+      "start_block_id": "p0082-b0001",
+      "end_block_id": "p0103-b0003"
+    },
+    {
+      "kind": "chapter",
+      "title": "CHAPTER V: FAMINE",
+      "start_page": 104,
+      "end_page": 137,
+      "start_block_id": "p0104-b0001",
+      "end_block_id": "p0137-b0003"
+    },
+    {
+      "kind": "chapter",
+      "title": "CHAPTER VI: THE WEAVER",
+      "start_page": 138,
+      "end_page": 164,
+      "start_block_id": "p0138-b0001",
+      "end_block_id": "p0164-b0004"
+    },
+    {
+      "kind": "chapter",
+      "title": "CHAPTER VII: INDUSTRIAL TRANSITION",
+      "start_page": 165,
+      "end_page": 193,
+      "start_block_id": "p0165-b0001",
+      "end_block_id": "p0193-b0004"
+    },
+    {
+      "kind": "chapter",
+      "title": "CHAPTER VIII: THE “DRAIN”",
+      "start_page": 194,
+      "end_page": 228,
+      "start_block_id": "p0194-b0001",
+      "end_block_id": "p0228-b0004"
+    },
+    {
+      "kind": "chapter",
+      "title": "CHAPTER IX: THE “DRAIN”—continued",
+      "start_page": 229,
+      "end_page": 254,
+      "start_block_id": "p0229-b0001",
+      "end_block_id": "p0254-b0003"
+    },
+    {
+      "kind": "index",
+      "title": "INDEX",
+      "start_page": 255,
+      "end_page": 267,
+      "start_block_id": "p0255-b0001",
+      "end_block_id": "p0264-b0001"
+    }
+  ]
+}

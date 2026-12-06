@@ -1,0 +1,43 @@
+{
+  "version": "scan-check-v1",
+  "book_id": "commentary-of-father-monserrate-1922",
+  "check_id": "scan-check-2026-12-06-ledger-sync",
+  "base_run_id": "g38-batch-v1",
+  "reviewer": "audit-verifier:gemini-4-neon",
+  "checked_at": "2026-12-06T09:28:00+05:30",
+  "method": "300-DPI scan crop check reconciling post-hotspot canonical corrections and authentic 1922 print variants.",
+  "checks": [
+    {
+      "page_number": 50,
+      "block_id": "p0050-b0005",
+      "category": "authentic_compositor_ink",
+      "token": "an an eclipse",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan confirms 1922 OUP print literally prints repeated words 'there was an an eclipse of the moon.'"
+    },
+    {
+      "page_number": 116,
+      "block_id": "p0116-b0006",
+      "category": "authentic_compositor_ink",
+      "token": "Commissiones / 1547r",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan confirms literal 1922 print 'under Akbar wa', 'First Commissiones', and '1547r' compositor pie in note 126."
+    },
+    {
+      "page_number": 225,
+      "block_id": "p0225-b0003",
+      "category": "footnote_marker_mismatch",
+      "token": "living creature,",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan confirms no superscript asterisk appears after 'They eat no living creature,', matching ver-mons-p0225-b0003-callout."
+    },
+    {
+      "page_number": 303,
+      "block_id": "p0303-b0005",
+      "category": "orthographic_diacritic_drift",
+      "token": "n. 272.",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan confirms paper speck above 'n.' in 'Vanianes, 189, n. 272.', matching ver-mons-p0303-b0005-glyph."
+    }
+  ]
+}

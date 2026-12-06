@@ -1,0 +1,67 @@
+{
+  "version": "scan-check-v1",
+  "book_id": "gokhale-and-economic-reforms-kale-1916",
+  "check_id": "scan-check-2026-12-06-backup-witness",
+  "base_run_id": "g4-hydrogen-batch-v1",
+  "reviewer": "agent-blind-300dpi:d31-backup-witness",
+  "checked_at": "2026-12-06T13:35:00+05:30",
+  "method": "D31 same-edition backup witness HTTP-Range leaf comparison against dli.csl.5718 (600 PPI, Aryabhushan Press 1916) and in.ernet.dli.2015.511525 (600 PPI).",
+  "checks": [
+    {
+      "page_number": 88,
+      "block_id": "p0088-b0003",
+      "category": "unclear_ink_span",
+      "token": "28 right-margin spans",
+      "verdict": "corrected",
+      "note": "Recovered all 28 sliced right-margin letters from dli.csl.5718 leaf 0082 (fol. 76); preserved printed 'progess.'."
+    },
+    {
+      "page_number": 150,
+      "block_id": "p0150-b0003",
+      "category": "unclear_ink_span",
+      "token": "disappoint",
+      "verdict": "corrected",
+      "note": "Confirmed clear 'disappoint' on dli.csl.5718 leaf 0144 (fol. 138)."
+    },
+    {
+      "page_number": 187,
+      "block_id": "p0187-b0003",
+      "category": "unclear_ink_span",
+      "token": "sch<unclear>em</unclear>es / <unclear>be</unclear> / refl<unclear>ect</unclear>ed",
+      "verdict": "printed_as_read",
+      "note": "Verified across 3 independent 1916 copies (gokhaleeconomicr00kaleuoft, dli.csl.5718 leaf 0181, in.ernet.dli.2015.511525 leaf 0191): plate-level uninked impression identical in all three; <unclear> preserved per D4."
+    },
+    {
+      "page_number": 201,
+      "block_id": "p0201-b0003",
+      "category": "unclear_ink_span",
+      "token": "18 left-margin spans",
+      "verdict": "corrected",
+      "note": "Recovered all 18 left-margin <unclear> spans and clipped leading tokens across p0201-b0003..b0005 from dli.csl.5718 leaf 0195 (fol. 189)."
+    },
+    {
+      "page_number": 251,
+      "block_id": "p0251-b0011",
+      "category": "unclear_ink_span",
+      "token": "history o<unclear>f</unclear>",
+      "verdict": "printed_as_read",
+      "note": "3-witness check (dli.csl.5718 leaf 0245 + in.ernet.dli.2015.511525 leaf 0255) confirms missing 'f' in 'history o ' across all three 1916 copies; p0251-b0026 'adop-tion' recovered."
+    },
+    {
+      "page_number": 252,
+      "block_id": "p0252-b0017",
+      "category": "unclear_ink_span",
+      "token": "Rs. + right col Index",
+      "verdict": "corrected",
+      "note": "Recovered 'Rs.' and clipped right-column Index words/numbers from dli.csl.5718 leaf 0246 (fol. 240)."
+    },
+    {
+      "page_number": 255,
+      "block_id": "p0255-b0002",
+      "category": "unclear_ink_span",
+      "token": "useful / It",
+      "verdict": "corrected",
+      "note": "Confirmed 'of of useful matter' and 'It would be' over wormholes on dli.csl.5718 leaf 0249."
+    }
+  ]
+}

@@ -1,0 +1,2156 @@
+{
+  "version": "edition-manifest-v2",
+  "book_id": "history-of-the-sikhs-cunningham-1853",
+  "run_id": "g38-loc1853-batch-v1",
+  "run_kind": "canonical",
+  "is_partial_pages": false,
+  "is_preview": false,
+  "collection": "general-heritage",
+  "edition_tier": "machine_checked",
+  "rubric_score": 100.0,
+  "cover_archetype": "court_and_chronicle",
+  "cover_palette": "Basalt & Vermilion",
+  "edition_root": "library/general-heritage/history-of-the-sikhs-cunningham-1853",
+  "outputs": {
+    "book_ast": "library/general-heritage/history-of-the-sikhs-cunningham-1853/book_ast.json",
+    "rubric_score": "library/general-heritage/history-of-the-sikhs-cunningham-1853/rubric_score.json",
+    "editorial_note": "library/general-heritage/history-of-the-sikhs-cunningham-1853/EDITORIAL_NOTE.md",
+    "edition_report": "library/general-heritage/history-of-the-sikhs-cunningham-1853/EDITION_REPORT.md",
+    "proofing_briefing": "library/general-heritage/history-of-the-sikhs-cunningham-1853/PROOFING_BRIEFING.md",
+    "cover_svg": "library/general-heritage/history-of-the-sikhs-cunningham-1853/cover.svg",
+    "cover_webp": "library/general-heritage/history-of-the-sikhs-cunningham-1853/cover.webp",
+    "web_index": "library/general-heritage/history-of-the-sikhs-cunningham-1853/web/index.html",
+    "hugo_dir": "library/general-heritage/history-of-the-sikhs-cunningham-1853/web/hugo",
+    "hugo_manifest": "library/general-heritage/history-of-the-sikhs-cunningham-1853/web/hugo/hugo_manifest.json",
+    "epub3": "library/general-heritage/history-of-the-sikhs-cunningham-1853/epub/history-of-the-sikhs-cunningham-1853.epub",
+    "markdown": "library/general-heritage/history-of-the-sikhs-cunningham-1853/markdown/history-of-the-sikhs-cunningham-1853.md",
+    "tei_xml": "library/general-heritage/history-of-the-sikhs-cunningham-1853/tei/history-of-the-sikhs-cunningham-1853.tei.xml",
+    "print_source": "library/general-heritage/history-of-the-sikhs-cunningham-1853/print/history-of-the-sikhs-cunningham-1853.typ",
+    "pdf": "library/general-heritage/history-of-the-sikhs-cunningham-1853/print/history-of-the-sikhs-cunningham-1853.pdf",
+    "onepage_html": "library/general-heritage/history-of-the-sikhs-cunningham-1853/html/history-of-the-sikhs-cunningham-1853.html",
+    "datasets": "library/general-heritage/history-of-the-sikhs-cunningham-1853/datasets/tables_manifest.json",
+    "datapackage": "library/general-heritage/history-of-the-sikhs-cunningham-1853/datasets/datapackage.json"
+  },
+  "post_compile_validation": {
+    "ok": true,
+    "valid": true,
+    "edition_root": "library/general-heritage/history-of-the-sikhs-cunningham-1853",
+    "error_count": 0,
+    "errors": []
+  },
+  "taxonomy": {
+    "version": "taxonomy-v1",
+    "tier": {
+      "code": "machine_checked",
+      "label": "Machine-Checked",
+      "contract": "100/100 rubric score and zero open validator hotspots across structure, apparatus, table arithmetic, and orthography; flagged anomalies resolved or confirmed on scan crops."
+    },
+    "provenance_tags": [
+      {
+        "id": "reader:gemini-3.8-flash",
+        "axis": "provenance",
+        "label": "Read: Gemini 3.8 Flash",
+        "detail": "Models: gemini-3.8-flash (525/525 pp.) · reader_profile=english_prose_audited"
+      },
+      {
+        "id": "source:jp2_originals",
+        "axis": "provenance",
+        "label": "Source: Camera JP2 Originals",
+        "detail": "sources/history-of-the-sikhs-cunningham-1853.originals.pdf"
+      },
+      {
+        "id": "audit:scan_triage",
+        "axis": "provenance",
+        "label": "Scan-Triaged: 181 fixes · 104 pp. checked",
+        "detail": "181 anchored emendation(s) applied; 104 machine re-read / scan-check page(s) in proof_ledger.json"
+      },
+      {
+        "id": "human:0pct",
+        "axis": "provenance",
+        "label": "Human Proofed: 0% (Machine + Scan-Crop Only)",
+        "detail": "0 of 525 extracted pages signed off by a human reviewer"
+      },
+      {
+        "id": "tables:arithmetic",
+        "axis": "provenance",
+        "label": "Tables: 7/7 Arithmetic-Checked",
+        "detail": "7 of 7 tables pass arithmetic & column checks; 1 printed compositor discrepancy(ies) confirmed on scan"
+      }
+    ],
+    "diplomatic_and_script_tags": [
+      {
+        "id": "method:diplomatic",
+        "axis": "diplomatic",
+        "label": "Diplomatic Orthography",
+        "detail": "Preserves printed historical spelling, ligatures, and scan-confirmed compositor variants"
+      },
+      {
+        "id": "script:latin",
+        "axis": "diplomatic",
+        "label": "Script: Latin",
+        "detail": "Declared script: Latin"
+      },
+      {
+        "id": "script:diacritics",
+        "axis": "diplomatic",
+        "label": "IAST / Diacritics",
+        "detail": "Contains accented Romanization and scholarly transliteration diacritics"
+      },
+      {
+        "id": "genre:statistical_ledger",
+        "axis": "diplomatic",
+        "label": "Statistical Ledger",
+        "detail": "Contains 11 structured historical tables exported to CSV"
+      },
+      {
+        "id": "apparatus:critical",
+        "axis": "diplomatic",
+        "label": "Critical Apparatus",
+        "detail": "Linked apparatus with 716 footnotes and 962 margin/shoulder notes"
+      }
+    ],
+    "archival_tags": {
+      "period_covered": "1469-1846",
+      "regions": [
+        "Punjab",
+        "Kashmir",
+        "North-Western India"
+      ],
+      "subjects": [
+        "Sikh History",
+        "Punjab",
+        "Anglo Sikh Wars",
+        "Treaties",
+        "Genealogy"
+      ],
+      "artifacts": [
+        "11 Statistical Tables",
+        "5 Archival Plates",
+        "716 Footnotes",
+        "Linked Index"
+      ]
+    }
+  },
+  "quality_summary": {
+    "readiness": {
+      "eligible_tier": "machine_checked",
+      "community_edition_ready": true,
+      "machine_checked_ready": true,
+      "source_certified_ready": false,
+      "critical_blockers": 0,
+      "open_hotspots": 0,
+      "extracted_page_count": 525,
+      "p1_proofed_page_count": 0,
+      "reread_page_count": 104,
+      "machine_reread_page_count": 104,
+      "human_verified_page_count": 0,
+      "two_person_verified_page_count": 0,
+      "unevidenced_stamp_count": 0,
+      "reread_pages": [
+        14,
+        19,
+        31,
+        44,
+        45,
+        46,
+        49,
+        66,
+        78,
+        82,
+        86,
+        88,
+        90,
+        93,
+        96,
+        100,
+        109,
+        124,
+        131,
+        133,
+        141,
+        145,
+        152,
+        163,
+        164,
+        166,
+        168,
+        189,
+        190,
+        207,
+        208,
+        215,
+        228,
+        229,
+        247,
+        256,
+        265,
+        267,
+        268,
+        269,
+        293,
+        304,
+        307,
+        313,
+        336,
+        337,
+        338,
+        339,
+        340,
+        341,
+        343,
+        345,
+        347,
+        348,
+        350,
+        351,
+        353,
+        358,
+        361,
+        364,
+        367,
+        369,
+        372,
+        373,
+        376,
+        377,
+        378,
+        379,
+        382,
+        389,
+        390,
+        391,
+        392,
+        400,
+        412,
+        414,
+        418,
+        425,
+        431,
+        437,
+        438,
+        448,
+        450,
+        457,
+        476,
+        480,
+        498,
+        501,
+        502,
+        503,
+        505,
+        508,
+        509,
+        511,
+        512,
+        514,
+        522,
+        523,
+        525,
+        527,
+        528,
+        531,
+        532,
+        534
+      ],
+      "human_verified_pages": [],
+      "stale_proof_page_count": 0,
+      "provenance_statement": "Machine-checked; 104 of 525 pages had flagged passages re-read against the scan; no pages yet checked by a person."
+    },
+    "validation_summary": {
+      "critical": 0,
+      "review": 0,
+      "informational": 58,
+      "total": 58
+    },
+    "corrections": {
+      "applied": 181,
+      "unmatched": 0,
+      "details": [
+        {
+          "correction_id": "fig-001-orient-bbox",
+          "page_number": 6,
+          "matched_block_id": "p0006-b0003",
+          "op": "set_type",
+          "status": "applied"
+        },
+        {
+          "correction_id": "fig-002-bbox",
+          "page_number": 52,
+          "matched_block_id": "p0052-b0001",
+          "op": "set_type",
+          "status": "applied"
+        },
+        {
+          "correction_id": "fig-003-alt-diplomatic",
+          "page_number": 459,
+          "matched_block_id": "p0459-b0005",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "fig-004-orient-bbox",
+          "page_number": 506,
+          "matched_block_id": "p0506-b0003",
+          "op": "set_type",
+          "status": "applied"
+        },
+        {
+          "correction_id": "fig-005-orient-bbox",
+          "page_number": 507,
+          "matched_block_id": "p0507-b0001",
+          "op": "set_type",
+          "status": "applied"
+        },
+        {
+          "correction_id": "txt-p0019-pheerooshuhur",
+          "page_number": 19,
+          "matched_block_id": "p0019-b0003",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "txt-p0079-tymoor",
+          "page_number": 79,
+          "matched_block_id": "p0079-b0011",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "txt-p0086-koopel",
+          "page_number": 86,
+          "matched_block_id": "p0086-b0007",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "txt-p0340-kotkupoora",
+          "page_number": 340,
+          "matched_block_id": "p0340-b0004",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "txt-p0342-underbrace",
+          "page_number": 342,
+          "matched_block_id": "p0342-b0004",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "txt-p0351-understood",
+          "page_number": 351,
+          "matched_block_id": "p0351-b0007",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "txt-p0521-mozuffer",
+          "page_number": 521,
+          "matched_block_id": "p0521-b0016",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "unclear-p0120-greek",
+          "page_number": 120,
+          "matched_block_id": "p0120-b0013",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "unclear-p0430-churitr",
+          "page_number": 430,
+          "matched_block_id": "p0430-b0004",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "unclear-p0089-b0003",
+          "page_number": 89,
+          "matched_block_id": "p0089-b0003",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "unclear-p0095-b0003",
+          "page_number": 95,
+          "matched_block_id": "p0095-b0003",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "unclear-p0100-b0003",
+          "page_number": 100,
+          "matched_block_id": "p0100-b0003",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "unclear-p0143-b0004",
+          "page_number": 143,
+          "matched_block_id": "p0143-b0004",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "unclear-p0197-b0004",
+          "page_number": 197,
+          "matched_block_id": "p0197-b0004",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "unclear-p0249-b0003",
+          "page_number": 249,
+          "matched_block_id": "p0249-b0003",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "unclear-p0261-b0003",
+          "page_number": 261,
+          "matched_block_id": "p0261-b0003",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "unclear-p0306-b0003",
+          "page_number": 306,
+          "matched_block_id": "p0306-b0003",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "unclear-p0316-b0003",
+          "page_number": 316,
+          "matched_block_id": "p0316-b0003",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "unclear-p0336-b0003",
+          "page_number": 336,
+          "matched_block_id": "p0336-b0003",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "unclear-p0352-b0004",
+          "page_number": 352,
+          "matched_block_id": "p0352-b0004",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "unclear-p0383-b0004",
+          "page_number": 383,
+          "matched_block_id": "p0383-b0004",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "fn-p0127-merge-col2",
+          "page_number": 127,
+          "matched_block_id": "p0127-b0008",
+          "op": "merge_with_next",
+          "status": "applied"
+        },
+        {
+          "correction_id": "fn-p0169-merge-col2",
+          "page_number": 169,
+          "matched_block_id": "p0169-b0011",
+          "op": "merge_with_next",
+          "status": "applied"
+        },
+        {
+          "correction_id": "fn-p0249-merge-col2",
+          "page_number": 249,
+          "matched_block_id": "p0249-b0008",
+          "op": "merge_with_next",
+          "status": "applied"
+        },
+        {
+          "correction_id": "fn-p0275-merge-col2",
+          "page_number": 275,
+          "matched_block_id": "p0275-b0008",
+          "op": "merge_with_next",
+          "status": "applied"
+        },
+        {
+          "correction_id": "fn-p0247-heerat-dagger",
+          "page_number": 247,
+          "matched_block_id": "p0247-b0004",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "fn-p0308-lawrence-dagger",
+          "page_number": 308,
+          "matched_block_id": "p0308-b0006",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "fn-p0303-split-three",
+          "page_number": 303,
+          "matched_block_id": "p0303-b0008",
+          "op": "split_block",
+          "status": "applied"
+        },
+        {
+          "correction_id": "type-p0053-b0008-body",
+          "page_number": 53,
+          "matched_block_id": "p0053-b0008",
+          "op": "set_type",
+          "status": "applied"
+        },
+        {
+          "correction_id": "type-p0098-b0006-body",
+          "page_number": 98,
+          "matched_block_id": "p0098-b0006",
+          "op": "set_type",
+          "status": "applied"
+        },
+        {
+          "correction_id": "type-p0391-b0004-body",
+          "page_number": 391,
+          "matched_block_id": "p0391-b0004",
+          "op": "set_type",
+          "status": "applied"
+        },
+        {
+          "correction_id": "type-p0391-b0006-body",
+          "page_number": 391,
+          "matched_block_id": "p0391-b0006",
+          "op": "set_type",
+          "status": "applied"
+        },
+        {
+          "correction_id": "type-p0391-b0008-body",
+          "page_number": 391,
+          "matched_block_id": "p0391-b0008",
+          "op": "set_type",
+          "status": "applied"
+        },
+        {
+          "correction_id": "type-p0391-b0010-body",
+          "page_number": 391,
+          "matched_block_id": "p0391-b0010",
+          "op": "set_type",
+          "status": "applied"
+        },
+        {
+          "correction_id": "type-p0391-b0012-body",
+          "page_number": 391,
+          "matched_block_id": "p0391-b0012",
+          "op": "set_type",
+          "status": "applied"
+        },
+        {
+          "correction_id": "type-p0391-b0014-body",
+          "page_number": 391,
+          "matched_block_id": "p0391-b0014",
+          "op": "set_type",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0028-akber",
+          "page_number": 28,
+          "matched_block_id": "p0028-b0017",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0056-moondescended",
+          "page_number": 56,
+          "matched_block_id": "p0056-b0010",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0077-dabistan",
+          "page_number": 77,
+          "matched_block_id": "p0077-b0009",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0180-kurnal-1",
+          "page_number": 180,
+          "matched_block_id": "p0180-b0012",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0180-kurnal-2",
+          "page_number": 180,
+          "matched_block_id": "p0180-b0018",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0182-kurnal",
+          "page_number": 182,
+          "matched_block_id": "p0182-b0006",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0273-tymoor",
+          "page_number": 273,
+          "matched_block_id": "p0273-b0012",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0281-sindhanwala",
+          "page_number": 281,
+          "matched_block_id": "p0281-b0006",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0359-kurnal-body",
+          "page_number": 359,
+          "matched_block_id": "p0359-b0004",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0359-kurnal-fn",
+          "page_number": 359,
+          "matched_block_id": "p0359-b0006",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0441-huzareh",
+          "page_number": 441,
+          "matched_block_id": "p0441-b0006",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0476-b0004-muharaja",
+          "page_number": 476,
+          "matched_block_id": "p0476-b0004",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0476-b0006-muharaja",
+          "page_number": 476,
+          "matched_block_id": "p0476-b0006",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0476-b0007-muharaja",
+          "page_number": 476,
+          "matched_block_id": "p0476-b0007",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0476-b0008-muharaja",
+          "page_number": 476,
+          "matched_block_id": "p0476-b0008",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0531-tymoor",
+          "page_number": 531,
+          "matched_block_id": "p0531-b0009",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0012-tenderness",
+          "page_number": 12,
+          "matched_block_id": "p0012-b0005",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0089-southerly",
+          "page_number": 89,
+          "matched_block_id": "p0089-b0005",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0230-recognised",
+          "page_number": 230,
+          "matched_block_id": "p0230-b0006",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0230-vexation",
+          "page_number": 230,
+          "matched_block_id": "p0230-b0008",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0300-antiquated",
+          "page_number": 300,
+          "matched_block_id": "p0300-b0005",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0134-fn-dropped-col2",
+          "page_number": 134,
+          "matched_block_id": "p0134-b0007",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0146-fn-star-deinterleave",
+          "page_number": 146,
+          "matched_block_id": "p0146-b0008",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0146-fn-dagger-restore",
+          "page_number": 146,
+          "matched_block_id": "p0146-b0009",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0214-fn-deinterleave",
+          "page_number": 214,
+          "matched_block_id": "p0214-b0009",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0225-fn-dropped-etc",
+          "page_number": 225,
+          "matched_block_id": "p0225-b0012",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0254-fn-deinterleave",
+          "page_number": 254,
+          "matched_block_id": "p0254-b0013",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0269-fn-col-order",
+          "page_number": 269,
+          "matched_block_id": "p0269-b0012",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0287-fn-star-deinterleave",
+          "page_number": 287,
+          "matched_block_id": "p0287-b0006",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0287-fn-dagger-restore",
+          "page_number": 287,
+          "matched_block_id": "p0287-b0007",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0292-fn-deinterleave",
+          "page_number": 292,
+          "matched_block_id": "p0292-b0010",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0334-fn-deinterleave",
+          "page_number": 334,
+          "matched_block_id": "p0334-b0009",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0346-fn-deinterleave",
+          "page_number": 346,
+          "matched_block_id": "p0346-b0006",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0020-keep-separate",
+          "page_number": 20,
+          "matched_block_id": "p0020-b0003",
+          "op": "set_type",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0085-b0008-to-footnote",
+          "page_number": 85,
+          "matched_block_id": "p0085-b0008",
+          "op": "set_type",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0085-b0009-to-footnote",
+          "page_number": 85,
+          "matched_block_id": "p0085-b0009",
+          "op": "set_type",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0085-b0010-to-footnote",
+          "page_number": 85,
+          "matched_block_id": "p0085-b0010",
+          "op": "set_type",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0085-b0011-to-footnote",
+          "page_number": 85,
+          "matched_block_id": "p0085-b0011",
+          "op": "set_type",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0160-drop-brace-illus",
+          "page_number": 160,
+          "matched_block_id": "p0160-b0005",
+          "op": "drop_residue",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0180-mn1-m1",
+          "page_number": 180,
+          "matched_block_id": "p0180-b0006",
+          "op": "merge_with_next",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0180-mn1-m2",
+          "page_number": 180,
+          "matched_block_id": "p0180-b0006",
+          "op": "merge_with_next",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0180-mn1-m3",
+          "page_number": 180,
+          "matched_block_id": "p0180-b0006",
+          "op": "merge_with_next",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0180-mn1-m4",
+          "page_number": 180,
+          "matched_block_id": "p0180-b0006",
+          "op": "merge_with_next",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0180-mn1-m5",
+          "page_number": 180,
+          "matched_block_id": "p0180-b0006",
+          "op": "merge_with_next",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0180-mn2-m1",
+          "page_number": 180,
+          "matched_block_id": "p0180-b0013",
+          "op": "merge_with_next",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0180-mn2-m2",
+          "page_number": 180,
+          "matched_block_id": "p0180-b0013",
+          "op": "merge_with_next",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0180-mn2-m3",
+          "page_number": 180,
+          "matched_block_id": "p0180-b0013",
+          "op": "merge_with_next",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0180-mn2-m4",
+          "page_number": 180,
+          "matched_block_id": "p0180-b0013",
+          "op": "merge_with_next",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0180-mn2-clean",
+          "page_number": 180,
+          "matched_block_id": "p0180-b0013",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0180-mn3-m1",
+          "page_number": 180,
+          "matched_block_id": "p0180-b0019",
+          "op": "merge_with_next",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0180-mn4-m1",
+          "page_number": 180,
+          "matched_block_id": "p0180-b0021",
+          "op": "merge_with_next",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0180-mn4-m2",
+          "page_number": 180,
+          "matched_block_id": "p0180-b0021",
+          "op": "merge_with_next",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0197-b0003-to-footnote",
+          "page_number": 197,
+          "matched_block_id": "p0197-b0003",
+          "op": "set_type",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0197-b0005-to-footnote",
+          "page_number": 197,
+          "matched_block_id": "p0197-b0005",
+          "op": "set_type",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0430-merge-list15",
+          "page_number": 430,
+          "matched_block_id": "p0430-b0023",
+          "op": "merge_with_next",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0443-note-to-body",
+          "page_number": 443,
+          "matched_block_id": "p0443-b0005",
+          "op": "set_type",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0447-b0007-to-body",
+          "page_number": 447,
+          "matched_block_id": "p0447-b0007",
+          "op": "set_type",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0447-b0008-to-body",
+          "page_number": 447,
+          "matched_block_id": "p0447-b0008",
+          "op": "set_type",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0481-b0004-cells",
+          "page_number": 481,
+          "matched_block_id": "p0481-b0004",
+          "op": "set_cells",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0481-b0005-cells",
+          "page_number": 481,
+          "matched_block_id": "p0481-b0005",
+          "op": "set_cells",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0481-b0006-cells",
+          "page_number": 481,
+          "matched_block_id": "p0481-b0006",
+          "op": "set_cells",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0481-b0008-cells",
+          "page_number": 481,
+          "matched_block_id": "p0481-b0008",
+          "op": "set_cells",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0504-b0005-cells",
+          "page_number": 504,
+          "matched_block_id": "p0504-b0005",
+          "op": "set_cells",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0054-b0003-running-header",
+          "page_number": 54,
+          "matched_block_id": "p0054-b0003",
+          "op": "set_type",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0062-b0003-running-header",
+          "page_number": 62,
+          "matched_block_id": "p0062-b0003",
+          "op": "set_type",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0087-b0001-running-header",
+          "page_number": 87,
+          "matched_block_id": "p0087-b0001",
+          "op": "set_type",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0088-b0003-running-header",
+          "page_number": 88,
+          "matched_block_id": "p0088-b0003",
+          "op": "set_type",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0101-b0001-running-header",
+          "page_number": 101,
+          "matched_block_id": "p0101-b0001",
+          "op": "set_type",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0122-b0003-running-header",
+          "page_number": 122,
+          "matched_block_id": "p0122-b0003",
+          "op": "set_type",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0154-b0003-running-header",
+          "page_number": 154,
+          "matched_block_id": "p0154-b0003",
+          "op": "set_type",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0177-b0001-running-header",
+          "page_number": 177,
+          "matched_block_id": "p0177-b0001",
+          "op": "set_type",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0182-b0003-running-header",
+          "page_number": 182,
+          "matched_block_id": "p0182-b0003",
+          "op": "set_type",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0184-b0003-running-header",
+          "page_number": 184,
+          "matched_block_id": "p0184-b0003",
+          "op": "set_type",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0203-b0001-running-header",
+          "page_number": 203,
+          "matched_block_id": "p0203-b0001",
+          "op": "set_type",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0204-b0003-running-header",
+          "page_number": 204,
+          "matched_block_id": "p0204-b0003",
+          "op": "set_type",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0206-b0003-running-header",
+          "page_number": 206,
+          "matched_block_id": "p0206-b0003",
+          "op": "set_type",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0235-b0001-running-header",
+          "page_number": 235,
+          "matched_block_id": "p0235-b0001",
+          "op": "set_type",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0272-b0003-running-header",
+          "page_number": 272,
+          "matched_block_id": "p0272-b0003",
+          "op": "set_type",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0318-b0003-running-header",
+          "page_number": 318,
+          "matched_block_id": "p0318-b0003",
+          "op": "set_type",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0338-b0003-running-header",
+          "page_number": 338,
+          "matched_block_id": "p0338-b0003",
+          "op": "set_type",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0364-b0003-running-header",
+          "page_number": 364,
+          "matched_block_id": "p0364-b0003",
+          "op": "set_type",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0383-b0001-running-header",
+          "page_number": 383,
+          "matched_block_id": "p0383-b0001",
+          "op": "set_type",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0400-b0003-running-header",
+          "page_number": 400,
+          "matched_block_id": "p0400-b0003",
+          "op": "set_type",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0453-b0001-running-header",
+          "page_number": 453,
+          "matched_block_id": "p0453-b0001",
+          "op": "set_type",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0457-b0001-running-header",
+          "page_number": 457,
+          "matched_block_id": "p0457-b0001",
+          "op": "set_type",
+          "status": "applied"
+        },
+        {
+          "correction_id": "spot-p0474-b0003-running-header",
+          "page_number": 474,
+          "matched_block_id": "p0474-b0003",
+          "op": "set_type",
+          "status": "applied"
+        },
+        {
+          "correction_id": "e3-p0036-b0033-ib",
+          "page_number": 36,
+          "matched_block_id": "p0036-b0033",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "e3-p0042-b0009-muharaja",
+          "page_number": 42,
+          "matched_block_id": "p0042-b0009",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "e3-p0044-b0006-muharaja",
+          "page_number": 44,
+          "matched_block_id": "p0044-b0006",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "e3-p0046-b0019-churitr",
+          "page_number": 46,
+          "matched_block_id": "p0046-b0019",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "e3-p0046-b0020-churitr",
+          "page_number": 46,
+          "matched_block_id": "p0046-b0020",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "e3-p0072-b0010-vikrumajeet",
+          "page_number": 72,
+          "matched_block_id": "p0072-b0010",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "e3-p0085-b0007-ear-torn",
+          "page_number": 85,
+          "matched_block_id": "p0085-b0007",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "e3-p0089-b0005-vikrumajeet",
+          "page_number": 89,
+          "matched_block_id": "p0089-b0005",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "e3-p0138-b0006-red-hot",
+          "page_number": 138,
+          "matched_block_id": "p0138-b0006",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "e3-p0151-b0007-gooajranwala",
+          "page_number": 151,
+          "matched_block_id": "p0151-b0007",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "e3-p0160-b0008-kurnal",
+          "page_number": 160,
+          "matched_block_id": "p0160-b0008",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "e3-p0189-b0008-kurnal",
+          "page_number": 189,
+          "matched_block_id": "p0189-b0008",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "e3-p0192-b0005-kurnal",
+          "page_number": 192,
+          "matched_block_id": "p0192-b0005",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "e3-p0195-b0006-muharaja",
+          "page_number": 195,
+          "matched_block_id": "p0195-b0006",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "e3-p0200-b0005-muharaja",
+          "page_number": 200,
+          "matched_block_id": "p0200-b0005",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "e3-p0200-b0009-muharaja",
+          "page_number": 200,
+          "matched_block_id": "p0200-b0009",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "e3-p0206-b0009-muharaja-barefaced",
+          "page_number": 206,
+          "matched_block_id": "p0206-b0009",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "e3-p0208-b0005-kurnal",
+          "page_number": 208,
+          "matched_block_id": "p0208-b0005",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "e3-p0215-b0009-whudhee-muharaja",
+          "page_number": 215,
+          "matched_block_id": "p0215-b0009",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "e3-p0219-b0008-muharaja",
+          "page_number": 219,
+          "matched_block_id": "p0219-b0008",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "e3-p0222-b0005-muharaja",
+          "page_number": 222,
+          "matched_block_id": "p0222-b0005",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "e3-p0222-b0007-muharaja",
+          "page_number": 222,
+          "matched_block_id": "p0222-b0007",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "e3-p0225-b0011-forster",
+          "page_number": 225,
+          "matched_block_id": "p0225-b0011",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "e3-p0231-b0009-occasionally",
+          "page_number": 231,
+          "matched_block_id": "p0231-b0009",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "e3-p0238-b0012-turban-brother",
+          "page_number": 238,
+          "matched_block_id": "p0238-b0012",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "e3-p0243-b0007-ghazees",
+          "page_number": 243,
+          "matched_block_id": "p0243-b0007",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "e3-p0245-b0007-ghazees",
+          "page_number": 245,
+          "matched_block_id": "p0245-b0007",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "e3-p0258-b0008-muharaja",
+          "page_number": 258,
+          "matched_block_id": "p0258-b0008",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "e3-p0261-b0007-muharaja",
+          "page_number": 261,
+          "matched_block_id": "p0261-b0007",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "e3-p0277-b0006-shikarpoor",
+          "page_number": 277,
+          "matched_block_id": "p0277-b0006",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "e3-p0286-b0009-hosheearpoor",
+          "page_number": 286,
+          "matched_block_id": "p0286-b0009",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "e3-p0287-b0005-sindhanwala",
+          "page_number": 287,
+          "matched_block_id": "p0287-b0005",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "e3-p0295-b0004-muharaja",
+          "page_number": 295,
+          "matched_block_id": "p0295-b0004",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "e3-p0299-b0004-muharaja",
+          "page_number": 299,
+          "matched_block_id": "p0299-b0004",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "e3-p0300-b0005-imaus",
+          "page_number": 300,
+          "matched_block_id": "p0300-b0005",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "e3-p0304-b0004-841",
+          "page_number": 304,
+          "matched_block_id": "p0304-b0004",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "e3-p0307-b0005-sindhanwala",
+          "page_number": 307,
+          "matched_block_id": "p0307-b0005",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "e3-p0308-b0008-suffeed",
+          "page_number": 308,
+          "matched_block_id": "p0308-b0008",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "e3-p0313-b0007-sindhanwala",
+          "page_number": 313,
+          "matched_block_id": "p0313-b0007",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "e3-p0313-b0008-kour-sindhanwala",
+          "page_number": 313,
+          "matched_block_id": "p0313-b0008",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "e3-p0313-b0012-sindhanwala",
+          "page_number": 313,
+          "matched_block_id": "p0313-b0012",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "e3-p0341-b0008-rungeet",
+          "page_number": 341,
+          "matched_block_id": "p0341-b0008",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "e3-p0362-b0004-brace",
+          "page_number": 362,
+          "matched_block_id": "p0362-b0004",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "e3-p0387-b0006-tame-spirited",
+          "page_number": 387,
+          "matched_block_id": "p0387-b0006",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "e3-p0406-b0004-know-thyself",
+          "page_number": 406,
+          "matched_block_id": "p0406-b0004",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "e3-p0408-b0005-oopved",
+          "page_number": 408,
+          "matched_block_id": "p0408-b0005",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "e3-p0410-b0006-mere",
+          "page_number": 410,
+          "matched_block_id": "p0410-b0006",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "e3-p0420-b0004-much-required",
+          "page_number": 420,
+          "matched_block_id": "p0420-b0004",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "e3-p0422-b0006-governor",
+          "page_number": 422,
+          "matched_block_id": "p0422-b0006",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "e3-p0434-b0006-natuk",
+          "page_number": 434,
+          "matched_block_id": "p0434-b0006",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "e3-p0487-b0003-noor-ood-deen",
+          "page_number": 487,
+          "matched_block_id": "p0487-b0003",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "e3-p0507-b0001-jummoo-diacritics",
+          "page_number": 507,
+          "matched_block_id": "p0507-b0001",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "e3-p0517-b0015-land-tenure",
+          "page_number": 517,
+          "matched_block_id": "p0517-b0015",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "e3-p0522-b0011-nuderh",
+          "page_number": 522,
+          "matched_block_id": "p0522-b0011",
+          "op": "set_text",
+          "status": "applied"
+        }
+      ]
+    },
+    "review_items": [
+      {
+        "page_number": 6,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'º' (U+00BA MASCULINE ORDINAL INDICATOR) appears only 2 time(s) in this book, here in 'D.º.....Green'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0006-b0002"
+      },
+      {
+        "page_number": 19,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Buddowal' appears without diacritics here, whereas this volume consistently prints 'Buddowâl' (15 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0019-b0003"
+      },
+      {
+        "page_number": 19,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Aleewal' appears without diacritics here, whereas this volume consistently prints 'Aleewâl' (14 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0019-b0003"
+      },
+      {
+        "page_number": 19,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Subraon' appears without diacritics here, whereas this volume consistently prints 'Subrâon' (18 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0019-b0003"
+      },
+      {
+        "page_number": 21,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'ĕ' (U+0115 LATIN SMALL LETTER E WITH BREVE) appears only 1 time(s) in this book, here in 'Avāhtĕr,'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0021-b0016"
+      },
+      {
+        "page_number": 44,
+        "severity": "informational",
+        "category": "footnote_compositor_variant",
+        "message": "Page 44 has inline note callout(s) ['*'] vs. labelled footnote(s) [].",
+        "expected_action": "Confirmed against scan as original compositor apparatus discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "apparatus_parity",
+        "block_id": "p0044-b0006"
+      },
+      {
+        "page_number": 73,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'à' (U+00E0 LATIN SMALL LETTER A WITH GRAVE) appears only 1 time(s) in this book, here in 'à'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0073-b0006"
+      },
+      {
+        "page_number": 82,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Jehan' appears without diacritics here, whereas this volume consistently prints 'Jehân' (8 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0082-b0008"
+      },
+      {
+        "page_number": 86,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Koran' appears without diacritics here, whereas this volume consistently prints 'Korân' (13 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0086-b0003"
+      },
+      {
+        "page_number": 88,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'á' (U+00E1 LATIN SMALL LETTER A WITH ACUTE) appears only 1 time(s) in this book, here in 'Bála'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0088-b0004"
+      },
+      {
+        "page_number": 90,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Fanee' appears without diacritics here, whereas this volume consistently prints 'Fânee' (17 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0090-b0009"
+      },
+      {
+        "page_number": 93,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Karon' appears without diacritics here, whereas this volume consistently prints 'Karōn' (11 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0093-b0008"
+      },
+      {
+        "page_number": 93,
+        "severity": "informational",
+        "category": "footnote_compositor_variant",
+        "message": "Page 93 has inline note callout(s) ['*', '†', '‡', '§', '‖', '*', '†'] vs. labelled footnote(s) ['*', '†', '‡', '§', '‖', '¶'].",
+        "expected_action": "Confirmed against scan as original compositor apparatus discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "apparatus_parity",
+        "block_id": "p0093-b0012"
+      },
+      {
+        "page_number": 109,
+        "severity": "informational",
+        "category": "footnote_compositor_variant",
+        "message": "Page 109 has inline note callout(s) ['*', '‡', '‡'] vs. labelled footnote(s) ['*', '†', '‡'].",
+        "expected_action": "Confirmed against scan as original compositor apparatus discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "apparatus_parity",
+        "block_id": "p0109-b0011"
+      },
+      {
+        "page_number": 118,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'Æ' (U+00C6 LATIN CAPITAL LETTER AE) appears only 1 time(s) in this book, here in 'power.”—Æneid,'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0118-b0009"
+      },
+      {
+        "page_number": 120,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'η' (U+03B7 GREEK SMALL LETTER ETA) appears only 1 time(s) in this book, here in 'πύλη.'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0120-b0013"
+      },
+      {
+        "page_number": 120,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'λ' (U+03BB GREEK SMALL LETTER LAMDA) appears only 1 time(s) in this book, here in 'πύλη.'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0120-b0013"
+      },
+      {
+        "page_number": 120,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'π' (U+03C0 GREEK SMALL LETTER PI) appears only 1 time(s) in this book, here in 'πύλη.'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0120-b0013"
+      },
+      {
+        "page_number": 120,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'ύ' (U+03CD GREEK SMALL LETTER UPSILON WITH TONOS) appears only 1 time(s) in this book, here in 'πύλη.'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0120-b0013"
+      },
+      {
+        "page_number": 124,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Jehan' appears without diacritics here, whereas this volume consistently prints 'Jehân' (8 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0124-b0007"
+      },
+      {
+        "page_number": 131,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Nuderh' appears without diacritics here, whereas this volume consistently prints 'Nudêrh' (6 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0131-b0007"
+      },
+      {
+        "page_number": 133,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Godavery' appears without diacritics here, whereas this volume consistently prints 'Godâvery' (3 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0133-b0005"
+      },
+      {
+        "page_number": 141,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Akalees' appears without diacritics here, whereas this volume consistently prints 'Akâlees' (11 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0141-b0006"
+      },
+      {
+        "page_number": 163,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Zabita' appears without diacritics here, whereas this volume consistently prints 'Zabĭta' (7 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0163-b0006"
+      },
+      {
+        "page_number": 166,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Kullal' appears without diacritics here, whereas this volume consistently prints 'Kullâl' (8 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0166-b0007"
+      },
+      {
+        "page_number": 188,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'õ' (U+00F5 LATIN SMALL LETTER O WITH TILDE) appears only 1 time(s) in this book, here in 'Râhõon.'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0188-b0011"
+      },
+      {
+        "page_number": 207,
+        "severity": "informational",
+        "category": "footnote_compositor_variant",
+        "message": "Page 207 has inline note callout(s) [] vs. labelled footnote(s) ['*'].",
+        "expected_action": "Confirmed against scan as original compositor apparatus discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "apparatus_parity",
+        "block_id": "p0207-b0010"
+      },
+      {
+        "page_number": 247,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Heerat' appears without diacritics here, whereas this volume consistently prints 'Heerât' (9 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0247-b0004"
+      },
+      {
+        "page_number": 256,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Kamran' appears without diacritics here, whereas this volume consistently prints 'Kamrân' (7 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0256-b0005"
+      },
+      {
+        "page_number": 343,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'ä' (U+00E4 LATIN SMALL LETTER A WITH DIAERESIS) appears only 1 time(s) in this book, here in 'Rojhän,'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0343-b0006"
+      },
+      {
+        "page_number": 343,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Sindhanwalas' appears without diacritics here, whereas this volume consistently prints 'Sindhãnwalas' (3 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0343-b0008"
+      },
+      {
+        "page_number": 345,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Khalsa' appears without diacritics here, whereas this volume consistently prints 'Khâlsa' (96 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0345-b0004"
+      },
+      {
+        "page_number": 347,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Puthans' appears without diacritics here, whereas this volume consistently prints 'Puthâns' (28 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0347-b0005"
+      },
+      {
+        "page_number": 348,
+        "severity": "informational",
+        "category": "footnote_compositor_variant",
+        "message": "Page 348 has inline note callout(s) ['*', '†', '‡'] vs. labelled footnote(s) ['*', '†', '‡', '§'].",
+        "expected_action": "Confirmed against scan as original compositor apparatus discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "apparatus_parity",
+        "block_id": "p0348-b0011"
+      },
+      {
+        "page_number": 351,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Subraon' appears without diacritics here, whereas this volume consistently prints 'Subrâon' (18 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0351-b0007"
+      },
+      {
+        "page_number": 389,
+        "severity": "informational",
+        "category": "footnote_compositor_variant",
+        "message": "Page 389 has inline note callout(s) ['*', '§', '†'] vs. labelled footnote(s) [].",
+        "expected_action": "Confirmed against scan as original compositor apparatus discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "apparatus_parity",
+        "block_id": "p0389-b0006"
+      },
+      {
+        "page_number": 390,
+        "severity": "informational",
+        "category": "footnote_compositor_variant",
+        "message": "Page 390 has inline note callout(s) ['‡', '*', '†', '¶', '*'] vs. labelled footnote(s) [].",
+        "expected_action": "Confirmed against scan as original compositor apparatus discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "apparatus_parity",
+        "block_id": "p0390-b0004"
+      },
+      {
+        "page_number": 391,
+        "severity": "informational",
+        "category": "footnote_compositor_variant",
+        "message": "Page 391 has inline note callout(s) ['‡', '†', '‡', '*', '†', '†'] vs. labelled footnote(s) [].",
+        "expected_action": "Confirmed against scan as original compositor apparatus discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "apparatus_parity",
+        "block_id": "p0391-b0004"
+      },
+      {
+        "page_number": 392,
+        "severity": "informational",
+        "category": "footnote_compositor_variant",
+        "message": "Page 392 has inline note callout(s) ['*', '*', '*'] vs. labelled footnote(s) [].",
+        "expected_action": "Confirmed against scan as original compositor apparatus discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "apparatus_parity",
+        "block_id": "p0392-b0004"
+      },
+      {
+        "page_number": 398,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'ŏ' (U+014F LATIN SMALL LETTER O WITH BREVE) appears only 1 time(s) in this book, here in 'Pŏwâr),'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0398-b0003"
+      },
+      {
+        "page_number": 401,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'Ō' (U+014C LATIN CAPITAL LETTER O WITH MACRON) appears only 2 time(s) in this book, here in 'URŌRAS'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0401-b0004"
+      },
+      {
+        "page_number": 412,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'Ō' (U+014C LATIN CAPITAL LETTER O WITH MACRON) appears only 2 time(s) in this book, here in 'JŌG,'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0412-b0004"
+      },
+      {
+        "page_number": 414,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Purbhatee' appears without diacritics here, whereas this volume consistently prints 'Purbhâtee' (3 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0414-b0006"
+      },
+      {
+        "page_number": 414,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Mulhar' appears without diacritics here, whereas this volume consistently prints 'Mulhâr' (3 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0414-b0008"
+      },
+      {
+        "page_number": 425,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Sodhee' appears without diacritics here, whereas this volume consistently prints 'Sōdhee' (3 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0425-b0020"
+      },
+      {
+        "page_number": 431,
+        "severity": "informational",
+        "category": "script_character_confirmed",
+        "message": "Out-of-alphabet Latin character U+1EBC LATIN CAPITAL LETTER E WITH TILDE.",
+        "expected_action": "Confirmed against scan as authentic printed glyph (preserved per AGENTS.md §D4).",
+        "validator": "script_validator",
+        "block_id": "p0431-b0001"
+      },
+      {
+        "page_number": 431,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Vyasa' appears without diacritics here, whereas this volume consistently prints 'Vyâsa' (8 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0431-b0007"
+      },
+      {
+        "page_number": 431,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'û' (U+00FB LATIN SMALL LETTER U WITH CIRCUMFLEX) appears only 1 time(s) in this book, here in 'Kûl'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0431-b0012"
+      },
+      {
+        "page_number": 437,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Sohila' appears without diacritics here, whereas this volume consistently prints 'Sohĭla' (4 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0437-b0010"
+      },
+      {
+        "page_number": 437,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Bilawul' appears without diacritics here, whereas this volume consistently prints 'Bilâwul' (3 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0437-b0015"
+      },
+      {
+        "page_number": 450,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Nuderh' appears without diacritics here, whereas this volume consistently prints 'Nudêrh' (6 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0450-b0006"
+      },
+      {
+        "page_number": 457,
+        "severity": "informational",
+        "category": "footnote_compositor_variant",
+        "message": "Page 457 has inline note callout(s) ['†', '§'] vs. labelled footnote(s) [].",
+        "expected_action": "Confirmed against scan as original compositor apparatus discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "apparatus_parity",
+        "block_id": "p0457-b0005"
+      },
+      {
+        "page_number": 501,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Towana' appears without diacritics here, whereas this volume consistently prints 'Towâna' (6 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0501-b0023"
+      },
+      {
+        "page_number": 502,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Akalees' appears without diacritics here, whereas this volume consistently prints 'Akâlees' (11 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0502-b0012"
+      },
+      {
+        "page_number": 502,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Kishtwar' appears without diacritics here, whereas this volume consistently prints 'Kishtwâr' (8 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0502-b0023"
+      },
+      {
+        "page_number": 503,
+        "severity": "informational",
+        "category": "table_blind_total_confirmed",
+        "message": "Isolated 450-DPI TOTAL strip read ['', '24,00,000'] vs. full-page pass ['Total', '3,24,75,000']. Full-page decoding often self-reconciles totals to misread addends above.",
+        "expected_action": "Confirmed against scan that full-page total row matches original print.",
+        "validator": "blind_totals_strip",
+        "block_id": "p0503-b0037"
+      },
+      {
+        "page_number": 505,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Akalees' appears without diacritics here, whereas this volume consistently prints 'Akâlees' (11 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0505-b0033"
+      },
+      {
+        "page_number": 534,
+        "severity": "informational",
+        "category": "text_omission_confirmed",
+        "message": "Page 534 extracted 0 alphabetic chars vs. 252 in the embedded OCR witness (0%).",
+        "expected_action": "Confirmed against scan (e.g. duplicate scan leaf or intentional boilerplate suppression).",
+        "validator": "witness_coverage",
+        "block_id": "p0534-b0001"
+      }
+    ],
+    "taxonomy": {
+      "version": "taxonomy-v1",
+      "tier": {
+        "code": "machine_checked",
+        "label": "Machine-Checked",
+        "contract": "100/100 rubric score and zero open validator hotspots across structure, apparatus, table arithmetic, and orthography; flagged anomalies resolved or confirmed on scan crops."
+      },
+      "provenance_tags": [
+        {
+          "id": "reader:gemini-3.8-flash",
+          "axis": "provenance",
+          "label": "Read: Gemini 3.8 Flash",
+          "detail": "Models: gemini-3.8-flash (525/525 pp.) · reader_profile=english_prose_audited"
+        },
+        {
+          "id": "source:jp2_originals",
+          "axis": "provenance",
+          "label": "Source: Camera JP2 Originals",
+          "detail": "sources/history-of-the-sikhs-cunningham-1853.originals.pdf"
+        },
+        {
+          "id": "audit:scan_triage",
+          "axis": "provenance",
+          "label": "Scan-Triaged: 181 fixes · 104 pp. checked",
+          "detail": "181 anchored emendation(s) applied; 104 machine re-read / scan-check page(s) in proof_ledger.json"
+        },
+        {
+          "id": "human:0pct",
+          "axis": "provenance",
+          "label": "Human Proofed: 0% (Machine + Scan-Crop Only)",
+          "detail": "0 of 525 extracted pages signed off by a human reviewer"
+        },
+        {
+          "id": "tables:arithmetic",
+          "axis": "provenance",
+          "label": "Tables: 7/7 Arithmetic-Checked",
+          "detail": "7 of 7 tables pass arithmetic & column checks; 1 printed compositor discrepancy(ies) confirmed on scan"
+        }
+      ],
+      "diplomatic_and_script_tags": [
+        {
+          "id": "method:diplomatic",
+          "axis": "diplomatic",
+          "label": "Diplomatic Orthography",
+          "detail": "Preserves printed historical spelling, ligatures, and scan-confirmed compositor variants"
+        },
+        {
+          "id": "script:latin",
+          "axis": "diplomatic",
+          "label": "Script: Latin",
+          "detail": "Declared script: Latin"
+        },
+        {
+          "id": "script:diacritics",
+          "axis": "diplomatic",
+          "label": "IAST / Diacritics",
+          "detail": "Contains accented Romanization and scholarly transliteration diacritics"
+        },
+        {
+          "id": "genre:statistical_ledger",
+          "axis": "diplomatic",
+          "label": "Statistical Ledger",
+          "detail": "Contains 11 structured historical tables exported to CSV"
+        },
+        {
+          "id": "apparatus:critical",
+          "axis": "diplomatic",
+          "label": "Critical Apparatus",
+          "detail": "Linked apparatus with 716 footnotes and 962 margin/shoulder notes"
+        }
+      ],
+      "archival_tags": {
+        "period_covered": "1469-1846",
+        "regions": [
+          "Punjab",
+          "Kashmir",
+          "North-Western India"
+        ],
+        "subjects": [
+          "Sikh History",
+          "Punjab",
+          "Anglo Sikh Wars",
+          "Treaties",
+          "Genealogy"
+        ],
+        "artifacts": [
+          "11 Statistical Tables",
+          "5 Archival Plates",
+          "716 Footnotes",
+          "Linked Index"
+        ]
+      }
+    }
+  }
+}

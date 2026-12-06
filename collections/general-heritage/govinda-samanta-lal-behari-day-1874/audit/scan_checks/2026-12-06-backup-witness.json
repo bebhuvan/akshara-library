@@ -1,0 +1,59 @@
+{
+  "version": "scan-check-v1",
+  "book_id": "govinda-samanta-lal-behari-day-1874",
+  "check_id": "scan-check-2026-12-06-backup-witness",
+  "base_run_id": "g38-batch-v1",
+  "reviewer": "agent-blind-300dpi:d31-backup-witness",
+  "checked_at": "2026-12-06T13:45:00+05:30",
+  "method": "D31 same-edition backup witness HTTP-Range leaf comparison against govindasamantaahistoryofbengalriyatlalbeharidey1874_914_S (Macmillan 1874 identical typesetting).",
+  "checks": [
+    {
+      "page_number": 121,
+      "block_id": "p0121-b0004",
+      "category": "unclear_ink_span",
+      "token": "17 left-margin spans",
+      "verdict": "corrected",
+      "note": "Recovered all 17 clipped left-margin spans (incl. p0121-b0001 'XVI.]' and 'ghost-doctor') from _914_S leaf 0125 (fol. 111)."
+    },
+    {
+      "page_number": 123,
+      "block_id": "p0123-b0001",
+      "category": "unclear_ink_span",
+      "token": "CHAP. XVII.]",
+      "verdict": "corrected",
+      "note": "Recovered 'CHAP. XVII.]' and verified intact left-margin body text on _914_S leaf 0127 (fol. 113)."
+    },
+    {
+      "page_number": 143,
+      "block_id": "p0143-b0004",
+      "category": "unclear_ink_span",
+      "token": "b<unclear>e</unclear>en",
+      "verdict": "printed_as_read",
+      "note": "Verified on _914_S leaf 0147 (fol. 133): identical broken 1874 Macmillan metal sort; <unclear> preserved per D4."
+    },
+    {
+      "page_number": 388,
+      "block_id": "p0388-b0024",
+      "category": "unclear_ink_span",
+      "token": "20 right-margin spans",
+      "verdict": "corrected",
+      "note": "Recovered all 20 clipped Glossary right-column spans (incl. 'of one day' and 'tom-tom.') from _914_S leaf 0394 (fol. 378)."
+    },
+    {
+      "page_number": 389,
+      "block_id": "p0389-b0003",
+      "category": "unclear_ink_span",
+      "token": "21 sliced Glossary headwords",
+      "verdict": "corrected",
+      "note": "Recovered all 21 sliced left-column headwords ('Dighi' through 'Gurumahásaya', correcting 15 prior Flash guesses incl. Duli/Gamasta/Gaya asvatha/Ghati/Godá/Gotra) from _914_S leaf 0395 (fol. 379)."
+    },
+    {
+      "page_number": 391,
+      "block_id": "p0391-b0003",
+      "category": "unclear_ink_span",
+      "token": "16 left-column headwords",
+      "verdict": "corrected",
+      "note": "Recovered all 16 sliced Glossary headwords ('Mamdo.' through 'Navánna.') from _914_S leaf 0397 (fol. 381)."
+    }
+  ]
+}

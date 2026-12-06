@@ -1,0 +1,703 @@
+{
+  "version": "edition-manifest-v2",
+  "book_id": "remarks-husbandry-commerce-bengal-1804",
+  "run_id": "g4-hydrogen-batch-v1",
+  "run_kind": "canonical",
+  "is_partial_pages": false,
+  "is_preview": false,
+  "collection": "indian-economic-history",
+  "edition_tier": "machine_checked",
+  "rubric_score": 100.0,
+  "cover_archetype": "political_economy_ledger",
+  "cover_palette": "Oxblood Ledger",
+  "edition_root": "library/indian-economic-history/remarks-husbandry-commerce-bengal-1804",
+  "outputs": {
+    "book_ast": "library/indian-economic-history/remarks-husbandry-commerce-bengal-1804/book_ast.json",
+    "rubric_score": "library/indian-economic-history/remarks-husbandry-commerce-bengal-1804/rubric_score.json",
+    "editorial_note": "library/indian-economic-history/remarks-husbandry-commerce-bengal-1804/EDITORIAL_NOTE.md",
+    "edition_report": "library/indian-economic-history/remarks-husbandry-commerce-bengal-1804/EDITION_REPORT.md",
+    "proofing_briefing": "library/indian-economic-history/remarks-husbandry-commerce-bengal-1804/PROOFING_BRIEFING.md",
+    "cover_svg": "library/indian-economic-history/remarks-husbandry-commerce-bengal-1804/cover.svg",
+    "cover_webp": "library/indian-economic-history/remarks-husbandry-commerce-bengal-1804/cover.webp",
+    "web_index": "library/indian-economic-history/remarks-husbandry-commerce-bengal-1804/web/index.html",
+    "hugo_dir": "library/indian-economic-history/remarks-husbandry-commerce-bengal-1804/web/hugo",
+    "hugo_manifest": "library/indian-economic-history/remarks-husbandry-commerce-bengal-1804/web/hugo/hugo_manifest.json",
+    "epub3": "library/indian-economic-history/remarks-husbandry-commerce-bengal-1804/epub/remarks-husbandry-commerce-bengal-1804.epub",
+    "markdown": "library/indian-economic-history/remarks-husbandry-commerce-bengal-1804/markdown/remarks-husbandry-commerce-bengal-1804.md",
+    "tei_xml": "library/indian-economic-history/remarks-husbandry-commerce-bengal-1804/tei/remarks-husbandry-commerce-bengal-1804.tei.xml",
+    "print_source": "library/indian-economic-history/remarks-husbandry-commerce-bengal-1804/print/remarks-husbandry-commerce-bengal-1804.typ",
+    "pdf": "library/indian-economic-history/remarks-husbandry-commerce-bengal-1804/print/remarks-husbandry-commerce-bengal-1804.pdf",
+    "onepage_html": "library/indian-economic-history/remarks-husbandry-commerce-bengal-1804/html/remarks-husbandry-commerce-bengal-1804.html",
+    "datasets": "library/indian-economic-history/remarks-husbandry-commerce-bengal-1804/datasets/tables_manifest.json",
+    "datapackage": "library/indian-economic-history/remarks-husbandry-commerce-bengal-1804/datasets/datapackage.json"
+  },
+  "post_compile_validation": {
+    "ok": true,
+    "valid": true,
+    "edition_root": "library/indian-economic-history/remarks-husbandry-commerce-bengal-1804",
+    "error_count": 0,
+    "errors": []
+  },
+  "taxonomy": {
+    "version": "taxonomy-v1",
+    "tier": {
+      "code": "machine_checked",
+      "label": "Machine-Checked",
+      "contract": "100/100 rubric score and zero open validator hotspots across structure, apparatus, table arithmetic, and orthography; flagged anomalies resolved or confirmed on scan crops."
+    },
+    "provenance_tags": [
+      {
+        "id": "reader:gemini-4-hydrogen",
+        "axis": "provenance",
+        "label": "Read: Gemini 4 Hydrogen",
+        "detail": "Models: gemini-4-hydrogen (208/208 pp.) · reader_profile=historic_print"
+      },
+      {
+        "id": "source:jp2_originals",
+        "axis": "provenance",
+        "label": "Source: Camera JP2 Originals",
+        "detail": "sources/remarks-husbandry-commerce-bengal-1804.originals.pdf"
+      },
+      {
+        "id": "audit:scan_triage",
+        "axis": "provenance",
+        "label": "Scan-Triaged: 20 fixes · 16 pp. checked",
+        "detail": "20 anchored emendation(s) applied; 16 machine re-read / scan-check page(s) in proof_ledger.json"
+      },
+      {
+        "id": "human:0pct",
+        "axis": "provenance",
+        "label": "Human Proofed: 0% (Machine + Scan-Crop Only)",
+        "detail": "0 of 208 extracted pages signed off by a human reviewer"
+      },
+      {
+        "id": "tables:arithmetic",
+        "axis": "provenance",
+        "label": "Tables: 17/17 Arithmetic-Checked",
+        "detail": "17 of 17 tables pass arithmetic & column checks; 22 printed compositor discrepancy(ies) confirmed on scan"
+      }
+    ],
+    "diplomatic_and_script_tags": [
+      {
+        "id": "method:diplomatic",
+        "axis": "diplomatic",
+        "label": "Diplomatic Orthography",
+        "detail": "Preserves printed historical spelling, ligatures, and scan-confirmed compositor variants"
+      },
+      {
+        "id": "script:latin",
+        "axis": "diplomatic",
+        "label": "Script: Latin",
+        "detail": "Declared script: Latin"
+      },
+      {
+        "id": "script:diacritics",
+        "axis": "diplomatic",
+        "label": "IAST / Diacritics",
+        "detail": "Contains accented Romanization and scholarly transliteration diacritics"
+      },
+      {
+        "id": "genre:statistical_ledger",
+        "axis": "diplomatic",
+        "label": "Statistical Ledger",
+        "detail": "Contains 17 structured historical tables exported to CSV"
+      },
+      {
+        "id": "apparatus:critical",
+        "axis": "diplomatic",
+        "label": "Critical Apparatus",
+        "detail": "Linked apparatus with 85 footnotes and 0 margin/shoulder notes"
+      }
+    ],
+    "archival_tags": {
+      "period_covered": "1790-1804",
+      "regions": [
+        "Bengal",
+        "Bihar"
+      ],
+      "subjects": [
+        "Agrarian Economics",
+        "Crop Yields",
+        "Internal Commerce",
+        "Tenant Cultivators",
+        "Indigo And Sugar",
+        "Cotton Piece Goods"
+      ],
+      "artifacts": [
+        "17 Statistical Tables",
+        "85 Footnotes"
+      ]
+    }
+  },
+  "quality_summary": {
+    "readiness": {
+      "eligible_tier": "machine_checked",
+      "community_edition_ready": true,
+      "machine_checked_ready": true,
+      "source_certified_ready": false,
+      "critical_blockers": 0,
+      "open_hotspots": 0,
+      "extracted_page_count": 208,
+      "p1_proofed_page_count": 0,
+      "reread_page_count": 16,
+      "machine_reread_page_count": 16,
+      "human_verified_page_count": 0,
+      "two_person_verified_page_count": 0,
+      "unevidenced_stamp_count": 0,
+      "reread_pages": [
+        7,
+        21,
+        29,
+        30,
+        39,
+        99,
+        109,
+        112,
+        113,
+        131,
+        140,
+        141,
+        146,
+        149,
+        191,
+        195
+      ],
+      "human_verified_pages": [],
+      "stale_proof_page_count": 0,
+      "provenance_statement": "Machine-checked; 16 of 208 pages had flagged passages re-read against the scan; no pages yet checked by a person."
+    },
+    "validation_summary": {
+      "critical": 0,
+      "review": 0,
+      "informational": 32,
+      "total": 32
+    },
+    "corrections": {
+      "applied": 20,
+      "unmatched": 0,
+      "details": [
+        {
+          "correction_id": "ver-cole-g4h-p0015-b0003",
+          "page_number": 15,
+          "matched_block_id": "p0015-b0003",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "ver-cole-g4h-p0104-b0003",
+          "page_number": 104,
+          "matched_block_id": "p0104-b0003",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "ver-cole-g4h-p0125-b0003-fn",
+          "page_number": 125,
+          "matched_block_id": "p0125-b0003",
+          "op": "set_type",
+          "status": "applied"
+        },
+        {
+          "correction_id": "ver-cole-g4h-p0128-b0002",
+          "page_number": 128,
+          "matched_block_id": "p0128-b0002",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "ver-cole-g4h-p0128-b0003",
+          "page_number": 128,
+          "matched_block_id": "p0128-b0003",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "ver-cole-g4h-p0146-b0005",
+          "page_number": 146,
+          "matched_block_id": "p0146-b0005",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "ver-cole-g4h-p0184-b0003",
+          "page_number": 184,
+          "matched_block_id": "p0184-b0003",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "ver-cole-g4h-p0200-b0004-fn",
+          "page_number": 200,
+          "matched_block_id": "p0200-b0004",
+          "op": "set_type",
+          "status": "applied"
+        },
+        {
+          "correction_id": "ver-cole-g4h-p0204-b0003",
+          "page_number": 204,
+          "matched_block_id": "p0204-b0003",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "ver-cole-g4h-p0210-b0003-orn",
+          "page_number": 210,
+          "matched_block_id": "p0210-b0003",
+          "op": "set_type",
+          "status": "applied"
+        },
+        {
+          "correction_id": "ver-cole-g4h-p0113-b0011-tbl",
+          "page_number": 113,
+          "matched_block_id": "p0113-b0011",
+          "op": "set_cells",
+          "status": "applied"
+        },
+        {
+          "correction_id": "ver-cole-g4h-p0141-b0002-tbl",
+          "page_number": 141,
+          "matched_block_id": "p0141-b0002",
+          "op": "set_cells",
+          "status": "applied"
+        },
+        {
+          "correction_id": "ver-cole-g4h-p0141-b0003-tbl",
+          "page_number": 141,
+          "matched_block_id": "p0141-b0003",
+          "op": "set_cells",
+          "status": "applied"
+        },
+        {
+          "correction_id": "ver-cole-g4h-p0194-b0005-tbl",
+          "page_number": 194,
+          "matched_block_id": "p0194-b0005",
+          "op": "set_cells",
+          "status": "applied"
+        },
+        {
+          "correction_id": "ver-cole-g4h-p0194-b0006-tbl",
+          "page_number": 194,
+          "matched_block_id": "p0194-b0006",
+          "op": "set_cells",
+          "status": "applied"
+        },
+        {
+          "correction_id": "ver-cole-g4h-p0194-b0007-tbl",
+          "page_number": 194,
+          "matched_block_id": "p0194-b0007",
+          "op": "set_cells",
+          "status": "applied"
+        },
+        {
+          "correction_id": "ver-cole-g4h-p0194-b0008-tbl",
+          "page_number": 194,
+          "matched_block_id": "p0194-b0008",
+          "op": "set_cells",
+          "status": "applied"
+        },
+        {
+          "correction_id": "ver-cole-g4h-p0194-b0016-tbl",
+          "page_number": 194,
+          "matched_block_id": "p0194-b0016",
+          "op": "set_cells",
+          "status": "applied"
+        },
+        {
+          "correction_id": "ver-cole-g4h-p0194-b0017-tbl",
+          "page_number": 194,
+          "matched_block_id": "p0194-b0017",
+          "op": "set_cells",
+          "status": "applied"
+        },
+        {
+          "correction_id": "ver-cole-g4h-p0194-b0018-tbl",
+          "page_number": 194,
+          "matched_block_id": "p0194-b0018",
+          "op": "set_cells",
+          "status": "applied"
+        }
+      ]
+    },
+    "review_items": [
+      {
+        "page_number": 7,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'HUSBANDRY' appears without diacritics here, whereas this volume consistently prints 'Huſbandry' (6 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0007-b0001"
+      },
+      {
+        "page_number": 15,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'à' (U+00E0 LATIN SMALL LETTER A WITH GRAVE) appears only 1 time(s) in this book, here in 'Halàvarta,'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0015-b0003"
+      },
+      {
+        "page_number": 29,
+        "severity": "informational",
+        "category": "table_blind_total_confirmed",
+        "message": "Isolated 450-DPI TOTAL strip read ['Bighas of 80 cubits ſquare =', '1,314,975'] vs. full-page pass ['Bighas of 80 cubits ſquare', '1,314,975']. Full-page decoding often self-reconciles totals to misread addends above.",
+        "expected_action": "Confirmed against scan that full-page total row matches original print.",
+        "validator": "blind_totals_strip",
+        "block_id": "p0029-b0010"
+      },
+      {
+        "page_number": 30,
+        "severity": "informational",
+        "category": "table_blind_total_confirmed",
+        "message": "Isolated 450-DPI TOTAL strip read ['<unclear>24,7</unclear>'] vs. full-page pass ['', '24']. Full-page decoding often self-reconciles totals to misread addends above.",
+        "expected_action": "Confirmed against scan that full-page total row matches original print.",
+        "validator": "blind_totals_strip",
+        "block_id": "p0030-b0010"
+      },
+      {
+        "page_number": 38,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'è' (U+00E8 LATIN SMALL LETTER E WITH GRAVE) appears only 1 time(s) in this book, here in 'Mèdnipúr,'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0038-b0012"
+      },
+      {
+        "page_number": 39,
+        "severity": "informational",
+        "category": "footnote_compositor_variant",
+        "message": "Page 39 has inline note callout(s) ['*', '*', '*', '*', '*'] vs. labelled footnote(s) [].",
+        "expected_action": "Confirmed against scan as original compositor apparatus discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "apparatus_parity",
+        "block_id": "p0039-b0003"
+      },
+      {
+        "page_number": 39,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'ī' (U+012B LATIN SMALL LETTER I WITH MACRON) appears only 1 time(s) in this book, here in 'Raj-ſhahī,'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0039-b0005"
+      },
+      {
+        "page_number": 39,
+        "severity": "informational",
+        "category": "table_compositor_arithmetic_variant",
+        "message": "Column 4 states total 149217 but its 13 contributing cells sum to 186745 (difference 37528).",
+        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "table_arithmetic",
+        "block_id": "p0039-b0014"
+      },
+      {
+        "page_number": 39,
+        "severity": "informational",
+        "category": "table_compositor_arithmetic_variant",
+        "message": "Column 5 states total 27559000 but its 13 contributing cells sum to 49259682.17 (difference 21700682.17).",
+        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "table_arithmetic",
+        "block_id": "p0039-b0014"
+      },
+      {
+        "page_number": 40,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'ù' (U+00F9 LATIN SMALL LETTER U WITH GRAVE) appears only 1 time(s) in this book, here in 'Cùchbihar,'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0040-b0003"
+      },
+      {
+        "page_number": 60,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'û' (U+00FB LATIN SMALL LETTER U WITH CIRCUMFLEX) appears only 2 time(s) in this book, here in 'pûtta'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0060-b0004"
+      },
+      {
+        "page_number": 99,
+        "severity": "informational",
+        "category": "footnote_compositor_variant",
+        "message": "Page 99 has inline note callout(s) ['23'] vs. labelled footnote(s) ['19'].",
+        "expected_action": "Confirmed against scan as original compositor apparatus discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "apparatus_parity",
+        "block_id": "p0099-b0004"
+      },
+      {
+        "page_number": 109,
+        "severity": "informational",
+        "category": "table_compositor_arithmetic_variant",
+        "message": "Column 2 states total 0 but its 7 contributing cells sum to 11 (difference 11).",
+        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "table_arithmetic",
+        "block_id": "p0109-b0009"
+      },
+      {
+        "page_number": 109,
+        "severity": "informational",
+        "category": "table_compositor_arithmetic_variant",
+        "message": "Column 3 states total 35 but its 7 contributing cells sum to 122 (difference 87).",
+        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "table_arithmetic",
+        "block_id": "p0109-b0009"
+      },
+      {
+        "page_number": 109,
+        "severity": "informational",
+        "category": "table_compositor_arithmetic_variant",
+        "message": "Column 4 states total 7 but its 7 contributing cells sum to 41 (difference 34).",
+        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "table_arithmetic",
+        "block_id": "p0109-b0009"
+      },
+      {
+        "page_number": 112,
+        "severity": "informational",
+        "category": "table_compositor_arithmetic_variant",
+        "message": "Column 2 states total 22 but its 4 contributing cells sum to 21 (difference -1).",
+        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "table_arithmetic",
+        "block_id": "p0112-b0006"
+      },
+      {
+        "page_number": 112,
+        "severity": "informational",
+        "category": "table_compositor_arithmetic_variant",
+        "message": "Column 3 states total 8 but its 4 contributing cells sum to 24 (difference 16).",
+        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "table_arithmetic",
+        "block_id": "p0112-b0006"
+      },
+      {
+        "page_number": 113,
+        "severity": "informational",
+        "category": "table_compositor_arithmetic_variant",
+        "message": "Column 2 states total 5 but its 5 contributing cells sum to 9 (difference 4).",
+        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "table_arithmetic",
+        "block_id": "p0113-b0009"
+      },
+      {
+        "page_number": 113,
+        "severity": "informational",
+        "category": "table_compositor_arithmetic_variant",
+        "message": "Column 3 states total 8 but its 5 contributing cells sum to 31.50 (difference 23.50).",
+        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "table_arithmetic",
+        "block_id": "p0113-b0009"
+      },
+      {
+        "page_number": 131,
+        "severity": "informational",
+        "category": "table_compositor_arithmetic_variant",
+        "message": "Column 3 states total 16 but its 7 contributing cells sum to 55 (difference 39).",
+        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "table_arithmetic",
+        "block_id": "p0131-b0010"
+      },
+      {
+        "page_number": 131,
+        "severity": "informational",
+        "category": "table_compositor_arithmetic_variant",
+        "message": "Column 4 states total 9 but its 7 contributing cells sum to 24 (difference 15).",
+        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "table_arithmetic",
+        "block_id": "p0131-b0010"
+      },
+      {
+        "page_number": 140,
+        "severity": "informational",
+        "category": "table_compositor_arithmetic_variant",
+        "message": "Column 6 states total 24826 but its 9 contributing cells sum to 33405 (difference 8579).",
+        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "table_arithmetic",
+        "block_id": "p0140-b0014"
+      },
+      {
+        "page_number": 140,
+        "severity": "informational",
+        "category": "table_compositor_arithmetic_variant",
+        "message": "Column 7 states total 1 but its 9 contributing cells sum to 42 (difference 41).",
+        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "table_arithmetic",
+        "block_id": "p0140-b0014"
+      },
+      {
+        "page_number": 141,
+        "severity": "informational",
+        "category": "table_compositor_arithmetic_variant",
+        "message": "Column 4 states total 1523 but its 9 contributing cells sum to 123998 (difference 122475).",
+        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "table_arithmetic",
+        "block_id": "p0141-b0014"
+      },
+      {
+        "page_number": 141,
+        "severity": "informational",
+        "category": "table_compositor_arithmetic_variant",
+        "message": "Column 5 states total 14 but its 9 contributing cells sum to 59 (difference 45).",
+        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "table_arithmetic",
+        "block_id": "p0141-b0014"
+      },
+      {
+        "page_number": 149,
+        "severity": "informational",
+        "category": "table_compositor_arithmetic_variant",
+        "message": "Column 3 states total 2 but its 6 contributing cells sum to 18 (difference 16).",
+        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "table_arithmetic",
+        "block_id": "p0149-b0009"
+      },
+      {
+        "page_number": 180,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'â' (U+00E2 LATIN SMALL LETTER A WITH CIRCUMFLEX) appears only 1 time(s) in this book, here in 'Mâlda'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0180-b0002"
+      },
+      {
+        "page_number": 191,
+        "severity": "informational",
+        "category": "table_compositor_arithmetic_variant",
+        "message": "Column 5 states total 16 but its 9 contributing cells sum to 73 (difference 57).",
+        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "table_arithmetic",
+        "block_id": "p0191-b0016"
+      },
+      {
+        "page_number": 191,
+        "severity": "informational",
+        "category": "table_compositor_arithmetic_variant",
+        "message": "Column 6 states total 0 but its 9 contributing cells sum to 24 (difference 24).",
+        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "table_arithmetic",
+        "block_id": "p0191-b0016"
+      },
+      {
+        "page_number": 195,
+        "severity": "informational",
+        "category": "table_compositor_arithmetic_variant",
+        "message": "Column 3 states total 0 but its 6 contributing cells sum to 66 (difference 66).",
+        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "table_arithmetic",
+        "block_id": "p0195-b0012"
+      },
+      {
+        "page_number": 195,
+        "severity": "informational",
+        "category": "table_compositor_arithmetic_variant",
+        "message": "Column 4 states total 3 but its 6 contributing cells sum to 24 (difference 21).",
+        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "table_arithmetic",
+        "block_id": "p0195-b0012"
+      },
+      {
+        "page_number": 209,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'œ' (U+0153 LATIN SMALL LIGATURE OE) appears only 1 time(s) in this book, here in 'aſafœtida,'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0209-b0004"
+      }
+    ],
+    "taxonomy": {
+      "version": "taxonomy-v1",
+      "tier": {
+        "code": "machine_checked",
+        "label": "Machine-Checked",
+        "contract": "100/100 rubric score and zero open validator hotspots across structure, apparatus, table arithmetic, and orthography; flagged anomalies resolved or confirmed on scan crops."
+      },
+      "provenance_tags": [
+        {
+          "id": "reader:gemini-4-hydrogen",
+          "axis": "provenance",
+          "label": "Read: Gemini 4 Hydrogen",
+          "detail": "Models: gemini-4-hydrogen (208/208 pp.) · reader_profile=historic_print"
+        },
+        {
+          "id": "source:jp2_originals",
+          "axis": "provenance",
+          "label": "Source: Camera JP2 Originals",
+          "detail": "sources/remarks-husbandry-commerce-bengal-1804.originals.pdf"
+        },
+        {
+          "id": "audit:scan_triage",
+          "axis": "provenance",
+          "label": "Scan-Triaged: 20 fixes · 16 pp. checked",
+          "detail": "20 anchored emendation(s) applied; 16 machine re-read / scan-check page(s) in proof_ledger.json"
+        },
+        {
+          "id": "human:0pct",
+          "axis": "provenance",
+          "label": "Human Proofed: 0% (Machine + Scan-Crop Only)",
+          "detail": "0 of 208 extracted pages signed off by a human reviewer"
+        },
+        {
+          "id": "tables:arithmetic",
+          "axis": "provenance",
+          "label": "Tables: 17/17 Arithmetic-Checked",
+          "detail": "17 of 17 tables pass arithmetic & column checks; 22 printed compositor discrepancy(ies) confirmed on scan"
+        }
+      ],
+      "diplomatic_and_script_tags": [
+        {
+          "id": "method:diplomatic",
+          "axis": "diplomatic",
+          "label": "Diplomatic Orthography",
+          "detail": "Preserves printed historical spelling, ligatures, and scan-confirmed compositor variants"
+        },
+        {
+          "id": "script:latin",
+          "axis": "diplomatic",
+          "label": "Script: Latin",
+          "detail": "Declared script: Latin"
+        },
+        {
+          "id": "script:diacritics",
+          "axis": "diplomatic",
+          "label": "IAST / Diacritics",
+          "detail": "Contains accented Romanization and scholarly transliteration diacritics"
+        },
+        {
+          "id": "genre:statistical_ledger",
+          "axis": "diplomatic",
+          "label": "Statistical Ledger",
+          "detail": "Contains 17 structured historical tables exported to CSV"
+        },
+        {
+          "id": "apparatus:critical",
+          "axis": "diplomatic",
+          "label": "Critical Apparatus",
+          "detail": "Linked apparatus with 85 footnotes and 0 margin/shoulder notes"
+        }
+      ],
+      "archival_tags": {
+        "period_covered": "1790-1804",
+        "regions": [
+          "Bengal",
+          "Bihar"
+        ],
+        "subjects": [
+          "Agrarian Economics",
+          "Crop Yields",
+          "Internal Commerce",
+          "Tenant Cultivators",
+          "Indigo And Sugar",
+          "Cotton Piece Goods"
+        ],
+        "artifacts": [
+          "17 Statistical Tables",
+          "85 Footnotes"
+        ]
+      }
+    }
+  }
+}

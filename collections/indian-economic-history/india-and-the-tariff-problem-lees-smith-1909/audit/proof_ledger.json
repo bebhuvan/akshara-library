@@ -1,0 +1,180 @@
+{
+  "version": "proof-ledger-v3",
+  "book_id": "india-and-the-tariff-problem-lees-smith-1909",
+  "pages": {
+    "86": {
+      "page_number": 86,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "63db9229dc46ba462fed7f173bb8fd6f67f8c9814d4b0374db1219f815068153",
+      "page_text_sha256": "fa1c6e667d6760de19c9d54375a7bde91db988dd7a74ed497934b438ba86ceaa",
+      "reviewer": "audit-verifier:gemini-4-neon",
+      "verified_at": "2026-12-06T09:38:00+05:30",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "scan-check-2026-12-06",
+        "base_run_id": "g4-hydrogen-batch-v1",
+        "verifications_sha256": "7b51614f46f099ae4fa526a779603ccedc7cea7093d5391e334e9997e5b0230b",
+        "reread_block_ids": [
+          "p0086-b0006"
+        ],
+        "confirmed_block_ids": [
+          "p0086-b0006"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ],
+        "confirmed_categories_by_block": {
+          "p0086-b0006": [
+            "footnote_marker_mismatch"
+          ]
+        }
+      }
+    },
+    "102": {
+      "page_number": 102,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "fe78366d26178bd3b92540cb4b63290cacbd4b1546453961a1e5e5838fb12ffb",
+      "page_text_sha256": "51cd778202a0d0f7354557d3730f72eb46578d7ed3507fb41bad7840ed7e456c",
+      "reviewer": "audit-verifier:gemini-4-neon",
+      "verified_at": "2026-12-06T09:38:00+05:30",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "scan-check-2026-12-06",
+        "base_run_id": "g4-hydrogen-batch-v1",
+        "verifications_sha256": "7b51614f46f099ae4fa526a779603ccedc7cea7093d5391e334e9997e5b0230b",
+        "reread_block_ids": [
+          "p0102-b0001"
+        ],
+        "confirmed_block_ids": [
+          "p0102-b0001"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ],
+        "confirmed_categories_by_block": {
+          "p0102-b0001": [
+            "table_verification"
+          ]
+        }
+      }
+    },
+    "103": {
+      "page_number": 103,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "5af5c955b24be18b47df509c44fbbfb748db5ad28ae13a50e212b6e6a83c2915",
+      "page_text_sha256": "a7dd031dd4c0f29ccdb697740f7f84994559e0ae17ee59b6045681703b5acef8",
+      "reviewer": "audit-verifier:gemini-4-neon",
+      "verified_at": "2026-12-06T09:38:00+05:30",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "scan-check-2026-12-06",
+        "base_run_id": "g4-hydrogen-batch-v1",
+        "verifications_sha256": "7b51614f46f099ae4fa526a779603ccedc7cea7093d5391e334e9997e5b0230b",
+        "reread_block_ids": [
+          "p0103-b0006"
+        ],
+        "confirmed_block_ids": [
+          "p0103-b0006"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ],
+        "confirmed_categories_by_block": {
+          "p0103-b0006": [
+            "table_compositor_arithmetic_variant"
+          ]
+        }
+      }
+    },
+    "106": {
+      "page_number": 106,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "28bf686d7d03cd5fb96a934513a67946d28a82620a4ef02d6eb29d52382f016b",
+      "page_text_sha256": "86cb70266a90ffd13b7ea23fbcecf42b9041f0199025af74a23463946390b92a",
+      "reviewer": "audit-verifier:gemini-4-neon",
+      "verified_at": "2026-12-06T09:38:00+05:30",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "scan-check-2026-12-06",
+        "base_run_id": "g4-hydrogen-batch-v1",
+        "verifications_sha256": "7b51614f46f099ae4fa526a779603ccedc7cea7093d5391e334e9997e5b0230b",
+        "reread_block_ids": [
+          "p0106-b0001"
+        ],
+        "confirmed_block_ids": [
+          "p0106-b0001"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ],
+        "confirmed_categories_by_block": {
+          "p0106-b0001": [
+            "table_verification"
+          ]
+        }
+      }
+    },
+    "108": {
+      "page_number": 108,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "7f17fabaf20f21020d501edd071c10404384be3ebaa9ca0ae6a5dd3d213cdfb4",
+      "page_text_sha256": "2c906edaa13a3229c0337be95b5abfca4ff4ea40fa228ae4f318f2f9475a3456",
+      "reviewer": "audit-verifier:gemini-4-neon",
+      "verified_at": "2026-12-06T09:38:00+05:30",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "scan-check-2026-12-06",
+        "base_run_id": "g4-hydrogen-batch-v1",
+        "verifications_sha256": "7b51614f46f099ae4fa526a779603ccedc7cea7093d5391e334e9997e5b0230b",
+        "reread_block_ids": [
+          "p0108-b0016"
+        ],
+        "confirmed_block_ids": [
+          "p0108-b0016"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ],
+        "confirmed_categories_by_block": {
+          "p0108-b0016": [
+            "footnote_marker_mismatch"
+          ]
+        }
+      }
+    },
+    "129": {
+      "page_number": 129,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "dfc66604e29ba4816abdef78b880aa9cf79ec0eb474dd2385d4068efb338367e",
+      "page_text_sha256": "1e8d7b72bb383415895bfaa2a5167cd4bc89d6e548719cefc51bf2ad02e61c2d",
+      "reviewer": "audit-verifier:gemini-4-neon",
+      "verified_at": "2026-12-06T09:38:00+05:30",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "scan-check-2026-12-06",
+        "base_run_id": "g4-hydrogen-batch-v1",
+        "verifications_sha256": "7b51614f46f099ae4fa526a779603ccedc7cea7093d5391e334e9997e5b0230b",
+        "reread_block_ids": [
+          "p0129-b0004"
+        ],
+        "confirmed_block_ids": [
+          "p0129-b0004"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ],
+        "confirmed_categories_by_block": {
+          "p0129-b0004": [
+            "footnote_marker_mismatch"
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,6 +1,6 @@
 # Akshara Public-Domain Digital Library (`akshara-library`)
 
-**74 full scholarly editions · 1316 structured CSV/JSON statistical tables · CC BY 4.0**
+**83 full scholarly editions · 1389 structured CSV/JSON statistical tables · CC BY 4.0**
 
 Every edition in this repository is compiled from camera-original Archive.org JP2 scans with 100% diplomatic orthographic fidelity.
 
@@ -32,6 +32,7 @@ Typeset EPUB 3 (`<book_id>.epub`), Print PDF (`<book_id>.pdf`), and de-blotted `
 | [A Comprehensive History of India, Vol. I](collections/general-heritage/comprehensive-history-india-v1/README.md) | Henry Beveridge | 1862 | `machine_checked` | 100.0 | 2 |
 | [A Comprehensive History of India, Vol. II](collections/general-heritage/comprehensive-history-india-v2/README.md) | Henry Beveridge | 1862 | `machine_checked` | 100.0 | 0 |
 | [A Guide to the India Office Records, 1600–1858](collections/indian-economic-history/guide-to-india-office-records-1919/README.md) | William Foster | 1919 | `machine_checked` | 100.0 | 14 |
+| [A History of the Sikhs, from the Origin of the Nation to the Battles of the Sutlej](collections/general-heritage/history-of-the-sikhs-cunningham-1853/README.md) | Joseph Davey Cunningham | 1853 | `machine_checked` | 100.0 | 11 |
 | [A Journey from Madras through the Countries of Mysore, Canara, and Malabar](collections/indian-economic-history/journey-from-madras-vol-i/README.md) | Francis Buchanan | 1807 | `community` | 81.8 | 43 |
 | [A Journey from Madras through the Countries of Mysore, Canara, and Malabar](collections/indian-economic-history/journey-from-madras-vol-ii/README.md) | Francis Buchanan | 1807 | `community` | 75.6 | 64 |
 | [A Journey from Madras through the Countries of Mysore, Canara, and Malabar](collections/indian-economic-history/journey-from-madras-vol-iii/README.md) | Francis Buchanan | 1807 | `community` | 78.0 | 70 |
@@ -46,6 +47,9 @@ Typeset EPUB 3 (`<book_id>.epub`), Print PDF (`<book_id>.pdf`), and de-blotted `
 | [Exposition of the Practical Operation of the Judicial and Revenue Systems of India](collections/indian-economic-history/judicial-revenue-systems-india-rammohun-1832/README.md) | Rammohun Roy | 1832 | `machine_checked` | 100.0 | 3 |
 | [Famines and Land Assessments in India](collections/indian-economic-history/famines-and-land-assessments/README.md) | Romesh Chunder Dutt | 1900 | `community` | 87.9 | 27 |
 | [From Akbar to Aurangzeb](collections/indian-economic-history/from-akbar-to-aurangzeb/README.md) | W. H. Moreland | 1923 | `community` | 96.0 | 27 |
+| [Gokhale and Economic Reforms](collections/indian-economic-history/gokhale-and-economic-reforms-kale-1916/README.md) | Vaman Govind Kale | 1916 | `community` | 99.2 | 13 |
+| [Govinda Sámanta, or The History of a Bengal Ráiyat](collections/general-heritage/govinda-samanta-lal-behari-day-1874/README.md) | Rev. Lál Behári Day | 1874 | `community` | 99.8 | 0 |
+| [India and the Tariff Problem](collections/indian-economic-history/india-and-the-tariff-problem-lees-smith-1909/README.md) | H. B. Lees-Smith | 1909 | `machine_checked` | 100.0 | 5 |
 | [India at the Death of Akbar](collections/indian-economic-history/india-at-the-death-of-akbar/README.md) | W. H. Moreland | 1920 | `machine_checked` | 100.0 | 5 |
 | [India: What Can It Teach Us?](collections/general-heritage/india-what-can-it-teach-us/README.md) | F. Max Müller | 1892 | `machine_checked` | 100.0 | 2 |
 | [Indian Famines, Their Causes and Prevention](collections/indian-economic-history/indian-famines-causes-prevention-dutt-1901/README.md) | Romesh Chunder Dutt | 1901 | `community` | 95.0 | 3 |
@@ -60,6 +64,8 @@ Typeset EPUB 3 (`<book_id>.epub`), Print PDF (`<book_id>.pdf`), and de-blotted `
 | [Musalmans and Money-Lenders in the Punjab](collections/indian-economic-history/musalmans-and-money-lenders/README.md) | Septimus Smet Thorburn | 1886 | `community` | 96.4 | 13 |
 | [Poverty and Un-British Rule in India](collections/indian-economic-history/poverty-and-un-british-rule/README.md) | Dadabhai Naoroji | 1901 | `community` | 71.6 | 169 |
 | [Recent Economic Developments in the Punjab](collections/indian-economic-history/recent-economic-developments-punjab-wilson-1910/README.md) | James Wilson | 1910 | `machine_checked` | 100.0 | 15 |
+| [Reconstructing India](collections/indian-economic-history/reconstructing-india-visvesvaraya-1920/README.md) | M. Visvesvaraya | 1920 | `machine_checked` | 100.0 | 8 |
+| [Remarks on the Husbandry and Internal Commerce of Bengal](collections/indian-economic-history/remarks-husbandry-commerce-bengal-1804/README.md) | Henry Thomas Colebrooke | 1804 | `machine_checked` | 100.0 | 17 |
 | [Report on Past Famines in the Bombay Presidency](collections/indian-economic-history/report-past-famines-bombay-etheridge-1868/README.md) | A. T. Etheridge | 1868 | `community` | 88.5 | 62 |
 | [Romantic Tales from the Panjab, with Indian Nights' Entertainment](collections/general-heritage/romantic-tales-panjab-swynnerton-1908/README.md) | Charles Swynnerton | 1908 | `community` | 97.0 | 0 |
 | [Some Aspects of Indian Commerce and Industry](collections/indian-economic-history/some-aspects-indian-commerce-industry-shirras-1911/README.md) | G. Findlay Shirras | 1911 | `machine_checked` | 100.0 | 2 |
@@ -69,12 +75,14 @@ Typeset EPUB 3 (`<book_id>.epub`), Print PDF (`<book_id>.pdf`), and de-blotted `
 | [Speeches and Writings of Dadabhai Naoroji](collections/indian-economic-history/speeches-and-writings-naoroji-1918/README.md) | Dadabhai Naoroji | 1918 | `community` | 92.4 | 39 |
 | [Speeches and Writings of Sarojini Naidu](collections/general-heritage/speeches-writings-sarojini-naidu/README.md) | Sarojini Naidu | 1925 | `machine_checked` | 100.0 | 0 |
 | [The Beginnings of South Indian History](collections/general-heritage/beginnings-south-indian-history-aiyangar-1918/README.md) | S. Krishnaswami Aiyangar | 1918 | `machine_checked` | 100.0 | 2 |
+| [The Commentary of Father Monserrate, S.J., on his Journey to the Court of Akbar](collections/general-heritage/commentary-of-father-monserrate-1922/README.md) | Antonio Monserrate, John S. Hoyland, S. N. Banerjee | 1922 | `machine_checked` | 100.0 | 1 |
 | [The Early History of India](collections/general-heritage/early-history-of-india-1924/README.md) | Vincent A. Smith | 1924 | `community` | 86.3 | 15 |
 | [The Early History of the Tea Industry in North-East India](collections/indian-economic-history/early-history-tea-industry/README.md) | Harold H. Mann | 1918 | `community` | 97.0 | 3 |
 | [The East India Trade in the XVIIth Century, in Its Political and Economic Aspects](collections/indian-economic-history/east-india-trade-17th-century-khan/README.md) | Shafaat Ahmad Khan | 1923 | `community` | 92.0 | 13 |
 | [The Economic History of India in the Victorian Age](collections/indian-economic-history/economic-history-india-victorian-age-dutt/README.md) | Romesh Chunder Dutt | 1904 | `community` | 98.5 | 74 |
 | [The Economic History of India Under Early British Rule](collections/indian-economic-history/economic-history-india-early-british-dutt/README.md) | Romesh Chunder Dutt | 1906 | `community` | 96.0 | 27 |
 | [The Economic Life of a Bengal District](collections/indian-economic-history/economic-life-bengal-district-faridpur-1916/README.md) | J. C. Jack | 1916 | `machine_checked` | 100.0 | 20 |
+| [The Economic Transition in India](collections/indian-economic-history/economic-transition-in-india-morison-1911/README.md) | Theodore Morison | 1911 | `community` | 99.8 | 17 |
 | [The English Factories in India, 1618–1621](collections/indian-economic-history/english-factories-india-1618-1621-vol-01/README.md) | William Foster | 1906 | `machine_checked` | 100.0 | 5 |
 | [The English Factories in India, 1622–1623](collections/indian-economic-history/english-factories-india-1622-1623-vol-02/README.md) | William Foster | 1908 | `machine_checked` | 100.0 | 0 |
 | [The English Factories in India, 1624–1629](collections/indian-economic-history/english-factories-india-1624-1629-vol-03/README.md) | William Foster | 1909 | `community` | 100.0 | 1 |
@@ -88,6 +96,7 @@ Typeset EPUB 3 (`<book_id>.epub`), Print PDF (`<book_id>.pdf`), and de-blotted `
 | [The English Factories in India, 1661–1664](collections/indian-economic-history/english-factories-india-1661-1664-vol-11/README.md) | William Foster | 1923 | `community` | 97.0 | 0 |
 | [The English Factories in India, 1665–1667](collections/indian-economic-history/english-factories-india-1665-1667-vol-12/README.md) | Sir William Foster | 1925 | `community` | 100.0 | 2 |
 | [The History & Economics of Indian Famines](collections/indian-economic-history/history-and-economics-indian-famines-loveday-1914/README.md) | Alexander Loveday | 1914 | `machine_checked` | 100.0 | 9 |
+| [The History of British India](collections/general-heritage/history-of-british-india-mill-vol-1/README.md) | James Mill, Horace Hayman Wilson | 1840 | `machine_checked` | 100.0 | 1 |
 | [The Imperial Gazetteer of India: The Indian Empire, Vol. I — Descriptive](collections/indian-economic-history/imperial-gazetteer-of-india-vol-01-descriptive/README.md) | Great Britain. India Office | 1907 | `community` | 89.0 | 81 |
 | [The Imperial Gazetteer of India: The Indian Empire, Vol. II — Historical](collections/indian-economic-history/imperial-gazetteer-of-india-vol-02-historical/README.md) | Great Britain. India Office | 1908 | `community` | 99.8 | 0 |
 | [The Imperial Gazetteer of India: The Indian Empire, Vol. III — Economic](collections/indian-economic-history/imperial-gazetteer-of-india-vol-03-economic/README.md) | Great Britain. India Office | 1907 | `community` | 96.0 | 96 |

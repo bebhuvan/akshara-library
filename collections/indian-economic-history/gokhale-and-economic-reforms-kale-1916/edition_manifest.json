@@ -1,0 +1,458 @@
+{
+  "version": "edition-manifest-v2",
+  "book_id": "gokhale-and-economic-reforms-kale-1916",
+  "run_id": "g4-hydrogen-batch-v1",
+  "run_kind": "canonical",
+  "is_partial_pages": false,
+  "is_preview": false,
+  "collection": "indian-economic-history",
+  "edition_tier": "community",
+  "rubric_score": 99.2,
+  "cover_archetype": "currency_and_finance",
+  "cover_palette": "Reserve Plum",
+  "edition_root": "library/indian-economic-history/gokhale-and-economic-reforms-kale-1916",
+  "outputs": {
+    "book_ast": "library/indian-economic-history/gokhale-and-economic-reforms-kale-1916/book_ast.json",
+    "rubric_score": "library/indian-economic-history/gokhale-and-economic-reforms-kale-1916/rubric_score.json",
+    "editorial_note": "library/indian-economic-history/gokhale-and-economic-reforms-kale-1916/EDITORIAL_NOTE.md",
+    "edition_report": "library/indian-economic-history/gokhale-and-economic-reforms-kale-1916/EDITION_REPORT.md",
+    "proofing_briefing": "library/indian-economic-history/gokhale-and-economic-reforms-kale-1916/PROOFING_BRIEFING.md",
+    "cover_svg": "library/indian-economic-history/gokhale-and-economic-reforms-kale-1916/cover.svg",
+    "cover_webp": "library/indian-economic-history/gokhale-and-economic-reforms-kale-1916/cover.webp",
+    "web_index": "library/indian-economic-history/gokhale-and-economic-reforms-kale-1916/web/index.html",
+    "hugo_dir": "library/indian-economic-history/gokhale-and-economic-reforms-kale-1916/web/hugo",
+    "hugo_manifest": "library/indian-economic-history/gokhale-and-economic-reforms-kale-1916/web/hugo/hugo_manifest.json",
+    "epub3": "library/indian-economic-history/gokhale-and-economic-reforms-kale-1916/epub/gokhale-and-economic-reforms-kale-1916.epub",
+    "markdown": "library/indian-economic-history/gokhale-and-economic-reforms-kale-1916/markdown/gokhale-and-economic-reforms-kale-1916.md",
+    "tei_xml": "library/indian-economic-history/gokhale-and-economic-reforms-kale-1916/tei/gokhale-and-economic-reforms-kale-1916.tei.xml",
+    "print_source": "library/indian-economic-history/gokhale-and-economic-reforms-kale-1916/print/gokhale-and-economic-reforms-kale-1916.typ",
+    "pdf": "library/indian-economic-history/gokhale-and-economic-reforms-kale-1916/print/gokhale-and-economic-reforms-kale-1916.pdf",
+    "onepage_html": "library/indian-economic-history/gokhale-and-economic-reforms-kale-1916/html/gokhale-and-economic-reforms-kale-1916.html",
+    "datasets": "library/indian-economic-history/gokhale-and-economic-reforms-kale-1916/datasets/tables_manifest.json",
+    "datapackage": "library/indian-economic-history/gokhale-and-economic-reforms-kale-1916/datasets/datapackage.json"
+  },
+  "post_compile_validation": {
+    "ok": true,
+    "valid": true,
+    "edition_root": "library/indian-economic-history/gokhale-and-economic-reforms-kale-1916",
+    "error_count": 0,
+    "errors": []
+  },
+  "taxonomy": {
+    "version": "taxonomy-v1",
+    "tier": {
+      "code": "community",
+      "label": "Community Edition",
+      "contract": "Complete, readable edition scoring 70+ with open validator review items linked to exact page scans in the Proofing Workbench."
+    },
+    "provenance_tags": [
+      {
+        "id": "reader:gemini-4-hydrogen",
+        "axis": "provenance",
+        "label": "Read: Gemini 4 Hydrogen",
+        "detail": "Models: gemini-4-hydrogen (255/255 pp.) · reader_profile=tables"
+      },
+      {
+        "id": "source:jp2_originals",
+        "axis": "provenance",
+        "label": "Source: Camera JP2 Originals",
+        "detail": "sources/gokhale-and-economic-reforms-kale-1916.originals.pdf"
+      },
+      {
+        "id": "audit:scan_triage",
+        "axis": "provenance",
+        "label": "Scan-Triaged: 20 fixes · 15 pp. checked",
+        "detail": "20 anchored emendation(s) applied; 15 machine re-read / scan-check page(s) in proof_ledger.json"
+      },
+      {
+        "id": "human:0pct",
+        "axis": "provenance",
+        "label": "Human Proofed: 0% (Machine + Scan-Crop Only)",
+        "detail": "0 of 255 extracted pages signed off by a human reviewer"
+      },
+      {
+        "id": "tables:arithmetic",
+        "axis": "provenance",
+        "label": "Tables: 3/3 Arithmetic-Checked",
+        "detail": "3 of 3 tables pass arithmetic & column checks"
+      }
+    ],
+    "diplomatic_and_script_tags": [
+      {
+        "id": "method:diplomatic",
+        "axis": "diplomatic",
+        "label": "Diplomatic Orthography",
+        "detail": "Preserves printed historical spelling, ligatures, and scan-confirmed compositor variants"
+      },
+      {
+        "id": "script:latin",
+        "axis": "diplomatic",
+        "label": "Script: Latin",
+        "detail": "Declared script: Latin"
+      },
+      {
+        "id": "genre:statistical_ledger",
+        "axis": "diplomatic",
+        "label": "Statistical Ledger",
+        "detail": "Contains 13 structured historical tables exported to CSV"
+      },
+      {
+        "id": "apparatus:critical",
+        "axis": "diplomatic",
+        "label": "Critical Apparatus",
+        "detail": "Linked apparatus with 47 footnotes and 0 margin/shoulder notes"
+      }
+    ],
+    "archival_tags": {
+      "period_covered": "1885-1915",
+      "regions": [
+        "All-India",
+        "Bombay",
+        "Poona"
+      ],
+      "subjects": [
+        "Gopal Krishna Gokhale",
+        "Budget Speeches",
+        "Salt Tax",
+        "Currency Surpluses",
+        "Welby Commission"
+      ],
+      "artifacts": [
+        "13 Statistical Tables",
+        "47 Footnotes",
+        "Linked Index"
+      ]
+    }
+  },
+  "quality_summary": {
+    "readiness": {
+      "eligible_tier": "community",
+      "community_edition_ready": true,
+      "machine_checked_ready": false,
+      "source_certified_ready": false,
+      "critical_blockers": 0,
+      "open_hotspots": 4,
+      "extracted_page_count": 255,
+      "p1_proofed_page_count": 0,
+      "reread_page_count": 15,
+      "machine_reread_page_count": 15,
+      "human_verified_page_count": 0,
+      "two_person_verified_page_count": 0,
+      "unevidenced_stamp_count": 0,
+      "reread_pages": [
+        33,
+        38,
+        88,
+        109,
+        128,
+        150,
+        183,
+        187,
+        188,
+        196,
+        201,
+        203,
+        251,
+        252,
+        255
+      ],
+      "human_verified_pages": [],
+      "stale_proof_page_count": 0,
+      "provenance_statement": "Automated reading (4 open review items); 15 of 255 pages had flagged passages re-read against the scan; no pages yet checked by a person."
+    },
+    "validation_summary": {
+      "critical": 0,
+      "review": 4,
+      "informational": 2,
+      "total": 6
+    },
+    "corrections": {
+      "applied": 20,
+      "unmatched": 0,
+      "details": [
+        {
+          "correction_id": "ver-gok-p0033-b0003-frac",
+          "page_number": 33,
+          "matched_block_id": "p0033-b0003",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "ver-gok-p0128-b0003-frac",
+          "page_number": 128,
+          "matched_block_id": "p0128-b0003",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "bkp-gok-p0088-b0003",
+          "page_number": 88,
+          "matched_block_id": "p0088-b0003",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "bkp-gok-p0088-b0004",
+          "page_number": 88,
+          "matched_block_id": "p0088-b0004",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "bkp-gok-p0150-b0003",
+          "page_number": 150,
+          "matched_block_id": "p0150-b0003",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "bkp-gok-p0201-b0003",
+          "page_number": 201,
+          "matched_block_id": "p0201-b0003",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "bkp-gok-p0201-b0004",
+          "page_number": 201,
+          "matched_block_id": "p0201-b0004",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "bkp-gok-p0201-b0005",
+          "page_number": 201,
+          "matched_block_id": "p0201-b0005",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "bkp-gok-p0251-b0026",
+          "page_number": 251,
+          "matched_block_id": "p0251-b0026",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "bkp-gok-p0252-b0017",
+          "page_number": 252,
+          "matched_block_id": "p0252-b0017",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "bkp-gok-p0252-b0018",
+          "page_number": 252,
+          "matched_block_id": "p0252-b0018",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "bkp-gok-p0252-b0019",
+          "page_number": 252,
+          "matched_block_id": "p0252-b0019",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "bkp-gok-p0252-b0022",
+          "page_number": 252,
+          "matched_block_id": "p0252-b0022",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "bkp-gok-p0252-b0023",
+          "page_number": 252,
+          "matched_block_id": "p0252-b0023",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "bkp-gok-p0252-b0024",
+          "page_number": 252,
+          "matched_block_id": "p0252-b0024",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "bkp-gok-p0252-b0025",
+          "page_number": 252,
+          "matched_block_id": "p0252-b0025",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "bkp-gok-p0252-b0026",
+          "page_number": 252,
+          "matched_block_id": "p0252-b0026",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "bkp-gok-p0252-b0027",
+          "page_number": 252,
+          "matched_block_id": "p0252-b0027",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "bkp-gok-p0255-b0002",
+          "page_number": 255,
+          "matched_block_id": "p0255-b0002",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "bkp-gok-p0255-b0003",
+          "page_number": 255,
+          "matched_block_id": "p0255-b0003",
+          "op": "set_text",
+          "status": "applied"
+        }
+      ]
+    },
+    "review_items": [
+      {
+        "page_number": 187,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>em</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0187-b0003"
+      },
+      {
+        "page_number": 187,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>be</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0187-b0003"
+      },
+      {
+        "page_number": 187,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>ect</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0187-b0003"
+      },
+      {
+        "page_number": 251,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>f</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0251-b0011"
+      },
+      {
+        "page_number": 109,
+        "severity": "informational",
+        "category": "footnote_compositor_variant",
+        "message": "Page 109 has inline note callout(s) [] vs. labelled footnote(s) ['*'].",
+        "expected_action": "Confirmed against scan as original compositor apparatus discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "apparatus_parity",
+        "block_id": "p0109-b0006"
+      },
+      {
+        "page_number": 151,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'ô' (U+00F4 LATIN SMALL LETTER O WITH CIRCUMFLEX) appears only 1 time(s) in this book, here in 'rôle'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0151-b0003"
+      }
+    ],
+    "taxonomy": {
+      "version": "taxonomy-v1",
+      "tier": {
+        "code": "community",
+        "label": "Community Edition",
+        "contract": "Complete, readable edition scoring 70+ with open validator review items linked to exact page scans in the Proofing Workbench."
+      },
+      "provenance_tags": [
+        {
+          "id": "reader:gemini-4-hydrogen",
+          "axis": "provenance",
+          "label": "Read: Gemini 4 Hydrogen",
+          "detail": "Models: gemini-4-hydrogen (255/255 pp.) · reader_profile=tables"
+        },
+        {
+          "id": "source:jp2_originals",
+          "axis": "provenance",
+          "label": "Source: Camera JP2 Originals",
+          "detail": "sources/gokhale-and-economic-reforms-kale-1916.originals.pdf"
+        },
+        {
+          "id": "audit:scan_triage",
+          "axis": "provenance",
+          "label": "Scan-Triaged: 20 fixes · 15 pp. checked",
+          "detail": "20 anchored emendation(s) applied; 15 machine re-read / scan-check page(s) in proof_ledger.json"
+        },
+        {
+          "id": "human:0pct",
+          "axis": "provenance",
+          "label": "Human Proofed: 0% (Machine + Scan-Crop Only)",
+          "detail": "0 of 255 extracted pages signed off by a human reviewer"
+        },
+        {
+          "id": "tables:arithmetic",
+          "axis": "provenance",
+          "label": "Tables: 3/3 Arithmetic-Checked",
+          "detail": "3 of 3 tables pass arithmetic & column checks"
+        }
+      ],
+      "diplomatic_and_script_tags": [
+        {
+          "id": "method:diplomatic",
+          "axis": "diplomatic",
+          "label": "Diplomatic Orthography",
+          "detail": "Preserves printed historical spelling, ligatures, and scan-confirmed compositor variants"
+        },
+        {
+          "id": "script:latin",
+          "axis": "diplomatic",
+          "label": "Script: Latin",
+          "detail": "Declared script: Latin"
+        },
+        {
+          "id": "genre:statistical_ledger",
+          "axis": "diplomatic",
+          "label": "Statistical Ledger",
+          "detail": "Contains 13 structured historical tables exported to CSV"
+        },
+        {
+          "id": "apparatus:critical",
+          "axis": "diplomatic",
+          "label": "Critical Apparatus",
+          "detail": "Linked apparatus with 47 footnotes and 0 margin/shoulder notes"
+        }
+      ],
+      "archival_tags": {
+        "period_covered": "1885-1915",
+        "regions": [
+          "All-India",
+          "Bombay",
+          "Poona"
+        ],
+        "subjects": [
+          "Gopal Krishna Gokhale",
+          "Budget Speeches",
+          "Salt Tax",
+          "Currency Surpluses",
+          "Welby Commission"
+        ],
+        "artifacts": [
+          "13 Statistical Tables",
+          "47 Footnotes",
+          "Linked Index"
+        ]
+      }
+    }
+  }
+}

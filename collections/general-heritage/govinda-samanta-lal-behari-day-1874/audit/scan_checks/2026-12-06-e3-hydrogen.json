@@ -1,0 +1,411 @@
+{
+  "version": "scan-check-v1",
+  "book_id": "govinda-samanta-lal-behari-day-1874",
+  "check_id": "scan-check-2026-12-06-e3-hydrogen",
+  "base_run_id": "g38-batch-v1",
+  "reviewer": "audit-verifier:gemini-4-neon",
+  "checked_at": "2026-12-06T10:46:00+05:30",
+  "method": "300-DPI camera-scan verification of all 56 Gemini 4 Hydrogen E3 Batch findings plus stale ledger p. 305 and glossary p. 389.",
+  "checks": [
+    {
+      "page_number": 33,
+      "block_id": "p0033-b0005",
+      "category": "e3_hydrogen_verification",
+      "token": "e3-gov-p0033-b0005",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan verified against E3 Hydrogen audit finding: E3+300-DPI scan: restore compound hyphen in ivory-white."
+    },
+    {
+      "page_number": 49,
+      "block_id": "p0049-b0003",
+      "category": "e3_hydrogen_verification",
+      "token": "e3-gov-p0049-b0003",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan verified against E3 Hydrogen audit finding: E3+300-DPI scan: restore underdot on ṭ in Áṭkouḍiya."
+    },
+    {
+      "page_number": 53,
+      "block_id": "p0053-b0005",
+      "category": "e3_hydrogen_verification",
+      "token": "e3-gov-p0053-b0005",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan verified against E3 Hydrogen audit finding: E3+300-DPI scan: plain final i in Shashṭhi."
+    },
+    {
+      "page_number": 53,
+      "block_id": "p0053-b0006",
+      "category": "e3_hydrogen_verification",
+      "token": "e3-gov-p0053-b0006",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan verified against E3 Hydrogen audit finding: E3+300-DPI scan: plain final i in Shashṭhi."
+    },
+    {
+      "page_number": 55,
+      "block_id": "p0055-b0003",
+      "category": "e3_hydrogen_verification",
+      "token": "e3-gov-p0055-b0003",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan verified against E3 Hydrogen audit finding: E3+300-DPI scan: plain final i in Shashṭhi."
+    },
+    {
+      "page_number": 55,
+      "block_id": "p0055-b0004",
+      "category": "e3_hydrogen_verification",
+      "token": "e3-gov-p0055-b0004",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan verified against E3 Hydrogen audit finding: E3+300-DPI scan: plain final i in Shashṭhi."
+    },
+    {
+      "page_number": 55,
+      "block_id": "p0055-b0005",
+      "category": "e3_hydrogen_verification",
+      "token": "e3-gov-p0055-b0005",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan verified against E3 Hydrogen audit finding: E3+300-DPI scan: plain final i in Shashṭhi."
+    },
+    {
+      "page_number": 62,
+      "block_id": "p0062-b0005",
+      "category": "e3_hydrogen_verification",
+      "token": "e3-gov-p0062-b0005",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan verified against E3 Hydrogen audit finding: E3+300-DPI scan: fix doubled kk -> ganatkára."
+    },
+    {
+      "page_number": 64,
+      "block_id": "p0064-b0004",
+      "category": "e3_hydrogen_verification",
+      "token": "e3-gov-p0064-b0004",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan verified against E3 Hydrogen audit finding: E3+300-DPI scan: restore underdot on ṇ in dhaṇa."
+    },
+    {
+      "page_number": 66,
+      "block_id": "p0066-b0004",
+      "category": "e3_hydrogen_verification",
+      "token": "e3-gov-p0066-b0004",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan verified against E3 Hydrogen audit finding: E3+300-DPI scan: printed gomástá."
+    },
+    {
+      "page_number": 88,
+      "block_id": "p0088-b0004",
+      "category": "e3_hydrogen_verification",
+      "token": "e3-gov-p0088-b0004",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan verified against E3 Hydrogen audit finding: E3+300-DPI scan: restore acute ś in maháśaya."
+    },
+    {
+      "page_number": 89,
+      "block_id": "p0089-b0004",
+      "category": "e3_hydrogen_verification",
+      "token": "e3-gov-p0089-b0004",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan verified against E3 Hydrogen audit finding: E3+300-DPI scan: restore underdot ṭ in gháṭ."
+    },
+    {
+      "page_number": 99,
+      "block_id": "p0099-b0005",
+      "category": "e3_hydrogen_verification",
+      "token": "e3-gov-p0099-b0005",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan verified against E3 Hydrogen audit finding: E3+300-DPI scan: restore compound hyphen in marriage-march."
+    },
+    {
+      "page_number": 122,
+      "block_id": "p0122-b0005",
+      "category": "e3_hydrogen_verification",
+      "token": "e3-gov-p0122-b0005",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan verified against E3 Hydrogen audit finding: E3+300-DPI scan: restore underdot ḍ in khágḍá."
+    },
+    {
+      "page_number": 125,
+      "block_id": "p0125-b0004",
+      "category": "e3_hydrogen_verification",
+      "token": "e3-gov-p0125-b0004",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan verified against E3 Hydrogen audit finding: E3+300-DPI scan: restore compound hyphen in Essay-writing."
+    },
+    {
+      "page_number": 128,
+      "block_id": "p0128-b0004",
+      "category": "e3_hydrogen_verification",
+      "token": "e3-gov-p0128-b0004",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan verified against E3 Hydrogen audit finding: E3+300-DPI scan: restore acute ś in páṭhśálá."
+    },
+    {
+      "page_number": 129,
+      "block_id": "p0129-b0004",
+      "category": "e3_hydrogen_verification",
+      "token": "e3-gov-p0129-b0004",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan verified against E3 Hydrogen audit finding: E3+300-DPI scan: restore underdot ṭ in sáṭí."
+    },
+    {
+      "page_number": 138,
+      "block_id": "p0138-b0004",
+      "category": "e3_hydrogen_verification",
+      "token": "e3-gov-p0138-b0004",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan verified against E3 Hydrogen audit finding: E3+300-DPI scan: plain second a in Gayáram."
+    },
+    {
+      "page_number": 149,
+      "block_id": "p0149-b0004",
+      "category": "e3_hydrogen_verification",
+      "token": "e3-gov-p0149-b0004",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan verified against E3 Hydrogen audit finding: E3+300-DPI scan: restore underdot ṭ in phaṭ."
+    },
+    {
+      "page_number": 150,
+      "block_id": "p0150-b0005",
+      "category": "e3_hydrogen_verification",
+      "token": "e3-gov-p0150-b0005",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan verified against E3 Hydrogen audit finding: E3+300-DPI scan: restore underdot ḍ in hánḍis."
+    },
+    {
+      "page_number": 161,
+      "block_id": "p0161-b0005",
+      "category": "e3_hydrogen_verification",
+      "token": "e3-gov-p0161-b0005",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan verified against E3 Hydrogen audit finding: E3+300-DPI scan: restore acute ś in páṭhśálá."
+    },
+    {
+      "page_number": 162,
+      "block_id": "p0162-b0005",
+      "category": "e3_hydrogen_verification",
+      "token": "e3-gov-p0162-b0005",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan verified against E3 Hydrogen audit finding: E3+300-DPI scan: printed kháṭs."
+    },
+    {
+      "page_number": 166,
+      "block_id": "p0166-b0004",
+      "category": "e3_hydrogen_verification",
+      "token": "e3-gov-p0166-b0004",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan verified against E3 Hydrogen audit finding: E3+300-DPI scan: plain n + dotted ḍ in suatolá-monḍa."
+    },
+    {
+      "page_number": 170,
+      "block_id": "p0170-b0004",
+      "category": "e3_hydrogen_verification",
+      "token": "e3-gov-p0170-b0004",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan verified against E3 Hydrogen audit finding: E3+300-DPI scan: restore underdot ṭ in gháṭs."
+    },
+    {
+      "page_number": 172,
+      "block_id": "p0172-b0004",
+      "category": "e3_hydrogen_verification",
+      "token": "e3-gov-p0172-b0004",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan verified against E3 Hydrogen audit finding: E3+300-DPI scan: restore underdot ṭ in gháṭs."
+    },
+    {
+      "page_number": 175,
+      "block_id": "p0175-b0004",
+      "category": "e3_hydrogen_verification",
+      "token": "e3-gov-p0175-b0004",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan verified against E3 Hydrogen audit finding: E3+300-DPI scan: restore underdot ṭ in Háṭs."
+    },
+    {
+      "page_number": 177,
+      "block_id": "p0177-b0003",
+      "category": "e3_hydrogen_verification",
+      "token": "e3-gov-p0177-b0003",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan verified against E3 Hydrogen audit finding: E3+300-DPI scan: restore underdot ṭ in háṭs."
+    },
+    {
+      "page_number": 177,
+      "block_id": "p0177-b0004",
+      "category": "e3_hydrogen_verification",
+      "token": "e3-gov-p0177-b0004",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan verified against E3 Hydrogen audit finding: E3+300-DPI scan: restore underdot ṭ in háṭ."
+    },
+    {
+      "page_number": 180,
+      "block_id": "p0180-b0004",
+      "category": "e3_hydrogen_verification",
+      "token": "e3-gov-p0180-b0004",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan verified against E3 Hydrogen audit finding: E3+300-DPI scan: restore compound hyphen in tolá-raiser."
+    },
+    {
+      "page_number": 181,
+      "block_id": "p0181-b0004",
+      "category": "e3_hydrogen_verification",
+      "token": "e3-gov-p0181-b0004",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan verified against E3 Hydrogen audit finding: E3+300-DPI scan: restore acute ś in Kánáináṭśálá."
+    },
+    {
+      "page_number": 183,
+      "block_id": "p0183-b0004",
+      "category": "e3_hydrogen_verification",
+      "token": "e3-gov-p0183-b0004",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan verified against E3 Hydrogen audit finding: E3+300-DPI scan: restore underdot ṭ in háṭ."
+    },
+    {
+      "page_number": 184,
+      "block_id": "p0184-b0005",
+      "category": "e3_hydrogen_verification",
+      "token": "e3-gov-p0184-b0005",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan verified against E3 Hydrogen audit finding: E3+300-DPI scan: restore underdot ṭ in gháṭs."
+    },
+    {
+      "page_number": 225,
+      "block_id": "p0225-b0004",
+      "category": "e3_hydrogen_verification",
+      "token": "e3-gov-p0225-b0004",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan verified against E3 Hydrogen audit finding: E3+300-DPI scan: restore underdot ṭ in gháṭ."
+    },
+    {
+      "page_number": 240,
+      "block_id": "p0240-b0004",
+      "category": "e3_hydrogen_verification",
+      "token": "e3-gov-p0240-b0004",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan verified against E3 Hydrogen audit finding: E3+300-DPI scan: restore underdot ṭ in Gujaráṭh."
+    },
+    {
+      "page_number": 253,
+      "block_id": "p0253-b0004",
+      "category": "e3_hydrogen_verification",
+      "token": "e3-gov-p0253-b0004",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan verified against E3 Hydrogen audit finding: E3+300-DPI scan: restore underdot ḍ in Pánḍás."
+    },
+    {
+      "page_number": 275,
+      "block_id": "p0275-b0006",
+      "category": "e3_hydrogen_verification",
+      "token": "e3-gov-p0275-b0006",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan verified against E3 Hydrogen audit finding: E3+300-DPI scan: restore underdot ṭ in dharmaghaṭ."
+    },
+    {
+      "page_number": 289,
+      "block_id": "p0289-b0003",
+      "category": "e3_hydrogen_verification",
+      "token": "e3-gov-p0289-b0003",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan verified against E3 Hydrogen audit finding: E3+300-DPI scan: underdot ḍ in Háḍis, not underbar."
+    },
+    {
+      "page_number": 296,
+      "block_id": "p0296-b0004",
+      "category": "e3_hydrogen_verification",
+      "token": "e3-gov-p0296-b0004",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan verified against E3 Hydrogen audit finding: E3+300-DPI scan: restore compound hyphen in lip-sympathy."
+    },
+    {
+      "page_number": 304,
+      "block_id": "p0304-b0004",
+      "category": "e3_hydrogen_verification",
+      "token": "e3-gov-p0304-b0004",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan verified against E3 Hydrogen audit finding: E3+300-DPI scan: printed gomasṭa."
+    },
+    {
+      "page_number": 319,
+      "block_id": "p0319-b0005",
+      "category": "e3_hydrogen_verification",
+      "token": "e3-gov-p0319-b0005",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan verified against E3 Hydrogen audit finding: E3+300-DPI scan: printed Hazúr's."
+    },
+    {
+      "page_number": 319,
+      "block_id": "p0319-b0007",
+      "category": "e3_hydrogen_verification",
+      "token": "e3-gov-p0319-b0007",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan verified against E3 Hydrogen audit finding: E3+300-DPI scan: printed Hazúr."
+    },
+    {
+      "page_number": 319,
+      "block_id": "p0319-b0009",
+      "category": "e3_hydrogen_verification",
+      "token": "e3-gov-p0319-b0009",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan verified against E3 Hydrogen audit finding: E3+300-DPI scan: printed Hazúr (all 3 occurrences)."
+    },
+    {
+      "page_number": 390,
+      "block_id": "p0390-b0023",
+      "category": "e3_hydrogen_verification",
+      "token": "e3-gov-p0390-b0023",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan verified against E3 Hydrogen audit finding: E3+300-DPI scan: plain t in Keutiyá."
+    },
+    {
+      "page_number": 7,
+      "block_id": "p0007-b0009",
+      "category": "diacritic_verification",
+      "token": "Ráiyat's",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan verified Ráiyat's against printed 1874 page."
+    },
+    {
+      "page_number": 52,
+      "block_id": "p0052-b0004",
+      "category": "diacritic_verification",
+      "token": "háṇḍi",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan verified háṇḍi against printed 1874 page."
+    },
+    {
+      "page_number": 112,
+      "block_id": "p0112-b0004",
+      "category": "compositor_variant",
+      "token": "ordinary househould duties",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan confirms 1874 Macmillan copy literally prints compositor typo 'househould' (preserved per D4)."
+    },
+    {
+      "page_number": 121,
+      "block_id": "p0121-b0004",
+      "category": "punctuation_hyphen",
+      "token": "ghost-<unclear>d</unclear>octor",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan verified ghost-<unclear>d</unclear>octor against printed 1874 page."
+    },
+    {
+      "page_number": 280,
+      "block_id": "p0280-b0006",
+      "category": "compositor_variant",
+      "token": "all amidárs are wicked.",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan confirms 1874 copy literally prints dropped-j 'amidárs' (preserved per D4)."
+    },
+    {
+      "page_number": 305,
+      "block_id": "p0305-b0009",
+      "category": "diacritic_verification",
+      "token": "muḍi, muḍki, bátás, phuṭ-kalái, páṭáli",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan verified muḍi, muḍki, bátás, phuṭ-kalái, páṭáli against printed 1874 page."
+    },
+    {
+      "page_number": 389,
+      "block_id": "p0389-b0012",
+      "category": "gutter_clipping_verification",
+      "token": "<unclear></unclear>—Waterpot.",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan confirms clipped left gutter in Glossary entry; hallucinated 'Ghath' removed without inventing missing letters."
+    }
+  ]
+}

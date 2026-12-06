@@ -1,0 +1,1036 @@
+{
+  "version": "correction-v2",
+  "book_id": "govinda-samanta-lal-behari-day-1874",
+  "corrections": [
+    {
+      "correction_id": "ver-gov-p0100-b0004-glyph",
+      "page_number": 100,
+      "block_id_hint": "p0100-b0004",
+      "anchor_text": "parations to take Kánchanpur by storm, the reader must accompany me for a few minutes to the house of the bride, and see for himself what her friends are about. Since the dawning of that bright and happy day, there was infinite bustle in Badan's house. The noise of gladness was heard everywhere. Friends of every degree of amity were there; relations even to the \"fortieth remove\" were there; the sounds of ulu! ulu! ulu! were ever and anon heard; there were also the family guru, or father-confessor, the family purohita or priest, the family barber and his partner in life—the indispensable nápitni (she-barber) —besides a heterogeneous mass of men and women, old, young, and middle-aged, who were neither friends nor relations, but simple spectators. All these men and women were sitting in the open yard of the house, now covered below with a satranja (coarse carpet), and above by a canvas canopy, both borrowed from the zamíndár of the village. But the chief object of attraction was the bride herself. The daughters and the young wives of neighbouring husbandmen had come, with one accord, and busied themselves from early dawn with adorning the person of Málati, and making her look as handsome as they could. They made a mixture of turmeric and curds, and rubbed her body well with it. She was then bathed. The girls and young women then attacked her hair, which they wove into many a fantastic braid. They then put on her person the several ornaments of which I have already spoken. The skill of the barber's wife was also had in requisition. She washed the little feet of Málati, and neatly painted them all round with alakta or lac. Last of all, she put on a sáḍi of red silk. Thus attired, she waited",
+      "op": "set_text",
+      "replacement_tagged_text": "parations to take Kánchanpur by storm, the reader must accompany me for a few minutes to the house of the bride, and see for himself what <i>her</i> friends are about. Since the dawning of that bright and happy day, there was infinite bustle in Badan's house. The noise of gladness was heard everywhere. Friends of every degree of amity were there; relations even to the \"fortieth remove\" were there; the sounds of <i>ulu! ulu! ulu!</i> were ever and anon heard; there were also the family <i>guru</i>, or father-confessor, the family <i>purohita</i> or priest, the family barber and his partner in life—the indispensable <i>nápitni</i> (she-barber) —besides a heterogeneous mass of men and women, old, young, and middle-aged, who were neither friends nor relations, but simple spectators. All these men and women were sitting in the open yard of the house, now covered below with a <i>satranja</i> (coarse carpet), and above by a canvas canopy, both borrowed from the zamindár of the village. But the chief object of attraction was the bride herself. The daughters and the young wives of neighbouring husbandmen had come, with one accord, and busied themselves from early dawn with adorning the person of Málati, and making her look as handsome as they could. They made a mixture of turmeric and curds, and rubbed her body well with it. She was then bathed. The girls and young women then attacked her hair, which they wove into many a fantastic braid. They then put on her person the several ornaments of which I have already spoken. The skill of the barber's wife was also had in requisition. She washed the little feet of Málati, and neatly painted them all round with <i>alakta</i> or lac. Last of all, she put on a <i>sáḍi</i> of red silk. Thus attired, she waited",
+      "note": "Scan confirms 'zamindár' (no acute on i)"
+    },
+    {
+      "correction_id": "ver-gov-p0207-b0006-glyph",
+      "page_number": 207,
+      "block_id_hint": "p0207-b0006",
+      "anchor_text": "Meanwhile in due time Málati presented Mádhava with a fine little boy. As Mádhava had become a staunch Vaishnava, he did not allow his wife to be confined for a month, as is customary with the bulk of the Hindū population, but adopted the system of what is called Harir-luṭ, or Hari’s, that is, Krishna’s",
+      "op": "set_text",
+      "replacement_tagged_text": "Meanwhile in due time Málati presented Mádhava with a fine little boy. As Mádhava had become a staunch Vaishnava, he did not allow his wife to be confined for a month, as is customary with the bulk of the Hindu population, but adopted the system of what is called <i>Harir-luṭ</i>, or Hari’s, that is, Krishna’s",
+      "note": "Scan confirms plain 'Hindu' (ink speck above u)"
+    },
+    {
+      "correction_id": "ver-gov-p0305-b0009-glyph",
+      "page_number": 305,
+      "block_id_hint": "p0305-b0009",
+      "anchor_text": "Leaving Jaya Chánd and his ministers to their confabulations, with the reader's permission, we will accompany the Sardár and see how he and his friends enjoy themselves. He, along with about a dozen of his companions, went to a grocer's shop and bought some quantities of muḅi, muḅki, bátás, phuṭ-kalái, and páṭáli, and went towards the tank Krishna Ságara, below the high embankment of which lay the only grog-shop in the village.",
+      "op": "set_text",
+      "replacement_tagged_text": "Leaving Jaya Chánd and his ministers to their confabulations, with the reader's permission, we will accompany the Sardár and see how he and his friends enjoy themselves. He, along with about a dozen of his companions, went to a grocer's shop and bought some quantities of <i>muḍi</i>, <i>muḍki</i>, <i>bátás</i>, <i>phuṭ-kalái</i>, and <i>páṭáli</i>, and went towards the tank Krishna Ságara, below the high embankment of which lay the only grog-shop in the village.",
+      "note": "Scan confirms crisp 'muḍi, muḍki' (not ḅ)"
+    },
+    {
+      "correction_id": "ver-gov-p0365-b0002-case",
+      "page_number": 365,
+      "block_id_hint": "p0365-b0002",
+      "anchor_text": "KálAmánik.",
+      "op": "set_text",
+      "replacement_tagged_text": "<sc>Kálamánik</sc>.",
+      "note": "Normalize stray internal capital inside small-caps heading"
+    },
+    {
+      "correction_id": "ver-gov-p0374-b0002-case",
+      "page_number": 374,
+      "block_id_hint": "p0374-b0002",
+      "anchor_text": "the ráiYats’ magna charta.",
+      "op": "set_text",
+      "replacement_tagged_text": "<sc>The Ráiyats’ Magna Charta.</sc>",
+      "note": "Normalize stray internal capital inside small-caps heading"
+    },
+    {
+      "correction_id": "ver-gov-p0119-b0005-unclear",
+      "page_number": 119,
+      "block_id_hint": "p0119-b0005",
+      "anchor_text": "Rising from his seat and approaching Áduri, the doctor said—\"Who are you? Where do you live?\"",
+      "op": "set_text",
+      "replacement_tagged_text": "Rising from his seat and approaching Áduri, the doctor said—\"Who are you? Where do you live?\"",
+      "note": "Blind scan confirms crisp 'doctor'"
+    },
+    {
+      "correction_id": "ver-gov-p0119-b0006-unclear",
+      "page_number": 119,
+      "block_id_hint": "p0119-b0006",
+      "anchor_text": "Áduri, with a strong nasal accent, said—\"What have you to do with me or my place of abode?\"",
+      "op": "set_text",
+      "replacement_tagged_text": "Áduri, with a strong nasal accent, said—\"What have you to do with me or my place of abode?\"",
+      "note": "Blind scan confirms crisp 'have'"
+    },
+    {
+      "correction_id": "ver-gov-p0119-b0007-unclear",
+      "page_number": 119,
+      "block_id_hint": "p0119-b0007",
+      "anchor_text": "Ojhá. \"But you must tell me who you are, or you will feel the consequence.\"",
+      "op": "set_text",
+      "replacement_tagged_text": "<i>Ojhá.</i> \"But you must tell me who you are, or you will feel the consequence.\"",
+      "note": "Blind scan confirms crisp 'you'"
+    },
+    {
+      "correction_id": "ver-gov-p0119-b0009-unclear",
+      "page_number": 119,
+      "block_id_hint": "p0119-b0009",
+      "anchor_text": "Ojhá. \"By Mahádeva! if you do not reply to my questions, I'll pound your bones in a mortar.\"",
+      "op": "set_text",
+      "replacement_tagged_text": "<i>Ojhá.</i> \"By Mahádeva! if you do not reply to my questions, I'll pound your bones in a mortar.\"",
+      "note": "Blind scan confirms crisp 'my'"
+    },
+    {
+      "correction_id": "ver-gov-p0007-b0003-toc",
+      "page_number": 7,
+      "block_id_hint": "p0007-b0003",
+      "anchor_text": "Chap.",
+      "op": "set_type",
+      "replacement_type": "noise",
+      "note": "TOC column header 'Chap.'"
+    },
+    {
+      "correction_id": "ver-gov-p0007-b0004-toc",
+      "page_number": 7,
+      "block_id_hint": "p0007-b0004",
+      "anchor_text": "Page",
+      "op": "set_type",
+      "replacement_type": "noise",
+      "note": "TOC column header 'Page'"
+    },
+    {
+      "correction_id": "ver-gov-p0009-b0003-toc",
+      "page_number": 9,
+      "block_id_hint": "p0009-b0003",
+      "anchor_text": "chap.",
+      "op": "set_type",
+      "replacement_type": "noise",
+      "note": "TOC column header 'chap.'"
+    },
+    {
+      "correction_id": "ver-gov-p0009-b0004-toc",
+      "page_number": 9,
+      "block_id_hint": "p0009-b0004",
+      "anchor_text": "page",
+      "op": "set_type",
+      "replacement_type": "noise",
+      "note": "TOC column header 'page'"
+    },
+    {
+      "correction_id": "ver-gov-p0008-b0004-toc",
+      "page_number": 8,
+      "block_id_hint": "p0008-b0004",
+      "anchor_text": "Chap. XIII.—The Match-maker ... ... ... ... Page 79",
+      "op": "set_text",
+      "replacement_tagged_text": "XIII.—<sc>The Match-maker</sc> ... ... ... ... 79",
+      "note": "Strip fused TOC column headers Chap./Page"
+    },
+    {
+      "correction_id": "ver-gov-p0010-b0004-toc",
+      "page_number": 10,
+      "block_id_hint": "p0010-b0004",
+      "anchor_text": "Chap. PAGE\nLI.—The Affray ... 328",
+      "op": "set_text",
+      "replacement_tagged_text": "LI.—<sc>The Affray</sc> ... 328",
+      "note": "Strip fused TOC column header Chap. PAGE"
+    },
+    {
+      "correction_id": "ver-gov-p0013-b0001-hdr",
+      "page_number": 13,
+      "block_id_hint": "p0013-b0001",
+      "anchor_text": "1.]",
+      "op": "set_type",
+      "replacement_type": "running_header",
+      "note": "Corner chapter locator '1.]' is running header furniture"
+    },
+    {
+      "correction_id": "ver-gov-p0017-b0001-hdr",
+      "page_number": 17,
+      "block_id_hint": "p0017-b0001",
+      "anchor_text": "ii.]",
+      "op": "set_type",
+      "replacement_type": "running_header",
+      "note": "Corner chapter locator 'ii.]' is running header furniture"
+    },
+    {
+      "correction_id": "ver-gov-p0025-b0001-hdr",
+      "page_number": 25,
+      "block_id_hint": "p0025-b0001",
+      "anchor_text": "iii.]",
+      "op": "set_type",
+      "replacement_type": "running_header",
+      "note": "Corner chapter locator 'iii.]' is running header furniture"
+    },
+    {
+      "correction_id": "ver-gov-p0031-b0001-hdr",
+      "page_number": 31,
+      "block_id_hint": "p0031-b0001",
+      "anchor_text": "iv.]",
+      "op": "set_type",
+      "replacement_type": "running_header",
+      "note": "Corner chapter locator 'iv.]' is running header furniture"
+    },
+    {
+      "correction_id": "ver-gov-p0051-b0001-hdr",
+      "page_number": 51,
+      "block_id_hint": "p0051-b0001",
+      "anchor_text": "vi.]",
+      "op": "set_type",
+      "replacement_type": "running_header",
+      "note": "Corner chapter locator 'vi.]' is running header furniture"
+    },
+    {
+      "correction_id": "ver-gov-p0085-b0001-hdr",
+      "page_number": 85,
+      "block_id_hint": "p0085-b0001",
+      "anchor_text": "xii.]",
+      "op": "set_type",
+      "replacement_type": "running_header",
+      "note": "Corner chapter locator 'xii.]' is running header furniture"
+    },
+    {
+      "correction_id": "ver-gov-p0087-b0001-hdr",
+      "page_number": 87,
+      "block_id_hint": "p0087-b0001",
+      "anchor_text": "xii.]",
+      "op": "set_type",
+      "replacement_type": "running_header",
+      "note": "Corner chapter locator 'xii.]' is running header furniture"
+    },
+    {
+      "correction_id": "ver-gov-p0091-b0001-hdr",
+      "page_number": 91,
+      "block_id_hint": "p0091-b0001",
+      "anchor_text": "xiii.]",
+      "op": "set_type",
+      "replacement_type": "running_header",
+      "note": "Corner chapter locator 'xiii.]' is running header furniture"
+    },
+    {
+      "correction_id": "ver-gov-p0109-b0001-hdr",
+      "page_number": 109,
+      "block_id_hint": "p0109-b0001",
+      "anchor_text": "xv.]",
+      "op": "set_type",
+      "replacement_type": "running_header",
+      "note": "Corner chapter locator 'xv.]' is running header furniture"
+    },
+    {
+      "correction_id": "ver-gov-p0129-b0001-hdr",
+      "page_number": 129,
+      "block_id_hint": "p0129-b0001",
+      "anchor_text": "chap. xviii.]",
+      "op": "set_type",
+      "replacement_type": "running_header",
+      "note": "Corner chapter locator 'chap. xviii.]' is running header furniture"
+    },
+    {
+      "correction_id": "ver-gov-p0153-b0001-hdr",
+      "page_number": 153,
+      "block_id_hint": "p0153-b0001",
+      "anchor_text": "Chap. xxii.]",
+      "op": "set_type",
+      "replacement_type": "running_header",
+      "note": "Corner chapter locator 'Chap. xxii.]' is running header furniture"
+    },
+    {
+      "correction_id": "ver-gov-p0215-b0001-hdr",
+      "page_number": 215,
+      "block_id_hint": "p0215-b0001",
+      "anchor_text": "chap. xxx.]",
+      "op": "set_type",
+      "replacement_type": "running_header",
+      "note": "Corner chapter locator 'chap. xxx.]' is running header furniture"
+    },
+    {
+      "correction_id": "ver-gov-p0329-b0001-hdr",
+      "page_number": 329,
+      "block_id_hint": "p0329-b0001",
+      "anchor_text": "XLIX.]",
+      "op": "set_type",
+      "replacement_type": "running_header",
+      "note": "Corner chapter locator 'XLIX.]' is running header furniture"
+    },
+    {
+      "correction_id": "hotspots-gov-p0119-b0001-hdr",
+      "page_number": 119,
+      "block_id_hint": "p0119-b0001",
+      "anchor_text": "xvi.]",
+      "op": "set_text",
+      "replacement_tagged_text": "<sc>xvi.</sc>]",
+      "reviewer": "swarm-hotspots:gemini-4-neon",
+      "note": "400-DPI scan confirms crisp, legible running-header numeral 'XVI.]' (only off-page '[CHAP. ' is cropped).",
+      "created_at": "2026-11-28T04:25:00+00:00"
+    },
+    {
+      "correction_id": "hotspots-gov-p0131-b0001-hdr",
+      "page_number": 131,
+      "block_id_hint": "p0131-b0001",
+      "anchor_text": "XVIII.]",
+      "op": "set_text",
+      "replacement_tagged_text": "<sc>xviii.</sc>]",
+      "reviewer": "swarm-hotspots:gemini-4-neon",
+      "note": "400-DPI scan confirms crisp, completely unclipped running-header numeral 'XVIII.]'.",
+      "created_at": "2026-11-28T04:25:00+00:00"
+    },
+    {
+      "correction_id": "e3-gov-p0007-b0009",
+      "page_number": 7,
+      "block_id_hint": "p0007-b0009",
+      "anchor_text": "V.—<sc>Photographs a Ráyat's Cottage, and those who live in it</sc> ... ... ... ... ... ... 27",
+      "op": "set_text",
+      "replacement_tagged_text": "V.—<sc>Photographs a Ráiyat's Cottage, and those who live in it</sc> ... ... ... ... ... ... 27",
+      "note": "E3+300-DPI scan: CONTENTS Ch. V reads RÁIYAT'S."
+    },
+    {
+      "correction_id": "e3-gov-p0033-b0005",
+      "page_number": 33,
+      "block_id_hint": "p0033-b0005",
+      "anchor_text": "Mánik was quite different from the other two; and no one that did not know him could ever suppose from his look that he was the brother of Badan and Gayárám. His complexion was much darker than that of the other two, it was deep ebony, or rather, glossy Day and Martin; indeed, he had the darkest complexion of anyone in the village, and it was in consequence of this circumstance, that, although his name was Mánik, or the jewel, he was universally called Kálamánik, or the Black Jewel. He was taller than the average run of his countrymen, being upwards of six feet high; he had a large head of hair which was not parted, which never had come in contact with a comb, and which stood erect like the bristles of a porcupine; his mouth was wider than that of most men, and, when open, discovered two rows of ivorywhite teeth, so big in size that his friends compared them to the hoe with which he was so familiar as an implement of husbandry. His arms were of such length that when he stood bolt upright the tips of his fingers reached his knee-joints. On each shoulder there was a hump, not unlike that of a Bráhmini bull, an aggregation of flesh generally owned by <i>Pálki</i> bearers and other persons accustomed to carry heavy loads on their shoulders. His feet were not straight, but took the shape of an arc of a circle. The toes, which closely stuck to one another, were all bent towards the big toe; and he could never move two paces, but some of his toes cracked and gave out a peculiar kind of music. It may be easily conceived that a gigantic figure, upwards of six feet in height, of ebony complexion, wide-mouthed, hoe-toothed,",
+      "op": "set_text",
+      "replacement_tagged_text": "Mánik was quite different from the other two; and no one that did not know him could ever suppose from his look that he was the brother of Badan and Gayárám. His complexion was much darker than that of the other two, it was deep ebony, or rather, glossy Day and Martin; indeed, he had the darkest complexion of anyone in the village, and it was in consequence of this circumstance, that, although his name was Mánik, or the jewel, he was universally called Kálamánik, or the Black Jewel. He was taller than the average run of his countrymen, being upwards of six feet high; he had a large head of hair which was not parted, which never had come in contact with a comb, and which stood erect like the bristles of a porcupine; his mouth was wider than that of most men, and, when open, discovered two rows of ivory-white teeth, so big in size that his friends compared them to the hoe with which he was so familiar as an implement of husbandry. His arms were of such length that when he stood bolt upright the tips of his fingers reached his knee-joints. On each shoulder there was a hump, not unlike that of a Bráhmini bull, an aggregation of flesh generally owned by <i>Pálki</i> bearers and other persons accustomed to carry heavy loads on their shoulders. His feet were not straight, but took the shape of an arc of a circle. The toes, which closely stuck to one another, were all bent towards the big toe; and he could never move two paces, but some of his toes cracked and gave out a peculiar kind of music. It may be easily conceived that a gigantic figure, upwards of six feet in height, of ebony complexion, wide-mouthed, hoe-toothed,",
+      "note": "E3+300-DPI scan: restore compound hyphen in ivory-white."
+    },
+    {
+      "correction_id": "e3-gov-p0049-b0003",
+      "page_number": 49,
+      "block_id_hint": "p0049-b0003",
+      "anchor_text": "were very busy all that day. They fried paddy, and made it into <i>khadi</i>, and eight sorts of pulse. Badan also brought from the village money-changer a large quantity of shells called <i>kaḍi</i> or cowries. About sunset a number of boys of the village, chiefly of the peasant class, came to Badan's house, and, standing in the yard, made a great noise with winnowing fans which they carried in their hands, and, approaching the door of the lying-in room, bawled out: \"<i>Atkouḍe! bátkouḍe!</i> is the baby well?\" The little urchins perpetrated many jokes at the expense of Alanga and the midwife—they laughed, they danced, they made noises with the winnowing-fans. Alanga, in the meantime, came to the yard with a basket in her hand, and scattered over the heads of the boys the shells and the fried paddy and pulse. The boys scrambled for these treasures, trod upon one another's heels, threw down one another, and made infinite fun. Thus merrily went off the <i>Átkouḍiya</i> of Badan's child; and Alanga's joy knew no bounds.",
+      "op": "set_text",
+      "replacement_tagged_text": "were very busy all that day. They fried paddy, and made it into <i>khadi</i>, and eight sorts of pulse. Badan also brought from the village money-changer a large quantity of shells called <i>kaḍi</i> or cowries. About sunset a number of boys of the village, chiefly of the peasant class, came to Badan's house, and, standing in the yard, made a great noise with winnowing fans which they carried in their hands, and, approaching the door of the lying-in room, bawled out: \"<i>Atkouḍe! bátkouḍe!</i> is the baby well?\" The little urchins perpetrated many jokes at the expense of Alanga and the midwife—they laughed, they danced, they made noises with the winnowing-fans. Alanga, in the meantime, came to the yard with a basket in her hand, and scattered over the heads of the boys the shells and the fried paddy and pulse. The boys scrambled for these treasures, trod upon one another's heels, threw down one another, and made infinite fun. Thus merrily went off the <i>Áṭkouḍiya</i> of Badan's child; and Alanga's joy knew no bounds.",
+      "note": "E3+300-DPI scan: restore underdot on ṭ in Áṭkouḍiya."
+    },
+    {
+      "correction_id": "e3-gov-p0052-b0004",
+      "page_number": 52,
+      "block_id_hint": "p0052-b0004",
+      "anchor_text": "remained on any of the plantain-leaves. Last of all, Alanga brought out a large <i>hánḍi</i> of <i>dadhi</i>, or curds. As the curds were not very thick, one would have thought it impossible to eat, or rather drink them off a plantain-leaf, on which the liquid could hardly find a <i>locus standi</i>. The ingenious guests, however, had cleared off in the middle of the leaf a circular space, encompassed by a wall of rice, which prevented the curds from flowing out on the floor. The eating over, each one took hold of the brass <i>ghati</i> with the left hand—the right hand having become dirty with eating—and poured its contents down the throat, in such a manner, however, that the vessel did not touch their lips. The guests then hastened to the tank to wash their hands and mouths; after which, they chewed <i>pán</i> leaves, together with a mixture of quick-lime, betel-nut, coriander-seed, catechu, cloves, cinnamon, and cardamums. They then sat on a mat in the yard, and smoked to their hearts' content. On departing, the guests pronounced a thousand blessings on the head of the child, who had that day been named Govinda Chandra Sámanta.",
+      "op": "set_text",
+      "replacement_tagged_text": "remained on any of the plantain-leaves. Last of all, Alanga brought out a large <i>háṇḍi</i> of <i>dadhi</i>, or curds. As the curds were not very thick, one would have thought it impossible to eat, or rather drink them off a plantain-leaf, on which the liquid could hardly find a <i>locus standi</i>. The ingenious guests, however, had cleared off in the middle of the leaf a circular space, encompassed by a wall of rice, which prevented the curds from flowing out on the floor. The eating over, each one took hold of the brass <i>ghati</i> with the left hand—the right hand having become dirty with eating—and poured its contents down the throat, in such a manner, however, that the vessel did not touch their lips. The guests then hastened to the tank to wash their hands and mouths; after which, they chewed <i>pán</i> leaves, together with a mixture of quick-lime, betel-nut, coriander-seed, catechu, cloves, cinnamon, and cardamums. They then sat on a mat in the yard, and smoked to their hearts' content. On departing, the guests pronounced a thousand blessings on the head of the child, who had that day been named Govinda Chandra Sámanta.",
+      "note": "E3+300-DPI scan: restore underdot on ṇ in háṇḍi."
+    },
+    {
+      "correction_id": "e3-gov-p0053-b0005",
+      "page_number": 53,
+      "block_id_hint": "p0053-b0005",
+      "anchor_text": "<sc>The</sc> reader will have noticed that in the last chapter allusion was more than once made to the worship of Shashṭhí, the beneficent goddess whose happy vocation it is to take care of children, and protect them from danger and trouble, to which they are so constantly exposed on account of their helplessness; and since we regard this divinity as one of the most amiable creations of Hindu mythology, we trust we shall be excused for dwelling a little on the adoration of the Protectress of Children.",
+      "op": "set_text",
+      "replacement_tagged_text": "<sc>The</sc> reader will have noticed that in the last chapter allusion was more than once made to the worship of Shashṭhi, the beneficent goddess whose happy vocation it is to take care of children, and protect them from danger and trouble, to which they are so constantly exposed on account of their helplessness; and since we regard this divinity as one of the most amiable creations of Hindu mythology, we trust we shall be excused for dwelling a little on the adoration of the Protectress of Children.",
+      "note": "E3+300-DPI scan: plain final i in Shashṭhi."
+    },
+    {
+      "correction_id": "e3-gov-p0053-b0006",
+      "page_number": 53,
+      "block_id_hint": "p0053-b0006",
+      "anchor_text": "The goddess is called Shashṭhí, or the sixth, because she is believed to be the sixth part of the divine essence of <i>Pradhána-Prakriti</i>, the male and female creative principles, by whose influence this universe has been generated. The following legend is related in connection with her worship :—\" Priyavrata, the son of Svayambhu-Manu, who had spent many years in enthusiastic and solitary devotion, was at last persuaded by Brahmá to contract the bonds of matrimony. But as his wife did not for a long time present him with offspring, he desired the divine sage Kaśyapa to celebrate the <i>putreshti-yága</i>, on the com-",
+      "op": "set_text",
+      "replacement_tagged_text": "The goddess is called Shashṭhi, or the sixth, because she is believed to be the sixth part of the divine essence of <i>Pradhána-Prakriti</i>, the male and female creative principles, by whose influence this universe has been generated. The following legend is related in connection with her worship :—\" Priyavrata, the son of Svayambhu-Manu, who had spent many years in enthusiastic and solitary devotion, was at last persuaded by Brahmá to contract the bonds of matrimony. But as his wife did not for a long time present him with offspring, he desired the divine sage Kaśyapa to celebrate the <i>putreshti-yága</i>, on the com-",
+      "note": "E3+300-DPI scan: plain final i in Shashṭhi."
+    },
+    {
+      "correction_id": "e3-gov-p0055-b0003",
+      "page_number": 55,
+      "block_id_hint": "p0055-b0003",
+      "anchor_text": "The proper image of Shashṭhī is a woman of matronly appearance, painted yellow, riding on a cat, and nursing a child; but usually she is represented by a rude stone, not bigger than a man's head, painted with red-lead, and placed under a <i>vaṭa</i> tree (<i>Ficus Indica</i>) in the outskirts of the village; while not unfrequently she is worshipped in the form of a branch of the <i>vaṭa</i> tree stuck in the yard of a house.",
+      "op": "set_text",
+      "replacement_tagged_text": "The proper image of Shashṭhi is a woman of matronly appearance, painted yellow, riding on a cat, and nursing a child; but usually she is represented by a rude stone, not bigger than a man's head, painted with red-lead, and placed under a <i>vaṭa</i> tree (<i>Ficus Indica</i>) in the outskirts of the village; while not unfrequently she is worshipped in the form of a branch of the <i>vaṭa</i> tree stuck in the yard of a house.",
+      "note": "E3+300-DPI scan: plain final i in Shashṭhi."
+    },
+    {
+      "correction_id": "e3-gov-p0055-b0004",
+      "page_number": 55,
+      "block_id_hint": "p0055-b0004",
+      "anchor_text": "One of the pleasantest sights ever witnessed in a Hindu village in Bengal is the spectacle presented some day in the month of Jaishṭha, under a large banyan tree just outside the hamlet. There the womanhood of the village—matrons, mothers, wives, spinsters—are assembled, dressed in their <i>pújá's</i> best, their bodies loaded with ornaments, their faces shining with oil, their veils gracefully hanging over their heads, with offerings in their hands. The priest recites the holy texts, and blesses every woman present; the offerings go, of course, to him; but some of them are given away to those unfortunate women—they are regarded such by Hindus—who have not borne the fruit of marriage. These women receive the gifts eagerly in the skirts of <i>sáḍis</i> (women's clothes), while the proud mothers say to them, “The blessing of Mother Shashṭhī be upon you! May you next year come to this spot, not only with offerings, but also with a child in your arms.” The ceremony is then concluded, and the women return to their homes.",
+      "op": "set_text",
+      "replacement_tagged_text": "One of the pleasantest sights ever witnessed in a Hindu village in Bengal is the spectacle presented some day in the month of Jaishṭha, under a large banyan tree just outside the hamlet. There the womanhood of the village—matrons, mothers, wives, spinsters—are assembled, dressed in their <i>pújá's</i> best, their bodies loaded with ornaments, their faces shining with oil, their veils gracefully hanging over their heads, with offerings in their hands. The priest recites the holy texts, and blesses every woman present; the offerings go, of course, to him; but some of them are given away to those unfortunate women—they are regarded such by Hindus—who have not borne the fruit of marriage. These women receive the gifts eagerly in the skirts of <i>sáḍis</i> (women's clothes), while the proud mothers say to them, “The blessing of Mother Shashṭhi be upon you! May you next year come to this spot, not only with offerings, but also with a child in your arms.” The ceremony is then concluded, and the women return to their homes.",
+      "note": "E3+300-DPI scan: plain final i in Shashṭhi."
+    },
+    {
+      "correction_id": "e3-gov-p0055-b0005",
+      "page_number": 55,
+      "block_id_hint": "p0055-b0005",
+      "anchor_text": "On the sixth day after the birth of our hero Govinda, the worship of Shashṭhī was, as we have already said, performed. It took place in the open yard, where the branch of a <i>vaṭa</i> tree was stuck in",
+      "op": "set_text",
+      "replacement_tagged_text": "On the sixth day after the birth of our hero Govinda, the worship of Shashṭhi was, as we have already said, performed. It took place in the open yard, where the branch of a <i>vaṭa</i> tree was stuck in",
+      "note": "E3+300-DPI scan: plain final i in Shashṭhi."
+    },
+    {
+      "correction_id": "e3-gov-p0062-b0005",
+      "page_number": 62,
+      "block_id_hint": "p0062-b0005",
+      "anchor_text": "But Dhumketu not only cast nativities and recited the new almanack; he pursued the profession of a <i>ganatkkára</i>, or calculator—that is to say, a diviner. He was so skilful in the manipulation of figures that it might have been said of him—",
+      "op": "set_text",
+      "replacement_tagged_text": "But Dhumketu not only cast nativities and recited the new almanack; he pursued the profession of a <i>ganatkára</i>, or calculator—that is to say, a diviner. He was so skilful in the manipulation of figures that it might have been said of him—",
+      "note": "E3+300-DPI scan: fix doubled kk -> ganatkára."
+    },
+    {
+      "correction_id": "e3-gov-p0064-b0004",
+      "page_number": 64,
+      "block_id_hint": "p0064-b0004",
+      "anchor_text": "True to his word, Dhumketu brought Govinda's horoscope after a month. It was a roll of yellow paper measuring, when opened out, about ten cubits long, bristling in every page with figures and the zodiacal signs, and written in Sanskrit from beginning to end. The fortunes of the native were calculated up to the hundredth year, the character of the events of each year being briefly indicated by one or two short sentences. The following words frequently occurred in this prophetic roll of our hero's life— <i>dhana dhánya vriddhi</i>, that is, literally, <i>the increase of wealth and paddy</i>. Several <i>pháṇdás</i>, that is, accidents or misfortunes, were mentioned, the most serious of which was predicted to occur about the thirtieth year of our hero's life; the baneful influence of the planet Saturn that year of the native's life would be so great that the astrologer put it down as extremely doubtful whether Govinda would survive the malignant attack. Badan took into his hands the horoscope with the utmost reverence, and locked it up in the wooden box which lay in a corner of the big room, and which was the repository of all valuable documents. The astrologer did not acquaint him with the <i>pháṇdás</i> or misfortunes which were to befal our hero; he assured him only in general terms that Govinda's life on the whole was to be a career of continual and ever-increasing prosperity. In due time Dhumketu was rewarded for his pains, agreeably to contract, with four <i>solis</i> of paddy and half a <i>man</i> of molasses.",
+      "op": "set_text",
+      "replacement_tagged_text": "True to his word, Dhumketu brought Govinda's horoscope after a month. It was a roll of yellow paper measuring, when opened out, about ten cubits long, bristling in every page with figures and the zodiacal signs, and written in Sanskrit from beginning to end. The fortunes of the native were calculated up to the hundredth year, the character of the events of each year being briefly indicated by one or two short sentences. The following words frequently occurred in this prophetic roll of our hero's life— <i>dhaṇa dhánya vriddhi</i>, that is, literally, <i>the increase of wealth and paddy</i>. Several <i>pháṇdás</i>, that is, accidents or misfortunes, were mentioned, the most serious of which was predicted to occur about the thirtieth year of our hero's life; the baneful influence of the planet Saturn that year of the native's life would be so great that the astrologer put it down as extremely doubtful whether Govinda would survive the malignant attack. Badan took into his hands the horoscope with the utmost reverence, and locked it up in the wooden box which lay in a corner of the big room, and which was the repository of all valuable documents. The astrologer did not acquaint him with the <i>pháṇdás</i> or misfortunes which were to befal our hero; he assured him only in general terms that Govinda's life on the whole was to be a career of continual and ever-increasing prosperity. In due time Dhumketu was rewarded for his pains, agreeably to contract, with four <i>solis</i> of paddy and half a <i>man</i> of molasses.",
+      "note": "E3+300-DPI scan: restore underdot on ṇ in dhaṇa."
+    },
+    {
+      "correction_id": "e3-gov-p0066-b0004",
+      "page_number": 66,
+      "block_id_hint": "p0066-b0004",
+      "anchor_text": "it is necessary to remark that in Bengal, in all well-to-do Hindu families, the education of a male child commences in his sixth year, and that the commencement is celebrated by a religious ceremony, in which Sarasvati, the goddess of wisdom, is worshipped and invoked to shed on her young votary her selected influences. This ceremony is called <i>háte khaḍi</i>, that is, \"putting chalk into the hands of a child,\" as the child commences his education by tracing on the floor, with a bit of chalk, the characters of the Bengali alphabet. The question which had been for some time agitating the mind of Badan was, whether he should give his son, Govinda, the elements of education, that is, instruct him in the three R's—Reading, 'Riting, and 'Rithmetic. He had felt his own sad deficiency in this respect, as he could neither read nor write—indeed, he had never learnt the Bengali alphabet, nor any other alphabet in the world. He thought that if his son were initiated into the mysteries of reading and writing he might be more prosperous in life than himself, and prove a match for the wily <i>gomashtá</i> and the oppressive zamindár. But as he would not undertake a thing of this kind without consulting his mother, whom he highly reverenced, and for whose practical wisdom he had great respect, he resolved at some convenient opportunity to break his mind to her.",
+      "op": "set_text",
+      "replacement_tagged_text": "it is necessary to remark that in Bengal, in all well-to-do Hindu families, the education of a male child commences in his sixth year, and that the commencement is celebrated by a religious ceremony, in which Sarasvati, the goddess of wisdom, is worshipped and invoked to shed on her young votary her selected influences. This ceremony is called <i>háte khaḍi</i>, that is, \"putting chalk into the hands of a child,\" as the child commences his education by tracing on the floor, with a bit of chalk, the characters of the Bengali alphabet. The question which had been for some time agitating the mind of Badan was, whether he should give his son, Govinda, the elements of education, that is, instruct him in the three R's—Reading, 'Riting, and 'Rithmetic. He had felt his own sad deficiency in this respect, as he could neither read nor write—indeed, he had never learnt the Bengali alphabet, nor any other alphabet in the world. He thought that if his son were initiated into the mysteries of reading and writing he might be more prosperous in life than himself, and prove a match for the wily <i>gomástá</i> and the oppressive zamindár. But as he would not undertake a thing of this kind without consulting his mother, whom he highly reverenced, and for whose practical wisdom he had great respect, he resolved at some convenient opportunity to break his mind to her.",
+      "note": "E3+300-DPI scan: printed gomástá."
+    },
+    {
+      "correction_id": "e3-gov-p0088-b0004",
+      "page_number": 88,
+      "block_id_hint": "p0088-b0004",
+      "anchor_text": "light—brought from their houses for their teacher either a betel-leaf, or a betel-nut, or a small ball of tobacco. In addition to these daily donations, every boy was expected to give to the <i>mahásaya</i> once a month a <i>sidá</i>, which consisted of a quantity of unboiled rice, with a suitable accompaniment of vegetables, split pulse, mustard oil, salt, and even clarified butter. All this, no doubt, made a considerable addition to his income of four shillings a month, yet it was quite insufficient to support the pedagogue, his wife and two children; the deficiency was supplied by the produce of about ten <i>bighás</i> of land which, as he was unable to cultivate them himself, he held in partnership with a neighbouring husbandman.",
+      "op": "set_text",
+      "replacement_tagged_text": "light—brought from their houses for their teacher either a betel-leaf, or a betel-nut, or a small ball of tobacco. In addition to these daily donations, every boy was expected to give to the <i>maháśaya</i> once a month a <i>sidá</i>, which consisted of a quantity of unboiled rice, with a suitable accompaniment of vegetables, split pulse, mustard oil, salt, and even clarified butter. All this, no doubt, made a considerable addition to his income of four shillings a month, yet it was quite insufficient to support the pedagogue, his wife and two children; the deficiency was supplied by the produce of about ten <i>bighás</i> of land which, as he was unable to cultivate them himself, he held in partnership with a neighbouring husbandman.",
+      "note": "E3+300-DPI scan: restore acute ś in maháśaya."
+    },
+    {
+      "correction_id": "e3-gov-p0089-b0004",
+      "page_number": 89,
+      "block_id_hint": "p0089-b0004",
+      "anchor_text": "<sc>I think</sc> I hear my English reader exclaim—\"What a fool of a writer this novelist is! An orthodox novel generally ends in a marriage, but this fellow talks of a match maker, and consequently of a wedding, before he has well begun his story.\" Well, my defence against this grave charge is, that I cannot help it. Málati must now get married, whether I wish it or not. The customs of the country require it. Málati is already more than eleven years old, and people are blaming Badan for not having given her away in marriage. Often has Alanga shed tears at the remarks made by the women of the village, especially at the bathing <i>ghát</i>, where women hold conversations on all sorts of subjects. Some of the women have sometimes told her—\"Well, Alanga, when is Málati going to get married? She is becoming quite a big girl. Dear me, she is shooting up like a plantain-tree! and you are taking no thought of her marriage!\" The fact is, Indian legislators insist on the marriage of a girl before she attains the age of puberty, and as that seldom takes place, in a tropical climate like Bengal, later than in the twelfth year, the maximum age at which a girl",
+      "op": "set_text",
+      "replacement_tagged_text": "<sc>I think</sc> I hear my English reader exclaim—\"What a fool of a writer this novelist is! An orthodox novel generally ends in a marriage, but this fellow talks of a match maker, and consequently of a wedding, before he has well begun his story.\" Well, my defence against this grave charge is, that I cannot help it. Málati must now get married, whether I wish it or not. The customs of the country require it. Málati is already more than eleven years old, and people are blaming Badan for not having given her away in marriage. Often has Alanga shed tears at the remarks made by the women of the village, especially at the bathing <i>gháṭ</i>, where women hold conversations on all sorts of subjects. Some of the women have sometimes told her—\"Well, Alanga, when is Málati going to get married? She is becoming quite a big girl. Dear me, she is shooting up like a plantain-tree! and you are taking no thought of her marriage!\" The fact is, Indian legislators insist on the marriage of a girl before she attains the age of puberty, and as that seldom takes place, in a tropical climate like Bengal, later than in the twelfth year, the maximum age at which a girl",
+      "note": "E3+300-DPI scan: restore underdot ṭ in gháṭ."
+    },
+    {
+      "correction_id": "e3-gov-p0099-b0005",
+      "page_number": 99,
+      "block_id_hint": "p0099-b0005",
+      "anchor_text": "At last the long-looked-for day, the auspicious twenty-fourth of Phálgun, arrived. Keśava had made all necessary preparations for the marriagemarch, and before the crows of the village commenced their cawing, the marriage procession had begun its journey—for the object was to reach Kánchanpur in one day. The procession consisted of the bridegroom, seated in the <i>chaturdola</i>, of which I have spoken, carried by four stout bearers, his father, about a dozen relations and friends; the band of musicians, already described; the <i>guru</i>, or spiritual director of the family; the family priest, and last, but not least in importance—the family barber. The party, without halting anywhere, made a forced march of nineteen miles, and reached Devagráma, only one mile distant from Kánchanpur, at about three o'clock in the afternoon, where they bathed and cooked a hasty meal, and made preparations for entering the bride's village in great pomp.",
+      "op": "set_text",
+      "replacement_tagged_text": "At last the long-looked-for day, the auspicious twenty-fourth of Phálgun, arrived. Keśava had made all necessary preparations for the marriage-march, and before the crows of the village commenced their cawing, the marriage procession had begun its journey—for the object was to reach Kánchanpur in one day. The procession consisted of the bridegroom, seated in the <i>chaturdola</i>, of which I have spoken, carried by four stout bearers, his father, about a dozen relations and friends; the band of musicians, already described; the <i>guru</i>, or spiritual director of the family; the family priest, and last, but not least in importance—the family barber. The party, without halting anywhere, made a forced march of nineteen miles, and reached Devagráma, only one mile distant from Kánchanpur, at about three o'clock in the afternoon, where they bathed and cooked a hasty meal, and made preparations for entering the bride's village in great pomp.",
+      "note": "E3+300-DPI scan: restore compound hyphen in marriage-march."
+    },
+    {
+      "correction_id": "e3-gov-p0121-b0004",
+      "page_number": 121,
+      "block_id_hint": "p0121-b0004",
+      "anchor_text": "<i>Ojhá.</i> “Very good.” The <i>ojhá</i> ordered the curry-stone of the family <unclear>to</unclear> be brought. It was about ten pounds in weight. <unclear>Ád</unclear>uri caught it between her teeth and proceeded <unclear>to</unclear>wards the door, the threshold of which she had <unclear>sc</unclear>arcely stepped over when she fell down and <unclear>fa</unclear>inted. Alanga, Sundari, and Málati—for the last <unclear>ha</unclear>d returned from her father-in-law’s house—took <unclear>he</unclear>r up insensible and in lock-jaw. A pair of <i>yánti</i> <unclear>(nut-</unclear>crackers made of iron) was pushed between her <unclear>te</unclear>eth, a little water was poured down her throat, <unclear>an</unclear>d she revived. On becoming conscious she pulled <unclear>th</unclear>e veil down her face, and, looking at Sundari, <unclear>sa</unclear>id in a whisper, “Why am I here, sister? Why <unclear>ar</unclear>e so many people assembled here?” The ghost<unclear>do</unclear>ctor, at whose supernatural skill everyone won<unclear>de</unclear>red, was rewarded with one rupée and an old <unclear>dh</unclear><i>uti</i>, and the crowd dispersed. That night, and many following nights, Gayárám would not sleep in the same room with his wife; and he got reconciled to her only after she had been purified by a religious ceremony performed by the family priest.",
+      "op": "set_text",
+      "replacement_tagged_text": "<i>Ojhá.</i> “Very good.” The <i>ojhá</i> ordered the curry-stone of the family to be brought. It was about ten pounds in weight. Áduri caught it between her teeth and proceeded towards the door, the threshold of which she had scarcely stepped over when she fell down and fainted. Alanga, Sundari, and Málati—for the last had returned from her father-in-law’s house—took her up insensible and in lock-jaw. A pair of <i>yánti</i> (nut-crackers made of iron) was pushed between her teeth, a little water was poured down her throat, and she revived. On becoming conscious she pulled the veil down her face, and, looking at Sundari, said in a whisper, “Why am I here, sister? Why are so many people assembled here?” The ghost-doctor, at whose supernatural skill everyone wondered, was rewarded with one rupée and an old <i>dhuti</i>, and the crowd dispersed. That night, and many following nights, Gayárám would not sleep in the same room with his wife; and he got reconciled to her only after she had been purified by a religious ceremony performed by the family priest.",
+      "note": "E3 fix + 1874 backup witness _914_S (fol. 111) unwraps all 16 left-margin <unclear> spans including hyphenated 'ghost-doctor'."
+    },
+    {
+      "correction_id": "e3-gov-p0122-b0005",
+      "page_number": 122,
+      "block_id_hint": "p0122-b0005",
+      "anchor_text": "<sc>We</sc> must now return to our hero, and notice what progress he was making in reading and writing under that redoubtable pedagogue, Ráma Rúpa Sarkár, of Kánchanpur. We saw him on the first day trace his letters with chalk on the ground; he remained at it for about six months, after which he exchanged the ground for palmyra-leaves, and chalk for the reed and ink. I say the reed, for the natives of Bengal, whether Rájá or ráiyat, do not use goosequill, or swan-quill, or steel pens; their <i>kalama</i> (καλαμος), is made of the reed <i>khágdá</i> (<i>Saccharum spontaneum</i>), only the learned professors of Sanskrit <i>tols</i> or colleges prefer to it the more common bamboo. As for the writing material, slates were unknown, till they were introduced into the country by the English, and are used only in schools organised on the English model. The leaves of the fanpalm are preferable to slates for beginners, for three reasons :—in the <i>first</i> place, the palm-leaf costs nothing, especially in the villages; <i>secondly</i>, it is more lasting, as it never breaks, and seldom tears; <i>thirdly</i>, it is lighter than a slate, and therefore can be more easily carried by children. Provided with",
+      "op": "set_text",
+      "replacement_tagged_text": "<sc>We</sc> must now return to our hero, and notice what progress he was making in reading and writing under that redoubtable pedagogue, Ráma Rúpa Sarkár, of Kánchanpur. We saw him on the first day trace his letters with chalk on the ground; he remained at it for about six months, after which he exchanged the ground for palmyra-leaves, and chalk for the reed and ink. I say the reed, for the natives of Bengal, whether Rájá or ráiyat, do not use goosequill, or swan-quill, or steel pens; their <i>kalama</i> (καλαμος), is made of the reed <i>khágḍá</i> (<i>Saccharum spontaneum</i>), only the learned professors of Sanskrit <i>ṭols</i> or colleges prefer to it the more common bamboo. As for the writing material, slates were unknown, till they were introduced into the country by the English, and are used only in schools organised on the English model. The leaves of the fanpalm are preferable to slates for beginners, for three reasons :—in the <i>first</i> place, the palm-leaf costs nothing, especially in the villages; <i>secondly</i>, it is more lasting, as it never breaks, and seldom tears; <i>thirdly</i>, it is lighter than a slate, and therefore can be more easily carried by children. Provided with",
+      "note": "E3+300-DPI scan: restore underdot ḍ in khágḍá."
+    },
+    {
+      "correction_id": "e3-gov-p0125-b0004",
+      "page_number": 125,
+      "block_id_hint": "p0125-b0004",
+      "anchor_text": "<i>plantain-leaf class</i>. Higher than the plantain-leaf class is the <i>paper class</i>, in which boys write on paper instead of on plantain-leaves; but Govinda’s education did not come up so high. His education ended in the plantain-leaf class, of which some detailed account may not be unacceptable to the reader. Govinda now threw away his palm-leaves, and took to the plantain, of the leaves of which he had an abundant supply in his own house; but if the supply was now and then exhausted in consequence of the celebration of a feast, on which occasion plantain-leaves do, as we have seen, the duty of plates, he had only to beg or borrow, or to steal them from neighbouring houses or gardens. Govinda now gave up the writing of merely personal names, and took to epistolary composition. This same study of epistolary composition, or correspondence, is a most important branch of Bengali education, and is pursued for years in the village <i>páṭhśálás</i>. Essaywriting is unknown in the primitive schools of Bengal, simply because it is not necessary to the purposes of life. Whatever is required in practical life is assiduously studied; and it must be acknowledged that the writing of letters is of essential importance to persons engaged in business. Nor is Bengali letter-writing an easy task. There are hundreds of set forms in which men are to be addressed according to their station in life, and to the relations in which they stand to the writer. The form in which the writer of a letter should address his father is different from that in which he should address his uncle, and the paternal uncle different from that in which he should address his maternal uncle; and the same is true of all the",
+      "op": "set_text",
+      "replacement_tagged_text": "<i>plantain-leaf class</i>. Higher than the plantain-leaf class is the <i>paper class</i>, in which boys write on paper instead of on plantain-leaves; but Govinda’s education did not come up so high. His education ended in the plantain-leaf class, of which some detailed account may not be unacceptable to the reader. Govinda now threw away his palm-leaves, and took to the plantain, of the leaves of which he had an abundant supply in his own house; but if the supply was now and then exhausted in consequence of the celebration of a feast, on which occasion plantain-leaves do, as we have seen, the duty of plates, he had only to beg or borrow, or to steal them from neighbouring houses or gardens. Govinda now gave up the writing of merely personal names, and took to epistolary composition. This same study of epistolary composition, or correspondence, is a most important branch of Bengali education, and is pursued for years in the village <i>páṭhśálás</i>. Essay-writing is unknown in the primitive schools of Bengal, simply because it is not necessary to the purposes of life. Whatever is required in practical life is assiduously studied; and it must be acknowledged that the writing of letters is of essential importance to persons engaged in business. Nor is Bengali letter-writing an easy task. There are hundreds of set forms in which men are to be addressed according to their station in life, and to the relations in which they stand to the writer. The form in which the writer of a letter should address his father is different from that in which he should address his uncle, and the paternal uncle different from that in which he should address his maternal uncle; and the same is true of all the",
+      "note": "E3+300-DPI scan: restore compound hyphen in Essay-writing."
+    },
+    {
+      "correction_id": "e3-gov-p0128-b0004",
+      "page_number": 128,
+      "block_id_hint": "p0128-b0004",
+      "anchor_text": "<sc>It</sc> was somewhere about this time, when Govinda was between seven and eight years of age, that he witnessed one of those horrible scenes which, in former times, were daily enacted on the plains, and especially on the banks of the sacred Bhágirathi, but which, thanks to the enlightened humanity of the British Government, have now been altogether suppressed. Every one at Kánchanpur had taken his midday meal—for the hour was about three o'clock in the afternoon—and Govinda was on his way to the <i>páṭhsálá</i>, with his bundle of palm-leaves and mud ink-pot, when his ears were regaled with a peculiar beat of the drum which he had never heard before. As the sound proceeded from near the house of his father's family priest, Rámdhan Misra, Govinda, instead of going to school, turned towards that lane, especially as he saw numbers of men, women, and children were running in that",
+      "op": "set_text",
+      "replacement_tagged_text": "<sc>It</sc> was somewhere about this time, when Govinda was between seven and eight years of age, that he witnessed one of those horrible scenes which, in former times, were daily enacted on the plains, and especially on the banks of the sacred Bhágirathi, but which, thanks to the enlightened humanity of the British Government, have now been altogether suppressed. Every one at Kánchanpur had taken his midday meal—for the hour was about three o'clock in the afternoon—and Govinda was on his way to the <i>páṭhśálá</i>, with his bundle of palm-leaves and mud ink-pot, when his ears were regaled with a peculiar beat of the drum which he had never heard before. As the sound proceeded from near the house of his father's family priest, Rámdhan Misra, Govinda, instead of going to school, turned towards that lane, especially as he saw numbers of men, women, and children were running in that",
+      "note": "E3+300-DPI scan: restore acute ś in páṭhśálá."
+    },
+    {
+      "correction_id": "e3-gov-p0129-b0004",
+      "page_number": 129,
+      "block_id_hint": "p0129-b0004",
+      "anchor_text": "direction. Rámdhan Misra's father had died that morning, and the peculiar beat of the drum, to which we have alluded, announced to the inhabitants of the village that his wife, or rather widow, had resolved to burn herself on the same funeral pile with her husband. Govinda entered the house with difficulty, as it was filled with a large crowd. In the middle of the court-yard of the house he saw Rámdhan's mother sitting surrounded by a great many women. Far from weeping on account of the death of her husband, she was every now and then laughing, and seemed to be the gayest of the gay. She looked clean and bathed; the nails of her fingers and toes had been pared off by a female barber, and the sides of her feet, as well as the tips of her toes, had been painted red with the <i>alakta</i>; she was dressed in a suit of new clothes, or rather in a new <i>sátí</i>; she was dazzling in ornaments in all parts of her body; her forehead was painted red with vermilion; her lips were red with the paint of catechu and lime in the <i>pán</i> which she was chewing; and she waved in her hand a small twig of the mango tree with leaves; altogether, she looked not as a widow mourning for her deceased partner, but \"prepared as a bride adorned for her husband.\" The dead body of her husband had been already carried to the place of cremation, and she was about to follow thither. As she walked through the streets— for the burning place was in the outskirts of the village—she said to the hundreds of men and women who had flocked to see her, that that was the day of her marriage, the happiest day of her life; and she raised the well-known marriage shout, <i>ulu! ulu! ulu!</i> There was not a single person in the village,",
+      "op": "set_text",
+      "replacement_tagged_text": "direction. Rámdhan Misra's father had died that morning, and the peculiar beat of the drum, to which we have alluded, announced to the inhabitants of the village that his wife, or rather widow, had resolved to burn herself on the same funeral pile with her husband. Govinda entered the house with difficulty, as it was filled with a large crowd. In the middle of the court-yard of the house he saw Rámdhan's mother sitting surrounded by a great many women. Far from weeping on account of the death of her husband, she was every now and then laughing, and seemed to be the gayest of the gay. She looked clean and bathed; the nails of her fingers and toes had been pared off by a female barber, and the sides of her feet, as well as the tips of her toes, had been painted red with the <i>alakta</i>; she was dressed in a suit of new clothes, or rather in a new <i>sáṭí</i>; she was dazzling in ornaments in all parts of her body; her forehead was painted red with vermilion; her lips were red with the paint of catechu and lime in the <i>pán</i> which she was chewing; and she waved in her hand a small twig of the mango tree with leaves; altogether, she looked not as a widow mourning for her deceased partner, but \"prepared as a bride adorned for her husband.\" The dead body of her husband had been already carried to the place of cremation, and she was about to follow thither. As she walked through the streets— for the burning place was in the outskirts of the village—she said to the hundreds of men and women who had flocked to see her, that that was the day of her marriage, the happiest day of her life; and she raised the well-known marriage shout, <i>ulu! ulu! ulu!</i> There was not a single person in the village,",
+      "note": "E3+300-DPI scan: restore underdot ṭ in sáṭí."
+    },
+    {
+      "correction_id": "e3-gov-p0138-b0004",
+      "page_number": 138,
+      "block_id_hint": "p0138-b0004",
+      "anchor_text": "<sc>It</sc> was the month of August. The elephants of the quarters were dipping their gigantic trunks in the universal ocean, and scattering the limpid element in the face of the heavens. The rain was descending in torrents, each drop of which was so thick and heavy, that the people of Kánchanpur compared it to the pestle of a pedal; and the oldest inhabitant of the village declared that he had never seen since his birth such copious showers. The embankments of the mighty Ajaya broke, the banks of the Máyá overflowed, the country for miles was under water, and Kánchanpur looked like an island in the ocean. All husbandry was of course put an end; to the cows were pent up in their folds; and the peasants either smoked in idleness or spun packthread in their rude reels, except those adventurous spirits who went out with hand-nets to catch fish in the surrounding waters. When, after a few days, the waters had subsided, and the balks of the paddy fields were just visible, Badan, Kálamánik, and Gayárám went to see those fields on which grew the <i>Áus</i> paddy, which before the late heavy rains was almost ready for the sickle. Each of the three brothers had the",
+      "op": "set_text",
+      "replacement_tagged_text": "<sc>It</sc> was the month of August. The elephants of the quarters were dipping their gigantic trunks in the universal ocean, and scattering the limpid element in the face of the heavens. The rain was descending in torrents, each drop of which was so thick and heavy, that the people of Kánchanpur compared it to the pestle of a pedal; and the oldest inhabitant of the village declared that he had never seen since his birth such copious showers. The embankments of the mighty Ajaya broke, the banks of the Máyá overflowed, the country for miles was under water, and Kánchanpur looked like an island in the ocean. All husbandry was of course put an end; to the cows were pent up in their folds; and the peasants either smoked in idleness or spun packthread in their rude reels, except those adventurous spirits who went out with hand-nets to catch fish in the surrounding waters. When, after a few days, the waters had subsided, and the balks of the paddy fields were just visible, Badan, Kálamánik, and Gayáram went to see those fields on which grew the <i>Áus</i> paddy, which before the late heavy rains was almost ready for the sickle. Each of the three brothers had the",
+      "note": "E3+300-DPI scan: plain second a in Gayáram."
+    },
+    {
+      "correction_id": "e3-gov-p0149-b0004",
+      "page_number": 149,
+      "block_id_hint": "p0149-b0004",
+      "anchor_text": "did to any disciple during that disciple's lifetime was to whisper once into his ear one or two unmeaning sounds like <i>kling krishna</i>, or <i>ring dhung</i>, or <i>dhung phat</i>, which unmeaning sounds are called <i>vija-mantras</i>, or <i>seed-prayers</i>, and which the disciple had to repeat, either mentally or in a whisper, every day of his life at least one hundred-and-eight times. When the gosvámi inflicted Badan with his annual visit, he had to give him an eight-anna piece (a shilling), except on occasions of initiation into the <i>seed-prayers</i>, when the spiritual guide expected perquisites. The English reader may think that the <i>guru</i> is the bishop, and the <i>purohita</i> is his curate; such is, however, not the case. The two persons are quite independent of, and may be unknown to, each other, their functions being entirely different. The <i>guru</i> is something like a Father Confessor, and the <i>purohita</i> like a Chaplain. The intelligent reader will thus perceive that a Bengali ráiyat like Badan is not too poor to entertain the services of a Father Confessor, a domestic chaplain, and a family surgeon —for Gangá Nápita wielded both the razor and the lancet—since the total annual cost for keeping those three dignitaries did not come up to more than six shillings.",
+      "op": "set_text",
+      "replacement_tagged_text": "did to any disciple during that disciple's lifetime was to whisper once into his ear one or two unmeaning sounds like <i>kling krishna</i>, or <i>ring dhung</i>, or <i>dhung phaṭ</i>, which unmeaning sounds are called <i>vija-mantras</i>, or <i>seed-prayers</i>, and which the disciple had to repeat, either mentally or in a whisper, every day of his life at least one hundred-and-eight times. When the gosvámi inflicted Badan with his annual visit, he had to give him an eight-anna piece (a shilling), except on occasions of initiation into the <i>seed-prayers</i>, when the spiritual guide expected perquisites. The English reader may think that the <i>guru</i> is the bishop, and the <i>purohita</i> is his curate; such is, however, not the case. The two persons are quite independent of, and may be unknown to, each other, their functions being entirely different. The <i>guru</i> is something like a Father Confessor, and the <i>purohita</i> like a Chaplain. The intelligent reader will thus perceive that a Bengali ráiyat like Badan is not too poor to entertain the services of a Father Confessor, a domestic chaplain, and a family surgeon —for Gangá Nápita wielded both the razor and the lancet—since the total annual cost for keeping those three dignitaries did not come up to more than six shillings.",
+      "note": "E3+300-DPI scan: restore underdot ṭ in phaṭ."
+    },
+    {
+      "correction_id": "e3-gov-p0150-b0005",
+      "page_number": 150,
+      "block_id_hint": "p0150-b0005",
+      "anchor_text": "In the villages of Bengal, nearly all classes of people, excepting the peasantry, get their clothes washed by members of the <i>dhobá</i> caste, who have been washermen from generation to generation. In Badan's house the women did the washing, which took place once a month. On such occasions, the clothes, put in <i>hándis</i> containing water, cow's urine, and ashes—especially the ashes of burnt plantain trees, which have a powerful alkaline property—were subjected to the process of boiling, and then taken out to the tank near the house and beaten upon a plank or a big stone, and subsequently washed in water and put in the sun. Exceptionally fine clothes, like those worn on high days and holidays, were given to the professional washerman. I should, however, remark that every member of Badan's family washed in water his or her <i>dhuti</i> or <i>sáṭi</i> every day at the time of bathing, as it is reckoned unclean, from a ceremonial point of view, to put on during the day the same piece of cloth in which a person has slept at night. Hence a Hindu, though poor, must have two pieces of cloth—one to bathe in (bathing naked being unknown in the country), and another to put on while the first one is drying in the",
+      "op": "set_text",
+      "replacement_tagged_text": "In the villages of Bengal, nearly all classes of people, excepting the peasantry, get their clothes washed by members of the <i>dhobá</i> caste, who have been washermen from generation to generation. In Badan's house the women did the washing, which took place once a month. On such occasions, the clothes, put in <i>hánḍis</i> containing water, cow's urine, and ashes—especially the ashes of burnt plantain trees, which have a powerful alkaline property—were subjected to the process of boiling, and then taken out to the tank near the house and beaten upon a plank or a big stone, and subsequently washed in water and put in the sun. Exceptionally fine clothes, like those worn on high days and holidays, were given to the professional washerman. I should, however, remark that every member of Badan's family washed in water his or her <i>dhuti</i> or <i>sáṭi</i> every day at the time of bathing, as it is reckoned unclean, from a ceremonial point of view, to put on during the day the same piece of cloth in which a person has slept at night. Hence a Hindu, though poor, must have two pieces of cloth—one to bathe in (bathing naked being unknown in the country), and another to put on while the first one is drying in the",
+      "note": "E3+300-DPI scan: restore underdot ḍ in hánḍis."
+    },
+    {
+      "correction_id": "e3-gov-p0161-b0005",
+      "page_number": 161,
+      "block_id_hint": "p0161-b0005",
+      "anchor_text": "The <i>sángát</i> of Govinda was Nanda, the son of Kuvera Karmakár, the blacksmith of the village. Kuvera was a tall thin man, strong built, and muscular; with a rather high forehead; with eyebrows joined together over the root of the nose, which was aquiline in shape; his bright black eyes were sunk deep in their sockets; and his lower lip was ever and anon put upon the upper one--a sure sign of determination of character. He was probably the hardest worked man in the village. As he was the only blacksmith at Kánchanpur his hands were full of work. All day from early dawn to a late hour in the night, the forge was ablaze; and every now and then large pieces of iron, like broken fragments of the \"sheeted lightning\" used to be put on the anvil and hammered and stretched to the requisite size. The <i>kámársálá</i> (smithy) was always crowded with people come on business. One has come to get his ploughshare mended, another his <i>kaṭári</i> (bill-hook), a third his <i>káste</i> (sickle), a fourth his <i>kuḍul</i> (axe), a fifth his <i>kodáli</i> (hoe); a woman has come to get her <i>boṇṭi</i> (a sort of sickle used in the kitchen) toothed; a <i>páṭh'sálá</i> boy has come to get his rude penknife sharpened by the addition to the blade of a little steel which he has brought with him; while a lot of peasant boys are sitting there for fishing",
+      "op": "set_text",
+      "replacement_tagged_text": "The <i>sángát</i> of Govinda was Nanda, the son of Kuvera Karmakár, the blacksmith of the village. Kuvera was a tall thin man, strong built, and muscular; with a rather high forehead; with eyebrows joined together over the root of the nose, which was aquiline in shape; his bright black eyes were sunk deep in their sockets; and his lower lip was ever and anon put upon the upper one--a sure sign of determination of character. He was probably the hardest worked man in the village. As he was the only blacksmith at Kánchanpur his hands were full of work. All day from early dawn to a late hour in the night, the forge was ablaze; and every now and then large pieces of iron, like broken fragments of the \"sheeted lightning\" used to be put on the anvil and hammered and stretched to the requisite size. The <i>kámársálá</i> (smithy) was always crowded with people come on business. One has come to get his ploughshare mended, another his <i>kaṭári</i> (bill-hook), a third his <i>káste</i> (sickle), a fourth his <i>kuḍul</i> (axe), a fifth his <i>kodáli</i> (hoe); a woman has come to get her <i>boṇṭi</i> (a sort of sickle used in the kitchen) toothed; a <i>páṭhśálá</i> boy has come to get his rude penknife sharpened by the addition to the blade of a little steel which he has brought with him; while a lot of peasant boys are sitting there for fishing",
+      "note": "E3+300-DPI scan: restore acute ś in páṭhśálá."
+    },
+    {
+      "correction_id": "e3-gov-p0162-b0005",
+      "page_number": 162,
+      "block_id_hint": "p0162-b0005",
+      "anchor_text": "Govinda’s <i>bandhu</i> was Kapila, the son of Ságara Mistri, a carpenter. Having never been to Calcutta, and being employed only in village carpentry, Ságara had never made chairs or tables, since those articles of furniture are not used by either the Hindu gentry or peasantry, except a few of the former, who have formed Anglicised tastes. But he could make excellent sleeping <i>kháṣs</i> (wooden bedsteads), richly carved at the head, boxes of all sizes and of various sorts of wood, neat <i>piṇḏás</i> (flat stools) of jack-wood, stools of every description, doors and window-frames, and <i>pálkis</i> (palanquins), better than those made at Vardhamána, and almost equalling in fineness those manufactured at Kapáliṭolá, in Calcutta. But that in which he chiefly excelled was the making of earthen images of the Hindu gods, which, though constructed in Calcutta by potters, were made at Kánchanpur by carpenters. His skill was every year called forth, especially at the time of the Durgá Pújá, the image of which goddess he made almost to perfection, according to village ideas of perfection in mud sculpture. All the inhabitants of the village used to be in raptures with the image of Durgá and her group which Ságara made for the zamindár of Kánchanpur. The women declared that the images",
+      "op": "set_text",
+      "replacement_tagged_text": "Govinda’s <i>bandhu</i> was Kapila, the son of Ságara Mistri, a carpenter. Having never been to Calcutta, and being employed only in village carpentry, Ságara had never made chairs or tables, since those articles of furniture are not used by either the Hindu gentry or peasantry, except a few of the former, who have formed Anglicised tastes. But he could make excellent sleeping <i>kháṭs</i> (wooden bedsteads), richly carved at the head, boxes of all sizes and of various sorts of wood, neat <i>pinḍás</i> (flat stools) of jack-wood, stools of every description, doors and window-frames, and <i>pálkis</i> (palanquins), better than those made at Vardhamána, and almost equalling in fineness those manufactured at Kapáliṭolá, in Calcutta. But that in which he chiefly excelled was the making of earthen images of the Hindu gods, which, though constructed in Calcutta by potters, were made at Kánchanpur by carpenters. His skill was every year called forth, especially at the time of the Durgá Pújá, the image of which goddess he made almost to perfection, according to village ideas of perfection in mud sculpture. All the inhabitants of the village used to be in raptures with the image of Durgá and her group which Ságara made for the zamindár of Kánchanpur. The women declared that the images",
+      "note": "E3+300-DPI scan: printed kháṭs."
+    },
+    {
+      "correction_id": "e3-gov-p0166-b0004",
+      "page_number": 166,
+      "block_id_hint": "p0166-b0004",
+      "anchor_text": "Bengal they are eaten as much by grown men and women as by children. In some feasts all the courses consist of sweetmeats from beginning to end. Is this the reason why the Bengalis have not left off their state of pupilage as a nation? But whether this is the case or not, the fact is undoubted that Bengalis consume an immense quantity of sweetmeats. Hence confectioners are as plentiful in the land as crows. Kánchanpur was famous for one sort of sweetmeats which were not so well made in any other village of Bengal. As Vardhamána is celebrated for its <i>olá</i>, Chandernagore for its <i>rasagollá</i>, Mánkar for its <i>kadmá</i>, Dhaniyákháli for its <i>khaichur</i>, Sántipur for its <i>moá</i>, Birbhum for its <i>morobbá</i>, Vishnupur for its <i>matichur</i>, Ambiká for its <i>suatolá-moṇḍa</i>, so Kánchanpur was famous for its <i>khájá</i>, which may truly be said to be the rájá (king) of sweetmeats. Vardhamána certainly gets the credit of this monarch of sweetmeats, as well as of <i>olá</i>; but those who are well acquainted with the matter know that the best manufacturers of <i>khájá</i> in Vardhamána are all natives of Kánchanpur; and of these Rasamaya's father was the most distinguished. Badan, as a husbandman, was not in circumstances to buy sweetmeats for his son or for his wife—the only sweetmeat consumed by the peasantry being, besides treacle in its raw unmanufactured state, <i>muḍki</i>—that is, parched paddy (with the husk taken off) dipped in treacle—and in high days and holidays <i>páṭáli</i>; but thanks to Govinda's friendship with Rasamaya, he was not unfrequently presented with sweetmeats used by the higher classes, and especially with <i>khájá</i>, the rájá of confectionery.",
+      "op": "set_text",
+      "replacement_tagged_text": "Bengal they are eaten as much by grown men and women as by children. In some feasts all the courses consist of sweetmeats from beginning to end. Is this the reason why the Bengalis have not left off their state of pupilage as a nation? But whether this is the case or not, the fact is undoubted that Bengalis consume an immense quantity of sweetmeats. Hence confectioners are as plentiful in the land as crows. Kánchanpur was famous for one sort of sweetmeats which were not so well made in any other village of Bengal. As Vardhamána is celebrated for its <i>olá</i>, Chandernagore for its <i>rasagollá</i>, Mánkar for its <i>kadmá</i>, Dhaniyákháli for its <i>khaichur</i>, Sántipur for its <i>moá</i>, Birbhum for its <i>morobbá</i>, Vishnupur for its <i>matichur</i>, Ambiká for its <i>suatolá-monḍa</i>, so Kánchanpur was famous for its <i>khájá</i>, which may truly be said to be the rájá (king) of sweetmeats. Vardhamána certainly gets the credit of this monarch of sweetmeats, as well as of <i>olá</i>; but those who are well acquainted with the matter know that the best manufacturers of <i>khájá</i> in Vardhamána are all natives of Kánchanpur; and of these Rasamaya's father was the most distinguished. Badan, as a husbandman, was not in circumstances to buy sweetmeats for his son or for his wife—the only sweetmeat consumed by the peasantry being, besides treacle in its raw unmanufactured state, <i>muḍki</i>—that is, parched paddy (with the husk taken off) dipped in treacle—and in high days and holidays <i>páṭáli</i>; but thanks to Govinda's friendship with Rasamaya, he was not unfrequently presented with sweetmeats used by the higher classes, and especially with <i>khájá</i>, the rájá of confectionery.",
+      "note": "E3+300-DPI scan: plain n + dotted ḍ in suatolá-monḍa."
+    },
+    {
+      "correction_id": "e3-gov-p0170-b0004",
+      "page_number": 170,
+      "block_id_hint": "p0170-b0004",
+      "anchor_text": "of the village—men, women, and children—came out of their houses to search for the girl. The sympathy of the whole village was excited—and Bengalis are a very sympathizing people, let foreigners say what they please. Every street was searched, every house, every bush and thicket, every mango tope, every tamarind grove, every plantain garden, in the outskirts of the village. All the bathing <i>gháts</i> of all the tanks of the village were examined, and two or three little pools in the neighbourhood of Padma Pál's house were dragged through with drag-nets, and though large quantities of fish were caught, the body of Yádumani was not found. The grief of all the people was indescribable. Most of them that day went without their dinner, for they were all diligent in the search. Parties went off in different directions to make fresh search. The fishermen of the village—and there was a good lot of them, as the Bengalis are an essentially piscivorous race—brought out all their largest drag-nets, and offered to drag all the tanks; but the name of those tanks was legion, and dragging them all was not the work of a day: indeed, some of them, as the reader knows, could not be dragged through. Every nook and corner of the village was searched, but in vain. The lamentations of the people were loud. As for the poor mother, she rent the air with terrific screams, fell down on the ground, and rolled in the dust writhing with agony, just as a kid, whose neck has been half cut by an unskilful sacrificer, writhes in pain on the altar of some image of the Moloch-like goddess Káli. The sun was just setting behind the lofty tamarind trees of the village, and yet no clue to the fate of the missing girl had",
+      "op": "set_text",
+      "replacement_tagged_text": "of the village—men, women, and children—came out of their houses to search for the girl. The sympathy of the whole village was excited—and Bengalis are a very sympathizing people, let foreigners say what they please. Every street was searched, every house, every bush and thicket, every mango tope, every tamarind grove, every plantain garden, in the outskirts of the village. All the bathing <i>gháṭs</i> of all the tanks of the village were examined, and two or three little pools in the neighbourhood of Padma Pál's house were dragged through with drag-nets, and though large quantities of fish were caught, the body of Yádumani was not found. The grief of all the people was indescribable. Most of them that day went without their dinner, for they were all diligent in the search. Parties went off in different directions to make fresh search. The fishermen of the village—and there was a good lot of them, as the Bengalis are an essentially piscivorous race—brought out all their largest drag-nets, and offered to drag all the tanks; but the name of those tanks was legion, and dragging them all was not the work of a day: indeed, some of them, as the reader knows, could not be dragged through. Every nook and corner of the village was searched, but in vain. The lamentations of the people were loud. As for the poor mother, she rent the air with terrific screams, fell down on the ground, and rolled in the dust writhing with agony, just as a kid, whose neck has been half cut by an unskilful sacrificer, writhes in pain on the altar of some image of the Moloch-like goddess Káli. The sun was just setting behind the lofty tamarind trees of the village, and yet no clue to the fate of the missing girl had",
+      "note": "E3+300-DPI scan: restore underdot ṭ in gháṭs."
+    },
+    {
+      "correction_id": "e3-gov-p0172-b0004",
+      "page_number": 172,
+      "block_id_hint": "p0172-b0004",
+      "anchor_text": "they joined him. They inferred from the size of the corpse, and from the profusion of hair on its head, that it was the body of a little girl, and they had no doubt in their minds that it was the corpse of Yádumani, whom they had often seen. The news was soon spread, and the whole village came to the tank. But how was the body to be brought to land? The reader will recollect that the Krishnaságara was regarded with mysterious awe, and that scarcely any person dipped his feet in any other part of the tank than at the bathing <i>gháts</i>, which were sadly out of repair. Amongst the hundreds of spectators crowding the slope of the embankment down to the water's edge, none offered to undertake the task. At last, Kálamánik, the boldest man in the village, went down into the water, swam up to the corpse, and dragged it ashore. The crowd shrieked with horror; there was no mistaking it—it was the veritable Yádumani, but without life, without clothes, without her silver ornaments. The poor child had been evidently murdered for the sake of the jewels on her person.",
+      "op": "set_text",
+      "replacement_tagged_text": "they joined him. They inferred from the size of the corpse, and from the profusion of hair on its head, that it was the body of a little girl, and they had no doubt in their minds that it was the corpse of Yádumani, whom they had often seen. The news was soon spread, and the whole village came to the tank. But how was the body to be brought to land? The reader will recollect that the Krishnaságara was regarded with mysterious awe, and that scarcely any person dipped his feet in any other part of the tank than at the bathing <i>gháṭs</i>, which were sadly out of repair. Amongst the hundreds of spectators crowding the slope of the embankment down to the water's edge, none offered to undertake the task. At last, Kálamánik, the boldest man in the village, went down into the water, swam up to the corpse, and dragged it ashore. The crowd shrieked with horror; there was no mistaking it—it was the veritable Yádumani, but without life, without clothes, without her silver ornaments. The poor child had been evidently murdered for the sake of the jewels on her person.",
+      "note": "E3+300-DPI scan: restore underdot ṭ in gháṭs."
+    },
+    {
+      "correction_id": "e3-gov-p0175-b0004",
+      "page_number": 175,
+      "block_id_hint": "p0175-b0004",
+      "anchor_text": "<i>Háts</i>, that is markets, whether held weekly or twice in the week, are a very useful institution; they not only supply with the necessaries of life the inhabitants of those little <i>hamlets</i> in which there are no shops, but also promote social intercourse between people of different villages. The <i>hát</i> of Kánchanpur, as the reader knows already, was held on Tuesdays and Saturdays on a plain in the south-west corner of the village. It was not a large one compared with the monstrous <i>háts</i> held in other parts of the country, especially in Eastern Bengal, still it was a pretty good one, being attended by between two and three hundred people. There were no sheds of any kind erected in it, so that if a shower came on, the <i>hát</i> would be dispersed—the only protection against rain being a few trees on the spot, especially that gigantic banyan tree of which we have already spoken. On market days almost every family in the village sent one of its members to the <i>hát</i> to buy whatever was needed. Kálamánik and Govinda both regularly went to <i>hát</i>, but with different objects. Kálamánik went to sell, whereas our hero went to buy. It was customary with Badan to hoard up in the <i>marái</i> (granary) a quantity of paddy sufficient to supply",
+      "op": "set_text",
+      "replacement_tagged_text": "<i>Háṭs</i>, that is markets, whether held weekly or twice in the week, are a very useful institution; they not only supply with the necessaries of life the inhabitants of those little <i>hamlets</i> in which there are no shops, but also promote social intercourse between people of different villages. The <i>háṭ</i> of Kánchanpur, as the reader knows already, was held on Tuesdays and Saturdays on a plain in the south-west corner of the village. It was not a large one compared with the monstrous <i>háṭs</i> held in other parts of the country, especially in Eastern Bengal, still it was a pretty good one, being attended by between two and three hundred people. There were no sheds of any kind erected in it, so that if a shower came on, the <i>háṭ</i> would be dispersed—the only protection against rain being a few trees on the spot, especially that gigantic banyan tree of which we have already spoken. On market days almost every family in the village sent one of its members to the <i>háṭ</i> to buy whatever was needed. Kálamánik and Govinda both regularly went to <i>háṭ</i>, but with different objects. Kálamánik went to sell, whereas our hero went to buy. It was customary with Badan to hoard up in the <i>marái</i> (granary) a quantity of paddy sufficient to supply",
+      "note": "E3+300-DPI scan: restore underdot ṭ in Háṭs."
+    },
+    {
+      "correction_id": "e3-gov-p0177-b0003",
+      "page_number": 177,
+      "block_id_hint": "p0177-b0003",
+      "anchor_text": "is nothing to it. A London or a Paris mob may have in it a larger number of people than most <i>háts</i> in Bengal, but all who make up that mob do not speak at the same time; whereas in a village <i>hát</i> every one, without exception, whether he be a buyer or a seller, is, at the same moment of time, speaking in an assembly of some hundreds at the top of his voice.",
+      "op": "set_text",
+      "replacement_tagged_text": "is nothing to it. A London or a Paris mob may have in it a larger number of people than most <i>háṭs</i> in Bengal, but all who make up that mob do not speak at the same time; whereas in a village <i>háṭ</i> every one, without exception, whether he be a buyer or a seller, is, at the same moment of time, speaking in an assembly of some hundreds at the top of his voice.",
+      "note": "E3+300-DPI scan: restore underdot ṭ in háṭs."
+    },
+    {
+      "correction_id": "e3-gov-p0177-b0004",
+      "page_number": 177,
+      "block_id_hint": "p0177-b0004",
+      "anchor_text": "The first thing you notice as you enter the <i>hát</i> is a large number of red-looking bran-new <i>hánḍis</i> (cooking-pots) and earthen vessels of all sorts and shapes, both on your right and on your left: those have been brought from a neighbouring village, and are sure to have a good sale, as there is not a single potter at Kánchanpur. The sellers of goods have formed themselves into five long rows or streets, most of whom are squatting on the bare ground, a few on gunny bags spread upon the earth, and fewer still on low wooden stools; while the articles for sale are put out, according to their nature, either on the ground, or in gunny bags, or in baskets. One row you see entirely filled with greens and vegetables, the names of which it were endless to mention; for of greens the people of Bengal eat an infinite variety, excepting only those which are either poisonous or noxious in any other way: and as to other vegetables their name is legion. Greens and vegetables, indeed, require to be numerous, as Bengalis are thorough vegetarians; the only animal food they use being milk, clarified butter, and fish. Amongst the vegetables exposed for sale you notice some curious ones. A woman here has in her basket bright-red radishes, each about three feet long; a man there has pumpkins and gourds of monstrous",
+      "op": "set_text",
+      "replacement_tagged_text": "The first thing you notice as you enter the <i>háṭ</i> is a large number of red-looking bran-new <i>hánḍis</i> (cooking-pots) and earthen vessels of all sorts and shapes, both on your right and on your left: those have been brought from a neighbouring village, and are sure to have a good sale, as there is not a single potter at Kánchanpur. The sellers of goods have formed themselves into five long rows or streets, most of whom are squatting on the bare ground, a few on gunny bags spread upon the earth, and fewer still on low wooden stools; while the articles for sale are put out, according to their nature, either on the ground, or in gunny bags, or in baskets. One row you see entirely filled with greens and vegetables, the names of which it were endless to mention; for of greens the people of Bengal eat an infinite variety, excepting only those which are either poisonous or noxious in any other way: and as to other vegetables their name is legion. Greens and vegetables, indeed, require to be numerous, as Bengalis are thorough vegetarians; the only animal food they use being milk, clarified butter, and fish. Amongst the vegetables exposed for sale you notice some curious ones. A woman here has in her basket bright-red radishes, each about three feet long; a man there has pumpkins and gourds of monstrous",
+      "note": "E3+300-DPI scan: restore underdot ṭ in háṭ."
+    },
+    {
+      "correction_id": "e3-gov-p0180-b0004",
+      "page_number": 180,
+      "block_id_hint": "p0180-b0004",
+      "anchor_text": "if he had charged a fair rent for the ground; and yet there can be no doubt that the traders themselves prefer the zamindár's method, to paying a monthly sum. Who is that Mahomedan-looking man, with a long beard, a skull-cap on his head, and a bâton in his hand, followed by a coolie with a basket? He is the <i>phánḍidár</i> (police constable), of the village. He has also come for his <i>tolá</i>; and, though the traders do not give him as much as they give to the zamindár, yet they give him something, as they are afraid of incurring his displeasure. Half-a-dozen boys are also going the round of the stalls, to raise <i>tolá</i> for the Bráhman <i>gurumaháśaya</i> (schoolmaster), of the village; but the poor pedagogue, though he gets a little from some of the traders, gets a great deal less than the police constable. But there is a fourth <i>tolá</i>raiser, going about from stall to stall with a basket in his hand. He is a Bráhman, exacting a tax for the village <i>bároáripujá</i> (joint-stock idol worship), which is held annually at Kánchanpur, attended with much pomp and many exhibitions, and for the expenses of which each seller of goods is bound to give something on each market day.",
+      "op": "set_text",
+      "replacement_tagged_text": "if he had charged a fair rent for the ground; and yet there can be no doubt that the traders themselves prefer the zamindár's method, to paying a monthly sum. Who is that Mahomedan-looking man, with a long beard, a skull-cap on his head, and a bâton in his hand, followed by a coolie with a basket? He is the <i>phánḍidár</i> (police constable), of the village. He has also come for his <i>tolá</i>; and, though the traders do not give him as much as they give to the zamindár, yet they give him something, as they are afraid of incurring his displeasure. Half-a-dozen boys are also going the round of the stalls, to raise <i>tolá</i> for the Bráhman <i>gurumaháśaya</i> (schoolmaster), of the village; but the poor pedagogue, though he gets a little from some of the traders, gets a great deal less than the police constable. But there is a fourth <i>tolá</i>-raiser, going about from stall to stall with a basket in his hand. He is a Bráhman, exacting a tax for the village <i>bároáripujá</i> (joint-stock idol worship), which is held annually at Kánchanpur, attended with much pomp and many exhibitions, and for the expenses of which each seller of goods is bound to give something on each market day.",
+      "note": "E3+300-DPI scan: restore compound hyphen in tolá-raiser."
+    },
+    {
+      "correction_id": "e3-gov-p0181-b0004",
+      "page_number": 181,
+      "block_id_hint": "p0181-b0004",
+      "anchor_text": "him, and a coolie with a bag under his arm? At the sight of the <i>Sáheb</i> a number of people leave off bargaining and rush towards him. The Bábu opens a book which he has with him, and begins to read. Govinda and scores of other people listen attentively. It is something about God, about sin and salvation, about a Saviour for the children of men. Govinda distinctly heard the name <i>Jesu Khrishṭa</i>. The fact is, the Rev. Friedrich Kleinknecht, a German clergyman connected with the Church Missionary Society, was out itinerating in the district of Vardhamána, and had, in the course of his evangelistic peregrinations, reached Kánchanpur that very afternoon, and was now taking advantage of the <i>háṭ</i> to preach the Gospel to the people. From the way in which the people salute the reverend gentleman, and the nature of the questions they put him, it seems that he is no stranger to them. The truth is, Mr. Kleinknecht's station is Kánáináṭsálá, on the suburbs of the town of Vardhamána, only seven miles distant from Kánchanpur; he had therefore been often in the village and preached at the <i>háṭ</i> as well as at Sivatalá, as the middle part of the village, where there were two temples, was called, and had sometimes visited some of the influential inhabitants in their houses. As Mr. Kleinknecht was very affable in his manners, and had no hauteur or arrogance in his demeanour towards the children of the soil—as he was exceedingly simple in his habits, like most Germans —as he never lost temper in his discussions with Hindus, though it was sorely tried by the irrelevant arguments and incoherent reasonings of his opponents —as he sometimes gave medicines to the poor people of the village if sick at the time of his annual visit—",
+      "op": "set_text",
+      "replacement_tagged_text": "him, and a coolie with a bag under his arm? At the sight of the <i>Sáheb</i> a number of people leave off bargaining and rush towards him. The Bábu opens a book which he has with him, and begins to read. Govinda and scores of other people listen attentively. It is something about God, about sin and salvation, about a Saviour for the children of men. Govinda distinctly heard the name <i>Jesu Khrishṭa</i>. The fact is, the Rev. Friedrich Kleinknecht, a German clergyman connected with the Church Missionary Society, was out itinerating in the district of Vardhamána, and had, in the course of his evangelistic peregrinations, reached Kánchanpur that very afternoon, and was now taking advantage of the <i>háṭ</i> to preach the Gospel to the people. From the way in which the people salute the reverend gentleman, and the nature of the questions they put him, it seems that he is no stranger to them. The truth is, Mr. Kleinknecht's station is Kánáináṭśálá, on the suburbs of the town of Vardhamána, only seven miles distant from Kánchanpur; he had therefore been often in the village and preached at the <i>háṭ</i> as well as at Sivatalá, as the middle part of the village, where there were two temples, was called, and had sometimes visited some of the influential inhabitants in their houses. As Mr. Kleinknecht was very affable in his manners, and had no hauteur or arrogance in his demeanour towards the children of the soil—as he was exceedingly simple in his habits, like most Germans —as he never lost temper in his discussions with Hindus, though it was sorely tried by the irrelevant arguments and incoherent reasonings of his opponents —as he sometimes gave medicines to the poor people of the village if sick at the time of his annual visit—",
+      "note": "E3+300-DPI scan: restore acute ś in Kánáináṭśálá."
+    },
+    {
+      "correction_id": "e3-gov-p0183-b0004",
+      "page_number": 183,
+      "block_id_hint": "p0183-b0004",
+      "anchor_text": "obtain them that they trod upon one another’s toes, and nearly threw the missionary and his catechist off their legs. In the <i>melée</i> our hero got hold of a tract entitled the <i>Satya Ásraya</i> (“The True Refuge”) which he took home and used occasionally to read. As the sun had already set, the <i>hát</i> broke up, and buyers and sellers wended their way homewards—some to Kánchanpur, and others to neighbouring villages.",
+      "op": "set_text",
+      "replacement_tagged_text": "obtain them that they trod upon one another’s toes, and nearly threw the missionary and his catechist off their legs. In the <i>melée</i> our hero got hold of a tract entitled the <i>Satya Ásraya</i> (“The True Refuge”) which he took home and used occasionally to read. As the sun had already set, the <i>háṭ</i> broke up, and buyers and sellers wended their way homewards—some to Kánchanpur, and others to neighbouring villages.",
+      "note": "E3+300-DPI scan: restore underdot ṭ in háṭ."
+    },
+    {
+      "correction_id": "e3-gov-p0184-b0005",
+      "page_number": 184,
+      "block_id_hint": "p0184-b0005",
+      "anchor_text": "<sc>Though</sc> Bengali women in the villages visit one another in their houses for friendly conversation, nowhere do so many women meet together and talk on so many different subjects—village politics not excluded—as at the bathing <i>gháts</i> of those tanks to which they resort for their daily ablutions. I have already told the reader that Kánchanpur has a great many large and beautiful tanks, but all of them were not popular for bathing purposes. The two tanks in the village which were resorted to by the largest number of bathers were the <i>Himságara</i> in the south, and the <i>Ráya's</i> tank in the north of the village. As Badan lived in the northern division of the village, the members of his family all bathed every day in the <i>Ráya's</i> tank, so called from the zamindár, who belonged to the Ráya family. It had two bathing <i>gháts</i>, one for men, and the other for women, and they are so situated with respect to each other, that the men who bathe in the one <i>ghát</i> cannot see the women who bathe in the other. Both have flights of steps built of masonry, going pretty far",
+      "op": "set_text",
+      "replacement_tagged_text": "<sc>Though</sc> Bengali women in the villages visit one another in their houses for friendly conversation, nowhere do so many women meet together and talk on so many different subjects—village politics not excluded—as at the bathing <i>gháṭs</i> of those tanks to which they resort for their daily ablutions. I have already told the reader that Kánchanpur has a great many large and beautiful tanks, but all of them were not popular for bathing purposes. The two tanks in the village which were resorted to by the largest number of bathers were the <i>Himságara</i> in the south, and the <i>Ráya's</i> tank in the north of the village. As Badan lived in the northern division of the village, the members of his family all bathed every day in the <i>Ráya's</i> tank, so called from the zamindár, who belonged to the Ráya family. It had two bathing <i>gháṭs</i>, one for men, and the other for women, and they are so situated with respect to each other, that the men who bathe in the one <i>gháṭ</i> cannot see the women who bathe in the other. Both have flights of steps built of masonry, going pretty far",
+      "note": "E3+300-DPI scan: restore underdot ṭ in gháṭs."
+    },
+    {
+      "correction_id": "e3-gov-p0225-b0004",
+      "page_number": 225,
+      "block_id_hint": "p0225-b0004",
+      "anchor_text": "<sc>The</sc> reader has already come to know from the women at the bathing <i>ghát</i> of Kánchanpur that there has been for some time past some talk about our hero getting married to the daughter of Padma Pál, and he may therefore not unnaturally have come to the conclusion that we purposely put Dhanamani in the way of Govinda at the harvest-field, in order to make up something like a courtship between the two. We solemnly declare that we had no such purpose. The fact is, neither the boy nor the girl knew anything of the affair. They had not the remotest idea that their parents were contemplating their union for life. Indeed, if Govinda had known it, he neither would have been seen in company of the girl, nor would he have spoken to her; and if Dhanamani had known it, she would have always kept herself at a respectable distance from Govinda—such is the reserve maintained by Bengalis in matrimonial matters. This may appear odd to the English reader, but it is the simple fact. Not only is there no courtship in",
+      "op": "set_text",
+      "replacement_tagged_text": "<sc>The</sc> reader has already come to know from the women at the bathing <i>gháṭ</i> of Kánchanpur that there has been for some time past some talk about our hero getting married to the daughter of Padma Pál, and he may therefore not unnaturally have come to the conclusion that we purposely put Dhanamani in the way of Govinda at the harvest-field, in order to make up something like a courtship between the two. We solemnly declare that we had no such purpose. The fact is, neither the boy nor the girl knew anything of the affair. They had not the remotest idea that their parents were contemplating their union for life. Indeed, if Govinda had known it, he neither would have been seen in company of the girl, nor would he have spoken to her; and if Dhanamani had known it, she would have always kept herself at a respectable distance from Govinda—such is the reserve maintained by Bengalis in matrimonial matters. This may appear odd to the English reader, but it is the simple fact. Not only is there no courtship in",
+      "note": "E3+300-DPI scan: restore underdot ṭ in gháṭ."
+    },
+    {
+      "correction_id": "e3-gov-p0240-b0004",
+      "page_number": 240,
+      "block_id_hint": "p0240-b0004",
+      "anchor_text": "near Mathurá, where the divine neat-herd Krishna romped about when a lad with the milk-maids; the temple of Jagannátha at Puri in Orissa; and Dváraká in Gujaráth, once the residence of Krishna. But in the district of Vardhamána itself and its borders there are three places of some sanctity. These are Navadvípa, the residence of Chaitanya, Ambiká (Culna), where Nityánanda lived for some time; and Agradvípa, famous for the shrine of Gopináth, the lord of the milk-maids.",
+      "op": "set_text",
+      "replacement_tagged_text": "near Mathurá, where the divine neat-herd Krishna romped about when a lad with the milk-maids; the temple of Jagannátha at Puri in Orissa; and Dváraká in Gujaráṭh, once the residence of Krishna. But in the district of Vardhamána itself and its borders there are three places of some sanctity. These are Navadvípa, the residence of Chaitanya, Ambiká (Culna), where Nityánanda lived for some time; and Agradvípa, famous for the shrine of Gopináth, the lord of the milk-maids.",
+      "note": "E3+300-DPI scan: restore underdot ṭ in Gujaráṭh."
+    },
+    {
+      "correction_id": "e3-gov-p0253-b0004",
+      "page_number": 253,
+      "block_id_hint": "p0253-b0004",
+      "anchor_text": "The first great ceremony which Alanga witnessed at Puri was the Snán Yátra, or the Bathing Festival. The image of Jagannath was brought out from the temple in great state by the Pándás, or priests, and placed in an open terrace, amid the deafening shouts of \"Jaya Jagannáth! Jaya Jagannáth!\" \"Victory to Jagannath! Victory to Jagannath!\" raised by myriads of spectators. Holy texts were then chanted, and water was poured on the head of the \"Lord of the World;\" the deity, thus bathed, was wiped, and presented with offerings by innumerable votaries; and was taken back to his abode.",
+      "op": "set_text",
+      "replacement_tagged_text": "The first great ceremony which Alanga witnessed at Puri was the Snán Yátra, or the Bathing Festival. The image of Jagannath was brought out from the temple in great state by the Pánḍás, or priests, and placed in an open terrace, amid the deafening shouts of \"Jaya Jagannáth! Jaya Jagannáth!\" \"Victory to Jagannath! Victory to Jagannath!\" raised by myriads of spectators. Holy texts were then chanted, and water was poured on the head of the \"Lord of the World;\" the deity, thus bathed, was wiped, and presented with offerings by innumerable votaries; and was taken back to his abode.",
+      "note": "E3+300-DPI scan: restore underdot ḍ in Pánḍás."
+    },
+    {
+      "correction_id": "e3-gov-p0275-b0006",
+      "page_number": 275,
+      "block_id_hint": "p0275-b0006",
+      "anchor_text": "<i>Nanda</i>. ‘‘I don’t care if it is reported to the jamidár. It is impossible to bear all this oppression. His injustice knows no bounds. Is there no God in the heavens? All the ráiyats have got their bones fried through oppression. The Bráhmanas are cursing him loud, taking the sacred <i>paita</i> in their hands, and looking up towards the sun. It is time we all made a <i>dharmaghat</i> and refused to pay the iniquitous <i>máthot</i>. What say you, <i>sángát</i>?’’",
+      "op": "set_text",
+      "replacement_tagged_text": "<i>Nanda</i>. ‘‘I don’t care if it is reported to the jamidár. It is impossible to bear all this oppression. His injustice knows no bounds. Is there no God in the heavens? All the ráiyats have got their bones fried through oppression. The Bráhmanas are cursing him loud, taking the sacred <i>paita</i> in their hands, and looking up towards the sun. It is time we all made a <i>dharmaghaṭ</i> and refused to pay the iniquitous <i>máthot</i>. What say you, <i>sángát</i>?’’",
+      "note": "E3+300-DPI scan: restore underdot ṭ in dharmaghaṭ."
+    },
+    {
+      "correction_id": "e3-gov-p0280-b0006",
+      "page_number": 280,
+      "block_id_hint": "p0280-b0006",
+      "anchor_text": "<i>Rasamaya</i>. \"But you don't mean to say that all jamidárs are wicked. The jamidár of my maternal uncle in Zilla Hugli is said to be a very good man. My uncle says that that jamidár is the father of his ráiyats. He not only does not exact illegal cesses, but in a season of drought, or of inundation, he exempts the ráiyats from paying rent.\"",
+      "op": "set_text",
+      "replacement_tagged_text": "<i>Rasamaya</i>. \"But you don't mean to say that all amidárs are wicked. The jamidár of my maternal uncle in Zilla Hugli is said to be a very good man. My uncle says that that jamidár is the father of his ráiyats. He not only does not exact illegal cesses, but in a season of drought, or of inundation, he exempts the ráiyats from paying rent.\"",
+      "note": "E3+300-DPI scan: printed dropped-j typo 'all amidárs are wicked.'"
+    },
+    {
+      "correction_id": "e3-gov-p0289-b0003",
+      "page_number": 289,
+      "block_id_hint": "p0289-b0003",
+      "anchor_text": "men, the Águris, as a class, are in better circumstances than the rest of the peasantry, and, in consequence of their superior wealth, display a correspondingly higher spirit of independence. Hence it is not to be wondered at that the zamindár's treatment of Govinda should rouse the indignation of all the Águris of Kánchanpur. Shoe-beating is looked upon as a most degrading punishment, fit only for the lowest classes of the people; and by how much the Águris deemed themselves to be better than <i>Bágdis</i>, <i>Doms</i>, and <i>Háḏis</i>, by so much was their indignation roused at the insult offered to one of their tribe. Kálamánik, when on his return from irrigating the sugar-cane field he heard of the shoe-beating, became almost insane with rage; he broke out into the most violent language, called the zamindár all sorts of names, and vowed revenge to wipe out the blot with which the honour of the family had been tarnished. In the course of the day and the ensuing evening, almost all the Águri peasants of the village visited Govinda and Kálamánik in their house, expressed sympathy with them, regarded Govinda's cause as their own, and resolved to harass the landlord in every way they could. And yet what could they do? There were not more than twenty-five families of Águris in the village; and if their number were larger, how could they hope to be successful in a contest with a zamindár, whose ráiyats numbered by thousands, and who had an organised <i>láthiál</i> band of at least one hundred able-bodied men? Nor were the <i>Sadgopas</i> and other classes of husbandmen on the side of the Águris. Accustomed as many of them were to be daily beaten, cuffed, and kicked by the",
+      "op": "set_text",
+      "replacement_tagged_text": "men, the Águris, as a class, are in better circumstances than the rest of the peasantry, and, in consequence of their superior wealth, display a correspondingly higher spirit of independence. Hence it is not to be wondered at that the zamindár's treatment of Govinda should rouse the indignation of all the Águris of Kánchanpur. Shoe-beating is looked upon as a most degrading punishment, fit only for the lowest classes of the people; and by how much the Águris deemed themselves to be better than <i>Bágdis</i>, <i>Doms</i>, and <i>Háḍis</i>, by so much was their indignation roused at the insult offered to one of their tribe. Kálamánik, when on his return from irrigating the sugar-cane field he heard of the shoe-beating, became almost insane with rage; he broke out into the most violent language, called the zamindár all sorts of names, and vowed revenge to wipe out the blot with which the honour of the family had been tarnished. In the course of the day and the ensuing evening, almost all the Águri peasants of the village visited Govinda and Kálamánik in their house, expressed sympathy with them, regarded Govinda's cause as their own, and resolved to harass the landlord in every way they could. And yet what could they do? There were not more than twenty-five families of Águris in the village; and if their number were larger, how could they hope to be successful in a contest with a zamindár, whose ráiyats numbered by thousands, and who had an organised <i>láthiál</i> band of at least one hundred able-bodied men? Nor were the <i>Sadgopas</i> and other classes of husbandmen on the side of the Águris. Accustomed as many of them were to be daily beaten, cuffed, and kicked by the",
+      "note": "E3+300-DPI scan: underdot ḍ in Háḍis, not underbar."
+    },
+    {
+      "correction_id": "e3-gov-p0296-b0004",
+      "page_number": 296,
+      "block_id_hint": "p0296-b0004",
+      "anchor_text": "are consumed in the flames. In the meantime the whole of the big hut, which was the best, was on fire. The smoke ascended far into the heavens; the light which the blazing hut produced, lit up half the village; the sounds of \"<i>phut, phut, doom, doom</i>,\" which the burning bamboos and palmyra-beams sent forth, were heard from a great distance. The news of the fire was carried to every part of the village, and people from all directions came running to see the spectacle. All of them expressed much lipsympathy, but few lent a helping hand. Agni, the god of fire, was, however, satisfied with consuming one hut, and the conflagration was stayed. Govinda, Kálamánik, and the other members of the little household, spent the remaining hours of the night in the open yard in front of the fire yet blazing. They had the company of a few sympathising friends like Nanda the blacksmith, Kapila the carpenter, Madan the grocer, Padma Lochan, Govinda's father-in-law, and a few other Águris. They had not succeeded in saving anything excepting those few articles which Kálamánik had brought out. Whatever valuable things they had—and they were certainly very few —were burnt, including of course all the papers and documents belonging to the family. Kálamánik told them the events of the night, how the dog barked, how he got out of his room suspecting a burglar was at his work, how he had met Bhima Kotál, the zamindár's head <i>láthiál</i>, and another, how they ran away, and the rest. All came to the conclusion that the hut had been set on fire by Bhima Kotál, doubtless at the bidding of the zamindár. Next morning Kálamánik went to the <i>Phánḍidár</i>, or police-constable of the village, informed him that his",
+      "op": "set_text",
+      "replacement_tagged_text": "are consumed in the flames. In the meantime the whole of the big hut, which was the best, was on fire. The smoke ascended far into the heavens; the light which the blazing hut produced, lit up half the village; the sounds of \"<i>phut, phut, doom, doom</i>,\" which the burning bamboos and palmyra-beams sent forth, were heard from a great distance. The news of the fire was carried to every part of the village, and people from all directions came running to see the spectacle. All of them expressed much lip-sympathy, but few lent a helping hand. Agni, the god of fire, was, however, satisfied with consuming one hut, and the conflagration was stayed. Govinda, Kálamánik, and the other members of the little household, spent the remaining hours of the night in the open yard in front of the fire yet blazing. They had the company of a few sympathising friends like Nanda the blacksmith, Kapila the carpenter, Madan the grocer, Padma Lochan, Govinda's father-in-law, and a few other Águris. They had not succeeded in saving anything excepting those few articles which Kálamánik had brought out. Whatever valuable things they had—and they were certainly very few —were burnt, including of course all the papers and documents belonging to the family. Kálamánik told them the events of the night, how the dog barked, how he got out of his room suspecting a burglar was at his work, how he had met Bhima Kotál, the zamindár's head <i>láthiál</i>, and another, how they ran away, and the rest. All came to the conclusion that the hut had been set on fire by Bhima Kotál, doubtless at the bidding of the zamindár. Next morning Kálamánik went to the <i>Phánḍidár</i>, or police-constable of the village, informed him that his",
+      "note": "E3+300-DPI scan: restore compound hyphen in lip-sympathy."
+    },
+    {
+      "correction_id": "e3-gov-p0304-b0004",
+      "page_number": 304,
+      "block_id_hint": "p0304-b0004",
+      "anchor_text": "<sc>Some</sc> days after Govinda's big hut had been reduced to ashes, Babu Jaya Chánd Raya Chaudhuri was sitting in his Cutcherry, or rather half sitting, half lying down, his elbows resting on a huge bolster, and smoking, by means of one of those monstrous pipes called snakes, “which extended long and large, lay floating many a rood;” when Jaya Chánd was sitting in this interesting position, surrounded by the pomp and circumstance of landlordism, by his divána, his gomaṣtá, and mohurirs; Bhima Sardár, the captain of his clubmen, stood in front of the room, and made a profound bow. Jaya Chánd raised his head a little, took off the snake from his mouth, and said, “Well, Bhima Sardár, what's the news?”",
+      "op": "set_text",
+      "replacement_tagged_text": "<sc>Some</sc> days after Govinda's big hut had been reduced to ashes, Babu Jaya Chánd Raya Chaudhuri was sitting in his Cutcherry, or rather half sitting, half lying down, his elbows resting on a huge bolster, and smoking, by means of one of those monstrous pipes called snakes, “which extended long and large, lay floating many a rood;” when Jaya Chánd was sitting in this interesting position, surrounded by the pomp and circumstance of landlordism, by his divána, his gomasṭa, and mohurirs; Bhima Sardár, the captain of his clubmen, stood in front of the room, and made a profound bow. Jaya Chánd raised his head a little, took off the snake from his mouth, and said, “Well, Bhima Sardár, what's the news?”",
+      "note": "E3+300-DPI scan: printed gomasṭa."
+    },
+    {
+      "correction_id": "e3-gov-p0319-b0005",
+      "page_number": 319,
+      "block_id_hint": "p0319-b0005",
+      "anchor_text": "\"Khodáwand! forgive me this year. I am unable to obey Hazór's order.\"",
+      "op": "set_text",
+      "replacement_tagged_text": "\"Khodáwand! forgive me this year. I am unable to obey Hazúr's order.\"",
+      "note": "E3+300-DPI scan: printed Hazúr's."
+    },
+    {
+      "correction_id": "e3-gov-p0319-b0007",
+      "page_number": 319,
+      "block_id_hint": "p0319-b0007",
+      "anchor_text": "\"Excuse me, Khodáwand! this year I will pay Hazór in cash. Have pity upon me, O Incarnation of Justice, and grant my petition!\"",
+      "op": "set_text",
+      "replacement_tagged_text": "\"Excuse me, Khodáwand! this year I will pay Hazúr in cash. Have pity upon me, O Incarnation of Justice, and grant my petition!\"",
+      "note": "E3+300-DPI scan: printed Hazúr."
+    },
+    {
+      "correction_id": "e3-gov-p0319-b0009",
+      "page_number": 319,
+      "block_id_hint": "p0319-b0009",
+      "anchor_text": "\"I know Hazór is omnipotent, like the gods. Who is able to contend against Hazór? How can I make Hazór angry, and live? Have mercy upon an innocent man.\"",
+      "op": "set_text",
+      "replacement_tagged_text": "\"I know Hazúr is omnipotent, like the gods. Who is able to contend against Hazúr? How can I make Hazúr angry, and live? Have mercy upon an innocent man.\"",
+      "note": "E3+300-DPI scan: printed Hazúr (all 3 occurrences)."
+    },
+    {
+      "correction_id": "e3-gov-p0389-b0012",
+      "page_number": 389,
+      "block_id_hint": "p0389-b0012",
+      "anchor_text": "Ghath—Waterpot.",
+      "op": "set_text",
+      "replacement_tagged_text": "<i>Ghati.</i>—Waterpot.",
+      "note": "1874 backup witness _914_S (fol. 379) recovers clipped '<i>Ghati.</i>—Waterpot.'."
+    },
+    {
+      "correction_id": "e3-gov-p0390-b0023",
+      "page_number": 390,
+      "block_id_hint": "p0390-b0023",
+      "anchor_text": "<i>Keuṭiyá.</i>—A species of <i>Cobra de\ncapello</i>.",
+      "op": "set_text",
+      "replacement_tagged_text": "<i>Keutiyá.</i>—A species of <i>Cobra de\ncapello</i>.",
+      "note": "E3+300-DPI scan: plain t in Keutiyá."
+    },
+    {
+      "correction_id": "bkp-gov-p0121-b0001",
+      "page_number": 121,
+      "block_id_hint": "p0121-b0001",
+      "anchor_text": "xvi.]",
+      "op": "set_text",
+      "replacement_tagged_text": "<sc>xvi</sc>.]",
+      "note": "1874 backup witness _914_S (fol. 111) confirms small-caps 'XVI.]' running header."
+    },
+    {
+      "correction_id": "bkp-gov-p0123-b0001",
+      "page_number": 123,
+      "block_id_hint": "p0123-b0001",
+      "anchor_text": "Chap. xvii.]\nGOVINDA AT SCHOOL.",
+      "op": "set_text",
+      "replacement_tagged_text": "<sc>Chap. xvii</sc>.]\n<i>GOVINDA AT SCHOOL.</i>",
+      "note": "1874 backup witness _914_S (fol. 113) confirms 'CHAP. XVII.]'."
+    },
+    {
+      "correction_id": "bkp-gov-p0388-b0024",
+      "page_number": 388,
+      "block_id_hint": "p0388-b0024",
+      "anchor_text": "Chaturdola.—A litter used for carrying a bridegroom or bride.",
+      "op": "set_text",
+      "replacement_tagged_text": "<i>Chaturdola.</i>—A litter used for carrying a bridegroom or bride.",
+      "note": "1874 backup witness _914_S (fol. 378) restores 'for' and 'bride.'."
+    },
+    {
+      "correction_id": "bkp-gov-p0388-b0025",
+      "page_number": 388,
+      "block_id_hint": "p0388-b0025",
+      "anchor_text": "Chhálnátalá.—An awning under which the marriage ceremony is performed.",
+      "op": "set_text",
+      "replacement_tagged_text": "<i>Chhálnátalá.</i>—An awning under which the marriage ceremony is performed.",
+      "note": "1874 backup witness _914_S (fol. 378) restores 'under' and 'ceremony is'."
+    },
+    {
+      "correction_id": "bkp-gov-p0388-b0027",
+      "page_number": 388,
+      "block_id_hint": "p0388-b0027",
+      "anchor_text": "Chhenchki.—A hodge-podge of vegetables.",
+      "op": "set_text",
+      "replacement_tagged_text": "<i>Chhenchki.</i>—A hodge-podge of vegetables.",
+      "note": "1874 backup witness _914_S (fol. 378) confirms 'of'."
+    },
+    {
+      "correction_id": "bkp-gov-p0388-b0028",
+      "page_number": 388,
+      "block_id_hint": "p0388-b0028",
+      "anchor_text": "Chhoto-bahu. — The wife of a younger brother.",
+      "op": "set_text",
+      "replacement_tagged_text": "<i>Chhoto-bahu.</i> — The wife of a younger brother.",
+      "note": "1874 backup witness _914_S (fol. 378) confirms 'of a'."
+    },
+    {
+      "correction_id": "bkp-gov-p0388-b0029",
+      "page_number": 388,
+      "block_id_hint": "p0388-b0029",
+      "anchor_text": "Chichinga.—Snake gourd (Trichosanthes anguina).",
+      "op": "set_text",
+      "replacement_tagged_text": "<i>Chichinga.</i>—Snake gourd (Trichosanthes anguina).",
+      "note": "1874 backup witness _914_S (fol. 378) confirms 'Tricho-santhes'."
+    },
+    {
+      "correction_id": "bkp-gov-p0388-b0031",
+      "page_number": 388,
+      "block_id_hint": "p0388-b0031",
+      "anchor_text": "Chongá.—A piece of bamboo between two joints, used as a phial for oil.",
+      "op": "set_text",
+      "replacement_tagged_text": "<i>Chongá.</i>—A piece of bamboo between two joints, used as a phial for oil.",
+      "note": "1874 backup witness _914_S (fol. 378) confirms 'bamboo' and 'used as a'."
+    },
+    {
+      "correction_id": "bkp-gov-p0388-b0032",
+      "page_number": 388,
+      "block_id_hint": "p0388-b0032",
+      "anchor_text": "Dá.—A bill-hook; a husbandman's knife.",
+      "op": "set_text",
+      "replacement_tagged_text": "<i>Dá.</i>—A bill-hook; a husbandman’s knife.",
+      "note": "1874 backup witness _914_S (fol. 378) confirms \"husbandman's\"."
+    },
+    {
+      "correction_id": "bkp-gov-p0388-b0037",
+      "page_number": 388,
+      "block_id_hint": "p0388-b0037",
+      "anchor_text": "Danda.—The sixtieth part of a day and night, that is, twenty-four minutes.",
+      "op": "set_text",
+      "replacement_tagged_text": "<i>Danda.</i>—The sixtieth part of one day and night, that is, twenty-four minutes.",
+      "note": "1874 backup witness _914_S (fol. 378) confirms 'of one day' and 'twenty-four'."
+    },
+    {
+      "correction_id": "bkp-gov-p0388-b0038",
+      "page_number": 388,
+      "block_id_hint": "p0388-b0038",
+      "anchor_text": "Dándá-guli.—The bat and ball used by Bengalis.",
+      "op": "set_text",
+      "replacement_tagged_text": "<i>Dándá-guli.</i>—The bat and ball used by Bengalis.",
+      "note": "1874 backup witness _914_S (fol. 378) confirms 'used'."
+    },
+    {
+      "correction_id": "bkp-gov-p0388-b0039",
+      "page_number": 388,
+      "block_id_hint": "p0388-b0039",
+      "anchor_text": "Dhenki.—The pedal; instrument for husking corn.",
+      "op": "set_text",
+      "replacement_tagged_text": "<i>Dhenki.</i>—The pedal; instrument for husking corn.",
+      "note": "1874 backup witness _914_S (fol. 378) confirms 'instrument'."
+    },
+    {
+      "correction_id": "bkp-gov-p0388-b0040",
+      "page_number": 388,
+      "block_id_hint": "p0388-b0040",
+      "anchor_text": "Dhol.—A sort of drum; tom-ton.",
+      "op": "set_text",
+      "replacement_tagged_text": "<i>Dhol.</i>—A sort of drum; tom-tom.",
+      "note": "1874 backup witness _914_S (fol. 378) confirms 'tom-tom.'."
+    },
+    {
+      "correction_id": "bkp-gov-p0388-b0041",
+      "page_number": 388,
+      "block_id_hint": "p0388-b0041",
+      "anchor_text": "Dhuti.—The lower garment of a Bengali, usually a piece of cloth five yards long, and a yard and a half broad. The dhuti of the lower classes is shorter and nar-rower.",
+      "op": "set_text",
+      "replacement_tagged_text": "<i>Dhuti.</i>—The lower garment of a Bengali, usually a piece of cloth five yards long, and a yard and a half broad. The dhuti of the lower classes is shorter and narrower.",
+      "note": "1874 backup witness _914_S (fol. 378) restores 'a', 'cloth', 'and a', 'the', 'narrower.'."
+    },
+    {
+      "correction_id": "bkp-gov-p0389-b0003",
+      "page_number": 389,
+      "block_id_hint": "p0389-b0003",
+      "anchor_text": "Dighí or dírghiká.—An oblong shallow pond.",
+      "op": "set_text",
+      "replacement_tagged_text": "<i>Dighi or dirghiká.</i>—An oblong shallow pond.",
+      "note": "1874 backup witness _914_S (fol. 379) confirms 'Dighi or dirghiká.'."
+    },
+    {
+      "correction_id": "bkp-gov-p0389-b0004",
+      "page_number": 389,
+      "block_id_hint": "p0389-b0004",
+      "anchor_text": "Dom.—A low caste Hindu, especially engaged in making baskets and wickerwork.",
+      "op": "set_text",
+      "replacement_tagged_text": "<i>Dom.</i>—A low caste Hindu, especially engaged in making baskets of wickerwork.",
+      "note": "1874 backup witness _914_S (fol. 379) confirms 'Dom.' and 'of wickerwork.'."
+    },
+    {
+      "correction_id": "bkp-gov-p0389-b0005",
+      "page_number": 389,
+      "block_id_hint": "p0389-b0005",
+      "anchor_text": "Dolá.—A litter for conveying women chiefly.",
+      "op": "set_text",
+      "replacement_tagged_text": "<i>Duli.</i>—A litter for conveying women chiefly.",
+      "note": "1874 backup witness _914_S (fol. 379) recovers true headword 'Duli.' (not 'Dolá.')."
+    },
+    {
+      "correction_id": "bkp-gov-p0389-b0006",
+      "page_number": 389,
+      "block_id_hint": "p0389-b0006",
+      "anchor_text": "Durgá puja.—The annual celebration of the worship of the goddess Durgá.",
+      "op": "set_text",
+      "replacement_tagged_text": "<i>Durgápuja.</i>—The annual celebration of the worship of the goddess Durgá.",
+      "note": "1874 backup witness _914_S (fol. 379) recovers closed compound 'Durgápuja.'."
+    },
+    {
+      "correction_id": "bkp-gov-p0389-b0007",
+      "page_number": 389,
+      "block_id_hint": "p0389-b0007",
+      "anchor_text": "Gomásta.—Agent of a zamindár.",
+      "op": "set_text",
+      "replacement_tagged_text": "<i>Gamasta.</i>—Agent of a zamindár.",
+      "note": "1874 backup witness _914_S (fol. 379) recovers 'Gamasta.' (not 'Gomásta.')."
+    },
+    {
+      "correction_id": "bkp-gov-p0389-b0008",
+      "page_number": 389,
+      "block_id_hint": "p0389-b0008",
+      "anchor_text": "Gámchhá.—Bathing towel.",
+      "op": "set_text",
+      "replacement_tagged_text": "<i>Gámchhá.</i>—Bathing towel.",
+      "note": "1874 backup witness _914_S (fol. 379) confirms 'Gámchhá.'."
+    },
+    {
+      "correction_id": "bkp-gov-p0389-b0009",
+      "page_number": 389,
+      "block_id_hint": "p0389-b0009",
+      "anchor_text": "Goli-asvatha.—A species of Ficus cordifolia.",
+      "op": "set_text",
+      "replacement_tagged_text": "<i>Gaya asvatha.</i>—A species of Ficus cordifolia.",
+      "note": "1874 backup witness _914_S (fol. 379) recovers true headword 'Gaya asvatha.'."
+    },
+    {
+      "correction_id": "bkp-gov-p0389-b0010",
+      "page_number": 389,
+      "block_id_hint": "p0389-b0010",
+      "anchor_text": "Ghát.—Landing-place of a tank or river.",
+      "op": "set_text",
+      "replacement_tagged_text": "<i>Ghát.</i>—Landing-place of a tank or river.",
+      "note": "1874 backup witness _914_S (fol. 379) confirms 'Ghát.'."
+    },
+    {
+      "correction_id": "bkp-gov-p0389-b0011",
+      "page_number": 389,
+      "block_id_hint": "p0389-b0011",
+      "anchor_text": "Ghatak.—A professional match-maker.",
+      "op": "set_text",
+      "replacement_tagged_text": "<i>Ghatak.</i>—A professional match-maker.",
+      "note": "1874 backup witness _914_S (fol. 379) confirms 'Ghatak.'."
+    },
+    {
+      "correction_id": "bkp-gov-p0389-b0013",
+      "page_number": 389,
+      "block_id_hint": "p0389-b0013",
+      "anchor_text": "Ghi.—Clarified butter.",
+      "op": "set_text",
+      "replacement_tagged_text": "<i>Ghi.</i>—Clarified butter.",
+      "note": "1874 backup witness _914_S (fol. 379) confirms 'Ghi.'."
+    },
+    {
+      "correction_id": "bkp-gov-p0389-b0014",
+      "page_number": 389,
+      "block_id_hint": "p0389-b0014",
+      "anchor_text": "Giní (Grihini).—House-mother.",
+      "op": "set_text",
+      "replacement_tagged_text": "<i>Ginni (Grihini).</i>—House-mother.",
+      "note": "1874 backup witness _914_S (fol. 379) recovers 'Ginni (Grihini).'."
+    },
+    {
+      "correction_id": "bkp-gov-p0389-b0015",
+      "page_number": 389,
+      "block_id_hint": "p0389-b0015",
+      "anchor_text": "Gomuk—A large baboon.",
+      "op": "set_text",
+      "replacement_tagged_text": "<i>Godá.</i>—A large baboon.",
+      "note": "1874 backup witness _914_S (fol. 379) recovers true headword 'Godá.' (not 'Gomuk')."
+    },
+    {
+      "correction_id": "bkp-gov-p0389-b0016",
+      "page_number": 389,
+      "block_id_hint": "p0389-b0016",
+      "anchor_text": "Godhúli.—Literally, cow's dust, twilight so-called, from cows returning from the fields in the evening, and kicking up the dust.",
+      "op": "set_text",
+      "replacement_tagged_text": "<i>Godhuli.</i>—Literally, <i>cow's dust</i>, twilight so-called, from cows returning from the fields in the evening, and kicking up the dust.",
+      "note": "1874 backup witness _914_S (fol. 379) recovers unaccented 'Godhuli.'."
+    },
+    {
+      "correction_id": "bkp-gov-p0389-b0017",
+      "page_number": 389,
+      "block_id_hint": "p0389-b0017",
+      "anchor_text": "Gopála.—Neatherd; a name of the god Krishna.",
+      "op": "set_text",
+      "replacement_tagged_text": "<i>Gopála.</i>—Neatherd; a name of the god Krishna.",
+      "note": "1874 backup witness _914_S (fol. 379) confirms 'Gopála.'."
+    },
+    {
+      "correction_id": "bkp-gov-p0389-b0018",
+      "page_number": 389,
+      "block_id_hint": "p0389-b0018",
+      "anchor_text": "Goshálá.—Cow-house.",
+      "op": "set_text",
+      "replacement_tagged_text": "<i>Gosálá.</i>—Cow-house.",
+      "note": "1874 backup witness _914_S (fol. 379) recovers 'Gosálá.' (not 'Goshálá.')."
+    },
+    {
+      "correction_id": "bkp-gov-p0389-b0019",
+      "page_number": 389,
+      "block_id_hint": "p0389-b0019",
+      "anchor_text": "Goswámi.—Literally the lord of cows, a spiritual director.",
+      "op": "set_text",
+      "replacement_tagged_text": "<i>Gosvámi.</i>—Literally the lord of cows, a spiritual director.",
+      "note": "1874 backup witness _914_S (fol. 379) recovers 'Gosvámi.' (not 'Goswámi.')."
+    },
+    {
+      "correction_id": "bkp-gov-p0389-b0020",
+      "page_number": 389,
+      "block_id_hint": "p0389-b0020",
+      "anchor_text": "Goth.—An ornament for the waist.",
+      "op": "set_text",
+      "replacement_tagged_text": "<i>Got.</i>—An ornament for the waist.",
+      "note": "1874 backup witness _914_S (fol. 379) recovers 'Got.' (not 'Goth.')."
+    },
+    {
+      "correction_id": "bkp-gov-p0389-b0021",
+      "page_number": 389,
+      "block_id_hint": "p0389-b0021",
+      "anchor_text": "Gautama.—Founder of the Indian system of logic.",
+      "op": "set_text",
+      "replacement_tagged_text": "<i>Gotama.</i>—Founder of the Indian system of logic.",
+      "note": "1874 backup witness _914_S (fol. 379) recovers 'Gotama.' (not 'Gautama.')."
+    },
+    {
+      "correction_id": "bkp-gov-p0389-b0022",
+      "page_number": 389,
+      "block_id_hint": "p0389-b0022",
+      "anchor_text": "Játi—Race, tribe.",
+      "op": "set_text",
+      "replacement_tagged_text": "<i>Gotra.</i>—Race, tribe.",
+      "note": "1874 backup witness _914_S (fol. 379) recovers true headword 'Gotra.' (not 'Játi')."
+    },
+    {
+      "correction_id": "bkp-gov-p0389-b0023",
+      "page_number": 389,
+      "block_id_hint": "p0389-b0023",
+      "anchor_text": "Guru.—Spiritual director.",
+      "op": "set_text",
+      "replacement_tagged_text": "<i>Guru.</i>—Spiritual director.",
+      "note": "1874 backup witness _914_S (fol. 379) confirms 'Guru.'."
+    },
+    {
+      "correction_id": "bkp-gov-p0389-b0024",
+      "page_number": 389,
+      "block_id_hint": "p0389-b0024",
+      "anchor_text": "Guru-mahásaya.—Schoolmaster.",
+      "op": "set_text",
+      "replacement_tagged_text": "<i>Gurumahásaya.</i>—Schoolmaster.",
+      "note": "1874 backup witness _914_S (fol. 379) recovers unhyphenated 'Gurumahásaya.'."
+    },
+    {
+      "correction_id": "bkp-gov-p0391-b0003",
+      "page_number": 391,
+      "block_id_hint": "p0391-b0003",
+      "anchor_text": "ámdo.—A Muhammadan ghost. an.—Forty seers, or 80 lbs. avoirdupois. anasá-Devi.—The goddess of snakes. andal.—Head-man of a village. ankasha.—Working of a sum (in arithmetic) in man. antra.—Prayer; incantation. arai.—Storehouse of paddy. asál.—A torch, usually made of rags soaked in oil. Mitá.—A friend. Moá.—A kind of sweetmeat. Mudi.—A grocer. Muga.—A species of pulse (Phaseolus aureus). Muri.—Parched rice. Murki.—Parched rice soaked in treacle. Nath.—Ring for the nose. Navánna.—Literally, new rice; the festival of first fruits. Nándá.—A large earthen vessel. Nápit.—A barber. Nápitni.—A barber's wife. Nisi.—Night. Nousádar.—Sal ammoniac. Ojhá.—One who cures persons possessed, or bitten by serpents. Olá.—A kind of sweetmeat. Padre.—A clergyman; father. Págri.—Head-dress. Painchhá.—Bracelet. Páká.—Ripe; complete. Palákánti.—A string of coral beads for the wrist.",
+      "op": "set_text",
+      "replacement_tagged_text": "<i>Mamdo.</i>—A Muhammadan ghost. <i>Man.</i>—Forty seers, or 80 lbs. avoirdupois. <i>Manasá-Devi.</i>—The goddess of snakes. <i>Mandal.</i>—Head-man of a village. <i>Mankasha.</i>—Working of a sum (in arithmetic) in <i>man</i>. <i>Mantra.</i>—Prayer; incantation. <i>Marai.</i>—Storehouse of paddy. <i>Masál.</i>—A torch, usually made of rags soaked in oil. <i>Mitá.</i>—A friend. <i>Moá.</i>—A kind of sweetmeat. <i>Mudi.</i>—A grocer. <i>Muga.</i>—A species of pulse (Phaseolus aureus). <i>Muri.</i>—Parched rice. <i>Murki.</i>—Parched rice soaked in treacle. <i>Nath.</i>—Ring for the nose. <i>Navánna.</i>—Literally, new rice; the festival of first fruits. <i>Nándá.</i>—A large earthen vessel. <i>Nápit.</i>—A barber. <i>Nápitni.</i>—A barber's wife. <i>Nisi.</i>—Night. <i>Nousádar.</i>—Sal ammoniac. <i>Ojhá.</i>—One who cures persons possessed, or bitten by serpents. <i>Olá.</i>—A kind of sweetmeat. <i>Padre.</i>—A clergyman; father. <i>Págri.</i>—Head-dress. <i>Painchhá.</i>—Bracelet. <i>Páká.</i>—Ripe; complete. <i>Palákánti.</i>—A string of coral beads for the wrist.",
+      "note": "1874 backup witness _914_S (fol. 381) recovers all 16 sliced left-column headwords 'Mamdo.' through 'Navánna.' in italic formatting."
+    }
+  ]
+}

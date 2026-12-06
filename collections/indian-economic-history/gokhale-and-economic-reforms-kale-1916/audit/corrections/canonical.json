@@ -1,0 +1,186 @@
+{
+  "version": "correction-v2",
+  "book_id": "gokhale-and-economic-reforms-kale-1916",
+  "corrections": [
+    {
+      "correction_id": "ver-gok-p0033-b0003-frac",
+      "page_number": 33,
+      "block_id_hint": "p0033-b0003",
+      "anchor_text": "impose a duty not exceeding Rs. 3 per maund of 82⅔ pounds avoirdupois, on salt manufactured in, or imported into, any part of British India",
+      "op": "set_text",
+      "replacement_tagged_text": "interests were up in arms against any proposal to touch the pockets of the wealthy, and they were indifferent as to the imposition of a burden upon the shoulders of the poorer classes. Before 1892, there were no elected representatives of the people in the Legislative Councils and there were consequently no serious budget debates. The people's view did not find adequate expression in the Councils, and in the case of the enhancement of the salt duty in 1888, even a formal assent of the Viceregal Council was not necessary. The Indian Salt Act of 1882 had empowered the Governor-General in Council to \"impose a duty not exceeding Rs. 3 per maund of 82¾ pounds avoirdupois, on salt manufactured in, or imported into, any part of British India, and to reduce or remit any duty so imposed, and re-impose any duty so reduced or remitted.\" This clause of the Salt Act conferred upon the Executive Government of the day an extensive and enormous reserve of taxing power under a legislative enactment, by which it can at its own will and pleasure at a moment's notice add to its current revenues no less a sum than full 3½ crores without further application to the Legislature for sanction to that addition.\"<sup>*</sup>",
+      "note": "600-DPI crop confirms 1916 print reads 82¾ pounds avoirdupois (fractional ¾)."
+    },
+    {
+      "correction_id": "ver-gok-p0128-b0003-frac",
+      "page_number": 128,
+      "block_id_hint": "p0128-b0003",
+      "anchor_text": "For 1904-05 the revenue was estimated at a little more than £ 80 millions and the expenditure at £ 79¾ millions.",
+      "op": "set_text",
+      "replacement_tagged_text": "crore. The fact that such surpluses could be secured after the recent remission of taxation amounting to about two crores of rupees, was most striking. For 1904-05 the revenue was estimated at a little more than £ 80 millions and the expenditure at £ 79¼ millions. The figures for the three years may be thus presented :—",
+      "note": "300-DPI crop confirms 1916 print reads £ 79¼ millions (not 79¾)."
+    },
+    {
+      "correction_id": "bkp-gok-p0088-b0003",
+      "page_number": 88,
+      "block_id_hint": "p0088-b0003",
+      "anchor_text": "crease which had taken place in the cost of the army to a searching analysis and examination and proved how the burden was too much for the shoulders of the people who did not secure a commensurate benefit therefrom. The army was too large for the needs of India and too costly for its capacity. It entailed heavy annual expenditure which prevented Indian revenues from being devoted to measures of material and moral progess.",
+      "op": "set_text",
+      "replacement_tagged_text": "crease which had taken place in the cost of the army to a searching analysis and examination and proved how the burden was too much for the shoulders of the people who did not secure a commensurate benefit therefrom. The army was too large for the needs of India and too costly for its capacity. It entailed heavy annual expenditure which prevented Indian revenues from being devoted to measures of material and moral progess.",
+      "note": "Backup witness dli.csl.5718 (fol. 76) restores right-margin letters (preserving printed 'progess.')."
+    },
+    {
+      "correction_id": "bkp-gok-p0088-b0004",
+      "page_number": 88,
+      "block_id_hint": "p0088-b0004",
+      "anchor_text": "Besides the financial loss involved in the whole system, Mr. Gokhale emphasised the moral loss also. This was a point which he never ceased to hammer because with it is bound up the elevation of the Indian people to the status of other races. The goal of British rule in this country, can be no other than the raising of India to the height of the other members of the Empire and the aspirations and efforts of the people have always been directed to the attainment of that goal. Mr. Gokhale’s words are worth quoting :— “The excessive costliness of the foreign agency is not, however, its only evil. There is a moral evil which, if any thing, is even greater. A kind of dwarfing or stunting of the Indian race is going on under the present system. We must live all the days of our life in an atmosphere of inferiority, and the tallest of us must bend, in order that the exigen- cies of the existing system may be satisfied. The upward impulse, if I may use such an expression which every school boy at Eton or Harrow may feel, that he may one day be a Gladstone, a Nelson",
+      "op": "set_text",
+      "replacement_tagged_text": "Besides the financial loss involved in the whole system, Mr. Gokhale emphasised the moral loss also. This was a point which he never ceased to hammer because with it is bound up the elevation of the Indian people to the status of other races. The goal of British rule in this country, can be no other than the raising of India to the height of the other members of the Empire and the aspirations and efforts of the people have always been directed to the attainment of that goal. Mr. Gokhale’s words are worth quoting :— “The excessive costliness of the foreign agency is not, however, its only evil. There is a moral evil which, if any thing, is even greater. A kind of dwarfing or stunting of the Indian race is going on under the present system. We must live all the days of our life in an atmosphere of inferiority, and the tallest of us must bend, in order that the exigencies of the existing system may be satisfied. The upward impulse, if I may use such an expression, which every school boy at Eton or Harrow may feel, that he may one day be a Gladstone, a Nelson",
+      "note": "Backup witness dli.csl.5718 (fol. 76) restores right-margin letters and punctuation."
+    },
+    {
+      "correction_id": "bkp-gok-p0150-b0003",
+      "page_number": 150,
+      "block_id_hint": "p0150-b0003",
+      "anchor_text": "these and other measures will require a large outlay of public money, if they are not to disappoint the expectations that have been formed of them in the public mind.”",
+      "op": "set_text",
+      "replacement_tagged_text": "these and other measures will require a large outlay of public money, if they are not to disappoint the expectations that have been formed of them in the public mind.”",
+      "note": "Backup witness dli.csl.5718 (fol. 138) confirms clear final 't' in 'disappoint'."
+    },
+    {
+      "correction_id": "bkp-gok-p0201-b0003",
+      "page_number": 201,
+      "block_id_hint": "p0201-b0003",
+      "anchor_text": "which there is a heavy demand for currency akes it less likely that the heavy demand will per-st in the year following. The effects of heavy inage are cumulative. The Indian authorities do ot seem to have understood this. They were, to l appearances, influenced by the crude inductive gument that, because there was a heavy demand 1905-06, it was likely that there would be an ually heavy demand in 1906-07; and when there tually was a heavy demand in 1906-07, that this ade it yet more likely that there would be a heavy mand in 1907-08. They framed their policy, that to say, as though a community consumed curncy with the same steady appetite with which me communities consume beer.”*",
+      "op": "set_text",
+      "replacement_tagged_text": "in which there is a heavy demand for currency makes it less likely that the heavy demand will persist in the year following. The effects of heavy coinage are cumulative. The Indian authorities do not seem to have understood this. They were, to all appearances, influenced by the crude inductive argument that, because there was a heavy demand in 1905-06, it was likely that there would be an equally heavy demand in 1906-07; and when there actually was a heavy demand in 1906-07, that this made it yet more likely that there would be a heavy demand in 1907-08. They framed their policy, that is to say, as though a community consumed currency with the same steady appetite with which some communities consume beer.”<sup>*</sup>",
+      "note": "Backup witness dli.csl.5718 (fol. 189) restores sliced left margin ('in which ... makes ... persist ... coinage ... not ... all ... argument ... in 1905-06 ... equally ... actually ... made ... demand ... is to say ... currency ... some')."
+    },
+    {
+      "correction_id": "bkp-gok-p0201-b0004",
+      "page_number": 201,
+      "block_id_hint": "p0201-b0004",
+      "anchor_text": "We give here a long quotation from Mr. Go-hale’s budget speech of 1909, as it makes clear his osition with respect to the causes of high prices. e said :—",
+      "op": "set_text",
+      "replacement_tagged_text": "We give here a long quotation from Mr. Gokhale’s budget speech of 1909, as it makes clear his position with respect to the causes of high prices. He said :—",
+      "note": "Backup witness dli.csl.5718 (fol. 189) restores sliced left margin ('Gokhale’s', 'position', 'He said')."
+    },
+    {
+      "correction_id": "bkp-gok-p0201-b0005",
+      "page_number": 201,
+      "block_id_hint": "p0201-b0005",
+      "anchor_text": "“ Last year, in the course of the budget debate, ventured to express my apprehensions on this ubject, and further consideration has only strength-ned those apprehensions. I think the quantitative heory of money holds good much more in the case f a backward country like India than in those of ore advanced countries. Variations in the prices f individual commodities may be due to variations n the demand for them or in their supply. But a ore or less general rise of prices can only point o a disturbance of the currency. Such rise need",
+      "op": "set_text",
+      "replacement_tagged_text": "“ Last year, in the course of the budget debate, I ventured to express my apprehensions on this subject, and further consideration has only strengthened those apprehensions. I think the quantitative theory of money holds good much more in the case of a backward country like India than in those of more advanced countries. Variations in the prices of individual commodities may be due to variations in the demand for them or in their supply. But a more or less general rise of prices can only point to a disturbance of the currency. Such rise need",
+      "note": "Backup witness dli.csl.5718 (fol. 189) restores sliced left margin ('I ventured', 'subject', 'strengthened', 'theory', 'of a', 'more', 'of individual', 'in the', 'more', 'to a')."
+    },
+    {
+      "correction_id": "bkp-gok-p0251-b0026",
+      "page_number": 251,
+      "block_id_hint": "p0251-b0026",
+      "anchor_text": "Famine, of Lord Curzon's time, 37-41, Gokhale urging the adop- tion of vigorous measures to mini- mise the misery caused by, 40.",
+      "op": "set_text",
+      "replacement_tagged_text": "Famine, of Lord Curzon's time, 37-41, Gokhale urging the adop- tion of vigorous measures to mini- mise the misery caused by, 40.",
+      "note": "Backup witness dli.csl.5718 (fol. 239) confirms 'adop-tion'; keeps p0251-b0011 'o<unclear>f</unclear>' untouched per D4."
+    },
+    {
+      "correction_id": "bkp-gok-p0252-b0017",
+      "page_number": 252,
+      "block_id_hint": "p0252-b0017",
+      "anchor_text": "Income-tax, License-tax conver ed into, 1886, 14; extended t Burma 1888–89, 15; taxabl minimum limit raised to Rs 1,000, 105; Hon'ble Mr. Dada bhai's Resolution on, 234;",
+      "op": "set_text",
+      "replacement_tagged_text": "Income-tax, License-tax converted into, 1886, 14; extended to Burma 1888–89, 15; taxable minimum limit raised to Rs. 1,000, 105; Hon'ble Mr. Dadabhai's Resolution on, 234;",
+      "note": "Backup witness dli.csl.5718 (fol. 240) restores clipped right margin ('converted', 'extended to', 'taxable', 'Rs.', \"Dadabhai's\")."
+    },
+    {
+      "correction_id": "bkp-gok-p0252-b0018",
+      "page_number": 252,
+      "block_id_hint": "p0252-b0018",
+      "anchor_text": "Indian National Congress, firs session of, 1885, 16; Gokhale' debut in, 16; Gokhale presidin over the session of, 89; Gokhal speaking on salt duty before, 23",
+      "op": "set_text",
+      "replacement_tagged_text": "Indian National Congress, first session of, 1885, 16; Gokhale's debut in, 16; Gokhale presiding over the session of, 89; Gokhale speaking on salt duty before, 23.",
+      "note": "Backup witness dli.csl.5718 (fol. 240) restores clipped right margin ('first', \"Gokhale's\", 'presiding', 'Gokhale', '23.')."
+    },
+    {
+      "correction_id": "bkp-gok-p0252-b0019",
+      "page_number": 252,
+      "block_id_hint": "p0252-b0019",
+      "anchor_text": "Industry, Gokhale demanding th application of surpluses to th promotion of national, 115.",
+      "op": "set_text",
+      "replacement_tagged_text": "Industry, Gokhale demanding the application of surpluses to the promotion of national, 115.",
+      "note": "Backup witness dli.csl.5718 (fol. 240) restores clipped right margin ('the')."
+    },
+    {
+      "correction_id": "bkp-gok-p0252-b0022",
+      "page_number": 252,
+      "block_id_hint": "p0252-b0022",
+      "anchor_text": "Land Revenue, Sir P. M. Mehta on 124; Lord Ripon, enunciating the principle of, 121; Sugges tions embodied in the Memoria presented to the Secretary o State, 122–23.",
+      "op": "set_text",
+      "replacement_tagged_text": "Land Revenue, Sir P. M. Mehta on 124; Lord Ripon, enunciating the principle of, 121; Suggestions embodied in the Memorial presented to the Secretary of State, 122–23.",
+      "note": "Backup witness dli.csl.5718 (fol. 240) restores clipped right margin ('Suggestions', 'Memorial', 'of')."
+    },
+    {
+      "correction_id": "bkp-gok-p0252-b0023",
+      "page_number": 252,
+      "block_id_hint": "p0252-b0023",
+      "anchor_text": "Law, Sir Edward, on the materia prosperity of India, 92; facetious description of Gokhale 139.",
+      "op": "set_text",
+      "replacement_tagged_text": "Law, Sir Edward, on the material prosperity of India, 92; facetious description of Gokhale 139.",
+      "note": "Backup witness dli.csl.5718 (fol. 240) restores clipped right margin ('material')."
+    },
+    {
+      "correction_id": "bkp-gok-p0252-b0024",
+      "page_number": 252,
+      "block_id_hint": "p0252-b0024",
+      "anchor_text": "Loveday, on the lack of initiativ in Indians, 46.",
+      "op": "set_text",
+      "replacement_tagged_text": "Loveday, on the lack of initiative in Indians, 46.",
+      "note": "Backup witness dli.csl.5718 (fol. 240) restores clipped right margin ('initiative')."
+    },
+    {
+      "correction_id": "bkp-gok-p0252-b0025",
+      "page_number": 252,
+      "block_id_hint": "p0252-b0025",
+      "anchor_text": "Mehta, Sir Pherozshah, retiremen from the Viceregal Council, 88 on Land Revenue, 124.",
+      "op": "set_text",
+      "replacement_tagged_text": "Mehta, Sir Pherozshah, retirement from the Viceregal Council, 88; on Land Revenue, 124.",
+      "note": "Backup witness dli.csl.5718 (fol. 240) restores clipped right margin ('retirement', '88;')."
+    },
+    {
+      "correction_id": "bkp-gok-p0252-b0026",
+      "page_number": 252,
+      "block_id_hint": "p0252-b0026",
+      "anchor_text": "Meston, Sir James, appreciation o Gokhale's constructive skill, 4 on Debt, 202; Appreciation o Gokhale, 211.",
+      "op": "set_text",
+      "replacement_tagged_text": "Meston, Sir James, appreciation of Gokhale's constructive skill, 4; on Debt, 202; Appreciation of Gokhale, 211.",
+      "note": "Backup witness dli.csl.5718 (fol. 240) restores clipped right margin ('of', '4;', 'of')."
+    },
+    {
+      "correction_id": "bkp-gok-p0252-b0027",
+      "page_number": 252,
+      "block_id_hint": "p0252-b0027",
+      "anchor_text": "Military expenditure, Gokhale on the oppressive character of, 143 Gokhale suggesting the ways and means of reducing 106.",
+      "op": "set_text",
+      "replacement_tagged_text": "Military expenditure, Gokhale on the oppressive character of, 143; Gokhale suggesting the ways and means of reducing 106.",
+      "note": "Backup witness dli.csl.5718 (fol. 240) restores semicolon after '143;'."
+    },
+    {
+      "correction_id": "bkp-gok-p0255-b0002",
+      "page_number": 255,
+      "block_id_hint": "p0255-b0002",
+      "anchor_text": "“ It is sure to be widely appreciated, written as it is by one of the ablest Indian educationists of the Deccan Considering the mass of of useful matter it contains, the price is decidedly low ”. —The Modern Review.",
+      "op": "set_text",
+      "replacement_tagged_text": "“ It is sure to be widely appreciated, written as it is by one of the ablest Indian educationists of the Deccan Considering the mass of of useful matter it contains, the price is decidedly low ”. —<b>The Modern Review.</b>",
+      "note": "Backup witness dli.csl.5718 (Press Opinions) confirms 'useful matter' (preserving printed 'of of')."
+    },
+    {
+      "correction_id": "bkp-gok-p0255-b0003",
+      "page_number": 255,
+      "block_id_hint": "p0255-b0003",
+      "anchor_text": "“ It would be useful as a hand-book to any student of the political history of India ”. —The Hindu.",
+      "op": "set_text",
+      "replacement_tagged_text": "“ It would be useful as a hand-book to any student of the political history of India ”. —<b>The Hindu.</b>",
+      "note": "Backup witness dli.csl.5718 (Press Opinions) confirms '\" It would be'."
+    }
+  ]
+}

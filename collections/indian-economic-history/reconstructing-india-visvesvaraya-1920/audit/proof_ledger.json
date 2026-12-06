@@ -1,0 +1,93 @@
+{
+  "version": "proof-ledger-v3",
+  "book_id": "reconstructing-india-visvesvaraya-1920",
+  "pages": {
+    "11": {
+      "page_number": 11,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "f0c95f9643d06c163a0d651c300b50d7484a839f5d56f01fd8822b6f7135342a",
+      "page_text_sha256": "b8590652b9e6e78df3996b08cf74445bd34d7b848a5a1183046c48ae4469435b",
+      "reviewer": "audit-verifier:gemini-4-neon",
+      "verified_at": "2026-12-06T09:38:00+05:30",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "scan-check-2026-12-06",
+        "base_run_id": "g4-hydrogen-batch-v1",
+        "verifications_sha256": "d08ff214a496532bd44c7067a27b34ace6d71ec72173d38bcefbe1a13119aa48",
+        "reread_block_ids": [
+          "p0011-b0001"
+        ],
+        "confirmed_block_ids": [
+          "p0011-b0001"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ],
+        "confirmed_categories_by_block": {
+          "p0011-b0001": [
+            "structural_verification"
+          ]
+        }
+      }
+    },
+    "107": {
+      "page_number": 107,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "04f607d4c3a6a7eb6adc7dbaf3c7eb0e1b17528307183ca9b50aa5d251f50b22",
+      "page_text_sha256": "550df5bffee4ed49191a087ebc6df3f2b9a245503cef165a979524a1f72fb59d",
+      "reviewer": "audit-verifier:gemini-4-neon",
+      "verified_at": "2026-12-06T09:38:00+05:30",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "scan-check-2026-12-06",
+        "base_run_id": "g4-hydrogen-batch-v1",
+        "verifications_sha256": "d08ff214a496532bd44c7067a27b34ace6d71ec72173d38bcefbe1a13119aa48",
+        "reread_block_ids": [
+          "p0107-b0006"
+        ],
+        "confirmed_block_ids": [
+          "p0107-b0006"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ],
+        "confirmed_categories_by_block": {
+          "p0107-b0006": [
+            "footnote_verification"
+          ]
+        }
+      }
+    },
+    "134": {
+      "page_number": 134,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "7c32fbee47e4460475eeffce219077d85b47685fc570b83a46e8c602106e206f",
+      "page_text_sha256": "265a705dbc5428c256d2139b8eb414852b74aaf469f2097ba1dfe56a86987e03",
+      "reviewer": "audit-verifier:gemini-4-neon",
+      "verified_at": "2026-12-06T09:38:00+05:30",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "scan-check-2026-12-06",
+        "base_run_id": "g4-hydrogen-batch-v1",
+        "verifications_sha256": "d08ff214a496532bd44c7067a27b34ace6d71ec72173d38bcefbe1a13119aa48",
+        "reread_block_ids": [
+          "p0134-b0006"
+        ],
+        "confirmed_block_ids": [
+          "p0134-b0006"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ],
+        "confirmed_categories_by_block": {
+          "p0134-b0006": [
+            "footnote_verification"
+          ]
+        }
+      }
+    }
+  }
+}

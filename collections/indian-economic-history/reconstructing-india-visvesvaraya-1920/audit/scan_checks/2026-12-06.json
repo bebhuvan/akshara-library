@@ -1,0 +1,35 @@
+{
+  "version": "scan-check-v1",
+  "book_id": "reconstructing-india-visvesvaraya-1920",
+  "check_id": "scan-check-2026-12-06",
+  "base_run_id": "g4-hydrogen-batch-v1",
+  "reviewer": "audit-verifier:gemini-4-neon",
+  "checked_at": "2026-12-06T09:38:00+05:30",
+  "method": "300-DPI archival scan crop verification of Contents hierarchy and structured footnotes.",
+  "checks": [
+    {
+      "page_number": 11,
+      "block_id": "p0011-b0001",
+      "category": "structural_verification",
+      "token": "CONTENTS",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan confirms 4 Parts and 17 Roman-numbered chapters without doubled Roman prefixes."
+    },
+    {
+      "page_number": 107,
+      "block_id": "p0107-b0006",
+      "category": "footnote_verification",
+      "token": "rates of exchange",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop confirms 3-paragraph layout in printed footnote 1 and literal 'roughly= 3 rupees' (all words/values intact in single-block AST footnote; internal break preservation awaits compiler multi-paragraph footnote support per D53)."
+    },
+    {
+      "page_number": 134,
+      "block_id": "p0134-b0006",
+      "category": "footnote_verification",
+      "token": "1,621 millions",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop confirms 5-line tabular budget format inside printed footnote 1 (all figures intact in single-block AST footnote; internal line-break preservation awaits multi-paragraph footnote support per D53)."
+    }
+  ]
+}

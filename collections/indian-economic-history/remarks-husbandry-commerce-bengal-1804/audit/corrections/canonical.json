@@ -1,0 +1,425 @@
+{
+  "version": "correction-v2",
+  "book_id": "remarks-husbandry-commerce-bengal-1804",
+  "corrections": [
+    {
+      "correction_id": "ver-cole-g4h-p0015-b0003",
+      "page_number": 15,
+      "block_id_hint": "p0015-b0003",
+      "anchor_text": "Bhágirat'hí, were Utter-rárí and Dacſhin-rárí. The Eaſt of the ſame river was Bhágre. Other diſtricts are alſo included in Bengal, as Anga, Saubira, Chaura, Halàvarta, Mála, Gaura; and, in Bihar, are found Magadha, Naipura, Mit'hila, or Tirabhucti, Betrapa, and many others. Theſe names are yet unforgotten, and are even more familiar to the Bengaleſe, than the ſubdiviſions of the Súba into Sirćars, as formed under the Moghul Government, and as ſtill preſerved in official documents. The preſent Geography attends to the limits of juriſdictions according to the different ſyſtems which have been adopted for the adminiſtration of Bengal. They have undergone frequent alterations from the Chaclas of Jaafer Khan to the preſent Zilas.",
+      "op": "set_text",
+      "replacement_tagged_text": "Bhágirat'hí, were Utter-rárí and Dacſhin-rárí. The Eaſt of the ſame river was Bhágre. Other diſtricts are alſo included in Bengal, as Anga, Saubira, Chaura, Halàvarta, Mála, Gaura; and, in Bihar, are found Magadha, Naipura, Mit'hila, or Tirabhucti, Betrapa, and many others. Theſe names are yet unforgotten, and are even more familiar to the Bengaleſe, than the ſubdiviſions of the Súba into Sircars, as formed under the Moghul Government, and as ſtill preſerved in official documents. The preſent Geography attends to the limits of juriſdictions according to the different ſyſtems which have been adopted for the adminiſtration of Bengal. They have undergone frequent alterations from the Chaclas of Jaafer Khan to the preſent Zilas.",
+      "note": "300-DPI scan confirms plain 'Sircars', not CSX 'ć'."
+    },
+    {
+      "correction_id": "ver-cole-g4h-p0104-b0003",
+      "page_number": 104,
+      "block_id_hint": "p0104-b0003",
+      "anchor_text": "A <sc>CULTIVATOR</sc>, who employs ſervants, entertains one for every plough, and pays him monthly wages, which, on an average, do not exceed one rupiya per menſem; in a cheap diſtrict, we have found the monthly hire as low as eight anas. But the taſk, on a medium of a bígha a day, is completed by noon. The cattle is then left to the herdſman’s care, and the ploughman follows other occupations during the remainder of the day; moſtlý he cultivates ſome land on his own account; and this he generally rents from his employer for a payment in kind. The quantity of land, commonly uſed by the ploughman, is aſcertained by the uſage of ſome diſtricts, which authorize a ſpecifick quantity of land to be underlet by tenants; namely for each plough two bíghas, equal to three of the ſtandard to which we reduce the variable meaſures of land <sup>(1)</sup>.",
+      "op": "set_text",
+      "replacement_tagged_text": "A <sc>CULTIVATOR</sc>, who employs ſervants, entertains one for every plough, and pays him monthly wages, which, on an average, do not exceed one rupiya per menſem; in a cheap diſtrict, we have found the monthly hire as low as eight anas. But the taſk, on a medium of a bígha a day, is completed by noon. The cattle is then left to the herdſman’s care, and the ploughman follows other occupations during the remainder of the day; moſtly he cultivates ſome land on his own account; and this he generally rents from his employer for a payment in kind. The quantity of land, commonly uſed by the ploughman, is aſcertained by the uſage of ſome diſtricts, which authorize a ſpecifick quantity of land to be underlet by tenants; namely for each plough two bíghas, equal to three of the ſtandard to which we reduce the variable meaſures of land <sup>(1)</sup>.",
+      "note": "300-DPI scan confirms plain 'y' in 'moſtly', not 'ý'."
+    },
+    {
+      "correction_id": "ver-cole-g4h-p0125-b0003-fn",
+      "page_number": 125,
+      "block_id_hint": "p0125-b0003",
+      "anchor_text": "if they planted poppy one ſeaſon, to continue to do ſo in the following year. When this point was decided againſt the contractors, they required, that a peaſant, who relinquiſhed the culture of opium, ſhould reſign the land, on which he had formerly planted poppy, to any other peaſant willing to engage for the production of opium. It is obvious, that this alſo muſt operate as very effectual means of compulſion. The ſyſtem of contracting for the proviſion of opium has been wiſely abandoned.",
+      "op": "set_type",
+      "replacement_type": "footnote",
+      "replacement_continues_from_prev": true,
+      "replacement_note_label": null,
+      "note": "300-DPI scan confirms footnote continues footnote (7) from PDF p. 124."
+    },
+    {
+      "correction_id": "ver-cole-g4h-p0128-b0002",
+      "page_number": 128,
+      "block_id_hint": "p0128-b0002",
+      "anchor_text": "in their own language ; theſe names, not excepting the Sanſcrit, ſeem to be corrupted from the European denomination of it ; and are not to be found in any old compoſition. However, the practice of inhaling the ſmoke of hemp leaves and other intoxicating drugs is ancient ; and, for this reaCourier, the uſe of tobacco, when once introduced, ſoon became general throughout India. The plant is now cultivated in every part of Hindoſtan,",
+      "op": "set_text",
+      "replacement_tagged_text": "in their own language ; theſe names, not excepting the Sanſcrit, ſeem to be corrupted from the European denomination of it ; and are not to be found in any old compoſition. However, the practice of inhaling the ſmoke of hemp leaves and other intoxicating drugs is ancient ; and, for this reaſon, the uſe of tobacco, when once introduced, ſoon became general throughout India. The plant is now cultivated in every part of Hindoſtan,",
+      "note": "300-DPI scan confirms printed 'for this reaſon', fixing VLM mojibake 'reaCourier'."
+    },
+    {
+      "correction_id": "ver-cole-g4h-p0128-b0003",
+      "page_number": 128,
+      "block_id_hint": "p0128-b0003",
+      "anchor_text": "<sc>It</sc> requires as good a ſoil as opium, and the ground muſt be as well manured. Though it be not abſolutely limited to the ſame provinces, its culture does prevail moſtlƴ in the northern and weſtern diſtricts. It is thinly ſcattered in the ſouthern and eaſtern provinces. In theſe, it is ſeldom ſeen but upon made ground ; in thoſe it occupies the grateſt part of the rich land, which is interſperſed among the habitations of the peaſantry.",
+      "op": "set_text",
+      "replacement_tagged_text": "<sc>It</sc> requires as good a ſoil as opium, and the ground muſt be as well manured. Though it be not abſolutely limited to the ſame provinces, its culture does prevail moſtly in the northern and weſtern diſtricts. It is thinly ſcattered in the ſouthern and eaſtern provinces. In theſe, it is ſeldom ſeen but upon made ground ; in thoſe it occupies the grateſt part of the rich land, which is interſperſed among the habitations of the peaſantry.",
+      "note": "300-DPI scan confirms plain 'y' in 'moſtly', not 'ƴ'."
+    },
+    {
+      "correction_id": "ver-cole-g4h-p0146-b0005",
+      "page_number": 146,
+      "block_id_hint": "p0146-b0005",
+      "anchor_text": "of eight or ten miles a day, may be hired for the tranſport of merchandiſe between Mirzapúr and Nagpúr, at the rate of twenty rupiyas, excluſive of duties.",
+      "op": "set_text",
+      "replacement_tagged_text": "of eight or ten miles a day, may be hired for the tranſport of merchandiſe between Mirzapúr aud Nagpúr, at the rate of twenty rupiyas, excluſive of duties.",
+      "note": "300-DPI scan confirms authentic 1804 turned-n compositor typo 'aud'."
+    },
+    {
+      "correction_id": "ver-cole-g4h-p0184-b0003",
+      "page_number": 184,
+      "block_id_hint": "p0184-b0003",
+      "anchor_text": "<sc>The</sc> commerce of ſaltpetre might be ſlightly noticed, were it not particularly intereſting on account of the decided ſuperiority of theſe provinces, which is, in nothing, more conſpicuous, than in this production. Conſidered with a view to ſcience, the proceſs by which it is obtained from earth, and its reproduction in the ſame ground, are curious and deſerving of diligent attention ; but we ſhall not encroach on the province of others, minutely to deſcribe that proceſs, or to ſpeculate on the natural operation by which earth is impregnated with this ſalt. We ſhall only remark, that the elementary ſubſtances, which form nitrous aci<unclear>d</unclear>, are known to exiſt in the atmoſphere.",
+      "op": "set_text",
+      "replacement_tagged_text": "<sc>The</sc> commerce of ſaltpetre might be ſlightly noticed, were it not particularly intereſting on account of the decided ſuperiority of theſe provinces, which is, in nothing, more conſpicuous, than in this production. Conſidered with a view to ſcience, the proceſs by which it is obtained from earth, and its reproduction in the ſame ground, are curious and deſerving of diligent attention ; but we ſhall not encroach on the province of others, minutely to deſcribe that proceſs, or to ſpeculate on the natural operation by which earth is impregnated with this ſalt. We ſhall only remark, that the elementary ſubſtances, which form nitrous acid, are known to exiſt in the atmoſphere.",
+      "note": "300-DPI scan confirms legible inked 'd' in 'nitrous acid'."
+    },
+    {
+      "correction_id": "ver-cole-g4h-p0200-b0004-fn",
+      "page_number": 200,
+      "block_id_hint": "p0200-b0004",
+      "anchor_text": "The ſpirit and patriotiſm of that Gentleman (now deceaſed) ſhould receive its due praiſe: but, unfortunately, the inſects, which he brought, were of an inferiour ſort covered with cottony down, and known by the name of Grana Sylveſtra in the European market. They were, nevertheleſs, reared with care, and plantations of Opuntia ſoon roſe in every part of Bengal. The experiment ſeems to have been attended with diſappointment; notwithſtanding the high price of cochineal in Great Britain. The chief cauſe of its failure appears to be, that the plant is too quickly deſtroyed by the inſect. If a better management be adopted, and the other variety of this inſect be obtained from South America; or, if the natives of Bengal be induced to engage in this enterpriſe, Europe may hereafter be ſupplied with cochineal from India, to the full extent of its wants.",
+      "op": "set_type",
+      "replacement_type": "footnote",
+      "replacement_continues_from_prev": true,
+      "replacement_note_label": null,
+      "note": "300-DPI scan confirms footnote continues footnote (10) from PDF p. 199."
+    },
+    {
+      "correction_id": "ver-cole-g4h-p0204-b0003",
+      "page_number": 204,
+      "block_id_hint": "p0204-b0003",
+      "anchor_text": "<sc>Gum</sc> arabic, and many other ſorts of gum, which are requiſite in various Engliſh manufactures, and reſins which might be uſefully employed, are the produce of trees that grow ſpontaneouſly in Bengal. We do not notice medicinal gums, although theſe likewiſe abound in India, and in contiguous countries; becauſe the demand for them is limited, and they can well afford the higheſt freight. For the ſame reaŵon, we leave unnoticed other medicinal drugs; though many ſorts, which have found a place in the modern Materia Medica, and others, which ought perhaps to be admitted there, abound in Bengal.",
+      "op": "set_text",
+      "replacement_tagged_text": "<sc>Gum</sc> arabic, and many other ſorts of gum, which are requiſite in various Engliſh manufactures, and reſins which might be uſefully employed, are the produce of trees that grow ſpontaneouſly in Bengal. We do not notice medicinal gums, although theſe likewiſe abound in India, and in contiguous countries; becauſe the demand for them is limited, and they can well afford the higheſt freight. For the ſame reaſon, we leave unnoticed other medicinal drugs; though many ſorts, which have found a place in the modern Materia Medica, and others, which ought perhaps to be admitted there, abound in Bengal.",
+      "note": "300-DPI scan confirms printed long-ſ 'reaſon', not 'ŵ'."
+    },
+    {
+      "correction_id": "ver-cole-g4h-p0210-b0003-orn",
+      "page_number": 210,
+      "block_id_hint": "p0210-b0003",
+      "anchor_text": "Tailpiece engraving of a winged Father Time figure holding a scythe and a banner inscribed FINIS.",
+      "op": "set_type",
+      "replacement_type": "ornament",
+      "note": "FINIS. woodcut tailpiece is printer ornament, not archival plate."
+    },
+    {
+      "correction_id": "ver-cole-g4h-p0113-b0011-tbl",
+      "page_number": 113,
+      "block_id_hint": "p0113-b0011",
+      "anchor_text": " | Produce of a big-ha of 3600 Ilahi Guz, in mans and ſers of 30 dams. | The ſame produce reduced to the bigha of 1600 ſquare yards in mans of 80 Sa. Wt. to the ſer.",
+      "op": "set_cells",
+      "replacement_cells": [
+        {
+          "text": "",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "Produce of a big-ha of 3600 Ilahi Guz, in mans aud ſers of 30 dams.",
+          "colspan": 3,
+          "rowspan": 1
+        },
+        {
+          "text": "The ſame produce reduced to the bigha of 1600 ſquare yards, in mans of 80 Sa. Wt. to the ſer.",
+          "colspan": 2,
+          "rowspan": 1
+        }
+      ],
+      "note": "300-DPI scan confirms 3-part header spans 1+3+2=6 cols above data rows and prints turned-n 'aud'."
+    },
+    {
+      "correction_id": "ver-cole-g4h-p0141-b0002-tbl",
+      "page_number": 141,
+      "block_id_hint": "p0141-b0002",
+      "anchor_text": "Deduct from the quantity originally ſhipped 5 per centum for waſtage and uncovered riſks, the remaining 475 tons will produce, at 70 ſhillings the cwt. | 33,250 | 0",
+      "op": "set_cells",
+      "replacement_cells": [
+        {
+          "text": "Deduct from the quantity originally ſhipped 5 per centum for waſtage and uncovered riſks, the remaining 475 tons will produce, at 70 ſhillings the cwt.",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "33,250",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "0",
+          "colspan": 1,
+          "rowspan": 1
+        }
+      ],
+      "note": "300-DPI scan confirms top continuation continues p. 140 7-column sugar table with 33,250 | 0 in outer £ s. columns."
+    },
+    {
+      "correction_id": "ver-cole-g4h-p0141-b0003-tbl",
+      "page_number": 141,
+      "block_id_hint": "p0141-b0003",
+      "anchor_text": "Profit, | 8,423 | 19",
+      "op": "set_cells",
+      "replacement_cells": [
+        {
+          "text": "Profit,",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "8,423",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "19",
+          "colspan": 1,
+          "rowspan": 1
+        }
+      ],
+      "note": "300-DPI scan confirms Profit aligns 8,423 | 19 in outer £ s. columns of p. 140–141 7-column table."
+    },
+    {
+      "correction_id": "ver-cole-g4h-p0194-b0005-tbl",
+      "page_number": 194,
+      "block_id_hint": "p0194-b0005",
+      "anchor_text": "100 Buffalo hides, at 2 ½ Ct. Rs. | 250 | ",
+      "op": "set_cells",
+      "replacement_cells": [
+        {
+          "text": "100 Buffalo hides, at 2 ½ Ct. Rs.",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "250",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "",
+          "colspan": 1,
+          "rowspan": 1
+        }
+      ],
+      "note": "Align top hides table onto uniform 4-column grid."
+    },
+    {
+      "correction_id": "ver-cole-g4h-p0194-b0006-tbl",
+      "page_number": 194,
+      "block_id_hint": "p0194-b0006",
+      "anchor_text": "225 Bullock ditto, at 1 ½ | 337 | 8",
+      "op": "set_cells",
+      "replacement_cells": [
+        {
+          "text": "225 Bullock ditto, at 1 ½",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "337",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "8",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "",
+          "colspan": 1,
+          "rowspan": 1
+        }
+      ],
+      "note": "Align top hides table onto uniform 4-column grid."
+    },
+    {
+      "correction_id": "ver-cole-g4h-p0194-b0007-tbl",
+      "page_number": 194,
+      "block_id_hint": "p0194-b0007",
+      "anchor_text": "587 | 8 | or £. 58 | 15 | ",
+      "op": "set_cells",
+      "replacement_cells": [
+        {
+          "text": "587 8  or £.",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "58",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "15",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "",
+          "colspan": 1,
+          "rowspan": 1
+        }
+      ],
+      "note": "300-DPI scan confirms conversion aligns £ 58 | 15 above 12 | _ -> 70 | 15."
+    },
+    {
+      "correction_id": "ver-cole-g4h-p0194-b0008-tbl",
+      "page_number": 194,
+      "block_id_hint": "p0194-b0008",
+      "anchor_text": "Freight, at 6 £. for a ton, |  | 12 | ",
+      "op": "set_cells",
+      "replacement_cells": [
+        {
+          "text": "Freight, at 6 £. for a ton,",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "12",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "",
+          "colspan": 1,
+          "rowspan": 1
+        }
+      ],
+      "note": "300-DPI scan confirms Freight 12 sits in £ column above 70."
+    },
+    {
+      "correction_id": "ver-cole-g4h-p0194-b0016-tbl",
+      "page_number": 194,
+      "block_id_hint": "p0194-b0016",
+      "anchor_text": " | 106 | 5",
+      "op": "set_cells",
+      "replacement_cells": [
+        {
+          "text": "",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "106",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "5",
+          "colspan": 1,
+          "rowspan": 1
+        }
+      ],
+      "note": "300-DPI scan confirms bottom hides summary aligns on 4-column grid."
+    },
+    {
+      "correction_id": "ver-cole-g4h-p0194-b0017-tbl",
+      "page_number": 194,
+      "block_id_hint": "p0194-b0017",
+      "anchor_text": "Coſts and charges as before, | 88 | 10",
+      "op": "set_cells",
+      "replacement_cells": [
+        {
+          "text": "Coſts and charges as before,",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "88",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "10",
+          "colspan": 1,
+          "rowspan": 1
+        }
+      ],
+      "note": "300-DPI scan confirms bottom hides summary aligns on 4-column grid."
+    },
+    {
+      "correction_id": "ver-cole-g4h-p0194-b0018-tbl",
+      "page_number": 194,
+      "block_id_hint": "p0194-b0018",
+      "anchor_text": "Profit | 17 | 15",
+      "op": "set_cells",
+      "replacement_cells": [
+        {
+          "text": "Profit",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "17",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "15",
+          "colspan": 1,
+          "rowspan": 1
+        }
+      ],
+      "note": "300-DPI scan confirms bottom hides summary aligns on 4-column grid."
+    }
+  ]
+}

@@ -1,0 +1,364 @@
+{
+  "version": "edition-manifest-v2",
+  "book_id": "economic-transition-in-india-morison-1911",
+  "run_id": "g4-hydrogen-batch-v1",
+  "run_kind": "canonical",
+  "is_partial_pages": false,
+  "is_preview": false,
+  "collection": "indian-economic-history",
+  "edition_tier": "community",
+  "rubric_score": 99.8,
+  "cover_archetype": "political_economy_ledger",
+  "cover_palette": "Prussian Treasury",
+  "edition_root": "library/indian-economic-history/economic-transition-in-india-morison-1911",
+  "outputs": {
+    "book_ast": "library/indian-economic-history/economic-transition-in-india-morison-1911/book_ast.json",
+    "rubric_score": "library/indian-economic-history/economic-transition-in-india-morison-1911/rubric_score.json",
+    "editorial_note": "library/indian-economic-history/economic-transition-in-india-morison-1911/EDITORIAL_NOTE.md",
+    "edition_report": "library/indian-economic-history/economic-transition-in-india-morison-1911/EDITION_REPORT.md",
+    "proofing_briefing": "library/indian-economic-history/economic-transition-in-india-morison-1911/PROOFING_BRIEFING.md",
+    "cover_svg": "library/indian-economic-history/economic-transition-in-india-morison-1911/cover.svg",
+    "cover_webp": "library/indian-economic-history/economic-transition-in-india-morison-1911/cover.webp",
+    "web_index": "library/indian-economic-history/economic-transition-in-india-morison-1911/web/index.html",
+    "hugo_dir": "library/indian-economic-history/economic-transition-in-india-morison-1911/web/hugo",
+    "hugo_manifest": "library/indian-economic-history/economic-transition-in-india-morison-1911/web/hugo/hugo_manifest.json",
+    "epub3": "library/indian-economic-history/economic-transition-in-india-morison-1911/epub/economic-transition-in-india-morison-1911.epub",
+    "markdown": "library/indian-economic-history/economic-transition-in-india-morison-1911/markdown/economic-transition-in-india-morison-1911.md",
+    "tei_xml": "library/indian-economic-history/economic-transition-in-india-morison-1911/tei/economic-transition-in-india-morison-1911.tei.xml",
+    "print_source": "library/indian-economic-history/economic-transition-in-india-morison-1911/print/economic-transition-in-india-morison-1911.typ",
+    "pdf": "library/indian-economic-history/economic-transition-in-india-morison-1911/print/economic-transition-in-india-morison-1911.pdf",
+    "onepage_html": "library/indian-economic-history/economic-transition-in-india-morison-1911/html/economic-transition-in-india-morison-1911.html",
+    "datasets": "library/indian-economic-history/economic-transition-in-india-morison-1911/datasets/tables_manifest.json",
+    "datapackage": "library/indian-economic-history/economic-transition-in-india-morison-1911/datasets/datapackage.json"
+  },
+  "post_compile_validation": {
+    "ok": true,
+    "valid": true,
+    "edition_root": "library/indian-economic-history/economic-transition-in-india-morison-1911",
+    "error_count": 0,
+    "errors": []
+  },
+  "taxonomy": {
+    "version": "taxonomy-v1",
+    "tier": {
+      "code": "community",
+      "label": "Community Edition",
+      "contract": "Complete, readable edition scoring 70+ with open validator review items linked to exact page scans in the Proofing Workbench."
+    },
+    "provenance_tags": [
+      {
+        "id": "reader:gemini-4-hydrogen",
+        "axis": "provenance",
+        "label": "Read: Gemini 4 Hydrogen",
+        "detail": "Models: gemini-4-hydrogen (265/265 pp.) · reader_profile=tables"
+      },
+      {
+        "id": "source:jp2_originals",
+        "axis": "provenance",
+        "label": "Source: Camera JP2 Originals",
+        "detail": "sources/economic-transition-in-india-morison-1911.originals.pdf"
+      },
+      {
+        "id": "audit:scan_triage",
+        "axis": "provenance",
+        "label": "Scan-Triaged: 9 pp. checked",
+        "detail": "0 anchored emendation(s) applied; 9 machine re-read / scan-check page(s) in proof_ledger.json"
+      },
+      {
+        "id": "human:0pct",
+        "axis": "provenance",
+        "label": "Human Proofed: 0% (Machine + Scan-Crop Only)",
+        "detail": "0 of 265 extracted pages signed off by a human reviewer"
+      },
+      {
+        "id": "tables:arithmetic",
+        "axis": "provenance",
+        "label": "Tables: 7/7 Arithmetic-Checked",
+        "detail": "7 of 7 tables pass arithmetic & column checks"
+      }
+    ],
+    "diplomatic_and_script_tags": [
+      {
+        "id": "method:diplomatic",
+        "axis": "diplomatic",
+        "label": "Diplomatic Orthography",
+        "detail": "Preserves printed historical spelling, ligatures, and scan-confirmed compositor variants"
+      },
+      {
+        "id": "script:latin",
+        "axis": "diplomatic",
+        "label": "Script: Latin",
+        "detail": "Declared script: Latin"
+      },
+      {
+        "id": "script:diacritics",
+        "axis": "diplomatic",
+        "label": "IAST / Diacritics",
+        "detail": "Contains accented Romanization and scholarly transliteration diacritics"
+      },
+      {
+        "id": "genre:statistical_ledger",
+        "axis": "diplomatic",
+        "label": "Statistical Ledger",
+        "detail": "Contains 17 structured historical tables exported to CSV"
+      },
+      {
+        "id": "apparatus:critical",
+        "axis": "diplomatic",
+        "label": "Critical Apparatus",
+        "detail": "Linked apparatus with 84 footnotes and 0 margin/shoulder notes"
+      }
+    ],
+    "archival_tags": {
+      "period_covered": "1800-1911",
+      "regions": [
+        "All-India"
+      ],
+      "subjects": [
+        "Economic Transition",
+        "Village Self Sufficiency",
+        "Competitive Rents",
+        "Indebtedness",
+        "Drain Debate"
+      ],
+      "artifacts": [
+        "17 Statistical Tables",
+        "84 Footnotes",
+        "Linked Index"
+      ]
+    }
+  },
+  "quality_summary": {
+    "readiness": {
+      "eligible_tier": "community",
+      "community_edition_ready": true,
+      "machine_checked_ready": false,
+      "source_certified_ready": false,
+      "critical_blockers": 0,
+      "open_hotspots": 1,
+      "extracted_page_count": 265,
+      "p1_proofed_page_count": 0,
+      "reread_page_count": 9,
+      "machine_reread_page_count": 9,
+      "human_verified_page_count": 0,
+      "two_person_verified_page_count": 0,
+      "unevidenced_stamp_count": 0,
+      "reread_pages": [
+        17,
+        65,
+        100,
+        112,
+        131,
+        218,
+        220,
+        233,
+        246
+      ],
+      "human_verified_pages": [],
+      "stale_proof_page_count": 0,
+      "provenance_statement": "Automated reading (1 open review item); 9 of 265 pages had flagged passages re-read against the scan; no pages yet checked by a person."
+    },
+    "validation_summary": {
+      "critical": 0,
+      "review": 1,
+      "informational": 10,
+      "total": 11
+    },
+    "corrections": {
+      "applied": 0,
+      "unmatched": 0,
+      "details": []
+    },
+    "review_items": [
+      {
+        "page_number": 131,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>i</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0131-b0005"
+      },
+      {
+        "page_number": 78,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'œ' (U+0153 LATIN SMALL LIGATURE OE) appears only 1 time(s) in this book, here in 'manœuvres'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0078-b0003"
+      },
+      {
+        "page_number": 95,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'ö' (U+00F6 LATIN SMALL LETTER O WITH DIAERESIS) appears only 1 time(s) in this book, here in 'Rhön'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0095-b0004"
+      },
+      {
+        "page_number": 100,
+        "severity": "informational",
+        "category": "footnote_compositor_variant",
+        "message": "Page 100 has inline note callout(s) ['1', '2'] vs. labelled footnote(s) ['1'].",
+        "expected_action": "Confirmed against scan as original compositor apparatus discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "apparatus_parity",
+        "block_id": "p0100-b0004"
+      },
+      {
+        "page_number": 112,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'ô' (U+00F4 LATIN SMALL LETTER O WITH CIRCUMFLEX) appears only 2 time(s) in this book, here in 'fantôme'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0112-b0007"
+      },
+      {
+        "page_number": 134,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'æ' (U+00E6 LATIN SMALL LETTER AE) appears only 2 time(s) in this book, here in 'sequelæ'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0134-b0004"
+      },
+      {
+        "page_number": 138,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'î' (U+00EE LATIN SMALL LETTER I WITH CIRCUMFLEX) appears only 1 time(s) in this book, here in 'disparaître'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0138-b0004"
+      },
+      {
+        "page_number": 177,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'æ' (U+00E6 LATIN SMALL LETTER AE) appears only 2 time(s) in this book, here in 'adæration)'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0177-b0003"
+      },
+      {
+        "page_number": 220,
+        "severity": "informational",
+        "category": "footnote_compositor_variant",
+        "message": "Footnote has no note_label and is not marked continues_from_prev.",
+        "expected_action": "Confirmed against scan as an unlabelled printed footnote (preserved per AGENTS.md §D4).",
+        "validator": "apparatus_parity",
+        "block_id": "p0220-b0018"
+      },
+      {
+        "page_number": 246,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'ô' (U+00F4 LATIN SMALL LETTER O WITH CIRCUMFLEX) appears only 2 time(s) in this book, here in 'Depôt—additions'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0246-b0026"
+      },
+      {
+        "page_number": 258,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'Á' (U+00C1 LATIN CAPITAL LETTER A WITH ACUTE) appears only 1 time(s) in this book, here in 'HAJÁM,'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0258-b0024"
+      }
+    ],
+    "taxonomy": {
+      "version": "taxonomy-v1",
+      "tier": {
+        "code": "community",
+        "label": "Community Edition",
+        "contract": "Complete, readable edition scoring 70+ with open validator review items linked to exact page scans in the Proofing Workbench."
+      },
+      "provenance_tags": [
+        {
+          "id": "reader:gemini-4-hydrogen",
+          "axis": "provenance",
+          "label": "Read: Gemini 4 Hydrogen",
+          "detail": "Models: gemini-4-hydrogen (265/265 pp.) · reader_profile=tables"
+        },
+        {
+          "id": "source:jp2_originals",
+          "axis": "provenance",
+          "label": "Source: Camera JP2 Originals",
+          "detail": "sources/economic-transition-in-india-morison-1911.originals.pdf"
+        },
+        {
+          "id": "audit:scan_triage",
+          "axis": "provenance",
+          "label": "Scan-Triaged: 9 pp. checked",
+          "detail": "0 anchored emendation(s) applied; 9 machine re-read / scan-check page(s) in proof_ledger.json"
+        },
+        {
+          "id": "human:0pct",
+          "axis": "provenance",
+          "label": "Human Proofed: 0% (Machine + Scan-Crop Only)",
+          "detail": "0 of 265 extracted pages signed off by a human reviewer"
+        },
+        {
+          "id": "tables:arithmetic",
+          "axis": "provenance",
+          "label": "Tables: 7/7 Arithmetic-Checked",
+          "detail": "7 of 7 tables pass arithmetic & column checks"
+        }
+      ],
+      "diplomatic_and_script_tags": [
+        {
+          "id": "method:diplomatic",
+          "axis": "diplomatic",
+          "label": "Diplomatic Orthography",
+          "detail": "Preserves printed historical spelling, ligatures, and scan-confirmed compositor variants"
+        },
+        {
+          "id": "script:latin",
+          "axis": "diplomatic",
+          "label": "Script: Latin",
+          "detail": "Declared script: Latin"
+        },
+        {
+          "id": "script:diacritics",
+          "axis": "diplomatic",
+          "label": "IAST / Diacritics",
+          "detail": "Contains accented Romanization and scholarly transliteration diacritics"
+        },
+        {
+          "id": "genre:statistical_ledger",
+          "axis": "diplomatic",
+          "label": "Statistical Ledger",
+          "detail": "Contains 17 structured historical tables exported to CSV"
+        },
+        {
+          "id": "apparatus:critical",
+          "axis": "diplomatic",
+          "label": "Critical Apparatus",
+          "detail": "Linked apparatus with 84 footnotes and 0 margin/shoulder notes"
+        }
+      ],
+      "archival_tags": {
+        "period_covered": "1800-1911",
+        "regions": [
+          "All-India"
+        ],
+        "subjects": [
+          "Economic Transition",
+          "Village Self Sufficiency",
+          "Competitive Rents",
+          "Indebtedness",
+          "Drain Debate"
+        ],
+        "artifacts": [
+          "17 Statistical Tables",
+          "84 Footnotes",
+          "Linked Index"
+        ]
+      }
+    }
+  }
+}

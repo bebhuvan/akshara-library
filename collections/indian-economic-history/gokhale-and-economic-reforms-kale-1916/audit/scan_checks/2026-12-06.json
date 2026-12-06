@@ -1,0 +1,171 @@
+{
+  "version": "scan-check-v1",
+  "book_id": "gokhale-and-economic-reforms-kale-1916",
+  "check_id": "scan-check-2026-12-06",
+  "base_run_id": "g4-hydrogen-batch-v1",
+  "reviewer": "audit-verifier:gemini-4-neon",
+  "checked_at": "2026-12-06T09:38:00+05:30",
+  "method": "250/300/600-DPI scan verification of <unclear> margin clipping, footnote mismatch, compositor quirks, and numeric/fraction diffs.",
+  "checks": [
+    {
+      "page_number": 33,
+      "block_id": "p0033-b0003",
+      "category": "authentic_compositor_ink",
+      "token": "82¾",
+      "verdict": "printed_as_read",
+      "note": "600-DPI crop confirms 1916 print reads '82¾ pounds avoirdupois' (compositor ¾ matched via ver-gok-p0033-b0003-frac)."
+    },
+    {
+      "page_number": 38,
+      "block_id": "p0038-b0004",
+      "category": "numeric_verification",
+      "token": "1 per cent.",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop confirms literal '1 per cent.”' without footnote superscript."
+    },
+    {
+      "page_number": 88,
+      "block_id": "p0088-b0003",
+      "category": "unclear_ink_span",
+      "token": "th<unclear>e</unclear> / an<unclear>d</unclear>",
+      "verdict": "printed_as_read",
+      "note": "Scan confirms physical right-margin cropping clips trailing characters on p. 88."
+    },
+    {
+      "page_number": 88,
+      "block_id": "p0088-b0004",
+      "category": "unclear_ink_span",
+      "token": "th<unclear>e</unclear> / i<unclear>n</unclear> / Nelso<unclear>n</unclear>",
+      "verdict": "printed_as_read",
+      "note": "Scan confirms physical right-margin cropping clips trailing characters on p. 88."
+    },
+    {
+      "page_number": 109,
+      "block_id": "p0109-b0006",
+      "category": "footnote_marker_mismatch",
+      "token": "* Financial Statement for 1902-03.",
+      "verdict": "printed_as_read",
+      "note": "300-DPI full-page crop confirms 1916 print omits inline asterisk callout in body text."
+    },
+    {
+      "page_number": 128,
+      "block_id": "p0128-b0003",
+      "category": "digit_verification",
+      "token": "£ 79¼ millions",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop confirms '£ 79¼ millions' (fixed from 79¾ via ver-gok-p0128-b0003-frac)."
+    },
+    {
+      "page_number": 150,
+      "block_id": "p0150-b0003",
+      "category": "unclear_ink_span",
+      "token": "disappoin<unclear>t</unclear>",
+      "verdict": "printed_as_read",
+      "note": "250-DPI scan confirms damaged terminal 't' ink in 'disappoint'."
+    },
+    {
+      "page_number": 183,
+      "block_id": "p0183-b0004",
+      "category": "numeric_verification",
+      "token": "6½ crores",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan confirms '5½ crores', '6½ crores', '13½ crores', and authentic typo 'sacrifiee'."
+    },
+    {
+      "page_number": 187,
+      "block_id": "p0187-b0003",
+      "category": "unclear_ink_span",
+      "token": "sch<unclear>em</unclear>es / <unclear>be</unclear> / refl<unclear>ect</unclear>ed",
+      "verdict": "printed_as_read",
+      "note": "250-DPI scan confirms physically faded/blank ink spots in 1916 copy at 'schemes', 'be', 'reflected' and authentic typo 'statemeut'."
+    },
+    {
+      "page_number": 188,
+      "block_id": "p0188-b0004",
+      "category": "numeric_verification",
+      "token": "3⅛ lakhs",
+      "verdict": "printed_as_read",
+      "note": "250-DPI scan confirms fractional '3⅛ lakhs'."
+    },
+    {
+      "page_number": 196,
+      "block_id": "p0196-b0005",
+      "category": "authentic_compositor_ink",
+      "token": "19 03-04 / 1904,05",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop confirms spaced '19 03-04' and comma '1904,05' literally printed in table."
+    },
+    {
+      "page_number": 201,
+      "block_id": "p0201-b0003",
+      "category": "unclear_ink_span",
+      "token": "<unclear>a</unclear>kes / per-<unclear>s</unclear>t / <unclear>i</unclear>nage",
+      "verdict": "printed_as_read",
+      "note": "Scan confirms severe physical left-margin clipping along page 201."
+    },
+    {
+      "page_number": 201,
+      "block_id": "p0201-b0004",
+      "category": "unclear_ink_span",
+      "token": "Go-<unclear>h</unclear>ale's / <unclear>o</unclear>sition / <unclear>e</unclear>",
+      "verdict": "printed_as_read",
+      "note": "Scan confirms severe physical left-margin clipping along page 201."
+    },
+    {
+      "page_number": 201,
+      "block_id": "p0201-b0005",
+      "category": "unclear_ink_span",
+      "token": "<unclear>u</unclear>bject / strength-<unclear>n</unclear>ed",
+      "verdict": "printed_as_read",
+      "note": "Scan confirms severe physical left-margin clipping along page 201."
+    },
+    {
+      "page_number": 203,
+      "block_id": "p0203-b0006",
+      "category": "numeric_verification",
+      "token": "3¾ millions",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan confirms 'deficit of 3¾ millions'."
+    },
+    {
+      "page_number": 251,
+      "block_id": "p0251-b0011",
+      "category": "unclear_ink_span",
+      "token": "o<unclear>f</unclear>",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan confirms broken ink on 'f' in 'history of,' plus literal print dittography 'need of of popular' in p0251-b0021."
+    },
+    {
+      "page_number": 251,
+      "block_id": "p0251-b0026",
+      "category": "unclear_ink_span",
+      "token": "ad<unclear>o</unclear>p-tion",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan confirms worn 'o' type in 'adop-tion'."
+    },
+    {
+      "page_number": 252,
+      "block_id": "p0252-b0017",
+      "category": "unclear_ink_span",
+      "token": "R<unclear>s</unclear>",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop confirms physical right-margin clipping of Index lines on page 252."
+    },
+    {
+      "page_number": 255,
+      "block_id": "p0255-b0002",
+      "category": "unclear_ink_span",
+      "token": "<unclear>u</unclear>seful",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan confirms damaged 'u' in 'useful' and literal print dittography 'mass of of useful matter'."
+    },
+    {
+      "page_number": 255,
+      "block_id": "p0255-b0003",
+      "category": "unclear_ink_span",
+      "token": "<unclear>It</unclear>",
+      "verdict": "printed_as_read",
+      "note": "300-DPI scan confirms faint damaged 'It' in Press Opinions quote from The Hindu."
+    }
+  ]
+}

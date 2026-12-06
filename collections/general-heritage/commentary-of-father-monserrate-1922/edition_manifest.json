@@ -1,0 +1,442 @@
+{
+  "version": "edition-manifest-v2",
+  "book_id": "commentary-of-father-monserrate-1922",
+  "run_id": "g38-batch-v1",
+  "run_kind": "canonical",
+  "is_partial_pages": false,
+  "is_preview": false,
+  "collection": "general-heritage",
+  "edition_tier": "machine_checked",
+  "rubric_score": 100.0,
+  "cover_archetype": "court_and_chronicle",
+  "cover_palette": "Lapis Chronicle",
+  "edition_root": "library/general-heritage/commentary-of-father-monserrate-1922",
+  "outputs": {
+    "book_ast": "library/general-heritage/commentary-of-father-monserrate-1922/book_ast.json",
+    "rubric_score": "library/general-heritage/commentary-of-father-monserrate-1922/rubric_score.json",
+    "editorial_note": "library/general-heritage/commentary-of-father-monserrate-1922/EDITORIAL_NOTE.md",
+    "edition_report": "library/general-heritage/commentary-of-father-monserrate-1922/EDITION_REPORT.md",
+    "proofing_briefing": "library/general-heritage/commentary-of-father-monserrate-1922/PROOFING_BRIEFING.md",
+    "cover_svg": "library/general-heritage/commentary-of-father-monserrate-1922/cover.svg",
+    "cover_webp": "library/general-heritage/commentary-of-father-monserrate-1922/cover.webp",
+    "web_index": "library/general-heritage/commentary-of-father-monserrate-1922/web/index.html",
+    "hugo_dir": "library/general-heritage/commentary-of-father-monserrate-1922/web/hugo",
+    "hugo_manifest": "library/general-heritage/commentary-of-father-monserrate-1922/web/hugo/hugo_manifest.json",
+    "epub3": "library/general-heritage/commentary-of-father-monserrate-1922/epub/commentary-of-father-monserrate-1922.epub",
+    "markdown": "library/general-heritage/commentary-of-father-monserrate-1922/markdown/commentary-of-father-monserrate-1922.md",
+    "tei_xml": "library/general-heritage/commentary-of-father-monserrate-1922/tei/commentary-of-father-monserrate-1922.tei.xml",
+    "print_source": "library/general-heritage/commentary-of-father-monserrate-1922/print/commentary-of-father-monserrate-1922.typ",
+    "pdf": "library/general-heritage/commentary-of-father-monserrate-1922/print/commentary-of-father-monserrate-1922.pdf",
+    "onepage_html": "library/general-heritage/commentary-of-father-monserrate-1922/html/commentary-of-father-monserrate-1922.html",
+    "datasets": "library/general-heritage/commentary-of-father-monserrate-1922/datasets/tables_manifest.json",
+    "datapackage": "library/general-heritage/commentary-of-father-monserrate-1922/datasets/datapackage.json"
+  },
+  "post_compile_validation": {
+    "ok": true,
+    "valid": true,
+    "edition_root": "library/general-heritage/commentary-of-father-monserrate-1922",
+    "error_count": 0,
+    "errors": []
+  },
+  "taxonomy": {
+    "version": "taxonomy-v1",
+    "tier": {
+      "code": "machine_checked",
+      "label": "Machine-Checked",
+      "contract": "100/100 rubric score and zero open validator hotspots across structure, apparatus, table arithmetic, and orthography; flagged anomalies resolved or confirmed on scan crops."
+    },
+    "provenance_tags": [
+      {
+        "id": "reader:gemini-3.8-flash",
+        "axis": "provenance",
+        "label": "Read: Gemini 3.8 Flash",
+        "detail": "Models: gemini-3.8-flash (296/296 pp.) · reader_profile=english_prose"
+      },
+      {
+        "id": "source:jp2_originals",
+        "axis": "provenance",
+        "label": "Source: Camera JP2 Originals",
+        "detail": "sources/commentary-of-father-monserrate-1922.originals.pdf"
+      },
+      {
+        "id": "audit:scan_triage",
+        "axis": "provenance",
+        "label": "Scan-Triaged: 8 fixes · 23 pp. checked",
+        "detail": "8 anchored emendation(s) applied; 23 machine re-read / scan-check page(s) in proof_ledger.json"
+      },
+      {
+        "id": "human:0pct",
+        "axis": "provenance",
+        "label": "Human Proofed: 0% (Machine + Scan-Crop Only)",
+        "detail": "0 of 296 extracted pages signed off by a human reviewer"
+      },
+      {
+        "id": "tables:structured",
+        "axis": "provenance",
+        "label": "Tables: 1 Structured (No Printed Totals)",
+        "detail": "1 structured table(s) extracted; none carry printed summation rows"
+      }
+    ],
+    "diplomatic_and_script_tags": [
+      {
+        "id": "method:diplomatic",
+        "axis": "diplomatic",
+        "label": "Diplomatic Orthography",
+        "detail": "Preserves printed historical spelling, ligatures, and scan-confirmed compositor variants"
+      },
+      {
+        "id": "script:latin",
+        "axis": "diplomatic",
+        "label": "Script: Latin",
+        "detail": "Declared script: Latin"
+      },
+      {
+        "id": "script:diacritics",
+        "axis": "diplomatic",
+        "label": "IAST / Diacritics",
+        "detail": "Contains accented Romanization and scholarly transliteration diacritics"
+      },
+      {
+        "id": "apparatus:critical",
+        "axis": "diplomatic",
+        "label": "Critical Apparatus",
+        "detail": "Linked apparatus with 418 footnotes and 98 margin/shoulder notes"
+      }
+    ],
+    "archival_tags": {
+      "period_covered": "1580–1582 (Mughal Empire, Akbar)",
+      "regions": [
+        "India",
+        "Mughal Empire",
+        "Gujarat",
+        "Malwa",
+        "Delhi",
+        "Punjab",
+        "Kabul"
+      ],
+      "subjects": [
+        "Mughal history",
+        "Jesuit missions",
+        "Akbar",
+        "Travelogue"
+      ],
+      "artifacts": [
+        "1 Statistical Tables",
+        "418 Footnotes",
+        "Linked Index"
+      ]
+    }
+  },
+  "quality_summary": {
+    "readiness": {
+      "eligible_tier": "machine_checked",
+      "community_edition_ready": true,
+      "machine_checked_ready": true,
+      "source_certified_ready": false,
+      "critical_blockers": 0,
+      "open_hotspots": 0,
+      "extracted_page_count": 296,
+      "p1_proofed_page_count": 0,
+      "reread_page_count": 23,
+      "machine_reread_page_count": 23,
+      "human_verified_page_count": 0,
+      "two_person_verified_page_count": 0,
+      "unevidenced_stamp_count": 0,
+      "reread_pages": [
+        34,
+        50,
+        105,
+        106,
+        116,
+        128,
+        130,
+        134,
+        144,
+        146,
+        147,
+        197,
+        198,
+        199,
+        224,
+        225,
+        240,
+        246,
+        257,
+        270,
+        278,
+        290,
+        303
+      ],
+      "human_verified_pages": [],
+      "stale_proof_page_count": 0,
+      "provenance_statement": "Machine-checked; 23 of 296 pages had flagged passages re-read against the scan; no pages yet checked by a person."
+    },
+    "validation_summary": {
+      "critical": 0,
+      "review": 0,
+      "informational": 12,
+      "total": 12
+    },
+    "corrections": {
+      "applied": 8,
+      "unmatched": 0,
+      "details": [
+        {
+          "correction_id": "ver-mons-p0069-b0003-fn",
+          "page_number": 69,
+          "matched_block_id": "p0069-b0003",
+          "op": "set_type",
+          "status": "applied"
+        },
+        {
+          "correction_id": "ver-mons-p0102-b0003-fn",
+          "page_number": 102,
+          "matched_block_id": "p0102-b0003",
+          "op": "set_type",
+          "status": "applied"
+        },
+        {
+          "correction_id": "ver-mons-p0102-b0004-fn",
+          "page_number": 102,
+          "matched_block_id": "p0102-b0004",
+          "op": "set_type",
+          "status": "applied"
+        },
+        {
+          "correction_id": "ver-mons-p0079-b0009-glyph",
+          "page_number": 79,
+          "matched_block_id": "p0079-b0009",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "ver-mons-p0158-b0004-glyph",
+          "page_number": 158,
+          "matched_block_id": "p0158-b0004",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "ver-mons-p0225-b0003-callout",
+          "page_number": 225,
+          "matched_block_id": "p0225-b0003",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "ver-mons-p0290-b0003-glyph",
+          "page_number": 290,
+          "matched_block_id": "p0290-b0003",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "ver-mons-p0303-b0005-glyph",
+          "page_number": 303,
+          "matched_block_id": "p0303-b0005",
+          "op": "set_text",
+          "status": "applied"
+        }
+      ]
+    },
+    "review_items": [
+      {
+        "page_number": 105,
+        "severity": "informational",
+        "category": "footnote_compositor_variant",
+        "message": "Page 105 has inline note callout(s) ['105', '106'] vs. labelled footnote(s) ['105'].",
+        "expected_action": "Confirmed against scan as original compositor apparatus discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "apparatus_parity",
+        "block_id": "p0105-b0003"
+      },
+      {
+        "page_number": 106,
+        "severity": "informational",
+        "category": "footnote_compositor_variant",
+        "message": "Page 106 has inline note callout(s) ['107', '108', '109', '110'] vs. labelled footnote(s) ['106', '107', '108', '109', '110'].",
+        "expected_action": "Confirmed against scan as original compositor apparatus discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "apparatus_parity",
+        "block_id": "p0106-b0006"
+      },
+      {
+        "page_number": 128,
+        "severity": "informational",
+        "category": "footnote_compositor_variant",
+        "message": "Page 128 has inline note callout(s) ['144'] vs. labelled footnote(s) ['14'].",
+        "expected_action": "Confirmed against scan as original compositor apparatus discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "apparatus_parity",
+        "block_id": "p0128-b0004"
+      },
+      {
+        "page_number": 130,
+        "severity": "informational",
+        "category": "footnote_compositor_variant",
+        "message": "Page 130 has inline note callout(s) ['645'] vs. labelled footnote(s) ['145'].",
+        "expected_action": "Confirmed against scan as original compositor apparatus discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "apparatus_parity",
+        "block_id": "p0130-b0008"
+      },
+      {
+        "page_number": 134,
+        "severity": "informational",
+        "category": "footnote_compositor_variant",
+        "message": "Page 134 has inline note callout(s) ['154', '155', '156', '157'] vs. labelled footnote(s) ['154', '155', '156', '57'].",
+        "expected_action": "Confirmed against scan as original compositor apparatus discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "apparatus_parity",
+        "block_id": "p0134-b0012"
+      },
+      {
+        "page_number": 197,
+        "severity": "informational",
+        "category": "footnote_compositor_variant",
+        "message": "Page 197 has inline note callout(s) ['238', '239', '240', '241', '242', '243'] vs. labelled footnote(s) ['238', '239', '240', '241'].",
+        "expected_action": "Confirmed against scan as original compositor apparatus discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "apparatus_parity",
+        "block_id": "p0197-b0006"
+      },
+      {
+        "page_number": 198,
+        "severity": "informational",
+        "category": "footnote_compositor_variant",
+        "message": "Page 198 has inline note callout(s) ['244', '245', '246', '247', '248', '249', '250'] vs. labelled footnote(s) ['242', '243', '244', '245', '246', '247', '248', '249', '250'].",
+        "expected_action": "Confirmed against scan as original compositor apparatus discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "apparatus_parity",
+        "block_id": "p0198-b0005"
+      },
+      {
+        "page_number": 226,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'ú' (U+00FA LATIN SMALL LETTER U WITH ACUTE) appears only 1 time(s) in this book, here in 'Fernandús'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0226-b0005"
+      },
+      {
+        "page_number": 246,
+        "severity": "informational",
+        "category": "footnote_compositor_variant",
+        "message": "Page 246 has inline note callout(s) ['293'] vs. labelled footnote(s) ['93'].",
+        "expected_action": "Confirmed against scan as original compositor apparatus discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "apparatus_parity",
+        "block_id": "p0246-b0006"
+      },
+      {
+        "page_number": 278,
+        "severity": "informational",
+        "category": "footnote_compositor_variant",
+        "message": "Page 278 has inline note callout(s) ['1', '2', '3'] vs. labelled footnote(s) ['1', '2'].",
+        "expected_action": "Confirmed against scan as original compositor apparatus discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "apparatus_parity",
+        "block_id": "p0278-b0006"
+      },
+      {
+        "page_number": 284,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'ā' (U+0101 LATIN SMALL LETTER A WITH MACRON) appears only 1 time(s) in this book, here in 'Abā'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0284-b0006"
+      },
+      {
+        "page_number": 290,
+        "severity": "informational",
+        "category": "footnote_compositor_variant",
+        "message": "Page 290 has inline note callout(s) ['1', '2'] vs. labelled footnote(s) ['1'].",
+        "expected_action": "Confirmed against scan as original compositor apparatus discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "apparatus_parity",
+        "block_id": "p0290-b0004"
+      }
+    ],
+    "taxonomy": {
+      "version": "taxonomy-v1",
+      "tier": {
+        "code": "machine_checked",
+        "label": "Machine-Checked",
+        "contract": "100/100 rubric score and zero open validator hotspots across structure, apparatus, table arithmetic, and orthography; flagged anomalies resolved or confirmed on scan crops."
+      },
+      "provenance_tags": [
+        {
+          "id": "reader:gemini-3.8-flash",
+          "axis": "provenance",
+          "label": "Read: Gemini 3.8 Flash",
+          "detail": "Models: gemini-3.8-flash (296/296 pp.) · reader_profile=english_prose"
+        },
+        {
+          "id": "source:jp2_originals",
+          "axis": "provenance",
+          "label": "Source: Camera JP2 Originals",
+          "detail": "sources/commentary-of-father-monserrate-1922.originals.pdf"
+        },
+        {
+          "id": "audit:scan_triage",
+          "axis": "provenance",
+          "label": "Scan-Triaged: 8 fixes · 23 pp. checked",
+          "detail": "8 anchored emendation(s) applied; 23 machine re-read / scan-check page(s) in proof_ledger.json"
+        },
+        {
+          "id": "human:0pct",
+          "axis": "provenance",
+          "label": "Human Proofed: 0% (Machine + Scan-Crop Only)",
+          "detail": "0 of 296 extracted pages signed off by a human reviewer"
+        },
+        {
+          "id": "tables:structured",
+          "axis": "provenance",
+          "label": "Tables: 1 Structured (No Printed Totals)",
+          "detail": "1 structured table(s) extracted; none carry printed summation rows"
+        }
+      ],
+      "diplomatic_and_script_tags": [
+        {
+          "id": "method:diplomatic",
+          "axis": "diplomatic",
+          "label": "Diplomatic Orthography",
+          "detail": "Preserves printed historical spelling, ligatures, and scan-confirmed compositor variants"
+        },
+        {
+          "id": "script:latin",
+          "axis": "diplomatic",
+          "label": "Script: Latin",
+          "detail": "Declared script: Latin"
+        },
+        {
+          "id": "script:diacritics",
+          "axis": "diplomatic",
+          "label": "IAST / Diacritics",
+          "detail": "Contains accented Romanization and scholarly transliteration diacritics"
+        },
+        {
+          "id": "apparatus:critical",
+          "axis": "diplomatic",
+          "label": "Critical Apparatus",
+          "detail": "Linked apparatus with 418 footnotes and 98 margin/shoulder notes"
+        }
+      ],
+      "archival_tags": {
+        "period_covered": "1580–1582 (Mughal Empire, Akbar)",
+        "regions": [
+          "India",
+          "Mughal Empire",
+          "Gujarat",
+          "Malwa",
+          "Delhi",
+          "Punjab",
+          "Kabul"
+        ],
+        "subjects": [
+          "Mughal history",
+          "Jesuit missions",
+          "Akbar",
+          "Travelogue"
+        ],
+        "artifacts": [
+          "1 Statistical Tables",
+          "418 Footnotes",
+          "Linked Index"
+        ]
+      }
+    }
+  }
+}
