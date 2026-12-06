@@ -1,0 +1,2454 @@
+{
+  "version": "proof-ledger-v3",
+  "book_id": "ancient-india-aiyangar-1911",
+  "pages": {
+    "65": {
+      "page_number": 65,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "c711f657546ed6a13c19d213e8a9077d6849d0e55e083a683dea0180fb82676f",
+      "page_text_sha256": "1f56efcee751f77ba296b290cc29c317453fc6a921c32e5e6644e58d558702e1",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "verified_at": "2026-12-04T06:58:24.447649+00:00",
+      "evidence": {
+        "kind": "verify_hotspots",
+        "verify_id": "hotspots-g38f-v1",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "09e123c6a37aaa34bceef199af052fe6f0dd5495e7afe2dcbbfa16caa93602d3",
+        "reread_block_ids": [
+          "p0065-b0004"
+        ],
+        "confirmed_block_ids": [
+          "p0065-b0004"
+        ],
+        "verdicts": [
+          "confirmed_original_compositor_ink"
+        ]
+      },
+      "additional_evidence": [
+        {
+          "kind": "scan_check",
+          "verify_id": "scan-check-2026-12-04-audit",
+          "base_run_id": "g4h-batch-v1",
+          "verifications_sha256": "95f611d70d70d9ee306dde00dcfff75df6bfa62405d825aafd0d6ecefab3eea6",
+          "reread_block_ids": [
+            "p0065-b0004"
+          ],
+          "confirmed_block_ids": [
+            "p0065-b0004"
+          ],
+          "verdicts": [
+            "printed_as_read"
+          ],
+          "confirmed_categories_by_block": {
+            "p0065-b0004": [
+              "orthographic_diacritic_drift"
+            ]
+          }
+        }
+      ]
+    },
+    "69": {
+      "page_number": 69,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "53822969b7f38bb9d785abd0ca719f5b055e09d1e449d98a2eeff4ffc3e716b9",
+      "page_text_sha256": "b445a37892390d63151f36c2c12ebf8e27e01ca35fe4842551b526b03b76e6ad",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "verified_at": "2026-12-04T06:58:24.447649+00:00",
+      "evidence": {
+        "kind": "verify_hotspots",
+        "verify_id": "hotspots-g38f-v1",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "09e123c6a37aaa34bceef199af052fe6f0dd5495e7afe2dcbbfa16caa93602d3",
+        "reread_block_ids": [
+          "p0069-b0003"
+        ],
+        "confirmed_block_ids": [
+          "p0069-b0003"
+        ],
+        "verdicts": [
+          "confirmed_original_compositor_ink"
+        ]
+      }
+    },
+    "84": {
+      "page_number": 84,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "7568df50c59dacc6376b59c143628556873286e49730527bcde7776af3f38710",
+      "page_text_sha256": "cd3e6e5155c76d43e71bb8970b7bed907e2f1b1f48b295430f2882ed03c5a782",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "verified_at": "2026-12-04T06:58:24.447649+00:00",
+      "evidence": {
+        "kind": "verify_hotspots",
+        "verify_id": "hotspots-g38f-v1",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "09e123c6a37aaa34bceef199af052fe6f0dd5495e7afe2dcbbfa16caa93602d3",
+        "reread_block_ids": [
+          "p0084-b0006"
+        ],
+        "confirmed_block_ids": [
+          "p0084-b0006"
+        ],
+        "verdicts": [
+          "confirmed_original_compositor_ink"
+        ]
+      }
+    },
+    "97": {
+      "page_number": 97,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "36722a680f02d0bebe7c36408d51e09bc8ea6d8bcf32e109ea884a55c2836c37",
+      "page_text_sha256": "d1b9efd237888002bccc10e300a1f83307e6117ecb70bc462c5fc85789aece27",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "verified_at": "2026-12-04T06:58:24.447649+00:00",
+      "evidence": {
+        "kind": "verify_hotspots",
+        "verify_id": "hotspots-g38f-v1",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "09e123c6a37aaa34bceef199af052fe6f0dd5495e7afe2dcbbfa16caa93602d3",
+        "reread_block_ids": [
+          "p0097-b0003"
+        ],
+        "confirmed_block_ids": [
+          "p0097-b0003"
+        ],
+        "verdicts": [
+          "confirmed_original_compositor_ink"
+        ]
+      }
+    },
+    "170": {
+      "page_number": 170,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "8befeaf9f1e173b6d3f41b069b9907771215c044209292d7eeb38f176a246a01",
+      "page_text_sha256": "f602dffc81e72f863100c1d786e649debd15945fc82544e8a8a77812b3fc2d9d",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "verified_at": "2026-12-04T06:58:24.447649+00:00",
+      "evidence": {
+        "kind": "verify_hotspots",
+        "verify_id": "hotspots-g38f-v1",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "09e123c6a37aaa34bceef199af052fe6f0dd5495e7afe2dcbbfa16caa93602d3",
+        "reread_block_ids": [
+          "apparatus"
+        ],
+        "confirmed_block_ids": [],
+        "verdicts": [
+          "inspected_apparatus"
+        ]
+      }
+    },
+    "180": {
+      "page_number": 180,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "78ea9168b7aae6b3917af442ee729e75de0045e7b4ea06006e6c5ca3fc1012e5",
+      "page_text_sha256": "0d787984aed53a5ff3b3714e6f38062b269c932eb594c93c61835a9173ed2a62",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "verified_at": "2026-12-04T06:58:24.447649+00:00",
+      "evidence": {
+        "kind": "verify_hotspots",
+        "verify_id": "hotspots-g38f-v1",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "09e123c6a37aaa34bceef199af052fe6f0dd5495e7afe2dcbbfa16caa93602d3",
+        "reread_block_ids": [
+          "p0180-b0003"
+        ],
+        "confirmed_block_ids": [
+          "p0180-b0003"
+        ],
+        "verdicts": [
+          "confirmed_original_compositor_ink"
+        ]
+      },
+      "additional_evidence": [
+        {
+          "kind": "scan_check",
+          "verify_id": "scan-check-2026-12-04-audit",
+          "base_run_id": "g4h-batch-v1",
+          "verifications_sha256": "95f611d70d70d9ee306dde00dcfff75df6bfa62405d825aafd0d6ecefab3eea6",
+          "reread_block_ids": [
+            "p0180-b0003"
+          ],
+          "confirmed_block_ids": [
+            "p0180-b0003"
+          ],
+          "verdicts": [
+            "printed_as_read"
+          ],
+          "confirmed_categories_by_block": {
+            "p0180-b0003": [
+              "orthographic_diacritic_drift"
+            ]
+          }
+        }
+      ]
+    },
+    "182": {
+      "page_number": 182,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "f70b277f28776a360f8367df0f39fc23f6554e0303a36697950b77d1547de497",
+      "page_text_sha256": "42c34605cd5e477c09b3f491edc97ed9c490b0dd2bba1c9ef5cf8f6c5a25f286",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "verified_at": "2026-12-04T06:58:24.447649+00:00",
+      "evidence": {
+        "kind": "verify_hotspots",
+        "verify_id": "hotspots-g38f-v1",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "09e123c6a37aaa34bceef199af052fe6f0dd5495e7afe2dcbbfa16caa93602d3",
+        "reread_block_ids": [
+          "p0182-b0004"
+        ],
+        "confirmed_block_ids": [
+          "p0182-b0004"
+        ],
+        "verdicts": [
+          "confirmed_original_compositor_ink"
+        ]
+      }
+    },
+    "206": {
+      "page_number": 206,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "ac63cf40ba20f4916c53828225f3829b93ac79115a9d23fd01b794e17acbeba6",
+      "page_text_sha256": "cb200b81b08177e046c3f55a0ca29c2ed1f32b533ad64d0966855db632d4edb1",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "verified_at": "2026-12-04T06:58:24.447649+00:00",
+      "evidence": {
+        "kind": "verify_hotspots",
+        "verify_id": "hotspots-g38f-v1",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "09e123c6a37aaa34bceef199af052fe6f0dd5495e7afe2dcbbfa16caa93602d3",
+        "reread_block_ids": [
+          "p0206-b0003"
+        ],
+        "confirmed_block_ids": [
+          "p0206-b0003"
+        ],
+        "verdicts": [
+          "confirmed_original_compositor_ink"
+        ]
+      }
+    },
+    "215": {
+      "page_number": 215,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "f9e362183f73ef0ad498673fc091bff816093de251c8e74bf0cde6729b2836cd",
+      "page_text_sha256": "fb94ea409dd768de934596ffd6576b59922cd7217f688268bbd30e1f0ec558a9",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "verified_at": "2026-12-04T06:58:24.447649+00:00",
+      "evidence": {
+        "kind": "verify_hotspots",
+        "verify_id": "hotspots-g38f-v1",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "09e123c6a37aaa34bceef199af052fe6f0dd5495e7afe2dcbbfa16caa93602d3",
+        "reread_block_ids": [
+          "apparatus"
+        ],
+        "confirmed_block_ids": [],
+        "verdicts": [
+          "inspected_apparatus"
+        ]
+      }
+    },
+    "239": {
+      "page_number": 239,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "90a7ebfb7c0ba108707c99869519ac28f9447eaf5963f0e989bd93b5a8d38e10",
+      "page_text_sha256": "b5298d408d1763e01f4588c394542d7c5ce56fab3be5dd5660ff6b04845d12ca",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "verified_at": "2026-12-04T06:58:24.447649+00:00",
+      "evidence": {
+        "kind": "verify_hotspots",
+        "verify_id": "hotspots-g38f-v1",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "09e123c6a37aaa34bceef199af052fe6f0dd5495e7afe2dcbbfa16caa93602d3",
+        "reread_block_ids": [
+          "apparatus"
+        ],
+        "confirmed_block_ids": [],
+        "verdicts": [
+          "inspected_apparatus"
+        ]
+      }
+    },
+    "293": {
+      "page_number": 293,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "e6ea1c552ac5fa9ff6fd53a94156a77720caf689482553a01e1cee93e23c876f",
+      "page_text_sha256": "53b806cee9307a966f62689ff90d1eb3da87a8225cdd12e1a3724b056496b045",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "verified_at": "2026-12-04T06:58:24.447649+00:00",
+      "evidence": {
+        "kind": "verify_hotspots",
+        "verify_id": "hotspots-g38f-v1",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "09e123c6a37aaa34bceef199af052fe6f0dd5495e7afe2dcbbfa16caa93602d3",
+        "reread_block_ids": [
+          "p0293-b0005"
+        ],
+        "confirmed_block_ids": [
+          "p0293-b0005"
+        ],
+        "verdicts": [
+          "confirmed_original_compositor_ink"
+        ]
+      }
+    },
+    "306": {
+      "page_number": 306,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "716ac5bfb3ab8122033d770468c96cd89b44ce8aae69d8ee35fbe26d9ba306db",
+      "page_text_sha256": "7ad5918488b21b8c65d326c000e73fe390973987a09fa6ac34721f6ef68d75b8",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "verified_at": "2026-12-04T06:58:24.447649+00:00",
+      "evidence": {
+        "kind": "verify_hotspots",
+        "verify_id": "hotspots-g38f-v1",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "09e123c6a37aaa34bceef199af052fe6f0dd5495e7afe2dcbbfa16caa93602d3",
+        "reread_block_ids": [
+          "p0306-b0003"
+        ],
+        "confirmed_block_ids": [
+          "p0306-b0003"
+        ],
+        "verdicts": [
+          "confirmed_original_compositor_ink"
+        ]
+      },
+      "additional_evidence": [
+        {
+          "kind": "scan_check",
+          "verify_id": "scan-check-2026-12-04-audit",
+          "base_run_id": "g4h-batch-v1",
+          "verifications_sha256": "95f611d70d70d9ee306dde00dcfff75df6bfa62405d825aafd0d6ecefab3eea6",
+          "reread_block_ids": [
+            "p0306-b0003"
+          ],
+          "confirmed_block_ids": [
+            "p0306-b0003"
+          ],
+          "verdicts": [
+            "printed_as_read"
+          ],
+          "confirmed_categories_by_block": {
+            "p0306-b0003": [
+              "orthographic_diacritic_drift"
+            ]
+          }
+        }
+      ]
+    },
+    "364": {
+      "page_number": 364,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "9feb89450e50c7b78c46c91648f1747d52bc36bf57d4f48115f9d0ee3c23a77d",
+      "page_text_sha256": "cbe7c49dcacaae6b372628d3056c4007ccd29e6561fae79325e4f60020274444",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "verified_at": "2026-12-04T06:58:24.447649+00:00",
+      "evidence": {
+        "kind": "verify_hotspots",
+        "verify_id": "hotspots-g38f-v1",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "09e123c6a37aaa34bceef199af052fe6f0dd5495e7afe2dcbbfa16caa93602d3",
+        "reread_block_ids": [
+          "apparatus"
+        ],
+        "confirmed_block_ids": [],
+        "verdicts": [
+          "inspected_apparatus"
+        ]
+      },
+      "additional_evidence": [
+        {
+          "kind": "scan_check",
+          "verify_id": "scan-check-2026-12-04-audit",
+          "base_run_id": "g4h-batch-v1",
+          "verifications_sha256": "95f611d70d70d9ee306dde00dcfff75df6bfa62405d825aafd0d6ecefab3eea6",
+          "reread_block_ids": [
+            "p0364-b0005"
+          ],
+          "confirmed_block_ids": [
+            "p0364-b0005"
+          ],
+          "verdicts": [
+            "printed_as_read"
+          ],
+          "confirmed_categories_by_block": {
+            "p0364-b0005": [
+              "footnote_marker_mismatch"
+            ]
+          }
+        }
+      ]
+    },
+    "382": {
+      "page_number": 382,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "605af0853627fcd2d2850e56db5ac6e93eec7d0534f126eeb5a143b620b16842",
+      "page_text_sha256": "5654ae203d6209162f180fdda87721ea287b707c4112d8741de767554fec2d7c",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "verified_at": "2026-12-04T06:58:24.447649+00:00",
+      "evidence": {
+        "kind": "verify_hotspots",
+        "verify_id": "hotspots-g38f-v1",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "09e123c6a37aaa34bceef199af052fe6f0dd5495e7afe2dcbbfa16caa93602d3",
+        "reread_block_ids": [
+          "apparatus",
+          "p0382-b0006"
+        ],
+        "confirmed_block_ids": [
+          "p0382-b0006"
+        ],
+        "verdicts": [
+          "confirmed_original_compositor_ink",
+          "inspected_apparatus"
+        ]
+      },
+      "additional_evidence": [
+        {
+          "kind": "scan_check",
+          "verify_id": "scan-check-2026-12-04-audit",
+          "base_run_id": "g4h-batch-v1",
+          "verifications_sha256": "95f611d70d70d9ee306dde00dcfff75df6bfa62405d825aafd0d6ecefab3eea6",
+          "reread_block_ids": [
+            "p0382-b0004",
+            "p0382-b0006"
+          ],
+          "confirmed_block_ids": [
+            "p0382-b0004",
+            "p0382-b0006"
+          ],
+          "verdicts": [
+            "printed_as_read"
+          ],
+          "confirmed_categories_by_block": {
+            "p0382-b0004": [
+              "footnote_marker_mismatch"
+            ],
+            "p0382-b0006": [
+              "orthographic_diacritic_drift",
+              "unlabelled_footnote"
+            ]
+          }
+        }
+      ]
+    },
+    "409": {
+      "page_number": 409,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "c4f475376ae530f565ea1132f71f381c26a6d7201e33df147c535606bedc340a",
+      "page_text_sha256": "c0787f722ecaff6fa48b836b430d07b839b16d37ffc1ab6e2e5315c839534222",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "verified_at": "2026-12-04T06:58:24.447649+00:00",
+      "evidence": {
+        "kind": "verify_hotspots",
+        "verify_id": "hotspots-g38f-v1",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "09e123c6a37aaa34bceef199af052fe6f0dd5495e7afe2dcbbfa16caa93602d3",
+        "reread_block_ids": [
+          "p0409-b0003"
+        ],
+        "confirmed_block_ids": [],
+        "verdicts": [
+          "propose_correction"
+        ]
+      }
+    },
+    "445": {
+      "page_number": 445,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "c5c8571ef8bdc377159c343755fe7bbdf749472046ff889f34f1aece649793ea",
+      "page_text_sha256": "3974249ce12166a9783543659bf45a7e05b104b8c1a4d9cd612a3d3555314301",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "verified_at": "2026-12-04T06:58:24.447649+00:00",
+      "evidence": {
+        "kind": "verify_hotspots",
+        "verify_id": "hotspots-g38f-v1",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "09e123c6a37aaa34bceef199af052fe6f0dd5495e7afe2dcbbfa16caa93602d3",
+        "reread_block_ids": [
+          "p0445-b0011"
+        ],
+        "confirmed_block_ids": [
+          "p0445-b0011"
+        ],
+        "verdicts": [
+          "confirmed_original_compositor_ink"
+        ]
+      }
+    },
+    "449": {
+      "page_number": 449,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "f80a82e86a35b98e3c5b30b47acf74698cb4abc3e43dff50999ea60337532b6e",
+      "page_text_sha256": "dbc364fffaa0efe79682a84f49397500fba849a725ab849be413815dc6f7ab49",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "verified_at": "2026-12-04T06:58:24.447649+00:00",
+      "evidence": {
+        "kind": "verify_hotspots",
+        "verify_id": "hotspots-g38f-v1",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "09e123c6a37aaa34bceef199af052fe6f0dd5495e7afe2dcbbfa16caa93602d3",
+        "reread_block_ids": [
+          "p0449-b0033"
+        ],
+        "confirmed_block_ids": [
+          "p0449-b0033"
+        ],
+        "verdicts": [
+          "confirmed_original_compositor_ink"
+        ]
+      }
+    },
+    "450": {
+      "page_number": 450,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "cb8004555d48c2420bdd619c1ff7c191acd7cce8a082ddaf5589f2ea9f45e14f",
+      "page_text_sha256": "3e28d73186519220369fe02adec1af6a379cbba735748073966102b731c41a42",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "verified_at": "2026-12-04T06:58:24.447649+00:00",
+      "evidence": {
+        "kind": "verify_hotspots",
+        "verify_id": "hotspots-g38f-v1",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "09e123c6a37aaa34bceef199af052fe6f0dd5495e7afe2dcbbfa16caa93602d3",
+        "reread_block_ids": [
+          "p0450-b0008",
+          "p0450-b0044"
+        ],
+        "confirmed_block_ids": [
+          "p0450-b0008",
+          "p0450-b0044"
+        ],
+        "verdicts": [
+          "confirmed_original_compositor_ink"
+        ]
+      }
+    },
+    "451": {
+      "page_number": 451,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "0f9d55590d279917bc7799ba96e12240b0b198f13327540a2edd957e7af75ff6",
+      "page_text_sha256": "76df0a431f78496b186ed48fc6b345d1df815f095a19529ccf3652c0cdf04609",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "verified_at": "2026-12-04T06:58:24.447649+00:00",
+      "evidence": {
+        "kind": "verify_hotspots",
+        "verify_id": "hotspots-g38f-v1",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "09e123c6a37aaa34bceef199af052fe6f0dd5495e7afe2dcbbfa16caa93602d3",
+        "reread_block_ids": [
+          "p0451-b0027"
+        ],
+        "confirmed_block_ids": [
+          "p0451-b0027"
+        ],
+        "verdicts": [
+          "confirmed_original_compositor_ink"
+        ]
+      }
+    },
+    "455": {
+      "page_number": 455,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "7af902fef3457f7a6f7098773633cef3143fc57cd8fb18d3d5425c1301e120d6",
+      "page_text_sha256": "76c55e666d4c4d92cc984d0374feefe6a37215ac6bae1441e155bd21065e1ae3",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "verified_at": "2026-12-04T06:58:24.447649+00:00",
+      "evidence": {
+        "kind": "verify_hotspots",
+        "verify_id": "hotspots-g38f-v1",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "09e123c6a37aaa34bceef199af052fe6f0dd5495e7afe2dcbbfa16caa93602d3",
+        "reread_block_ids": [
+          "p0455-b0033",
+          "p0455-b0037"
+        ],
+        "confirmed_block_ids": [
+          "p0455-b0033",
+          "p0455-b0037"
+        ],
+        "verdicts": [
+          "confirmed_original_compositor_ink"
+        ]
+      }
+    },
+    "458": {
+      "page_number": 458,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "e7c4ba6150641e8c2969605d507dc476f308011d1742a9e8813e007f6d68d6b7",
+      "page_text_sha256": "60e554316b035f2694854668fe042d9351e5675c12b96bdc6724e28eebc2c4a3",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "verified_at": "2026-12-04T06:58:24.447649+00:00",
+      "evidence": {
+        "kind": "verify_hotspots",
+        "verify_id": "hotspots-g38f-v1",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "09e123c6a37aaa34bceef199af052fe6f0dd5495e7afe2dcbbfa16caa93602d3",
+        "reread_block_ids": [
+          "p0458-b0019",
+          "p0458-b0039",
+          "p0458-b0048"
+        ],
+        "confirmed_block_ids": [
+          "p0458-b0019",
+          "p0458-b0039",
+          "p0458-b0048"
+        ],
+        "verdicts": [
+          "confirmed_original_compositor_ink"
+        ]
+      }
+    },
+    "460": {
+      "page_number": 460,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "76aba2b6bce6953494c163ec0775b541da9619930e6fd694bc3d5737be81649a",
+      "page_text_sha256": "d94832bfff45e57a48e7083f1511f08e79c4b9421eb234cb4a5f983d9c9086a9",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "verified_at": "2026-12-04T06:58:24.447649+00:00",
+      "evidence": {
+        "kind": "verify_hotspots",
+        "verify_id": "hotspots-g38f-v1",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "09e123c6a37aaa34bceef199af052fe6f0dd5495e7afe2dcbbfa16caa93602d3",
+        "reread_block_ids": [
+          "p0460-b0041",
+          "p0460-b0044",
+          "p0460-b0049"
+        ],
+        "confirmed_block_ids": [
+          "p0460-b0041",
+          "p0460-b0049"
+        ],
+        "verdicts": [
+          "confirmed_original_compositor_ink",
+          "propose_correction"
+        ]
+      }
+    },
+    "463": {
+      "page_number": 463,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "511337a8c73bfa5537c942c51ee4213de0bcda56be6ea4c4565cf0f905b68ebf",
+      "page_text_sha256": "072abe65feab95ca3f3e2cbbd0144cfbf4b59d4bc79c7003e855bb0cf3e6d382",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "verified_at": "2026-12-04T06:58:24.447649+00:00",
+      "evidence": {
+        "kind": "verify_hotspots",
+        "verify_id": "hotspots-g38f-v1",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "09e123c6a37aaa34bceef199af052fe6f0dd5495e7afe2dcbbfa16caa93602d3",
+        "reread_block_ids": [
+          "p0463-b0007",
+          "p0463-b0017",
+          "p0463-b0027"
+        ],
+        "confirmed_block_ids": [
+          "p0463-b0007",
+          "p0463-b0017",
+          "p0463-b0027"
+        ],
+        "verdicts": [
+          "confirmed_original_compositor_ink"
+        ]
+      }
+    },
+    "464": {
+      "page_number": 464,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "b0d3c6b4ffdbb2010ae9a3b29c23e6a2182b20b9a687a4cfad98a50c11d27b9c",
+      "page_text_sha256": "c0341d82e936bce750ac0726009ebd117cfc0a631bca4715560a505a48fb6689",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "verified_at": "2026-12-04T06:58:24.447649+00:00",
+      "evidence": {
+        "kind": "verify_hotspots",
+        "verify_id": "hotspots-g38f-v1",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "09e123c6a37aaa34bceef199af052fe6f0dd5495e7afe2dcbbfa16caa93602d3",
+        "reread_block_ids": [
+          "p0464-b0020",
+          "p0464-b0035",
+          "p0464-b0037"
+        ],
+        "confirmed_block_ids": [
+          "p0464-b0020",
+          "p0464-b0035",
+          "p0464-b0037"
+        ],
+        "verdicts": [
+          "confirmed_original_compositor_ink"
+        ]
+      }
+    },
+    "465": {
+      "page_number": 465,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "ec391fd5506b1254909492305308d556f4d2fa3716f5a7e4ee5cf0817c55f0bb",
+      "page_text_sha256": "08f53339681a56644a203d2be5410863b5c93c94947ede6684b45f1e515767e5",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "verified_at": "2026-12-04T06:58:24.447649+00:00",
+      "evidence": {
+        "kind": "verify_hotspots",
+        "verify_id": "hotspots-g38f-v1",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "09e123c6a37aaa34bceef199af052fe6f0dd5495e7afe2dcbbfa16caa93602d3",
+        "reread_block_ids": [
+          "p0465-b0042"
+        ],
+        "confirmed_block_ids": [
+          "p0465-b0042"
+        ],
+        "verdicts": [
+          "confirmed_original_compositor_ink"
+        ]
+      }
+    },
+    "466": {
+      "page_number": 466,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "a50adfe9aeff914f4c1c135478367b9c416d859937e523313bebb7ffffe2f4b1",
+      "page_text_sha256": "70b415b46d8b21d47a290f18243ed2462f53c731bfcb64533d770d42c94ed8dc",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "verified_at": "2026-12-04T06:58:24.447649+00:00",
+      "evidence": {
+        "kind": "verify_hotspots",
+        "verify_id": "hotspots-g38f-v1",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "09e123c6a37aaa34bceef199af052fe6f0dd5495e7afe2dcbbfa16caa93602d3",
+        "reread_block_ids": [
+          "p0466-b0006",
+          "p0466-b0024",
+          "p0466-b0025"
+        ],
+        "confirmed_block_ids": [
+          "p0466-b0006",
+          "p0466-b0024",
+          "p0466-b0025"
+        ],
+        "verdicts": [
+          "confirmed_original_compositor_ink"
+        ]
+      }
+    },
+    "469": {
+      "page_number": 469,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "e197c4d0759c165b7ad3871aa00ec3dd88d82a75edae396481e5303ecb4589c6",
+      "page_text_sha256": "62df9e78ec0a3ad84f1a5108342fbffc6fa6b9191d7236625358d4f82732be1d",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "verified_at": "2026-12-04T06:58:24.447649+00:00",
+      "evidence": {
+        "kind": "verify_hotspots",
+        "verify_id": "hotspots-g38f-v1",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "09e123c6a37aaa34bceef199af052fe6f0dd5495e7afe2dcbbfa16caa93602d3",
+        "reread_block_ids": [
+          "p0469-b0018"
+        ],
+        "confirmed_block_ids": [
+          "p0469-b0018"
+        ],
+        "verdicts": [
+          "confirmed_original_compositor_ink"
+        ]
+      }
+    },
+    "471": {
+      "page_number": 471,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "0b442d06e7ed059682792527c8556e7dd3fcf4d8266a135efc440e57d3fee93d",
+      "page_text_sha256": "87a16fb4bd0f72de65a4fc7dfd6bc795e817f577d01186a7bfeaa5233949dce8",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "verified_at": "2026-12-04T06:58:24.447649+00:00",
+      "evidence": {
+        "kind": "verify_hotspots",
+        "verify_id": "hotspots-g38f-v1",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "09e123c6a37aaa34bceef199af052fe6f0dd5495e7afe2dcbbfa16caa93602d3",
+        "reread_block_ids": [
+          "p0471-b0003",
+          "p0471-b0035",
+          "p0471-b0041"
+        ],
+        "confirmed_block_ids": [
+          "p0471-b0003",
+          "p0471-b0035",
+          "p0471-b0041"
+        ],
+        "verdicts": [
+          "confirmed_original_compositor_ink"
+        ]
+      }
+    },
+    "473": {
+      "page_number": 473,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "19131c63cd06deb507f2305fda2da72a1c5585a7385f3a744df42faad47edecc",
+      "page_text_sha256": "709f58c9817e534c4ae4f448bc69bdd58d3a013ef5229638f48d246f05e96897",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "verified_at": "2026-12-04T06:58:24.447649+00:00",
+      "evidence": {
+        "kind": "verify_hotspots",
+        "verify_id": "hotspots-g38f-v1",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "09e123c6a37aaa34bceef199af052fe6f0dd5495e7afe2dcbbfa16caa93602d3",
+        "reread_block_ids": [
+          "p0473-b0029"
+        ],
+        "confirmed_block_ids": [
+          "p0473-b0029"
+        ],
+        "verdicts": [
+          "confirmed_original_compositor_ink"
+        ]
+      }
+    },
+    "475": {
+      "page_number": 475,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "56d4005d504454c9b69285451b5081047e0587fa006832e8aa0f3d2f0ba560bc",
+      "page_text_sha256": "8d87d9e6bf6c36393cfcd6f7a1b8387cbba77c331fdde261c9d87f60d3c6b104",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "verified_at": "2026-12-04T06:58:24.447649+00:00",
+      "evidence": {
+        "kind": "verify_hotspots",
+        "verify_id": "hotspots-g38f-v1",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "09e123c6a37aaa34bceef199af052fe6f0dd5495e7afe2dcbbfa16caa93602d3",
+        "reread_block_ids": [
+          "p0475-b0012",
+          "p0475-b0059"
+        ],
+        "confirmed_block_ids": [
+          "p0475-b0012",
+          "p0475-b0059"
+        ],
+        "verdicts": [
+          "confirmed_original_compositor_ink"
+        ]
+      }
+    },
+    "476": {
+      "page_number": 476,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "93877c80d5046a7227d9c15a169207a128554719c7e3f2cea42907fc57825b7b",
+      "page_text_sha256": "d39f81c3dae6f5555e1601308c3af251c94f2f5ee08ce0fc90cf6e8ff2df7d8f",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "verified_at": "2026-12-04T06:58:24.447649+00:00",
+      "evidence": {
+        "kind": "verify_hotspots",
+        "verify_id": "hotspots-g38f-v1",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "09e123c6a37aaa34bceef199af052fe6f0dd5495e7afe2dcbbfa16caa93602d3",
+        "reread_block_ids": [
+          "p0476-b0003"
+        ],
+        "confirmed_block_ids": [
+          "p0476-b0003"
+        ],
+        "verdicts": [
+          "confirmed_original_compositor_ink"
+        ]
+      }
+    },
+    "18": {
+      "page_number": 18,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "ecb59c7cce21583259da92e95c3a9af5e24dbe54314c203987f5be30145a7402",
+      "page_text_sha256": "7f1b30185172433c02e9618130a6231f945972538e2741812283f5b0ca63380c",
+      "reviewer": "scan-check:antigravity-audit",
+      "verified_at": "2026-12-04T05:45:00+00:00",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "scan-check-2026-12-04-audit",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "95f611d70d70d9ee306dde00dcfff75df6bfa62405d825aafd0d6ecefab3eea6",
+        "reread_block_ids": [
+          "p0018-b0004"
+        ],
+        "confirmed_block_ids": [
+          "p0018-b0004"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ],
+        "confirmed_categories_by_block": {
+          "p0018-b0004": [
+            "orthographic_diacritic_drift"
+          ]
+        }
+      }
+    },
+    "28": {
+      "page_number": 28,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "d305d1aa7b61ff986a26951dfac1516777eece0b9091a57a5d50458a461303d0",
+      "page_text_sha256": "8fcb115acdbef2534d90491334b45148030cd3671a8bcad89c1930821cbb5dbd",
+      "reviewer": "scan-check:antigravity-audit",
+      "verified_at": "2026-12-04T05:45:00+00:00",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "scan-check-2026-12-04-audit",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "95f611d70d70d9ee306dde00dcfff75df6bfa62405d825aafd0d6ecefab3eea6",
+        "reread_block_ids": [
+          "p0028-b0005"
+        ],
+        "confirmed_block_ids": [
+          "p0028-b0005"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ],
+        "confirmed_categories_by_block": {
+          "p0028-b0005": [
+            "orthographic_diacritic_drift"
+          ]
+        }
+      }
+    },
+    "55": {
+      "page_number": 55,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "6f99d3575d2e8c06e50ce40bfc78be121fe7108f1480f2e4e82207adad661e68",
+      "page_text_sha256": "d5658e16dd9dc9924e3340a3fc8a94bc48a4f0a1a3445d95f24bc08a735f19a9",
+      "reviewer": "scan-check:antigravity-audit",
+      "verified_at": "2026-12-04T05:45:00+00:00",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "scan-check-2026-12-04-audit",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "95f611d70d70d9ee306dde00dcfff75df6bfa62405d825aafd0d6ecefab3eea6",
+        "reread_block_ids": [
+          "p0055-b0005"
+        ],
+        "confirmed_block_ids": [
+          "p0055-b0005"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ],
+        "confirmed_categories_by_block": {
+          "p0055-b0005": [
+            "orthographic_diacritic_drift"
+          ]
+        }
+      }
+    },
+    "56": {
+      "page_number": 56,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "dac38e237fb7123beb2546e02fcb3ff0cbe2750e9433b4fb38f4bc9390b175ef",
+      "page_text_sha256": "1e1c95fb164621d6a2e22ebddccf1ab4adc918da9176e017a284c8f28fab87ce",
+      "reviewer": "scan-check:antigravity-audit",
+      "verified_at": "2026-12-04T05:45:00+00:00",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "scan-check-2026-12-04-audit",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "95f611d70d70d9ee306dde00dcfff75df6bfa62405d825aafd0d6ecefab3eea6",
+        "reread_block_ids": [
+          "p0056-b0003"
+        ],
+        "confirmed_block_ids": [
+          "p0056-b0003"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ],
+        "confirmed_categories_by_block": {
+          "p0056-b0003": [
+            "orthographic_diacritic_drift"
+          ]
+        }
+      }
+    },
+    "57": {
+      "page_number": 57,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "62604dc28d0ba1b41b479138fcb28c75af74e24e154797f7f00408db1a14bf4c",
+      "page_text_sha256": "cd0e31fa482ef5e11063b7cf76b34a27a95ac5fab92f7268f22653157ea3c753",
+      "reviewer": "scan-check:antigravity-audit",
+      "verified_at": "2026-12-04T05:45:00+00:00",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "scan-check-2026-12-04-audit",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "95f611d70d70d9ee306dde00dcfff75df6bfa62405d825aafd0d6ecefab3eea6",
+        "reread_block_ids": [
+          "p0057-b0003"
+        ],
+        "confirmed_block_ids": [
+          "p0057-b0003"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ],
+        "confirmed_categories_by_block": {
+          "p0057-b0003": [
+            "orthographic_diacritic_drift"
+          ]
+        }
+      }
+    },
+    "80": {
+      "page_number": 80,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "3824f72b31381e69c3b6b9b343f90da67905722896ba0edc6a325b7c7d0003ae",
+      "page_text_sha256": "d2cdeae4d11d1e695042b4fa11c1974e029985eba8e506f7bda2d6c5a03f8ad9",
+      "reviewer": "scan-check:antigravity-audit",
+      "verified_at": "2026-12-04T05:45:00+00:00",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "scan-check-2026-12-04-audit",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "95f611d70d70d9ee306dde00dcfff75df6bfa62405d825aafd0d6ecefab3eea6",
+        "reread_block_ids": [
+          "p0080-b0003"
+        ],
+        "confirmed_block_ids": [
+          "p0080-b0003"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ],
+        "confirmed_categories_by_block": {
+          "p0080-b0003": [
+            "orthographic_diacritic_drift"
+          ]
+        }
+      }
+    },
+    "109": {
+      "page_number": 109,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "2f8672cb8ec72beea504a647f87a6f6ba71a2dd717a3924d8c13e04dbaed628b",
+      "page_text_sha256": "1898329bc4c9f9b8d47591d8e2f3a3b205eddc703fc74b1d7eefbae1f86432ef",
+      "reviewer": "scan-check:antigravity-audit",
+      "verified_at": "2026-12-04T05:45:00+00:00",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "scan-check-2026-12-04-audit",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "95f611d70d70d9ee306dde00dcfff75df6bfa62405d825aafd0d6ecefab3eea6",
+        "reread_block_ids": [
+          "p0109-b0003"
+        ],
+        "confirmed_block_ids": [
+          "p0109-b0003"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ],
+        "confirmed_categories_by_block": {
+          "p0109-b0003": [
+            "suspected_text_omission"
+          ]
+        }
+      }
+    },
+    "115": {
+      "page_number": 115,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "65622d9afd0f216297a55c3e59156fa272161420793145ef04ee456f71fb0e88",
+      "page_text_sha256": "aef6b4538a013bb88cc4ed859616837eed77efbc16daf25fbb7ca4f37a001961",
+      "reviewer": "scan-check:antigravity-audit",
+      "verified_at": "2026-12-04T05:45:00+00:00",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "scan-check-2026-12-04-audit",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "95f611d70d70d9ee306dde00dcfff75df6bfa62405d825aafd0d6ecefab3eea6",
+        "reread_block_ids": [
+          "p0115-b0003"
+        ],
+        "confirmed_block_ids": [
+          "p0115-b0003"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ],
+        "confirmed_categories_by_block": {
+          "p0115-b0003": [
+            "orthographic_diacritic_drift"
+          ]
+        }
+      }
+    },
+    "116": {
+      "page_number": 116,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "c461527c522b6b530d801ab0203bdc15377ca3d5fb84e2aac70bd6e238444268",
+      "page_text_sha256": "021a463d91aee52be8063508c4f3cb27ee220b26772060d08ea29a2deedd3544",
+      "reviewer": "scan-check:antigravity-audit",
+      "verified_at": "2026-12-04T05:45:00+00:00",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "scan-check-2026-12-04-audit",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "95f611d70d70d9ee306dde00dcfff75df6bfa62405d825aafd0d6ecefab3eea6",
+        "reread_block_ids": [
+          "p0116-b0003"
+        ],
+        "confirmed_block_ids": [
+          "p0116-b0003"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ],
+        "confirmed_categories_by_block": {
+          "p0116-b0003": [
+            "orthographic_diacritic_drift"
+          ]
+        }
+      }
+    },
+    "135": {
+      "page_number": 135,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "3945c35c74117a0188531a112cc3f3be19d578a045ae56ad3099c63573585bf3",
+      "page_text_sha256": "1b7b3561895f135cc040bbff95b82fa9c95c91e7aa75fbd5fb86fc630917a227",
+      "reviewer": "scan-check:antigravity-audit",
+      "verified_at": "2026-12-04T05:45:00+00:00",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "scan-check-2026-12-04-audit",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "95f611d70d70d9ee306dde00dcfff75df6bfa62405d825aafd0d6ecefab3eea6",
+        "reread_block_ids": [
+          "p0135-b0003"
+        ],
+        "confirmed_block_ids": [
+          "p0135-b0003"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ],
+        "confirmed_categories_by_block": {
+          "p0135-b0003": [
+            "orthographic_diacritic_drift"
+          ]
+        }
+      }
+    },
+    "142": {
+      "page_number": 142,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "35862ca32521bca672e2634b3bd45df56699c48a5003ea620c00c940949ad944",
+      "page_text_sha256": "a17752dd44387241fee01f513212ce7e00f29111af20ce9aaf8506745f7621f1",
+      "reviewer": "scan-check:antigravity-audit",
+      "verified_at": "2026-12-04T05:45:00+00:00",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "scan-check-2026-12-04-audit",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "95f611d70d70d9ee306dde00dcfff75df6bfa62405d825aafd0d6ecefab3eea6",
+        "reread_block_ids": [
+          "p0142-b0003"
+        ],
+        "confirmed_block_ids": [
+          "p0142-b0003"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ],
+        "confirmed_categories_by_block": {
+          "p0142-b0003": [
+            "orthographic_diacritic_drift"
+          ]
+        }
+      }
+    },
+    "143": {
+      "page_number": 143,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "a052d44d14e246c91047333131548f2fb1e384fc3402fc2a546160b73eb10f35",
+      "page_text_sha256": "d73d13314334b5298adfeba3db452cb8e949fa62a8358d2fa40694bf7df03208",
+      "reviewer": "scan-check:antigravity-audit",
+      "verified_at": "2026-12-04T05:45:00+00:00",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "scan-check-2026-12-04-audit",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "95f611d70d70d9ee306dde00dcfff75df6bfa62405d825aafd0d6ecefab3eea6",
+        "reread_block_ids": [
+          "p0143-b0006"
+        ],
+        "confirmed_block_ids": [
+          "p0143-b0006"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ],
+        "confirmed_categories_by_block": {
+          "p0143-b0006": [
+            "orthographic_diacritic_drift"
+          ]
+        }
+      }
+    },
+    "151": {
+      "page_number": 151,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "87f88e841ff138c3ba41d963c07fda9fe3188a1cae0a8fc03276124c46ae1f30",
+      "page_text_sha256": "8bb9b165ee537feae398791bffeac56df4fedce155cdfa723677b0f718765949",
+      "reviewer": "scan-check:antigravity-audit",
+      "verified_at": "2026-12-04T05:45:00+00:00",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "scan-check-2026-12-04-audit",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "95f611d70d70d9ee306dde00dcfff75df6bfa62405d825aafd0d6ecefab3eea6",
+        "reread_block_ids": [
+          "p0151-b0003",
+          "p0151-b0005"
+        ],
+        "confirmed_block_ids": [
+          "p0151-b0003",
+          "p0151-b0005"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ],
+        "confirmed_categories_by_block": {
+          "p0151-b0003": [
+            "orthographic_diacritic_drift"
+          ],
+          "p0151-b0005": [
+            "orthographic_diacritic_drift"
+          ]
+        }
+      }
+    },
+    "153": {
+      "page_number": 153,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "101565dd8c2429a9fec8c13219530829d64384473dccfadf899bd9c77cc98ee4",
+      "page_text_sha256": "cbded82e151aa45c83abdc788af27eb91b036db6ced60b9dd44bcb5177a096b2",
+      "reviewer": "scan-check:antigravity-audit",
+      "verified_at": "2026-12-04T05:45:00+00:00",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "scan-check-2026-12-04-audit",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "95f611d70d70d9ee306dde00dcfff75df6bfa62405d825aafd0d6ecefab3eea6",
+        "reread_block_ids": [
+          "p0153-b0004",
+          "p0153-b0005"
+        ],
+        "confirmed_block_ids": [
+          "p0153-b0004",
+          "p0153-b0005"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ],
+        "confirmed_categories_by_block": {
+          "p0153-b0004": [
+            "orthographic_diacritic_drift"
+          ],
+          "p0153-b0005": [
+            "orthographic_diacritic_drift"
+          ]
+        }
+      }
+    },
+    "156": {
+      "page_number": 156,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "64f5b5c2a96cc0f324f87b02f640feeb92634b6e8f4175dc5f9e586740476061",
+      "page_text_sha256": "148906e2792c7a35f173f6ce50af77712a7da6403508f913f2b13f413ceefb19",
+      "reviewer": "scan-check:antigravity-audit",
+      "verified_at": "2026-12-04T05:45:00+00:00",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "scan-check-2026-12-04-audit",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "95f611d70d70d9ee306dde00dcfff75df6bfa62405d825aafd0d6ecefab3eea6",
+        "reread_block_ids": [
+          "p0156-b0003"
+        ],
+        "confirmed_block_ids": [
+          "p0156-b0003"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ],
+        "confirmed_categories_by_block": {
+          "p0156-b0003": [
+            "orthographic_diacritic_drift"
+          ]
+        }
+      }
+    },
+    "175": {
+      "page_number": 175,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "51701a80c63c55f2f9dd196ca63d6da6abfe583582f4617d9da0dfc90c88fbf2",
+      "page_text_sha256": "722fe3e9155c7eb13e1cb6d14dbae8bf267cd30de155de9e571b64c0b161ea3f",
+      "reviewer": "scan-check:antigravity-audit",
+      "verified_at": "2026-12-04T05:45:00+00:00",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "scan-check-2026-12-04-audit",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "95f611d70d70d9ee306dde00dcfff75df6bfa62405d825aafd0d6ecefab3eea6",
+        "reread_block_ids": [
+          "p0175-b0003"
+        ],
+        "confirmed_block_ids": [
+          "p0175-b0003"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ],
+        "confirmed_categories_by_block": {
+          "p0175-b0003": [
+            "orthographic_diacritic_drift"
+          ]
+        }
+      }
+    },
+    "179": {
+      "page_number": 179,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "eab76551cf73b119485bce559b7c7eeaedd99c68a86c707de2d164711af54c95",
+      "page_text_sha256": "f8058a29db2dc5714f643881338c5469474de7cb7b004294dab8a722a26f0dc7",
+      "reviewer": "scan-check:antigravity-audit",
+      "verified_at": "2026-12-04T05:45:00+00:00",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "scan-check-2026-12-04-audit",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "95f611d70d70d9ee306dde00dcfff75df6bfa62405d825aafd0d6ecefab3eea6",
+        "reread_block_ids": [
+          "p0179-b0004"
+        ],
+        "confirmed_block_ids": [
+          "p0179-b0004"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ],
+        "confirmed_categories_by_block": {
+          "p0179-b0004": [
+            "orthographic_diacritic_drift"
+          ]
+        }
+      }
+    },
+    "200": {
+      "page_number": 200,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "38ef39df0ff436aedd14610197a9b69c2ee70cdafe3fc98b33d2bfc0de82aa15",
+      "page_text_sha256": "b5ceafe19ab29350a27fece5fc68d2abf26feea81aeb3d7250774c3fe0a0f2e3",
+      "reviewer": "scan-check:antigravity-audit",
+      "verified_at": "2026-12-04T05:45:00+00:00",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "scan-check-2026-12-04-audit",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "95f611d70d70d9ee306dde00dcfff75df6bfa62405d825aafd0d6ecefab3eea6",
+        "reread_block_ids": [
+          "p0200-b0004"
+        ],
+        "confirmed_block_ids": [
+          "p0200-b0004"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ],
+        "confirmed_categories_by_block": {
+          "p0200-b0004": [
+            "orthographic_diacritic_drift"
+          ]
+        }
+      }
+    },
+    "212": {
+      "page_number": 212,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "b794f037b6e7c70a4eb1079159cfd6b8056c9dd29ac746371450f36b68937601",
+      "page_text_sha256": "f536bde8b7317190db9b6f5fe021d7140b829ee9774f4f6b35ac5eded0933d81",
+      "reviewer": "scan-check:antigravity-audit",
+      "verified_at": "2026-12-04T05:45:00+00:00",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "scan-check-2026-12-04-audit",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "95f611d70d70d9ee306dde00dcfff75df6bfa62405d825aafd0d6ecefab3eea6",
+        "reread_block_ids": [
+          "p0212-b0005"
+        ],
+        "confirmed_block_ids": [
+          "p0212-b0005"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ],
+        "confirmed_categories_by_block": {
+          "p0212-b0005": [
+            "orthographic_diacritic_drift"
+          ]
+        }
+      }
+    },
+    "240": {
+      "page_number": 240,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "e2efb5fe66c157c2909e44bda661fd4b9befe20a09e520fb741100a52915af81",
+      "page_text_sha256": "9a2cd0c2567a36624cb6b52c599d720511afab043969cff989c8481977b1f487",
+      "reviewer": "scan-check:antigravity-audit",
+      "verified_at": "2026-12-04T05:45:00+00:00",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "scan-check-2026-12-04-audit",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "95f611d70d70d9ee306dde00dcfff75df6bfa62405d825aafd0d6ecefab3eea6",
+        "reread_block_ids": [
+          "p0240-b0003"
+        ],
+        "confirmed_block_ids": [
+          "p0240-b0003"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ],
+        "confirmed_categories_by_block": {
+          "p0240-b0003": [
+            "orthographic_diacritic_drift"
+          ]
+        }
+      }
+    },
+    "243": {
+      "page_number": 243,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "3bf6508cb5aa1f92c21a775964e9f8e0598f4f7dcc5855a1ba727485ba6be114",
+      "page_text_sha256": "e03939b26b24eecde55cc23f491500f494bd59c1a896ba8a6c9b3f1a687407d9",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "verified_at": "2026-12-04T06:58:24.447649+00:00",
+      "evidence": {
+        "kind": "verify_hotspots",
+        "verify_id": "hotspots-g38f-v1",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "09e123c6a37aaa34bceef199af052fe6f0dd5495e7afe2dcbbfa16caa93602d3",
+        "reread_block_ids": [
+          "p0243-b0005"
+        ],
+        "confirmed_block_ids": [
+          "p0243-b0005"
+        ],
+        "verdicts": [
+          "confirmed_original_compositor_ink"
+        ]
+      },
+      "additional_evidence": [
+        {
+          "kind": "scan_check",
+          "verify_id": "scan-check-2026-12-04-audit",
+          "base_run_id": "g4h-batch-v1",
+          "verifications_sha256": "95f611d70d70d9ee306dde00dcfff75df6bfa62405d825aafd0d6ecefab3eea6",
+          "reread_block_ids": [
+            "p0243-b0005"
+          ],
+          "confirmed_block_ids": [
+            "p0243-b0005"
+          ],
+          "verdicts": [
+            "printed_as_read"
+          ],
+          "confirmed_categories_by_block": {
+            "p0243-b0005": [
+              "orthographic_diacritic_drift"
+            ]
+          }
+        }
+      ]
+    },
+    "256": {
+      "page_number": 256,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "c7a70495a0e9f280519ea1f9588b1672d9803ededfd45ac3c76b3261058f58e5",
+      "page_text_sha256": "72699ab96248a5a2f43fa8ab8b07c167cb5ad40cc8594bdf75cabc3318572a9d",
+      "reviewer": "scan-check:antigravity-audit",
+      "verified_at": "2026-12-04T05:45:00+00:00",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "scan-check-2026-12-04-audit",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "95f611d70d70d9ee306dde00dcfff75df6bfa62405d825aafd0d6ecefab3eea6",
+        "reread_block_ids": [
+          "p0256-b0003"
+        ],
+        "confirmed_block_ids": [
+          "p0256-b0003"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ],
+        "confirmed_categories_by_block": {
+          "p0256-b0003": [
+            "orthographic_diacritic_drift"
+          ]
+        }
+      }
+    },
+    "274": {
+      "page_number": 274,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "5113410cce5dfb1058db8ec04c46a430cc01e4dc3ba9db9d77dfd63b9326890f",
+      "page_text_sha256": "c7e8a028d3ece659caa5ee4c313b3eed2c8e86ef2bc60e50bd59002d7246bf7b",
+      "reviewer": "scan-check:antigravity-audit",
+      "verified_at": "2026-12-04T05:45:00+00:00",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "scan-check-2026-12-04-audit",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "95f611d70d70d9ee306dde00dcfff75df6bfa62405d825aafd0d6ecefab3eea6",
+        "reread_block_ids": [
+          "p0274-b0003",
+          "p0274-b0004"
+        ],
+        "confirmed_block_ids": [
+          "p0274-b0003",
+          "p0274-b0004"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ],
+        "confirmed_categories_by_block": {
+          "p0274-b0003": [
+            "orthographic_diacritic_drift"
+          ],
+          "p0274-b0004": [
+            "orthographic_diacritic_drift"
+          ]
+        }
+      }
+    },
+    "279": {
+      "page_number": 279,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "bf1fce42c17b0e75d6a37edbac5e7b650f5683119977377db018f69cddae6959",
+      "page_text_sha256": "5074baabe7c493d8e13d97b4eaebf9658d1cd3d646b5d5a590535eab3e36f02f",
+      "reviewer": "scan-check:antigravity-audit",
+      "verified_at": "2026-12-04T05:45:00+00:00",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "scan-check-2026-12-04-audit",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "95f611d70d70d9ee306dde00dcfff75df6bfa62405d825aafd0d6ecefab3eea6",
+        "reread_block_ids": [
+          "p0279-b0003"
+        ],
+        "confirmed_block_ids": [
+          "p0279-b0003"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ],
+        "confirmed_categories_by_block": {
+          "p0279-b0003": [
+            "orthographic_diacritic_drift"
+          ]
+        }
+      }
+    },
+    "281": {
+      "page_number": 281,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "977cdc0fb3e244140bf5153aad2c683ca907368a965f0054c54c042e36f0a8c6",
+      "page_text_sha256": "8aa88b375d5ee475fb34916ca2e56dae3f5fcbff6b143cd4cc5867e2005f8ddf",
+      "reviewer": "scan-check:antigravity-audit",
+      "verified_at": "2026-12-04T05:45:00+00:00",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "scan-check-2026-12-04-audit",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "95f611d70d70d9ee306dde00dcfff75df6bfa62405d825aafd0d6ecefab3eea6",
+        "reread_block_ids": [
+          "p0281-b0005"
+        ],
+        "confirmed_block_ids": [
+          "p0281-b0005"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ],
+        "confirmed_categories_by_block": {
+          "p0281-b0005": [
+            "orthographic_diacritic_drift"
+          ]
+        }
+      }
+    },
+    "282": {
+      "page_number": 282,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "9725ce6cbd7641575295f88901d27d26e5e022617f189f17625cb1c0aba713cf",
+      "page_text_sha256": "addb68dfc5b82d1a311d4704e6f22b684bb24ae2c08fcc98321db0d764e2666f",
+      "reviewer": "scan-check:antigravity-audit",
+      "verified_at": "2026-12-04T05:45:00+00:00",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "scan-check-2026-12-04-audit",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "95f611d70d70d9ee306dde00dcfff75df6bfa62405d825aafd0d6ecefab3eea6",
+        "reread_block_ids": [
+          "p0282-b0005"
+        ],
+        "confirmed_block_ids": [
+          "p0282-b0005"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ],
+        "confirmed_categories_by_block": {
+          "p0282-b0005": [
+            "orthographic_diacritic_drift"
+          ]
+        }
+      }
+    },
+    "285": {
+      "page_number": 285,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "7154eb6d942ddf3b4696a02621aba55666420cedbaa359d8078cef3801d5bac7",
+      "page_text_sha256": "8d0e419475936d7a23ea5f6c5166a7227975f236febea56a8b0a9ceab6e594cd",
+      "reviewer": "scan-check:antigravity-audit",
+      "verified_at": "2026-12-04T05:45:00+00:00",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "scan-check-2026-12-04-audit",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "95f611d70d70d9ee306dde00dcfff75df6bfa62405d825aafd0d6ecefab3eea6",
+        "reread_block_ids": [
+          "p0285-b0004"
+        ],
+        "confirmed_block_ids": [
+          "p0285-b0004"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ],
+        "confirmed_categories_by_block": {
+          "p0285-b0004": [
+            "orthographic_diacritic_drift"
+          ]
+        }
+      }
+    },
+    "299": {
+      "page_number": 299,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "987b1807c4c476a93b51c0d7c694b5a3914a8f00bb2f0683880020042632fc97",
+      "page_text_sha256": "1827286db4490db3479996d3d13561364a4594893c53242d45393646729c2ee5",
+      "reviewer": "scan-check:antigravity-audit",
+      "verified_at": "2026-12-04T05:45:00+00:00",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "scan-check-2026-12-04-audit",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "95f611d70d70d9ee306dde00dcfff75df6bfa62405d825aafd0d6ecefab3eea6",
+        "reread_block_ids": [
+          "p0299-b0004"
+        ],
+        "confirmed_block_ids": [
+          "p0299-b0004"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ],
+        "confirmed_categories_by_block": {
+          "p0299-b0004": [
+            "orthographic_diacritic_drift"
+          ]
+        }
+      }
+    },
+    "304": {
+      "page_number": 304,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "6266c7e17cd10d67e2a25e86d91f77a8eb8e61f4902b9505dd8f188dc506b137",
+      "page_text_sha256": "bf08b0ab4645ce64b44f3e2ec6bcfd931ddba741f83c082adb5c6ac221206dbb",
+      "reviewer": "scan-check:antigravity-audit",
+      "verified_at": "2026-12-04T05:45:00+00:00",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "scan-check-2026-12-04-audit",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "95f611d70d70d9ee306dde00dcfff75df6bfa62405d825aafd0d6ecefab3eea6",
+        "reread_block_ids": [
+          "p0304-b0004"
+        ],
+        "confirmed_block_ids": [
+          "p0304-b0004"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ],
+        "confirmed_categories_by_block": {
+          "p0304-b0004": [
+            "orthographic_diacritic_drift"
+          ]
+        }
+      }
+    },
+    "310": {
+      "page_number": 310,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "0e42f554fa2d438f87d2682189f2804375808f34600522dba5b21fca47556b6e",
+      "page_text_sha256": "f1c38f65d8fab39c491877dc9cb084d79b19d2b264d3e73ea864c731b1384451",
+      "reviewer": "scan-check:antigravity-audit",
+      "verified_at": "2026-12-04T05:45:00+00:00",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "scan-check-2026-12-04-audit",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "95f611d70d70d9ee306dde00dcfff75df6bfa62405d825aafd0d6ecefab3eea6",
+        "reread_block_ids": [
+          "p0310-b0003"
+        ],
+        "confirmed_block_ids": [
+          "p0310-b0003"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ],
+        "confirmed_categories_by_block": {
+          "p0310-b0003": [
+            "orthographic_diacritic_drift"
+          ]
+        }
+      }
+    },
+    "312": {
+      "page_number": 312,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "ffbeead72a77d20d873f3eac37f2d9862635dd26c1fc2b1aeaf771ded28127fc",
+      "page_text_sha256": "bafdb85014be2d7119a0a625b7830a7b494a7b669fe2e8e5c7b501e6d33ad50d",
+      "reviewer": "scan-check:antigravity-audit",
+      "verified_at": "2026-12-04T05:45:00+00:00",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "scan-check-2026-12-04-audit",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "95f611d70d70d9ee306dde00dcfff75df6bfa62405d825aafd0d6ecefab3eea6",
+        "reread_block_ids": [
+          "p0312-b0003"
+        ],
+        "confirmed_block_ids": [
+          "p0312-b0003"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ],
+        "confirmed_categories_by_block": {
+          "p0312-b0003": [
+            "orthographic_diacritic_drift"
+          ]
+        }
+      }
+    },
+    "313": {
+      "page_number": 313,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "370d43c02b41793301f202847af7423e27dfdcbd341fe952a13a40e0085cb32b",
+      "page_text_sha256": "1697847bb1e0b4ecce64b8dd239541bf81cfa5e761a2af5f58acbf16fc56ca80",
+      "reviewer": "scan-check:antigravity-audit",
+      "verified_at": "2026-12-04T05:45:00+00:00",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "scan-check-2026-12-04-audit",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "95f611d70d70d9ee306dde00dcfff75df6bfa62405d825aafd0d6ecefab3eea6",
+        "reread_block_ids": [
+          "p0313-b0003"
+        ],
+        "confirmed_block_ids": [
+          "p0313-b0003"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ],
+        "confirmed_categories_by_block": {
+          "p0313-b0003": [
+            "orthographic_diacritic_drift"
+          ]
+        }
+      }
+    },
+    "346": {
+      "page_number": 346,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "c5e5352c64256895334917bd43ad06f72ef25fee07f41a22c8e5a2e3f6e891a0",
+      "page_text_sha256": "ef7e67f6c75acd8f3ab43ef37fb44637f82fa8b099818e644b689f1c8853924a",
+      "reviewer": "scan-check:antigravity-audit",
+      "verified_at": "2026-12-04T05:45:00+00:00",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "scan-check-2026-12-04-audit",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "95f611d70d70d9ee306dde00dcfff75df6bfa62405d825aafd0d6ecefab3eea6",
+        "reread_block_ids": [
+          "p0346-b0005"
+        ],
+        "confirmed_block_ids": [
+          "p0346-b0005"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ],
+        "confirmed_categories_by_block": {
+          "p0346-b0005": [
+            "orthographic_diacritic_drift"
+          ]
+        }
+      }
+    },
+    "354": {
+      "page_number": 354,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "6d5f6ef76e7843089678a052fc53dadf9caf337a757c71a2ef9611acf0ee56d8",
+      "page_text_sha256": "e1cf61f9e165008fede50a176fd32cf0cca174271ad6ef05462b11b4b72e6b2e",
+      "reviewer": "scan-check:antigravity-audit",
+      "verified_at": "2026-12-04T05:45:00+00:00",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "scan-check-2026-12-04-audit",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "95f611d70d70d9ee306dde00dcfff75df6bfa62405d825aafd0d6ecefab3eea6",
+        "reread_block_ids": [
+          "p0354-b0003"
+        ],
+        "confirmed_block_ids": [
+          "p0354-b0003"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ],
+        "confirmed_categories_by_block": {
+          "p0354-b0003": [
+            "orthographic_diacritic_drift"
+          ]
+        }
+      }
+    },
+    "357": {
+      "page_number": 357,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "79e18431fb2f69a740fed6140123d024648c7a9ac115a02d1890140068660fd7",
+      "page_text_sha256": "74cfe5a769a683723b60a95b6bafb1b7c95f21118f9ba13b9349312a3bbfc1c4",
+      "reviewer": "scan-check:antigravity-audit",
+      "verified_at": "2026-12-04T05:45:00+00:00",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "scan-check-2026-12-04-audit",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "95f611d70d70d9ee306dde00dcfff75df6bfa62405d825aafd0d6ecefab3eea6",
+        "reread_block_ids": [
+          "p0357-b0003"
+        ],
+        "confirmed_block_ids": [
+          "p0357-b0003"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ],
+        "confirmed_categories_by_block": {
+          "p0357-b0003": [
+            "orthographic_diacritic_drift"
+          ]
+        }
+      }
+    },
+    "359": {
+      "page_number": 359,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "09d84cbf5989a6b43f8658dca4ecf25e78e70fb4878b5cee9e882472d1f04bb9",
+      "page_text_sha256": "bc1a3a3a0590f075ccde596041f0304b795b18e1d70c902a708a87fbf564ceb5",
+      "reviewer": "scan-check:antigravity-audit",
+      "verified_at": "2026-12-04T05:45:00+00:00",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "scan-check-2026-12-04-audit",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "95f611d70d70d9ee306dde00dcfff75df6bfa62405d825aafd0d6ecefab3eea6",
+        "reread_block_ids": [
+          "p0359-b0003"
+        ],
+        "confirmed_block_ids": [
+          "p0359-b0003"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ],
+        "confirmed_categories_by_block": {
+          "p0359-b0003": [
+            "orthographic_diacritic_drift"
+          ]
+        }
+      }
+    },
+    "386": {
+      "page_number": 386,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "5820769fbc1a4170415900c7fdc1b934219ed7b16f85fc0e5e7c00d5b05cd41d",
+      "page_text_sha256": "b0c9f99196d152b0ac31125687daa2110625cf2bce9a4372e6239d693507cfbf",
+      "reviewer": "scan-check:antigravity-audit",
+      "verified_at": "2026-12-04T05:45:00+00:00",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "scan-check-2026-12-04-audit",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "95f611d70d70d9ee306dde00dcfff75df6bfa62405d825aafd0d6ecefab3eea6",
+        "reread_block_ids": [
+          "p0386-b0004"
+        ],
+        "confirmed_block_ids": [
+          "p0386-b0004"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ],
+        "confirmed_categories_by_block": {
+          "p0386-b0004": [
+            "orthographic_diacritic_drift"
+          ]
+        }
+      }
+    },
+    "400": {
+      "page_number": 400,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "8b5b51da024c957057b2eb759ca4e0676b96ee845e44947196471f9a860a8c98",
+      "page_text_sha256": "d8e2486befdac247c86a1669c46745879cd77ca951ea01cc0579a0c0a6bf142c",
+      "reviewer": "scan-check:antigravity-audit",
+      "verified_at": "2026-12-04T05:45:00+00:00",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "scan-check-2026-12-04-audit",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "95f611d70d70d9ee306dde00dcfff75df6bfa62405d825aafd0d6ecefab3eea6",
+        "reread_block_ids": [
+          "p0400-b0003"
+        ],
+        "confirmed_block_ids": [
+          "p0400-b0003"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ],
+        "confirmed_categories_by_block": {
+          "p0400-b0003": [
+            "orthographic_diacritic_drift"
+          ]
+        }
+      }
+    },
+    "405": {
+      "page_number": 405,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "54b4884bb3b8117a05cf92e0f17acb2faaed3594410409efa6ab1aaf15e95c3c",
+      "page_text_sha256": "5a8d9e4d55885e6a4bd62461d1a5d43145081757b00b1bdc2b67f94192dcfaec",
+      "reviewer": "scan-check:antigravity-audit",
+      "verified_at": "2026-12-04T05:45:00+00:00",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "scan-check-2026-12-04-audit",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "95f611d70d70d9ee306dde00dcfff75df6bfa62405d825aafd0d6ecefab3eea6",
+        "reread_block_ids": [
+          "p0405-b0003"
+        ],
+        "confirmed_block_ids": [
+          "p0405-b0003"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ],
+        "confirmed_categories_by_block": {
+          "p0405-b0003": [
+            "orthographic_diacritic_drift"
+          ]
+        }
+      }
+    },
+    "438": {
+      "page_number": 438,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "33a7efc5c9761d1ba766ca11e2e603c2e793ce260437632453b44f33cea84400",
+      "page_text_sha256": "cf162fda506850e715b45ed84462e9f32f11d4a21de389ca5f064b7c6f66b8dc",
+      "reviewer": "scan-check:antigravity-audit",
+      "verified_at": "2026-12-04T05:45:00+00:00",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "scan-check-2026-12-04-audit",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "95f611d70d70d9ee306dde00dcfff75df6bfa62405d825aafd0d6ecefab3eea6",
+        "reread_block_ids": [
+          "p0438-b0003"
+        ],
+        "confirmed_block_ids": [
+          "p0438-b0003"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ],
+        "confirmed_categories_by_block": {
+          "p0438-b0003": [
+            "orthographic_diacritic_drift"
+          ]
+        }
+      }
+    },
+    "443": {
+      "page_number": 443,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "9366fef79158567747ef66600f1242130cdb6de3a7db2d9ac89329a4363710bb",
+      "page_text_sha256": "9600219b001eb06319a7a50bcb14d350e44b438b1d5bdd52f63fbb7bb9f8ebc8",
+      "reviewer": "scan-check:antigravity-audit",
+      "verified_at": "2026-12-04T05:45:00+00:00",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "scan-check-2026-12-04-audit",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "95f611d70d70d9ee306dde00dcfff75df6bfa62405d825aafd0d6ecefab3eea6",
+        "reread_block_ids": [
+          "p0443-b0004"
+        ],
+        "confirmed_block_ids": [
+          "p0443-b0004"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ],
+        "confirmed_categories_by_block": {
+          "p0443-b0004": [
+            "orthographic_diacritic_drift"
+          ]
+        }
+      }
+    },
+    "490": {
+      "page_number": 490,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "82a657ea3b835d0370e99d6aa1c0f376bdf63b85150749fd7f4e58df7faef215",
+      "page_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reviewer": "scan-check:antigravity-audit",
+      "verified_at": "2026-12-04T05:45:00+00:00",
+      "evidence": {
+        "kind": "scan_check",
+        "verify_id": "scan-check-2026-12-04-audit",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "95f611d70d70d9ee306dde00dcfff75df6bfa62405d825aafd0d6ecefab3eea6",
+        "reread_block_ids": [
+          "p0490-page"
+        ],
+        "confirmed_block_ids": [
+          "p0490-page"
+        ],
+        "verdicts": [
+          "printed_as_read"
+        ],
+        "confirmed_categories_by_block": {
+          "p0490-page": [
+            "suspected_text_omission"
+          ]
+        }
+      }
+    },
+    "121": {
+      "page_number": 121,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "f26461aad86cb72e564eceafdaa25514e48b24d31ea01421c74515596aa85ee8",
+      "page_text_sha256": "7d9adb92655ef8ee88991553498a6100fb0aff979fad1bb8a268128f707b9fa4",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "verified_at": "2026-12-04T06:58:24.447649+00:00",
+      "evidence": {
+        "kind": "verify_hotspots",
+        "verify_id": "hotspots-g38f-v1",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "09e123c6a37aaa34bceef199af052fe6f0dd5495e7afe2dcbbfa16caa93602d3",
+        "reread_block_ids": [
+          "p0121-b0008"
+        ],
+        "confirmed_block_ids": [
+          "p0121-b0008"
+        ],
+        "verdicts": [
+          "confirmed_original_compositor_ink"
+        ]
+      }
+    },
+    "134": {
+      "page_number": 134,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "3e2bf64e4347e81c22ce68999ea949c2f750e5401d302c3d56d6861e3586192e",
+      "page_text_sha256": "eef3d3a01046631f069a14f7e9ea8b5c09c3b99713eefabc51d5c117eb365330",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "verified_at": "2026-12-04T06:58:24.447649+00:00",
+      "evidence": {
+        "kind": "verify_hotspots",
+        "verify_id": "hotspots-g38f-v1",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "09e123c6a37aaa34bceef199af052fe6f0dd5495e7afe2dcbbfa16caa93602d3",
+        "reread_block_ids": [
+          "p0134-b0007"
+        ],
+        "confirmed_block_ids": [
+          "p0134-b0007"
+        ],
+        "verdicts": [
+          "confirmed_original_compositor_ink"
+        ]
+      }
+    },
+    "276": {
+      "page_number": 276,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "0a963234a525e686b4241ee29d2d313b8437872c2287cc503a4170c64129fb69",
+      "page_text_sha256": "4b823022818c49b2649e6da5afd9ed72aff6569d6f68e913b3b81405513281d3",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "verified_at": "2026-12-04T06:58:24.447649+00:00",
+      "evidence": {
+        "kind": "verify_hotspots",
+        "verify_id": "hotspots-g38f-v1",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "09e123c6a37aaa34bceef199af052fe6f0dd5495e7afe2dcbbfa16caa93602d3",
+        "reread_block_ids": [
+          "p0276-b0004"
+        ],
+        "confirmed_block_ids": [
+          "p0276-b0004"
+        ],
+        "verdicts": [
+          "confirmed_original_compositor_ink"
+        ]
+      }
+    },
+    "447": {
+      "page_number": 447,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "245ea0a56d86d327f2d8100e09b2dcda50a4f9bcc00b31595a67aab4d9275efd",
+      "page_text_sha256": "3360c7af331dc642eb3a2156eb8c62b24fef88ab6c1bf41b73b5ba6bce161af1",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "verified_at": "2026-12-04T06:58:24.447649+00:00",
+      "evidence": {
+        "kind": "verify_hotspots",
+        "verify_id": "hotspots-g38f-v1",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "09e123c6a37aaa34bceef199af052fe6f0dd5495e7afe2dcbbfa16caa93602d3",
+        "reread_block_ids": [
+          "p0447-b0022"
+        ],
+        "confirmed_block_ids": [
+          "p0447-b0022"
+        ],
+        "verdicts": [
+          "confirmed_original_compositor_ink"
+        ]
+      }
+    },
+    "448": {
+      "page_number": 448,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "886d98285ea480b9df65c705b98f0612a68481622e6af902e5da0d221eac7b72",
+      "page_text_sha256": "e51e99b7f463b051bb898610360182de77650c719fc54b2e3e727be93b573b9c",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "verified_at": "2026-12-04T06:58:24.447649+00:00",
+      "evidence": {
+        "kind": "verify_hotspots",
+        "verify_id": "hotspots-g38f-v1",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "09e123c6a37aaa34bceef199af052fe6f0dd5495e7afe2dcbbfa16caa93602d3",
+        "reread_block_ids": [
+          "p0448-b0010"
+        ],
+        "confirmed_block_ids": [
+          "p0448-b0010"
+        ],
+        "verdicts": [
+          "confirmed_original_compositor_ink"
+        ]
+      }
+    },
+    "453": {
+      "page_number": 453,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "3a9aa49f6e7de7f827de781fe3b1745671ae07c9bf39ec431438d4f6466b59dd",
+      "page_text_sha256": "d549a72bd4d44e3c9a865464e5d3a63385384a8e92d906adf54ddb8d3e357599",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "verified_at": "2026-12-04T06:58:24.447649+00:00",
+      "evidence": {
+        "kind": "verify_hotspots",
+        "verify_id": "hotspots-g38f-v1",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "09e123c6a37aaa34bceef199af052fe6f0dd5495e7afe2dcbbfa16caa93602d3",
+        "reread_block_ids": [
+          "p0453-b0022"
+        ],
+        "confirmed_block_ids": [
+          "p0453-b0022"
+        ],
+        "verdicts": [
+          "confirmed_original_compositor_ink"
+        ]
+      }
+    },
+    "454": {
+      "page_number": 454,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "7a99a78e3d1b45a7f4e58765eac08f82e6f00dca121340163a258444c277eefa",
+      "page_text_sha256": "e86c910bb0a1335784c588c98c743d8133cebdfdc09331c1b2334ac56b5cd8a9",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "verified_at": "2026-12-04T06:58:24.447649+00:00",
+      "evidence": {
+        "kind": "verify_hotspots",
+        "verify_id": "hotspots-g38f-v1",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "09e123c6a37aaa34bceef199af052fe6f0dd5495e7afe2dcbbfa16caa93602d3",
+        "reread_block_ids": [
+          "p0454-b0033"
+        ],
+        "confirmed_block_ids": [
+          "p0454-b0033"
+        ],
+        "verdicts": [
+          "confirmed_original_compositor_ink"
+        ]
+      }
+    },
+    "456": {
+      "page_number": 456,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "47174b01b7045909ed8ceef60433acbe7c8ceb43137cf124a417acc259d553e6",
+      "page_text_sha256": "5dfb70e37a6bf71a82bd4d60a4928ad5ad9765477961d7b831a0a8e6dc05c9cc",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "verified_at": "2026-12-04T06:58:24.447649+00:00",
+      "evidence": {
+        "kind": "verify_hotspots",
+        "verify_id": "hotspots-g38f-v1",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "09e123c6a37aaa34bceef199af052fe6f0dd5495e7afe2dcbbfa16caa93602d3",
+        "reread_block_ids": [
+          "p0456-b0020",
+          "p0456-b0035"
+        ],
+        "confirmed_block_ids": [
+          "p0456-b0020",
+          "p0456-b0035"
+        ],
+        "verdicts": [
+          "confirmed_original_compositor_ink"
+        ]
+      }
+    },
+    "459": {
+      "page_number": 459,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "0c3ca5f924c31167d85b39d5e514b6eb4181662ab30d95fdd1a8937c064c7cbe",
+      "page_text_sha256": "cb88bdff3623cbff3dfc2e23f2b60675dcfc4b682e11ebfe760a988e18929f55",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "verified_at": "2026-12-04T06:58:24.447649+00:00",
+      "evidence": {
+        "kind": "verify_hotspots",
+        "verify_id": "hotspots-g38f-v1",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "09e123c6a37aaa34bceef199af052fe6f0dd5495e7afe2dcbbfa16caa93602d3",
+        "reread_block_ids": [
+          "p0459-b0016",
+          "p0459-b0033"
+        ],
+        "confirmed_block_ids": [
+          "p0459-b0016",
+          "p0459-b0033"
+        ],
+        "verdicts": [
+          "confirmed_original_compositor_ink"
+        ]
+      }
+    },
+    "461": {
+      "page_number": 461,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "818ee3426cf9151eab87c97236b543df1274c39eb1594c2e59e94149f1ba7f31",
+      "page_text_sha256": "bb069b39a1d75bef7277a988261c4bb931f160bd9936a71140269e34dd8a77e2",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "verified_at": "2026-12-04T06:58:24.447649+00:00",
+      "evidence": {
+        "kind": "verify_hotspots",
+        "verify_id": "hotspots-g38f-v1",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "09e123c6a37aaa34bceef199af052fe6f0dd5495e7afe2dcbbfa16caa93602d3",
+        "reread_block_ids": [
+          "p0461-b0012"
+        ],
+        "confirmed_block_ids": [
+          "p0461-b0012"
+        ],
+        "verdicts": [
+          "confirmed_original_compositor_ink"
+        ]
+      }
+    },
+    "468": {
+      "page_number": 468,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "cd3740cb8344e9513a95a92a35262d27b1efcb57fa49f2f4d6d1dd1f10c14299",
+      "page_text_sha256": "c3fb263779bad903b61246dfe4b9601929e734ffd1a68fc5e388b47d3b3ed2c7",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "verified_at": "2026-12-04T06:58:24.447649+00:00",
+      "evidence": {
+        "kind": "verify_hotspots",
+        "verify_id": "hotspots-g38f-v1",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "09e123c6a37aaa34bceef199af052fe6f0dd5495e7afe2dcbbfa16caa93602d3",
+        "reread_block_ids": [
+          "p0468-b0038"
+        ],
+        "confirmed_block_ids": [],
+        "verdicts": [
+          "propose_correction"
+        ]
+      }
+    },
+    "472": {
+      "page_number": 472,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "28cdbb87c976369446ce99aea785bc6cd3db66541f69c52cb8cf4ffff2ffb834",
+      "page_text_sha256": "775dbb6db763ab03dfefbbdaa18873e6d77feda5136fea0d90614174189d90bd",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "verified_at": "2026-12-04T06:58:24.447649+00:00",
+      "evidence": {
+        "kind": "verify_hotspots",
+        "verify_id": "hotspots-g38f-v1",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "09e123c6a37aaa34bceef199af052fe6f0dd5495e7afe2dcbbfa16caa93602d3",
+        "reread_block_ids": [
+          "p0472-b0039"
+        ],
+        "confirmed_block_ids": [
+          "p0472-b0039"
+        ],
+        "verdicts": [
+          "confirmed_original_compositor_ink"
+        ]
+      }
+    },
+    "477": {
+      "page_number": 477,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "c4dbf11499cadd138ef87805306b9909d68685575e40bb9c3781a9aaa024eb18",
+      "page_text_sha256": "53def4321dde2985450efaacf397190402833c786cda3c865d6e725d94469f4c",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "verified_at": "2026-12-04T06:58:24.447649+00:00",
+      "evidence": {
+        "kind": "verify_hotspots",
+        "verify_id": "hotspots-g38f-v1",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "09e123c6a37aaa34bceef199af052fe6f0dd5495e7afe2dcbbfa16caa93602d3",
+        "reread_block_ids": [
+          "p0477-b0016",
+          "p0477-b0029"
+        ],
+        "confirmed_block_ids": [
+          "p0477-b0016",
+          "p0477-b0029"
+        ],
+        "verdicts": [
+          "confirmed_original_compositor_ink"
+        ]
+      }
+    }
+  }
+}

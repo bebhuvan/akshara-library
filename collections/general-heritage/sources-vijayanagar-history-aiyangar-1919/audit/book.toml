@@ -1,0 +1,26 @@
+[book]
+book_id = "sources-vijayanagar-history-aiyangar-1919"
+title = "Sources of Vijayanagar History"
+subtitle = "Selected and Edited for the University (The Madras University Historical Series, I)"
+authors = ["S. Krishnaswami Aiyangar"]
+publication_year = 1919
+imprint = "Madras: University of Madras"
+collection = "general-heritage"
+language = "en"
+declared_scripts = ["Latin", "Devanagari", "Telugu", "Kannada", "Tamil"]
+active_run_id = "g4h-batch-v1"
+
+[source]
+archive_id = "sourcesofvijayan00krisrich"
+backup_archive_ids = ["sourcesofvijayan0000skri"]
+source_pdf = "sources/sources-vijayanagar-history-aiyangar-1919.originals.pdf"
+source_pdf_sha256 = "ef49e16483b4e832fd13089a47a23064f1a1d10a6a1dd400052cd554d4c5fcb1"
+
+[taxonomy]
+period_covered = "1336-1680"
+regions = ["South India", "Deccan", "Vijayanagar", "Andhra", "Karnataka", "Tamilakam"]
+subjects = ["vijayanagar_empire", "sourcebook", "sanskrit_literature", "telugu_literature", "kannada_literature", "epigraphy"]
+
+[extraction]
+# Extensive Devanagari Sanskrit verse extracts + IAST English summaries (verified on scan pp. 72, 96, 196) -> gemini-4-hydrogen (AGENTS.md §D7)
+reader_profile = "indic_script"

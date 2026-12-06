@@ -1,0 +1,164 @@
+{
+  "version": "correction-v2",
+  "book_id": "ancient-india-aiyangar-1911",
+  "corrections": [
+    {
+      "correction_id": "audit-2026-12-04-p0176-b0006",
+      "page_number": 176,
+      "block_id_hint": "p0176-b0006",
+      "anchor_text": "2 Kulōttunga Chọlanulā.",
+      "op": "set_text",
+      "replacement_tagged_text": "<sup>2</sup> <i>Kulōttunga Chōlanulā.</i>",
+      "reviewer": "scan-audit:antigravity",
+      "note": "300-DPI crop p.176 confirmed turned macron-bar lead sort on o in Chōlanulā (not U+1ECD).",
+      "created_at": "2026-12-04T02:13:00+00:00"
+    },
+    {
+      "correction_id": "audit-2026-12-04-p0365-b0004",
+      "page_number": 365,
+      "block_id_hint": "p0365-b0004",
+      "anchor_text": "Of the last seven patrons celebrated in the Śiṟupāṇāṟṟuppaḍai of Nallūr Nattattanār (believed to be one of the Śaṅgam forty-nine), there is one Pēhan (otherwise",
+      "op": "set_text",
+      "replacement_tagged_text": "Of the last seven patrons celebrated in the <i>Śiṟupāṇāṟṟuppaḍai</i> of Nallūr Nattattanār (believed to be one of the Śaṅgam forty-nine), there is one Pēhan (otherwise Vaiyāvikkōn Pērumbēhan) who was so liberal (inconsiderately so) as to give a warm covering to a peacock. This same incident is referred to in poem 145 of the <i>Puṟanānūṟu</i> ascribed to Paraṇar. This personage sometime in his life transferred his affections from his wife Kaṇṇahi (to be carefully distinguished from the heroine of the epic) and several poets, among whom Paraṇar, made poetical appeals on her behalf. The others were Kapilar, Ariśil Kiḻār and Perumkuṅṛūr Kiḻār (poems 43–7 both inclusive of the <i>Puṟanānūṟu</i>). There is considerable similarity of sentiment in these. Poem 343 of the same work is also ascribed to Paraṇar, and it refers to a Kuṭṭuvan very liberal in the donation of wealth ‘brought down hill-country and from oversea’.",
+      "reviewer": "scan-audit:antigravity",
+      "note": "300-DPI crop p.365 confirmed Perumkuṅṛūr (dot above n, dot below r; not U+1E49).",
+      "created_at": "2026-12-04T02:13:00+00:00"
+    },
+    {
+      "correction_id": "audit-2026-12-04-p0409-b0003",
+      "page_number": 409,
+      "block_id_hint": "p0409-b0003",
+      "anchor_text": "Śeṅguṭṭuvan, with the first of the name, have been set forth in full in chapter xiv. It will be enough to state them briefly here: (1) The state of things as ga",
+      "op": "set_text",
+      "replacement_tagged_text": "Śeṅguṭṭuvan, with the first of the name, have been set forth in full in chapter xiv. It will be enough to state them briefly here: (1) The state of things as gathered from the works themselves shows that Tamil was the language of Chēra at the time. Mr. Logan has pointed out in the <i>Manual of Malabar</i> that in the latter half of the eighth and the earlier half of the ninth centuries Malayalam was in the making.<sup>1</sup> The work, therefore, must have been composed much anterior to the eleventh century <sc>A. D.</sc>, the date of Gajabāhu II. (2) These works must have been much anterior to the <i>Kalingattuparaṇi</i> celebrating the conquest (rather the re-conquest) of Kalingam by the Pallava General Karuṇākara Toṇḍamān of Vaṇḍalūr for the Chola Kulōttunga. This event is placed by the late Professor Sundaram Pillai at about <sc>A. D.</sc> 1080.<sup>2</sup> In the genealogy of the Cholas given by the author, the Karikāla of the <i>Paṭṭinappalai</i> is placed much anterior to the ninth century <sc>A. D.</sc>, and Dr. Hultzsch admits that he must have belonged to a dynasty anterior to that whose epigraphical records have come down to us.<sup>3</sup> (3) Sundaramūrti Nāyanār refers to Pāri of Parambunāḍu (one of the last seven patrons celebrated in the Śiṟupānāṟṟuppaḍai) whose name had, by the time the Nāyānar flourished, become proverbial for liberality. (4) The Śaṅgam is said by tradition to have passed out of existence in the reign of Kūn Pandya, <i>alias</i> Niṅṛa Śīr Nēḍumāran, the contemporary and convert of Gñāna Sambanda (in the seventh century) who was one of the Śaiva leaders of the Hindu revival. The works under consideration are Śaṅgam works—in the sense that they were either accepted by the Śaṅgam or were composed at the time as could be clearly made out. (5) Mahānāman, the",
+      "reviewer": "scan-audit:antigravity",
+      "note": "300-DPI crop p.409 confirmed Niṅṛa (dot above n, dot below r; not U+1E49).",
+      "created_at": "2026-12-04T02:13:00+00:00"
+    },
+    {
+      "correction_id": "audit-2026-12-04-p0431-b0008",
+      "page_number": 431,
+      "block_id_hint": "p0431-b0008",
+      "anchor_text": "Bhūtattār | 4203 ,,",
+      "op": "set_cells",
+      "replacement_cells": [
+        {
+          "text": "",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "Bhūtattār",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "4203 ,,",
+          "colspan": 1,
+          "rowspan": 1
+        }
+      ],
+      "reviewer": "scan-audit:antigravity",
+      "note": "200-DPI scan p.431 (printed p. 403) confirmed 3-column brace-grouped Alvar table; added blank col 0 stub cell.",
+      "created_at": "2026-12-04T02:13:00+00:00"
+    },
+    {
+      "correction_id": "audit-2026-12-04-p0431-b0009",
+      "page_number": 431,
+      "block_id_hint": "p0431-b0009",
+      "anchor_text": "Pēy Āḻvār | 4203 ,,",
+      "op": "set_cells",
+      "replacement_cells": [
+        {
+          "text": "",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "Pēy Āḻvār",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "4203 ,,",
+          "colspan": 1,
+          "rowspan": 1
+        }
+      ],
+      "reviewer": "scan-audit:antigravity",
+      "note": "200-DPI scan p.431 (printed p. 403) confirmed 3-column brace-grouped Alvar table; added blank col 0 stub cell.",
+      "created_at": "2026-12-04T02:13:00+00:00"
+    },
+    {
+      "correction_id": "audit-2026-12-04-p0431-b0010",
+      "page_number": 431,
+      "block_id_hint": "p0431-b0010",
+      "anchor_text": "Tirumaḻiśai Āḻvār | 4203 ,,",
+      "op": "set_cells",
+      "replacement_cells": [
+        {
+          "text": "",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "Tirumaḻiśai Āḻvār",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "4203 ,,",
+          "colspan": 1,
+          "rowspan": 1
+        }
+      ],
+      "reviewer": "scan-audit:antigravity",
+      "note": "200-DPI scan p.431 (printed p. 403) confirmed 3-column brace-grouped Alvar table; added blank col 0 stub cell.",
+      "created_at": "2026-12-04T02:13:00+00:00"
+    },
+    {
+      "correction_id": "audit-2026-12-04-p0139-b0003",
+      "page_number": 139,
+      "block_id_hint": "p0139-b0003",
+      "anchor_text": "very active on this side. From his inscriptions it appears that he five times fought the Chāḷukyas in the region of the Tungabhadra. In three of these he fought",
+      "op": "set_text",
+      "replacement_tagged_text": "very active on this side. From his inscriptions it appears that he five times fought the Chāḷukyas in the region of the Tungabhadra. In three of these he fought against Sōmēsvara Āhavamalla (A.D. 1044–68). Rajēndra was crowned on the battle-field of Koppam in A. D. 1053, and an inscription of the twelfth year of his reign is known, although this ought to be, according to Prof. Kielhorn’s calculation, the eleventh year. This would take us on to A.D. 1062, but this need not be the case, as with respect to the Cholas there was always an overlapping of reigns owing to the practice of Yuvaraja’s being associated in the administration by the reigning monarch.<sup>1</sup> The first achievement of Vīrarājēndra was the beating back of prince Vikramāditya from Gangavāḍi. ‘(He) drove from the battle-field in Gangap-pāḍi into the Tungabhadra the Mahāsāmantas, whose strong hands wielded cruel bows, along with Vikkaḷan who fought under a banner that inspired strength.’ In A. D. 1056 Vikramāditya was ruler of Gangavāḍi 96,000, Banavase 12,000 with Harikēsarin of the family of the Kaḍambas of Hāngal, as his deputy in charge of the latter district.<sup>2</sup> In A. D. 1058 Kadambaḷige thousand is placed under Chāḷukya Ganga Perumānaḍi. Two years later, Trailōkymalla, Chāḷukya, Ganga Perumānaḍi Vikramāditya Dēva was ruling the Gangavāḍi 96,000. These inscriptions at Davanigere<sup>3</sup> are borne out by the Shikarpur inscriptions.<sup>4</sup> According to these latter he was viceroy, with head quarters at Baḷḷigave (Baḷgāme), of Gangavāḍi, with Banavāse, Sāntalige and Noḷambavaḍi. During the fifties of the eleventh century A. D. Āhava-",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "note": "450-DPI surgical crop p.139 confirmed underdot under d in 'Kaḍambas of Hāngal'.",
+      "created_at": "2026-12-04T05:45:00+00:00"
+    },
+    {
+      "correction_id": "audit-2026-12-04-p0146-b0003",
+      "page_number": 146,
+      "block_id_hint": "p0146-b0003",
+      "anchor_text": "country earlier ; but on a third occasion, he burnt the city of Kampili, before ‘Sōmesvara could untie the necklace which he had put on and set up a pillar of v",
+      "op": "set_text",
+      "replacement_tagged_text": "country earlier ; but on a third occasion, he burnt the city of Kampili, before ‘Sōmesvara could untie the necklace which he had put on and set up a pillar of victory at Karaḍikkal.’<sup>1</sup> The untying of the necklace refers to the untying of the necklace of Yuvaraja to assume the higher one of the reigning sovereign, rather than, as Dr. Hultzsch considers, to the incident having taken place in the lifetime of Sōmēsvara I. In an inscription at Shikarpur,<sup>2</sup> Sōmēsvara II assumed the royal insignia on the fourteenth day after the death of his father, as is the Hindu custom even now ; and the inscription 83 of vol. III of <i>South Indian Inscriptions</i> implies that Vīrarājēndra acted promptly after the death of Áhavamalla, for the Shikarpur inscription says that the Chola king thought of taking advantage of the change of rulers and exclaiming ! ‘A new reign ; a kingdom fit only for a hero ; now is the time to invade it ; I will surround Guṭṭi and besiege it’. The inscription states further down that Vīra Chola turned his back after a cavalry skirmish between the vanguards. If this interpretation is correct these events must have taken place in A. D. 1068. Before the next year, Vīrarājēndra added to his laurels by the over-sea conquest of Kaḍaram in the Talaing country of Burmah.",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "note": "450-DPI surgical crop p.146 confirmed acute mark over A in 'Áhavamalla'.",
+      "created_at": "2026-12-04T05:45:00+00:00"
+    },
+    {
+      "correction_id": "audit-2026-12-04-p0151-b0007",
+      "page_number": 151,
+      "block_id_hint": "p0151-b0007",
+      "anchor_text": "1 It is quite possible that this Rājēndra Chola was the Gangaikonda Chola, or Rājēndra Kulōttunga as Mr. Venkayya infers in his Report for 1905.",
+      "op": "set_text",
+      "replacement_tagged_text": "<sup>1</sup> It is quite possible that this Rājēndra Chola was the Gangaikoṇḍa Chola, or Rājēndra Kulōttunga as Mr. Venkayya infers in his Report for 1905.",
+      "reviewer": "scan-audit:antigravity",
+      "note": "250-DPI scan crop p.151 fn.1 confirmed underdot in 'Gangai-koṇḍa Chola'.",
+      "created_at": "2026-12-04T05:45:00+00:00"
+    },
+    {
+      "correction_id": "audit-2026-12-04-p0165-b0003",
+      "page_number": 165,
+      "block_id_hint": "p0165-b0003",
+      "anchor_text": "Bombay ; (3) the Silāharas of Kolhapur ; (4) next come the Kadambas of Goa ; (5) to the east of these their cousins the Kaḍambas of Hāngal in Dharwar ; (6) east",
+      "op": "set_text",
+      "replacement_tagged_text": "Bombay ; (3) the Silāharas of Kolhapur ; (4) next come the Kaḍambas of Goa ; (5) to the east of these their cousins the Kaḍambas of Hāngal in Dharwar ; (6) east of these come the Sindas of Yelburga ; (7) then the Guṭṭas of Guṭṭal in Dharwar ; (8) next the Raṭṭas of Saundatti ; (9) Banavase, often under the Kaḍambas of Hangal, after Jayasimha’s rebellion ; (10) Noḷambavāḍi, under the Pandya chiefs of Uchchangidurg ; (11) Gangavāḍi under the Hoysala Erēyanga and his sons Beḷḷāla and Vishṇuvardhana ; (12) Tārdawāḍi round Bijāpur. Besides these, there were the viceroyalties in the head-quarters territory, namely, round Gobbur, Kammaravāḍi and Sitabaldi in the Nizam’s Dominions and the neighbouring parts of the Central Provinces ; these three having been under Rāshṭrakūṭa (the first two) and the Haihaya chiefs, respectively.",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "note": "450-DPI surgical crop p.165 confirmed underdot under d in all three occurrences of 'Kaḍambas'.",
+      "created_at": "2026-12-04T05:45:00+00:00"
+    }
+  ]
+}

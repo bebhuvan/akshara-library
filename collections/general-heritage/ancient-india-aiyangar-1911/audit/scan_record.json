@@ -1,0 +1,71 @@
+{
+  "retrieved_at": "2026-12-03T15:31:58Z",
+  "retrieved_from": "https://archive.org/metadata/ancientindia0000unse/metadata",
+  "metadata": {
+    "identifier": "ancientindia0000unse",
+    "boxid": "IA1800220",
+    "camera": "USB PTP Class Camera",
+    "collection": "internetarchivebooks",
+    "collection_set": "printdisabled",
+    "contributor": "Internet Archive",
+    "language": "eng",
+    "mediatype": "texts",
+    "old_pallet": "IA17167",
+    "operator": "associate-francislouie-gulfan@archive.org",
+    "ppi": "300",
+    "rcs_key": "24143",
+    "repub_state": "19",
+    "scanner": "station40.cebu.archive.org",
+    "scanningcenter": "cebu",
+    "title": "Ancient India",
+    "tts_version": "3.6-initial-119-gda8d7dc",
+    "uploader": "station40.cebu@archive.org",
+    "publicdate": "2020-04-13 01:50:58",
+    "imagecount": "492",
+    "scandate": "20200413141551",
+    "republisher_operator": "associate-via-alonsabe@archive.org",
+    "republisher_date": "20200416090804",
+    "republisher_time": "1011",
+    "foldoutcount": "0",
+    "identifier-access": "http://archive.org/details/ancientindia0000unse",
+    "identifier-ark": "ark:/13960/t4sk05p5b",
+    "ocr": "tesseract 4.1.1",
+    "external-identifier": [
+      "urn:acs6:ancientindia0000unse:epub:7b4aa88c-7c51-4abf-ae0f-a2141ad064e4",
+      "urn:acs6:ancientindia0000unse:pdf:2c3cc419-6f0f-4408-aafd-b3d9a73e16ac",
+      "urn:oclc:record:1225970056"
+    ],
+    "scanfee": "0;1.00;200",
+    "invoice": "1652",
+    "sponsordate": "20200430",
+    "creator": "Krishnaswami Aiyangar, Sakkottai, 1871-1947",
+    "publisher": "London, Luzac & Co.; Madras, S.P.C.K. depository",
+    "date": "1911",
+    "subject": [
+      "Tamil literature -- History and criticism",
+      "Tamil literature",
+      "India -- History",
+      "India"
+    ],
+    "lccn": "a  13000553",
+    "description": [
+      "xiv, 451, [1] pages 21 cm",
+      "Genealogical table: p. 309-313"
+    ],
+    "addeddate": "2020-11-10 23:29:08",
+    "page_number_confidence": "96",
+    "ocr_parameters": "-l eng",
+    "ocr_module_version": "0.0.6",
+    "ocr_detected_script": "Latin",
+    "ocr_detected_script_conf": "1.0000",
+    "ocr_detected_lang": "en",
+    "ocr_detected_lang_conf": "1.0000",
+    "pdf_module_version": "0.0.3",
+    "oclc-id": [
+      "5211902",
+      "796086175",
+      "1063170680"
+    ],
+    "page_number_module_version": "1.0.5"
+  }
+}

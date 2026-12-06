@@ -1,0 +1,26 @@
+[book]
+book_id = "contributions-south-india-indian-culture-aiyangar-1923"
+title = "Some Contributions of South India to Indian Culture"
+subtitle = "Calcutta University Readership Lectures"
+authors = ["S. Krishnaswami Aiyangar"]
+publication_year = 1923
+imprint = "Calcutta: University of Calcutta"
+cover_archetype = "classical_and_philological"
+collection = "general-heritage"
+language = "en"
+declared_scripts = ["Latin"]
+active_run_id = "g4h-batch-v1"
+
+[source]
+archive_id = "somecontribution00krisuoft"
+source_pdf = "sources/contributions-south-india-indian-culture-aiyangar-1923.originals.pdf"
+source_pdf_sha256 = "731ea7cc999764bea3ca8e020fadd008d87f48ec1f97b743ed63a194051f2fe2"
+
+[taxonomy]
+period_covered = "300 BCE-1600 CE"
+regions = ["South India", "Tamilakam", "Kanchi", "Deccan", "Southeast Asia"]
+subjects = ["cultural_history", "pallavas", "bhakti", "saivism", "vaishnavism", "greater_india", "administration"]
+
+[extraction]
+# Dense Tamil/Sanskrit IAST diacritics (Śaiva, Śēkkiḻār, Periyapurāṇam, Tirukkaḷiṟṟuppaḍiyār) verified on scan pp. 112, 242 -> gemini-4-hydrogen (AGENTS.md §D7)
+reader_profile = "transliteration"

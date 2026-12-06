@@ -1,0 +1,26 @@
+[book]
+book_id = "ancient-india-aiyangar-1911"
+title = "Ancient India"
+subtitle = "With an Introduction by Vincent A. Smith"
+authors = ["S. Krishnaswami Aiyangar"]
+publication_year = 1911
+imprint = "London: Luzac & Co.; Madras: S.P.C.K. Depository, Vepery"
+cover_archetype = "court_and_chronicle"
+collection = "general-heritage"
+language = "en"
+declared_scripts = ["Latin", "Tamil", "Devanagari"]
+active_run_id = "g4h-batch-v1"
+
+[source]
+archive_id = "ancientindia0000unse"
+source_pdf = "sources/ancient-india-aiyangar-1911.originals.pdf"
+source_pdf_sha256 = "9f805da35bb9c7efb49bf35aee9a0b174d777db14b2f74ae5deac1abb7ac9efa"
+
+[taxonomy]
+period_covered = "300 BCE-1700 CE"
+regions = ["South India", "Mysore", "Tamilakam", "Deccan"]
+subjects = ["ancient_history", "chola_empire", "mysore", "tamil_sangam", "vaishnavism"]
+
+[extraction]
+# Dense Sanskrit/Tamil IAST diacritics (Rāshṭrakūṭas, Chāḷukyas, Parāntaka, Dvārasamudra) verified on scan p. 36 -> gemini-4-hydrogen (AGENTS.md §D7)
+reader_profile = "transliteration"

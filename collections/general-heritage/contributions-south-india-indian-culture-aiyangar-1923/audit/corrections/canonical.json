@@ -1,0 +1,28 @@
+{
+  "version": "correction-v2",
+  "book_id": "contributions-south-india-indian-culture-aiyangar-1923",
+  "corrections": [
+    {
+      "correction_id": "audit-2026-12-04-p0197-b0003",
+      "page_number": 197,
+      "block_id_hint": "p0197-b0003",
+      "anchor_text": "Toṇḍamaṇḍalam, dominated by Kānchī, the capital of Iḷaṁ-Tirayan. We have also quoted one passage in which the hill Vēngaḍam (Tirupati) is said to have been in t",
+      "op": "set_text",
+      "replacement_tagged_text": "Toṇḍamaṇḍalam, dominated by Kānchī, the capital of Iḷaṁ-Tirayan. We have also quoted one passage in which the hill Vēngaḍam (Tirupati) is said to have been in the territory of the Toṇḍaiyar. What is more we have referred to a passage apparently from the ancient classics, though the actual source is not known at present, from the commentary of Nachinārkiniyar on the Tolkāppiyam that these Toṇḍaiyar were also known to these early Tamils by the name Pallava. These cogent considerations would make it certain that the terms Pallava and Toṇḍaiyar were synonymous in the estimation of the early Tamils. If therefore we have to look for the origin of the Pallavas, here are the people from among whom they must have sprung. The region of the Toṇḍamaṇḍalam, the more extended division, was known to the Tamils by another name. The Toṇḍamaṇḍalam proper was called Aruvā-Nāḍu, the northern portion of which dominated by Tirupati was apparently known Aruvā-vaḍa-talai. The people were also called Aruvāḷar, people with the bill-hook. The two descriptions therefore of these people as Toṇḍaiyar and Aruvāḷar are descriptions based the one upon the totem of the tribe, the creeper <i>Toṇḍi</i>; and the other a professional name from the scythe which must have been their weapon as cattleherds. We have pointed out already that the whole border land of the Tamils beyond this was occupied by",
+      "reviewer": "scan-audit:antigravity",
+      "note": "300-DPI crop p.197 confirmed plain n in Nachinārkiniyar (not U+1E49).",
+      "created_at": "2026-12-04T02:13:00+00:00"
+    },
+    {
+      "correction_id": "audit-2026-12-04-p0198-b0004",
+      "page_number": 198,
+      "block_id_hint": "p0198-b0004",
+      "anchor_text": "It is apparently these people that are referred to in poem 88 as Anḍar. Anḍar is a term in Tamil which is taken as synonymous with cowherds. The index to the wo",
+      "op": "set_text",
+      "replacement_tagged_text": "It is apparently these people that are referred to in poem 88 as Anḍar. Anḍar is a term in Tamil which is taken as synonymous with cowherds. The index to the work makes Anḍar mean enemy. In that sense the penultimate syllable must have been shortened for which process there is no need as the metre of the poem does not require it. It seems therefore open to the interpretation that the term Anḍar is a modification of the Sanskrit Āndhra which Ptolemy renders Andara, apparently Āndhra (Vaḍukar of the Tamils). Iḍaiyar would be a term applied",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "note": "450-DPI surgical crop p.198 confirmed thin macron bar over A in 'Sanskrit Āndhra'.",
+      "created_at": "2026-12-04T05:45:00+00:00"
+    }
+  ]
+}

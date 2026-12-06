@@ -1,0 +1,26 @@
+[book]
+book_id = "early-history-vaishnavism-south-india-aiyangar-1920"
+title = "Early History of Vaishnavism in South India"
+subtitle = "Madras University Special Lectures on Indian History and Archaeology, Fourth Series"
+authors = ["S. Krishnaswami Aiyangar"]
+publication_year = 1920
+imprint = "London, Bombay and Madras: Oxford University Press"
+cover_archetype = "classical_and_philological"
+collection = "general-heritage"
+language = "en"
+declared_scripts = ["Latin", "Tamil"]
+active_run_id = "g4h-batch-v1"
+
+[source]
+archive_id = "earlyhistoryofva00aiyauoft"
+source_pdf = "sources/early-history-vaishnavism-south-india-aiyangar-1920.originals.pdf"
+source_pdf_sha256 = "4a10fa8554e70abcbdbe9e199109ecc1a82343c07d18f9e76d26ab3d85f5607e"
+
+[taxonomy]
+period_covered = "200 BCE-1100 CE"
+regions = ["South India", "Tamilakam"]
+subjects = ["vaishnavism", "alvars", "bhakti", "religious_history", "tamil_literature"]
+
+[extraction]
+# Later footnotes (pp. 84, 92, etc.) contain full Tamil-script verses (Tiruviruttam, Paripadal, Puram 56) where Flash garbled Tamil -> gemini-4-hydrogen (AGENTS.md §D7)
+reader_profile = "indic_script"

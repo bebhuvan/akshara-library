@@ -61,7 +61,10 @@ Pick any short section below in the Proofing Studio, compare against the scan, a
 | Bengal | `56–84` | 29 | 0 | 0 / 29 |
 | The Government of India | `84–86` | 3 | 0 | 0 / 3 |
 | The Agra Presidency | `86–87` | 2 | 0 | 0 / 2 |
-| Consultations, 67 ; Accounts | `87–89` | 3 | 0 | 0 / 3 |
-| Consultations, 68 ; Accounts | `89–101` | 13 | 0 | 0 / 13 |
+| Consultations, 67 ; Accounts | `87–87` | 1 | 0 | 0 / 1 |
+| The North-Western Provinces | `87–89` | 3 | 0 | 0 / 3 |
+| Consultations, 68 ; Accounts | `89–89` | 1 | 0 | 0 / 1 |
+| The Punjab | `89–89` | 1 | 0 | 0 / 1 |
+| Madras | `89–101` | 13 | 0 | 0 / 13 |
 | Bombay | `101–142` | 42 | 5 | 0 / 42 |
 | Index | `143–156` | 11 | 1 | 0 / 11 |

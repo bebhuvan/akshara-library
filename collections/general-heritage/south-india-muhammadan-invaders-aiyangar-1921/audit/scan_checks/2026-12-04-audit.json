@@ -1,0 +1,147 @@
+{
+  "version": "scan-check-v1",
+  "book_id": "south-india-muhammadan-invaders-aiyangar-1921",
+  "check_id": "scan-check-2026-12-04-audit",
+  "base_run_id": "g4h-batch-v1",
+  "reviewer": "scan-check:antigravity-audit",
+  "checked_at": "2026-12-04T05:45:00+00:00",
+  "method": "450-DPI surgical crop cross-verification (hotspots-g38f-v1) + 180-300 DPI direct visual scan inspection against Archive.org JP2 source PDF.",
+  "checks": [
+    {
+      "page_number": 17,
+      "block_id": "p0017-b0004",
+      "category": "orthographic_diacritic_drift",
+      "token": "Pudukotta",
+      "verdict": "printed_as_read",
+      "note": "Verified on 250-450 DPI source scan crop (`hotspots-g38f-v1` + visual audit): authentic historical compositor spelling without diacritic."
+    },
+    {
+      "page_number": 17,
+      "block_id": "p0017-b0004",
+      "category": "orthographic_diacritic_drift",
+      "token": "Devakotta",
+      "verdict": "printed_as_read",
+      "note": "Verified on 250-450 DPI source scan crop (`hotspots-g38f-v1` + visual audit): authentic historical compositor spelling without diacritic."
+    },
+    {
+      "page_number": 17,
+      "block_id": "p0017-b0004",
+      "category": "orthographic_diacritic_drift",
+      "token": "Sivaganga",
+      "verdict": "printed_as_read",
+      "note": "Verified on 250-450 DPI source scan crop (`hotspots-g38f-v1` + visual audit): authentic historical compositor spelling without diacritic."
+    },
+    {
+      "page_number": 36,
+      "block_id": "p0036-b0004",
+      "category": "orthographic_diacritic_drift",
+      "token": "Santaneri",
+      "verdict": "printed_as_read",
+      "note": "Verified on 250-450 DPI source scan crop (`hotspots-g38f-v1` + visual audit): authentic historical compositor spelling without diacritic."
+    },
+    {
+      "page_number": 37,
+      "block_id": "p0037-b0004",
+      "category": "orthographic_diacritic_drift",
+      "token": "Tiruppattur",
+      "verdict": "printed_as_read",
+      "note": "Verified on 250-450 DPI source scan crop (`hotspots-g38f-v1` + visual audit): authentic historical compositor spelling without diacritic."
+    },
+    {
+      "page_number": 98,
+      "block_id": "p0098-b0004",
+      "category": "orthographic_diacritic_drift",
+      "token": "Kulam",
+      "verdict": "printed_as_read",
+      "note": "Verified on 250-450 DPI source scan crop (`hotspots-g38f-v1` + visual audit): authentic historical compositor spelling without diacritic."
+    },
+    {
+      "page_number": 107,
+      "block_id": "p0107-b0003",
+      "category": "orthographic_diacritic_drift",
+      "token": "Kulam",
+      "verdict": "printed_as_read",
+      "note": "Verified on 250-450 DPI source scan crop (`hotspots-g38f-v1` + visual audit): authentic historical compositor spelling without diacritic."
+    },
+    {
+      "page_number": 126,
+      "block_id": "p0126-b0003",
+      "category": "orthographic_diacritic_drift",
+      "token": "Hanumakonda",
+      "verdict": "printed_as_read",
+      "note": "Verified on 250-450 DPI source scan crop (`hotspots-g38f-v1` + visual audit): authentic historical compositor spelling without diacritic."
+    },
+    {
+      "page_number": 143,
+      "block_id": "p0143-b0004",
+      "category": "orthographic_diacritic_drift",
+      "token": "Pandharpur",
+      "verdict": "printed_as_read",
+      "note": "Verified on 250-450 DPI source scan crop (`hotspots-g38f-v1` + visual audit): authentic historical compositor spelling without diacritic."
+    },
+    {
+      "page_number": 144,
+      "block_id": "p0144-b0005",
+      "category": "orthographic_diacritic_drift",
+      "token": "Pandharpur",
+      "verdict": "printed_as_read",
+      "note": "Verified on 250-450 DPI source scan crop (`hotspots-g38f-v1` + visual audit): authentic historical compositor spelling without diacritic."
+    },
+    {
+      "page_number": 238,
+      "block_id": "p0238-b0004",
+      "category": "footnote_marker_mismatch",
+      "token": "footnote 1",
+      "verdict": "printed_as_read",
+      "note": "180-DPI scan p.238 (printed p.184) confirmed 1921 OUP compositor omitted leading numeral 1 before Tiruppuṭkuḷi Inscription footnote."
+    },
+    {
+      "page_number": 238,
+      "block_id": "p0238-b0005",
+      "category": "unlabelled_footnote",
+      "token": "Tiruppuṭkuḷi Inscription",
+      "verdict": "printed_as_read",
+      "note": "180-DPI scan p.238 confirmed compositor omitted leading numeral 1 on bottom footnote."
+    },
+    {
+      "page_number": 254,
+      "block_id": "p0254-b0004",
+      "category": "orthographic_diacritic_drift",
+      "token": "Kurundangudi",
+      "verdict": "printed_as_read",
+      "note": "Verified on 250-450 DPI source scan crop (`hotspots-g38f-v1` + visual audit): authentic historical compositor spelling without diacritic."
+    },
+    {
+      "page_number": 257,
+      "block_id": "p0257-b0003",
+      "category": "orthographic_diacritic_drift",
+      "token": "Rudramba",
+      "verdict": "printed_as_read",
+      "note": "Verified on 250-450 DPI source scan crop (`hotspots-g38f-v1` + visual audit): authentic historical compositor spelling without diacritic."
+    },
+    {
+      "page_number": 265,
+      "block_id": "p0265-b0017",
+      "category": "footnote_marker_mismatch",
+      "token": "footnote 2",
+      "verdict": "printed_as_read",
+      "note": "200-DPI scan p.265 (printed p.211) confirmed 1921 OUP compositor omitted leading numeral 2 before தாரரி. footnote."
+    },
+    {
+      "page_number": 265,
+      "block_id": "p0265-b0040",
+      "category": "unlabelled_footnote",
+      "token": "தாரரி.",
+      "verdict": "printed_as_read",
+      "note": "200-DPI scan p.265 confirmed compositor omitted leading numeral 2 on bottom footnote."
+    },
+    {
+      "page_number": 282,
+      "block_id": "p0282-b0005",
+      "category": "footnote_marker_mismatch",
+      "token": "footnote 1",
+      "verdict": "printed_as_read",
+      "note": "180-DPI scan p.282 (printed p.228) confirmed raised 1 after காரண in line 39 with no footnote at foot of page."
+    }
+  ]
+}

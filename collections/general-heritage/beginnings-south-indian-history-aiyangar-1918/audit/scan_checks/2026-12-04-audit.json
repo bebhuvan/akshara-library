@@ -1,0 +1,91 @@
+{
+  "version": "scan-check-v1",
+  "book_id": "beginnings-south-indian-history-aiyangar-1918",
+  "check_id": "scan-check-2026-12-04-audit",
+  "base_run_id": "g4h-batch-v1",
+  "reviewer": "scan-check:antigravity-audit",
+  "checked_at": "2026-12-04T05:45:00+00:00",
+  "method": "450-DPI surgical crop cross-verification (hotspots-g38f-v1) + 180-300 DPI direct visual scan inspection against Archive.org JP2 source PDF.",
+  "checks": [
+    {
+      "page_number": 59,
+      "block_id": "p0059-b0007",
+      "category": "footnote_marker_mismatch",
+      "token": "footnote 2",
+      "verdict": "printed_as_read",
+      "note": "180-DPI scan p.59 (printed p.39) confirmed 1918 compositor omitted inline callout 2 in prose body."
+    },
+    {
+      "page_number": 64,
+      "block_id": "p0064-b0003",
+      "category": "orthographic_diacritic_drift",
+      "token": "Govindaraja",
+      "verdict": "printed_as_read",
+      "note": "Verified on 250-450 DPI source scan crop (`hotspots-g38f-v1` + visual audit): authentic historical compositor spelling without diacritic."
+    },
+    {
+      "page_number": 105,
+      "block_id": "p0105-b0004",
+      "category": "orthographic_diacritic_drift",
+      "token": "Bindusara",
+      "verdict": "printed_as_read",
+      "note": "Verified on 250-450 DPI source scan crop (`hotspots-g38f-v1` + visual audit): authentic historical compositor spelling without diacritic."
+    },
+    {
+      "page_number": 109,
+      "block_id": "p0109-b0003",
+      "category": "orthographic_diacritic_drift",
+      "token": "Patalipura",
+      "verdict": "printed_as_read",
+      "note": "Verified on 250-450 DPI source scan crop (`hotspots-g38f-v1` + visual audit): authentic historical compositor spelling without diacritic."
+    },
+    {
+      "page_number": 171,
+      "block_id": "p0171-b0003",
+      "category": "orthographic_diacritic_drift",
+      "token": "Kadambu",
+      "verdict": "printed_as_read",
+      "note": "Verified on 250-450 DPI source scan crop (`hotspots-g38f-v1` + visual audit): authentic historical compositor spelling without diacritic."
+    },
+    {
+      "page_number": 190,
+      "block_id": "p0190-b0005",
+      "category": "orthographic_diacritic_drift",
+      "token": "Kannagi",
+      "verdict": "printed_as_read",
+      "note": "Verified on 250-450 DPI source scan crop (`hotspots-g38f-v1` + visual audit): authentic historical compositor spelling without diacritic."
+    },
+    {
+      "page_number": 210,
+      "block_id": "p0210-b0003",
+      "category": "footnote_marker_mismatch",
+      "token": "footnote 2",
+      "verdict": "printed_as_read",
+      "note": "180-DPI scan p.210 (printed p.190) confirmed inline 'Chapter VIII 2' printed with no footnote on p.210 or p.211."
+    },
+    {
+      "page_number": 249,
+      "block_id": "p0249-b0005",
+      "category": "footnote_marker_mismatch",
+      "token": "footnote 1, 2",
+      "verdict": "printed_as_read",
+      "note": "180-DPI scan p.249 (printed p.229) confirmed sub-note callouts 1 and 2 are nested inside continuing footnote 31 (p0249-b0004)."
+    },
+    {
+      "page_number": 260,
+      "block_id": "p0260-b0002",
+      "category": "orthographic_diacritic_drift",
+      "token": "SELIYAN",
+      "verdict": "printed_as_read",
+      "note": "Verified on 250-450 DPI source scan crop (`hotspots-g38f-v1` + visual audit): authentic historical compositor spelling without diacritic."
+    },
+    {
+      "page_number": 292,
+      "block_id": "p0292-b0004",
+      "category": "orthographic_diacritic_drift",
+      "token": "Iraiyanar",
+      "verdict": "printed_as_read",
+      "note": "Verified on 250-450 DPI source scan crop (`hotspots-g38f-v1` + visual audit): authentic historical compositor spelling without diacritic."
+    }
+  ]
+}

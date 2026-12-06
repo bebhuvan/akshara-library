@@ -1,0 +1,26 @@
+[book]
+book_id = "beginnings-south-indian-history-aiyangar-1918"
+title = "The Beginnings of South Indian History"
+subtitle = "Madras University Special Lectures on Indian History and Archaeology, Second Series"
+authors = ["S. Krishnaswami Aiyangar"]
+publication_year = 1918
+imprint = "Madras: The Modern Printing Works, Mount Road"
+cover_archetype = "court_and_chronicle"
+collection = "general-heritage"
+language = "en"
+declared_scripts = ["Latin", "Tamil", "Devanagari"]
+active_run_id = "g4h-batch-v1"
+
+[source]
+archive_id = "beginningsofsout00krisuoft"
+source_pdf = "sources/beginnings-south-indian-history-aiyangar-1918.originals.pdf"
+source_pdf_sha256 = "275ea070e41d2fb6b429666d3d797b1753b02b2205349cdf500a0d435b2c93cb"
+
+[taxonomy]
+period_covered = "300 BCE-800 CE"
+regions = ["South India", "Tamilakam", "Deccan"]
+subjects = ["ancient_history", "mauryan_empire", "tamil_sangam", "chronology", "epigraphy"]
+
+[extraction]
+# Dense Sanskrit/Tamil IAST diacritics (kāvya, Śaṅgam, Sōmadēva, Bṛhatkathā) verified on scan p. 56 -> gemini-4-hydrogen (AGENTS.md §D7)
+reader_profile = "transliteration"

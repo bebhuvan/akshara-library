@@ -1,0 +1,105 @@
+{
+  "version": "correction-v2",
+  "book_id": "sources-vijayanagar-history-aiyangar-1919",
+  "corrections": [
+    {
+      "correction_id": "audit-2026-12-04-p0316-b0006",
+      "page_number": 316,
+      "block_id_hint": "p0316-b0006",
+      "anchor_text": "ततस्सभां तां मगधौ समेत्य लक्ष्मीविलासाभिधया लसन्तीम् ।\nवंशानुपूर्वी वसुधासुधांशोराशंसतां वाग्भिरतिप्रगल्भाम् ॥ १ ॥\nतस्यां प्रसूताः धरणीमहेन्द्राः महौजसः केचन मा",
+      "op": "set_text",
+      "replacement_tagged_text": "ततस्सभां तां मगधौ समेत्य लक्ष्मीविलासाभिधया लसन्तीम् ।\nवंशानुपूर्वी वसुधासुधांशोराशंसतां वाग्भिरतिप्रगल्भाम् ॥ १ ॥\nतस्यां प्रसूताः धरणीमहेन्द्राः महौजसः केचन माननीयाः ॥\nतेषु प्रतीतेष्वजनि प्रकामं तिम्मक्षमाभृत्तिलकः प्रतीतः ॥ ३ ॥\nसरोजगर्भस्य सरस्वतीव पद्मेव पाथोरुहलोचनस्य ।\nपतिव्रतासु प्रथमाभिधेया बय्याम्बिका तस्य बभूव भार्या ॥ ४ ॥\nततः प्रभावेन तयोरवन्यां प्रमोदहेतुस्सकलप्रजानाम् ।\n. . . . इवाजनिष्ट चव्वाभिधानः क्षितिपालचन्द्रः ॥ ५ ॥\nशोणाद्रिनाथं सुपदास्समेत्य पुरास्समस्तास्सुकरं भजन्ताम् ।\nइत्येव यो हेममयं महेन्द्रपुरातिगं गोपुरमाततान ॥ ७ ॥\nवियत्तले यो विबुधाग्रसीम्नि नित्यं नटन्त्यां निजकीर्तिनट्याम् ।\nस्तम्भं यथा वृद्धगिरौ चकार स्फुरन्मणीगोपुरमिन्दुमौलेः ॥ ८ ॥\nश्रीशैलनाथस्य सितांशुमौलेः प्राकारसोपानपरम्परादीन् ।\nस्वनामचिह्नान् सकलोपचारान् चक्रे स्थिरं यो नृपसार्वभौमः ॥ ९ ॥\nमहान्ति दानानि मरुद्वृधायाः तटान्तिके दैवतमन्दिराणि ।\nमहाग्रहारांश्च महीमहेन्द्रश्चकार यश्शाश्वतधर्मकेतुः ॥ १० ॥\nभार्याभवत्तस्य धरावलारेः मूर्त्यम्बिका मूर्तिमतीव कीर्तिः ।\nआढ्या गुणैरच्युतरायदेव्याः सहोदरा श्लाघ्यतरप्रभावा ॥ ११ ॥\nअपत्यभावेन तयोरवन्याम् अजायताम्भोजदलाक्ष एव ।\nअनेकजन्मार्जितभाग्यराशिराकारवानच्युतभूपिपालः ॥ १२ ॥",
+      "reviewer": "scan-audit:antigravity",
+      "note": "200-DPI scan p.316 (printed p. 292) confirmed Devanagari म (not Thai U+0E21 ม).",
+      "created_at": "2026-12-04T02:13:00+00:00"
+    },
+    {
+      "correction_id": "audit-2026-12-04-p0011-b0004",
+      "page_number": 11,
+      "block_id_hint": "p0011-b0004",
+      "anchor_text": "Page 27, line 28.—The Sultan of Madura killed by Kampa seems to be the fifth Sultan of Madura, Nasir-ud-din Dāmaghan Shah, on whose accession Ibn Batuta left Ma",
+      "op": "set_text",
+      "replacement_tagged_text": "<i>Page 27, line 28.—The Sultan of Madura killed by Kampa</i> seems to be the fifth Sultan of Madura, Nasir-ud-din Dāmaghan Shah, on whose accession Ibn Batura left Madura finally. There is only one coin of his available of A.H. 745, and that of his successor Adil Shah bears date A.H. 757. This seems to indicate an inter-regnum of about twelve years, and it is probable that Nasir-ud-din killed Beḷḷāla IV and put an end to the dynasty. For a full discussion see my forthcoming work “ Muhammadan Invasions of South India,” Lecture VI.",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "note": "450-DPI surgical crop p.11 confirmed 1919 compositor foul-case print 'Ibn Batura' (preserved per D4).",
+      "created_at": "2026-12-04T05:45:00+00:00"
+    },
+    {
+      "correction_id": "audit-2026-12-04-p0018-b0005-type",
+      "page_number": 18,
+      "block_id_hint": "p0018-b0005",
+      "anchor_text": "(N.B.—The Arabic numerals indicate the order of succession in the empire, Rāma not having ruled de jure.)",
+      "op": "set_type",
+      "replacement_type": "caption",
+      "reviewer": "scan-audit:antigravity",
+      "note": "180-DPI scan p.18 confirmed '(N.B.—The Arabic numerals...)' is the explanatory caption to Genealogical Tree V, not an unlabelled prose footnote.",
+      "created_at": "2026-12-04T05:45:00+00:00"
+    },
+    {
+      "correction_id": "audit-2026-12-04-p0075-b0010",
+      "page_number": 75,
+      "block_id_hint": "p0075-b0010",
+      "anchor_text": "* This Mādhava belonged to the Gōtra of Angiras while the commentator of the Vedas belonged to the Bhāradvaja Gōtra. Again Chaundapa, the father of this scholar",
+      "op": "set_text",
+      "replacement_tagged_text": "<sup>*</sup> This Mādhava belonged to the Gōtra of Angiras while the commentator of the Vedas belonged to the Bhāradvaja Gōtra. Again Chaundapa, the father of this scholar, has been confounded with his namesake Chaundapāchārya, the author of Prayōgaratnamālā (vide No. 16). Mādhavāchārya and his father Chaundapa belonged to the Āngirasa Gōtra, while the author of Prayōgaratnamālā belonged to the Vaśishta Gōtra. Again the second Chaundapāchārya lived in the time of the king Bhūpati Uḍayar, who was the great-grandson of Bukka I in whose reign Mādhava, the son of the other Chaundapa, died. This makes it absolutely impossible for the two Chaundappas to be the same.",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "note": "450-DPI surgical crop p.75 confirmed crisp underdot under d in 'Bhūpati Uḍayar'.",
+      "created_at": "2026-12-04T05:45:00+00:00"
+    },
+    {
+      "correction_id": "audit-2026-12-04-p0324-b0003",
+      "page_number": 324,
+      "block_id_hint": "p0324-b0003",
+      "anchor_text": "क्रोधावेशादुम्भितः कुन्तजातैः (कोपारक्तापाङ्गकोणोऽजनिष्ट) ।\nभ्रश्यत्प्राणो बन्धुवर्गेण साकं जन्यक्षोण्यां जग्गराजः पपात ॥ २९ ॥\nछिन्नं सेतुं शीर्षजालैर्नवीनं पाथ",
+      "op": "set_text",
+      "replacement_tagged_text": "क्रोधावेशादुम्भितः कुन्तजातैः (कोपारक्तापाङ्गकोणोऽजनिष्ट) ।\nभ्रश्यत्प्राणो बन्धुवर्गेण साकं जन्यक्षोण्यां जग्गराजः पपात ॥ २९ ॥\nछिन्नं सेतुं शीर्षजालैर्नवीनं पाथः पूर्णं कण्ठरक्तैः परेषाम् ।\nसन्तन्वानस्सह्यजायास्तदानीम् आभाचौर्यामच्युतक्ष्मापसूनुः ॥ ३३ ॥\nजन्यैस्सैन्यैर्जग्गाराजादिमेषु व्यापन्नेषु व्याप्तिभिः पाण्ड्यवीरः ।\nक्षोणीरक्षाक्षोभ्यबाहाबलाढ्यो ह्यात्मप्राणत्राणयत्नाकुलोऽभूत् ॥ ३४ ॥\nस्कन्धावारे गन्धनागाश्वसंघान् योषारत्नद्रव्यभूषाविशेषान् ।\nपाण्ड्यस्त्यक्त्वा प्राणभीत्या समित्यां धीमान्क्रोशं प्राद्रवद्धीनदीनः ॥ ३५\nतुण्डीराणामीशिता दुर्नयेन प्रापद्यैवं पाण्ड्यमत्यन्तभङ्गम् ।\nसद्योऽधावीत्तेन साकं रणोर्व्याम् अग्रैस्सैन्यैर्हास्यमानोऽस्तलज्जम् ॥३६॥\nघोरे वीराशंसने घोषपूर्वं धैर्यं त्यक्त्वा धावतां क्ष्मापतीनाम् ।\nसंघैस्साकं स्रस्तहस्तायुधस्तन् विप्रोऽधावीत्तत्र राविळ्ल्वेंकः ॥ ३७ ॥\nव्यर्थान्भूयो व्याहरन्वीरवादान् युद्धक्षोणीं शूरवद्योद्धुमेत्य ।\nप्रागेव द्राक्प्राद्रवत्पाण्ड्यभूपात् मध्येसैन्यं माकराजन्यदैन्यम् ॥ ३८ ॥\nजन्मारभ्यादृष्टसङ्ग्रामरङ्गः चञ्चद्द्रवो रायदळापिचञ्चः ।\nरक्तासिक्तान्‌राजराजीकबन्धान् द्वारे दृष्ट्वा दुद्रुवद्धूयमानः ॥ ३९ ॥\nधीरोदात्तो दीनरक्षाधुरीणः सद्यो भूपस्सह्यकन्यातटाग्रे ।\nप्रौढां कीर्तिं प्राप्तुकामो व्यतानीत् पाण्ड्यक्षोणीपालकप्राणदानम् ॥ ६१ ॥\nअथ सह्यसुतातटाग्रभूमावुदयत्कीर्तिलताततेरुपघ्नम् ।\n. . . वीरविग्रह . . . विजयस्तम्भं च विशामधीशः ॥ ६३ ॥\nतुण्डीरेभ्यो दृष्टराजालयेभ्यः चाराः केचित् दृष्टकार्यप्रचाराः ।\nअभ्यागच्छन्नच्युतक्ष्मापसूनोः आस्थानीं तामक्षिसाफल्यधात्रीम् ॥ ६<unclear>७</unclear> ॥\nभटैः पुरा तव समरे पराजितः त्रपां विना धरणिधवैस्स्वसन्निभैः ।\nविचारयन्त्यधिपमणैर्विरोधितां स कृष्णभूपतिरतिसत्ववानिव ॥ ६९ ॥\nअवनीपतिराशये विधेयं सकलं हस्तगतं विचार्य सम्यक् ।\nअथ पञ्चनदं शनैरयासीत् तटमार्गेण मरुद्वृधातटिन्याः ॥ ६७ ॥\nअधिवसन्नथ तत्र सभान्तरे समुपगम्य समाचरितानतीन् ।\nउपगतोत्तरदिग्विजयोत्सवान् प्रभुरलोकत यूथपतीन्निजान् ॥ ७४ ॥",
+      "reviewer": "scan-audit:antigravity",
+      "note": "240-DPI scan p.324 confirmed standard Sanskrit Devanagari vowel sign U+094B (ो), not short U+094A (ॊ).",
+      "created_at": "2026-12-04T05:45:00+00:00"
+    },
+    {
+      "correction_id": "audit-2026-12-04-p0377-b0003",
+      "page_number": 377,
+      "block_id_hint": "p0377-b0003",
+      "anchor_text": "तेषामनितरापेक्षां भुवं भूयो वितीर्णवान् ।\nअनन्तरं चाचसार्वभौमसंस्थानमागते ॥\nअनन्तशिवपुर्याख्ये स्थले चानन्दनामके ।\nपुरं निर्माप्य तस्यान्तःप्राकारं निरमापयत् ॥\n",
+      "op": "set_text",
+      "replacement_tagged_text": "तेषामनितरापेक्षां भुवं भूयो वितीर्णवान् ।\nअनन्तरं चाचसार्वभौमसंस्थानमागते ॥\nअनन्तशिवपुर्याख्ये स्थले चानन्दनामके ।\nपुरं निर्माप्य तस्यान्तःप्राकारं निरमापयत् ॥\nतस्यान्तस्ताण्डवेशाख्यमालयेस्थापयच्छिवम् ।\nतथैव रङ्गनाथाख्यदेवस्याप्यालयं नवम् ॥\nनिर्माप्य तस्य पूजार्थं क्षेत्रं भूरि विसृष्टवान् ।\nतत्र निश्रेयसार्थं च भूरुद्राणां महात्मनाम् ॥\nसन्मठं चम्पकसरोनामकं पर्यकल्पयत् ।\nइक्केरिनाम्नि देशे च स सदाशिवसागरम् ॥\nनिर्माप्य नगरं तत्र राजगेहं विधाय च ।\nमनोहरं जलक्रीडाप्रासादं चाप्यकारयत् ॥\nवरदातटिनीतीरे विश्वनाथपुराह्वयम् ।\nअग्रहारं च विद्वद्भ्यः कारयामास सादरम् ॥\nवाजपेयादिकान्भूरि कारयन्नपि च क्रतून् ।\nस्वमातृनाम्ना वीराम्बापुरमित्यतिविस्तृतम् ॥\nवधूनाम्नाप्यभिनववीराम्बापुरनामकम् ।\nअग्रहारद्वयं कृत्वा विद्वद्भ्यो व्यतरद्वरम् ॥\nआदिशक्तेर्महेशस्य मूकाम्बाया विशेषतः ।\nसुब्रह्मण्यस्य तद्वच्छङ्करनारायणेशितुः ॥\nदेवानामेतदादीनामुपचारक्रिया अपि ।\nवर्धयामास तादर्थ्यात् क्षेत्राणि व्यतरत्तथा ॥\nकृतीश्च कारयामास विद्वत्कृतचमत्कृतीः ।\nकाव्ये च नाटके धर्मशास्त्रादौ च महत्तराः ॥\nएवं तटाकमुख्यं च प्राप्य सन्तानसप्तकम् ।\nअष्टैश्वर्ययुतो रक्षन् सप्ताङ्गं राज्यमोजसा ॥\nधर्मार्थकीर्तिलक्ष्मीभिरिवासौ वयसापि च ।\nवृद्धत्वं प्राप्तवान् पौत्रं वीर<unclear>भद्र</unclear>प्पनायकम् ॥",
+      "reviewer": "scan-audit:antigravity",
+      "note": "240-DPI scan p.377 confirmed standard Sanskrit Devanagari vowel sign U+094B (ो), not short U+094A (ॊ).",
+      "created_at": "2026-12-04T05:45:00+00:00"
+    },
+    {
+      "correction_id": "audit-2026-12-04-p0013-b0014",
+      "page_number": 13,
+      "block_id_hint": "p0013-b0014",
+      "anchor_text": "Page 106, last line.—For ‘ .—జి ’ read ‘ రాజి ’",
+      "op": "set_text",
+      "replacement_tagged_text": "<i>Page</i> 106, <i>last line.</i>—<i>For</i> ‘ —జి ’ <i>read</i> ‘ రాజి ’",
+      "reviewer": "scan-audit:antigravity",
+      "note": "400-DPI crop p.13 + printed p.106 last line ('జిబెడందకోట') confirm baseline em-dash '—జి' (paper speck above dash, not an unclear period).",
+      "created_at": "2026-12-04T15:30:00+00:00"
+    },
+    {
+      "correction_id": "audit-2026-12-04-p0105-b0003",
+      "page_number": 105,
+      "block_id_hint": "p0105-b0003",
+      "anchor_text": "సీ. బలవంతుఁడగునడబాలనాయకునిని\nశూరుఁడౌగుజ్జులవీరినేని\nరౌద్రరసోన్నిద్రరుద్రపాధిపుమహా",
+      "op": "set_text",
+      "replacement_tagged_text": "సీ. బలవంతుఁడగునడబాలనాయకునిని\nశూరుఁడౌగుజ్జులవీరినేని\nరౌద్రరసోన్నిద్రరుద్రపాధిపుమహా\nశౌర్యగౌగారెడ్డిసాహసాంకు\nగంగినాయకుని సంగ్రామరంగంబున\nసింగంబు మత్తమతంగజములఁ\nబట్టుకైవడిఁ బట్టిచట్టలెత్తించికి\nనహీనునసహుండునై గంగినేని",
+      "reviewer": "scan-audit:antigravity",
+      "note": "400-DPI crop p.105 confirmed solid black Telugu sort హీ in 'నహీనునసహుండునై'.",
+      "created_at": "2026-12-04T15:30:00+00:00"
+    },
+    {
+      "correction_id": "audit-2026-12-04-p0302-b0005",
+      "page_number": 302,
+      "block_id_hint": "p0302-b0005",
+      "anchor_text": "स्वस्वारिक्षितिपालकप्रतिहतिस्वच्छन्दनैकावनी-\nपाकारातिजयप्रयाणनिहतैः प्रौढा मुहुर्भाङ्कृतिः ।",
+      "op": "set_text",
+      "replacement_tagged_text": "स्वस्वारिक्षितिपालकप्रतिहतिस्वच्छन्दनैकावनी-\nपाकारातिजयप्रयाणनिहतैः प्रौढा मुहुर्भाङ्कृतिः ।\nनिस्साणैस्सममुद्भिराद्भिरजनिर्निणिद्रभावध्रुवं (?)\nपाथोराशिवरे चिरेण शयितः पद्मालयावल्लभः ॥ ४४ ॥",
+      "reviewer": "scan-audit:antigravity",
+      "note": "400-DPI crop p.302 confirmed crisp printed Devanagari 'र्निणिद्रभावध्रुवं (?)' (with editor's printed '(?)' query).",
+      "created_at": "2026-12-04T15:30:00+00:00"
+    }
+  ]
+}

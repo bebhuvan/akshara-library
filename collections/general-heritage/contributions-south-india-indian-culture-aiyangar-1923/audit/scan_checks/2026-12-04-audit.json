@@ -1,0 +1,243 @@
+{
+  "version": "scan-check-v1",
+  "book_id": "contributions-south-india-indian-culture-aiyangar-1923",
+  "check_id": "scan-check-2026-12-04-audit",
+  "base_run_id": "g4h-batch-v1",
+  "reviewer": "scan-check:antigravity-audit",
+  "checked_at": "2026-12-04T05:45:00+00:00",
+  "method": "450-DPI surgical crop cross-verification (hotspots-g38f-v1) + 180-300 DPI direct visual scan inspection against Archive.org JP2 source PDF.",
+  "checks": [
+    {
+      "page_number": 9,
+      "block_id": "p0009-b0001",
+      "category": "orthographic_diacritic_drift",
+      "token": "Sastra",
+      "verdict": "printed_as_read",
+      "note": "Verified on 250-450 DPI source scan crop (`hotspots-g38f-v1` + visual audit): authentic historical compositor spelling without diacritic."
+    },
+    {
+      "page_number": 28,
+      "block_id": "p0028-b0005",
+      "category": "orthographic_diacritic_drift",
+      "token": "Siddhanta",
+      "verdict": "printed_as_read",
+      "note": "Verified on 250-450 DPI source scan crop (`hotspots-g38f-v1` + visual audit): authentic historical compositor spelling without diacritic."
+    },
+    {
+      "page_number": 41,
+      "block_id": "p0041-b0004",
+      "category": "orthographic_diacritic_drift",
+      "token": "Narkirar",
+      "verdict": "printed_as_read",
+      "note": "Verified on 250-450 DPI source scan crop (`hotspots-g38f-v1` + visual audit): authentic historical compositor spelling without diacritic."
+    },
+    {
+      "page_number": 42,
+      "block_id": "p0042-b0006",
+      "category": "footnote_marker_mismatch",
+      "token": "footnote 1",
+      "verdict": "printed_as_read",
+      "note": "180-DPI scan p.42 (printed p.4) confirmed 1923 compositor omitted inline callout 1 in prose body."
+    },
+    {
+      "page_number": 43,
+      "block_id": "p0043-b0003",
+      "category": "orthographic_diacritic_drift",
+      "token": "Chanakya",
+      "verdict": "printed_as_read",
+      "note": "Verified on 250-450 DPI source scan crop (`hotspots-g38f-v1` + visual audit): authentic historical compositor spelling without diacritic."
+    },
+    {
+      "page_number": 63,
+      "block_id": "p0063-b0004",
+      "category": "orthographic_diacritic_drift",
+      "token": "Malavar",
+      "verdict": "printed_as_read",
+      "note": "Verified on 250-450 DPI source scan crop (`hotspots-g38f-v1` + visual audit): authentic historical compositor spelling without diacritic."
+    },
+    {
+      "page_number": 93,
+      "block_id": "p0093-b0003",
+      "category": "orthographic_diacritic_drift",
+      "token": "Baladeva",
+      "verdict": "printed_as_read",
+      "note": "Verified on 250-450 DPI source scan crop (`hotspots-g38f-v1` + visual audit): authentic historical compositor spelling without diacritic."
+    },
+    {
+      "page_number": 133,
+      "block_id": "p0133-b0004",
+      "category": "orthographic_diacritic_drift",
+      "token": "Voharika",
+      "verdict": "printed_as_read",
+      "note": "Verified on 250-450 DPI source scan crop (`hotspots-g38f-v1` + visual audit): authentic historical compositor spelling without diacritic."
+    },
+    {
+      "page_number": 156,
+      "block_id": "p0156-b0003",
+      "category": "orthographic_diacritic_drift",
+      "token": "Kanji",
+      "verdict": "printed_as_read",
+      "note": "Verified on 250-450 DPI source scan crop (`hotspots-g38f-v1` + visual audit): authentic historical compositor spelling without diacritic."
+    },
+    {
+      "page_number": 156,
+      "block_id": "p0156-b0003",
+      "category": "orthographic_diacritic_drift",
+      "token": "Subrahmanya",
+      "verdict": "printed_as_read",
+      "note": "Verified on 250-450 DPI source scan crop (`hotspots-g38f-v1` + visual audit): authentic historical compositor spelling without diacritic."
+    },
+    {
+      "page_number": 163,
+      "block_id": "p0163-b0005",
+      "category": "orthographic_diacritic_drift",
+      "token": "Sloka",
+      "verdict": "printed_as_read",
+      "note": "Verified on 250-450 DPI source scan crop (`hotspots-g38f-v1` + visual audit): authentic historical compositor spelling without diacritic."
+    },
+    {
+      "page_number": 172,
+      "block_id": "p0172-b0005",
+      "category": "orthographic_diacritic_drift",
+      "token": "Sutra",
+      "verdict": "printed_as_read",
+      "note": "Verified on 250-450 DPI source scan crop (`hotspots-g38f-v1` + visual audit): authentic historical compositor spelling without diacritic."
+    },
+    {
+      "page_number": 186,
+      "block_id": "p0186-b0005",
+      "category": "orthographic_diacritic_drift",
+      "token": "Sivaskanda",
+      "verdict": "printed_as_read",
+      "note": "Verified on 250-450 DPI source scan crop (`hotspots-g38f-v1` + visual audit): authentic historical compositor spelling without diacritic."
+    },
+    {
+      "page_number": 187,
+      "block_id": "p0187-b0005",
+      "category": "orthographic_diacritic_drift",
+      "token": "Andhra",
+      "verdict": "printed_as_read",
+      "note": "Verified on 250-450 DPI source scan crop (`hotspots-g38f-v1` + visual audit): authentic historical compositor spelling without diacritic."
+    },
+    {
+      "page_number": 190,
+      "block_id": "p0190-b0005",
+      "category": "orthographic_diacritic_drift",
+      "token": "Udaiyendram",
+      "verdict": "printed_as_read",
+      "note": "Verified on 250-450 DPI source scan crop (`hotspots-g38f-v1` + visual audit): authentic historical compositor spelling without diacritic."
+    },
+    {
+      "page_number": 208,
+      "block_id": "p0208-b0036",
+      "category": "orthographic_diacritic_drift",
+      "token": "Mahendravarman",
+      "verdict": "printed_as_read",
+      "note": "Verified on 250-450 DPI source scan crop (`hotspots-g38f-v1` + visual audit): authentic historical compositor spelling without diacritic."
+    },
+    {
+      "page_number": 208,
+      "block_id": "p0208-b0038",
+      "category": "orthographic_diacritic_drift",
+      "token": "Mahendravarman",
+      "verdict": "printed_as_read",
+      "note": "Verified on 250-450 DPI source scan crop (`hotspots-g38f-v1` + visual audit): authentic historical compositor spelling without diacritic."
+    },
+    {
+      "page_number": 233,
+      "block_id": "p0233-b0004",
+      "category": "orthographic_diacritic_drift",
+      "token": "Pulumavi",
+      "verdict": "printed_as_read",
+      "note": "Verified on 250-450 DPI source scan crop (`hotspots-g38f-v1` + visual audit): authentic historical compositor spelling without diacritic."
+    },
+    {
+      "page_number": 240,
+      "block_id": "p0240-b0003",
+      "category": "orthographic_diacritic_drift",
+      "token": "Nagas",
+      "verdict": "printed_as_read",
+      "note": "Verified on 250-450 DPI source scan crop (`hotspots-g38f-v1` + visual audit): authentic historical compositor spelling without diacritic."
+    },
+    {
+      "page_number": 254,
+      "block_id": "p0254-b0003",
+      "category": "orthographic_diacritic_drift",
+      "token": "Baladeva",
+      "verdict": "printed_as_read",
+      "note": "Verified on 250-450 DPI source scan crop (`hotspots-g38f-v1` + visual audit): authentic historical compositor spelling without diacritic."
+    },
+    {
+      "page_number": 286,
+      "block_id": "p0286-b0003",
+      "category": "orthographic_diacritic_drift",
+      "token": "Lingayats",
+      "verdict": "printed_as_read",
+      "note": "Verified on 250-450 DPI source scan crop (`hotspots-g38f-v1` + visual audit): authentic historical compositor spelling without diacritic."
+    },
+    {
+      "page_number": 307,
+      "block_id": "p0307-b0004",
+      "category": "footnote_marker_mismatch",
+      "token": "footnote 1",
+      "verdict": "printed_as_read",
+      "note": "180-DPI scan p.307 (printed p.269) confirmed 1923 compositor omitted inline callout 1 in prose body."
+    },
+    {
+      "page_number": 351,
+      "block_id": "p0351-b0005",
+      "category": "footnote_marker_mismatch",
+      "token": "footnote 7",
+      "verdict": "printed_as_read",
+      "note": "180-DPI scan p.351 (printed p.313) confirmed 1923 compositor printed 7 at foot for inline callout 1."
+    },
+    {
+      "page_number": 402,
+      "block_id": "p0402-b0004",
+      "category": "orthographic_diacritic_drift",
+      "token": "Sivaji",
+      "verdict": "printed_as_read",
+      "note": "Verified on 250-450 DPI source scan crop (`hotspots-g38f-v1` + visual audit): authentic historical compositor spelling without diacritic."
+    },
+    {
+      "page_number": 406,
+      "block_id": "p0406-b0003",
+      "category": "orthographic_diacritic_drift",
+      "token": "Gajabahu",
+      "verdict": "printed_as_read",
+      "note": "Verified on 250-450 DPI source scan crop (`hotspots-g38f-v1` + visual audit): authentic historical compositor spelling without diacritic."
+    },
+    {
+      "page_number": 414,
+      "block_id": "p0414-b0003",
+      "category": "orthographic_diacritic_drift",
+      "token": "Maharajah",
+      "verdict": "printed_as_read",
+      "note": "Verified on 250-450 DPI source scan crop (`hotspots-g38f-v1` + visual audit): authentic historical compositor spelling without diacritic."
+    },
+    {
+      "page_number": 436,
+      "block_id": "p0436-b0003",
+      "category": "orthographic_diacritic_drift",
+      "token": "Andhra",
+      "verdict": "printed_as_read",
+      "note": "Verified on 250-450 DPI source scan crop (`hotspots-g38f-v1` + visual audit): authentic historical compositor spelling without diacritic."
+    },
+    {
+      "page_number": 458,
+      "block_id": "p0458-b0003",
+      "category": "orthographic_diacritic_drift",
+      "token": "Sudra",
+      "verdict": "printed_as_read",
+      "note": "Verified on 250-450 DPI source scan crop (`hotspots-g38f-v1` + visual audit): authentic historical compositor spelling without diacritic."
+    },
+    {
+      "page_number": 460,
+      "block_id": "p0460-b0012",
+      "category": "orthographic_diacritic_drift",
+      "token": "Vaishnava",
+      "verdict": "printed_as_read",
+      "note": "Verified on 250-450 DPI source scan crop (`hotspots-g38f-v1` + visual audit): authentic historical compositor spelling without diacritic."
+    }
+  ]
+}

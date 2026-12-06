@@ -47,7 +47,7 @@ Pick any short section below in the Proofing Studio, compare against the scan, a
 | Preliminary Remarks | `9–20` | 12 | 1 | 0 / 12 |
 | CONTENTS | `21–24` | 2 | 0 | 0 / 2 |
 | II. Questions and Answers on the Judicial System of India | `25–79` | 55 | 4 | 0 / 55 |
-| III. Do. Do. on the Revenue System of India | `81–109` | 29 | 0 | 0 / 29 |
+| III. Questions and Answers on the Revenue System of India | `81–109` | 29 | 0 | 0 / 29 |
 | IV. A Paper on the Revenue System of India | `111–123` | 13 | 0 | 0 / 13 |
 | V. Additional Queries, respecting the Condition of India | `125–136` | 12 | 0 | 0 / 12 |
 | VI. Appendix | `137–150` | 14 | 1 | 0 / 14 |

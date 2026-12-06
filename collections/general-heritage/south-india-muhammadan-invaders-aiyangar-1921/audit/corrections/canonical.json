@@ -1,0 +1,28 @@
+{
+  "version": "correction-v2",
+  "book_id": "south-india-muhammadan-invaders-aiyangar-1921",
+  "corrections": [
+    {
+      "correction_id": "audit-2026-12-04-p0045-b0003",
+      "page_number": 45,
+      "block_id_hint": "p0045-b0003",
+      "anchor_text": "the father of Pallavarāyar at Śēndamangalam and Kūḍal (Cuddalore). This family is sometimes described as Kāḍava. Then west and north there were the Malayamān ch",
+      "op": "set_text",
+      "replacement_tagged_text": "the father of Pallavarāyar at Śēndamangalam and Kūḍal (Cuddalore). This family is sometimes described as Kāḍava. Then west and north there were the Malayamān chiefs of Tirukkovilūr and Kiḷiyūr. Farther west and in the Āttūr division of the Salem district was the chiefship of Ponparappi taking in Magadaimaṇḍalam. There seems to have been another chiefship in this region under the Vāṇakkovaraiyars with head-quarters at Taḍāvūr. These were the divisions of the empire on its northern frontier. The political relationships between these chiefs and their connection with the head-quarters is exhibited in two compacts entered into by some of them. A record of the thirteenth year of Kulottunga gives the details of a compact between two neighbouring chieftains, Rājarājadēvan Ponparappinār, otherwise Kulottunga Chola Vāṇakkovarayan of Āragalūr, and Kiḷiyūr Malayamān of Tirukkovilūr. It was stipulated ‘that in settling the extent of the country belonging to each, the dominion lying to the south of the river Āḷvinayāru must go to the former, and the country to the north of the same should be held by the latter ; that they should not behave inimically towards one another as long as they live ; <i>that they should act in conjunction in serving the king</i> ; and that if any harm is done to one, the other must take it as done to himself and render the necessary military assistance by sending his chiefs, army and horse’. In another epigraph of the thirty-fifth year a similar compact is recorded between the Śengēṇi chief Ammaiyappan Aḷagiyaśoḷan, otherwise Ediriliśoḷa Śambuvarāyan on the one hand, and three other chiefs on the other, namely (1) Ponparappinān Vāṇakkovarayan, (2) Kulottungaśoḷa Vāṇakkovarayar and (3) the King’s brother-in-law Kāḍavarāya. The stipulation was that the three should not be enemies but the friends of the first Śengēṇi chief, ‘neither giving shelter to offenders against him nor setting up new offenders.’ On his side the Śengēṇi chief agreed to observe",
+      "reviewer": "scan-audit:antigravity",
+      "note": "300-DPI & 450-DPI crops p.45 confirmed plain n in Ponparappi, Ponparappinār, and Ponparappinān (not U+1E49).",
+      "created_at": "2026-12-04T05:45:00+00:00"
+    },
+    {
+      "correction_id": "audit-2026-12-04-p0281-b0015",
+      "page_number": 281,
+      "block_id_hint": "p0281-b0015",
+      "anchor_text": "எ... ஆன கார்த்திகை",
+      "op": "set_text",
+      "replacement_tagged_text": "௭ ௳ ஆன கார்த்திகை",
+      "reviewer": "scan-audit:antigravity",
+      "note": "400-DPI crop p.281 (printed p.227) + author's translation p.283 ('on the 7th day of Iraviladhan') confirm crisp Tamil digit 7 (U+0BED ௭) + Tamil day sign (U+0BF3 ௳).",
+      "created_at": "2026-12-04T15:30:00+00:00"
+    }
+  ]
+}

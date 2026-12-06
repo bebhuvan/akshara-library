@@ -1,0 +1,762 @@
+{
+  "version": "edition-manifest-v2",
+  "book_id": "contributions-south-india-indian-culture-aiyangar-1923",
+  "run_id": "g4h-batch-v1",
+  "run_kind": "canonical",
+  "is_partial_pages": false,
+  "is_preview": false,
+  "collection": "general-heritage",
+  "edition_tier": "community",
+  "rubric_score": 99.0,
+  "cover_archetype": "classical_and_philological",
+  "cover_palette": "Birch & Carbon",
+  "edition_root": "library/general-heritage/contributions-south-india-indian-culture-aiyangar-1923",
+  "outputs": {
+    "book_ast": "library/general-heritage/contributions-south-india-indian-culture-aiyangar-1923/book_ast.json",
+    "rubric_score": "library/general-heritage/contributions-south-india-indian-culture-aiyangar-1923/rubric_score.json",
+    "editorial_note": "library/general-heritage/contributions-south-india-indian-culture-aiyangar-1923/EDITORIAL_NOTE.md",
+    "edition_report": "library/general-heritage/contributions-south-india-indian-culture-aiyangar-1923/EDITION_REPORT.md",
+    "proofing_briefing": "library/general-heritage/contributions-south-india-indian-culture-aiyangar-1923/PROOFING_BRIEFING.md",
+    "cover_svg": "library/general-heritage/contributions-south-india-indian-culture-aiyangar-1923/cover.svg",
+    "cover_webp": "library/general-heritage/contributions-south-india-indian-culture-aiyangar-1923/cover.webp",
+    "web_index": "library/general-heritage/contributions-south-india-indian-culture-aiyangar-1923/web/index.html",
+    "hugo_dir": "library/general-heritage/contributions-south-india-indian-culture-aiyangar-1923/web/hugo",
+    "hugo_manifest": "library/general-heritage/contributions-south-india-indian-culture-aiyangar-1923/web/hugo/hugo_manifest.json",
+    "epub3": "library/general-heritage/contributions-south-india-indian-culture-aiyangar-1923/epub/contributions-south-india-indian-culture-aiyangar-1923.epub",
+    "markdown": "library/general-heritage/contributions-south-india-indian-culture-aiyangar-1923/markdown/contributions-south-india-indian-culture-aiyangar-1923.md",
+    "tei_xml": "library/general-heritage/contributions-south-india-indian-culture-aiyangar-1923/tei/contributions-south-india-indian-culture-aiyangar-1923.tei.xml",
+    "print_source": "library/general-heritage/contributions-south-india-indian-culture-aiyangar-1923/print/contributions-south-india-indian-culture-aiyangar-1923.typ",
+    "pdf": "library/general-heritage/contributions-south-india-indian-culture-aiyangar-1923/print/contributions-south-india-indian-culture-aiyangar-1923.pdf",
+    "onepage_html": "library/general-heritage/contributions-south-india-indian-culture-aiyangar-1923/html/contributions-south-india-indian-culture-aiyangar-1923.html",
+    "datasets": "library/general-heritage/contributions-south-india-indian-culture-aiyangar-1923/datasets/tables_manifest.json",
+    "datapackage": "library/general-heritage/contributions-south-india-indian-culture-aiyangar-1923/datasets/datapackage.json"
+  },
+  "post_compile_validation": {
+    "ok": true,
+    "valid": true,
+    "edition_root": "library/general-heritage/contributions-south-india-indian-culture-aiyangar-1923",
+    "error_count": 0,
+    "errors": []
+  },
+  "taxonomy": {
+    "version": "taxonomy-v1",
+    "tier": {
+      "code": "community",
+      "label": "Community Edition",
+      "contract": "Complete, readable edition scoring 70+ with open validator review items linked to exact page scans in the Proofing Workbench."
+    },
+    "provenance_tags": [
+      {
+        "id": "reader:gemini-4-hydrogen",
+        "axis": "provenance",
+        "label": "Read: Gemini 4 Hydrogen",
+        "detail": "Models: gemini-4-hydrogen (465/465 pp.) · reader_profile=transliteration"
+      },
+      {
+        "id": "source:jp2_originals",
+        "axis": "provenance",
+        "label": "Source: Camera JP2 Originals",
+        "detail": "sources/contributions-south-india-indian-culture-aiyangar-1923.originals.pdf"
+      },
+      {
+        "id": "audit:scan_triage",
+        "axis": "provenance",
+        "label": "Scan-Triaged: 2 fixes · 39 pp. checked",
+        "detail": "2 anchored emendation(s) applied; 39 machine re-read / scan-check page(s) in proof_ledger.json"
+      },
+      {
+        "id": "human:0pct",
+        "axis": "provenance",
+        "label": "Human Proofed: 0% (Machine + Scan-Crop Only)",
+        "detail": "0 of 465 extracted pages signed off by a human reviewer"
+      },
+      {
+        "id": "tables:structured",
+        "axis": "provenance",
+        "label": "Tables: 1 Structured (No Printed Totals)",
+        "detail": "1 structured table(s) extracted; none carry printed summation rows"
+      }
+    ],
+    "diplomatic_and_script_tags": [
+      {
+        "id": "method:diplomatic",
+        "axis": "diplomatic",
+        "label": "Diplomatic Orthography",
+        "detail": "Preserves printed historical spelling, ligatures, and scan-confirmed compositor variants"
+      },
+      {
+        "id": "script:latin",
+        "axis": "diplomatic",
+        "label": "Script: Latin",
+        "detail": "Declared script: Latin"
+      },
+      {
+        "id": "script:diacritics",
+        "axis": "diplomatic",
+        "label": "IAST / Diacritics",
+        "detail": "Contains accented Romanization and scholarly transliteration diacritics"
+      },
+      {
+        "id": "apparatus:critical",
+        "axis": "diplomatic",
+        "label": "Critical Apparatus",
+        "detail": "Linked apparatus with 203 footnotes and 0 margin/shoulder notes"
+      }
+    ],
+    "archival_tags": {
+      "period_covered": "300 BCE-1600 CE",
+      "regions": [
+        "South India",
+        "Tamilakam",
+        "Kanchi",
+        "Deccan",
+        "Southeast Asia"
+      ],
+      "subjects": [
+        "Cultural History",
+        "Pallavas",
+        "Bhakti",
+        "Saivism",
+        "Vaishnavism",
+        "Greater India",
+        "Administration"
+      ],
+      "artifacts": [
+        "1 Statistical Tables",
+        "6 Archival Plates",
+        "203 Footnotes",
+        "Linked Index"
+      ]
+    }
+  },
+  "quality_summary": {
+    "readiness": {
+      "eligible_tier": "community",
+      "community_edition_ready": true,
+      "machine_checked_ready": false,
+      "source_certified_ready": false,
+      "critical_blockers": 0,
+      "open_hotspots": 5,
+      "extracted_page_count": 465,
+      "p1_proofed_page_count": 0,
+      "reread_page_count": 39,
+      "machine_reread_page_count": 39,
+      "human_verified_page_count": 0,
+      "two_person_verified_page_count": 0,
+      "unevidenced_stamp_count": 0,
+      "reread_pages": [
+        9,
+        28,
+        31,
+        41,
+        42,
+        43,
+        63,
+        93,
+        133,
+        138,
+        156,
+        163,
+        172,
+        186,
+        187,
+        190,
+        197,
+        201,
+        208,
+        233,
+        240,
+        254,
+        286,
+        307,
+        351,
+        400,
+        402,
+        403,
+        406,
+        414,
+        436,
+        458,
+        460,
+        461,
+        463,
+        464,
+        465,
+        466,
+        467
+      ],
+      "human_verified_pages": [],
+      "stale_proof_page_count": 0,
+      "provenance_statement": "Automated reading (5 open review items); 39 of 465 pages had flagged passages re-read against the scan; no pages yet checked by a person."
+    },
+    "validation_summary": {
+      "critical": 0,
+      "review": 5,
+      "informational": 45,
+      "total": 50
+    },
+    "corrections": {
+      "applied": 2,
+      "unmatched": 0,
+      "details": [
+        {
+          "correction_id": "audit-2026-12-04-p0197-b0003",
+          "page_number": 197,
+          "matched_block_id": "p0197-b0003",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "audit-2026-12-04-p0198-b0004",
+          "page_number": 198,
+          "matched_block_id": "p0198-b0004",
+          "op": "set_text",
+          "status": "applied"
+        }
+      ]
+    },
+    "review_items": [
+      {
+        "page_number": 84,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>p</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0084-b0004"
+      },
+      {
+        "page_number": 187,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>o</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0187-b0003"
+      },
+      {
+        "page_number": 232,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>T</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0232-b0003"
+      },
+      {
+        "page_number": 464,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>r</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0464-b0005"
+      },
+      {
+        "page_number": 469,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>ḷ</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0469-b0006"
+      },
+      {
+        "page_number": 9,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Sastra' appears without diacritics here, whereas this volume consistently prints 'Śāstra' (15 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0009-b0001"
+      },
+      {
+        "page_number": 28,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Siddhanta' appears without diacritics here, whereas this volume consistently prints 'Siddhānta' (7 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0028-b0005"
+      },
+      {
+        "page_number": 34,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'à' (U+00E0 LATIN SMALL LETTER A WITH GRAVE) appears only 1 time(s) in this book, here in 'ràśis'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0034-b0003"
+      },
+      {
+        "page_number": 41,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Narkirar' appears without diacritics here, whereas this volume consistently prints 'Narkīrar' (14 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0041-b0004"
+      },
+      {
+        "page_number": 42,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'á' (U+00E1 LATIN SMALL LETTER A WITH ACUTE) appears only 2 time(s) in this book, here in 'Daṇḍaká'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0042-b0005"
+      },
+      {
+        "page_number": 42,
+        "severity": "informational",
+        "category": "footnote_compositor_variant",
+        "message": "Page 42 has inline note callout(s) [] vs. labelled footnote(s) ['1'].",
+        "expected_action": "Confirmed against scan as original compositor apparatus discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "apparatus_parity",
+        "block_id": "p0042-b0006"
+      },
+      {
+        "page_number": 43,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Chanakya' appears without diacritics here, whereas this volume consistently prints 'Chāṇakya' (6 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0043-b0003"
+      },
+      {
+        "page_number": 63,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Malavar' appears without diacritics here, whereas this volume consistently prints 'Maḷavar' (7 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0063-b0004"
+      },
+      {
+        "page_number": 67,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'ó' (U+00F3 LATIN SMALL LETTER O WITH ACUTE) appears only 1 time(s) in this book, here in 'Kósar'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0067-b0007"
+      },
+      {
+        "page_number": 93,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Baladeva' appears without diacritics here, whereas this volume consistently prints 'Baladēva' (8 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0093-b0003"
+      },
+      {
+        "page_number": 106,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'Ū' (U+016A LATIN CAPITAL LETTER U WITH MACRON) appears only 2 time(s) in this book, here in 'Ūnpodi'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0106-b0003"
+      },
+      {
+        "page_number": 133,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Voharika' appears without diacritics here, whereas this volume consistently prints 'Vohārika' (5 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0133-b0004"
+      },
+      {
+        "page_number": 156,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Kanji' appears without diacritics here, whereas this volume consistently prints 'Kānji' (4 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0156-b0003"
+      },
+      {
+        "page_number": 156,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Subrahmanya' appears without diacritics here, whereas this volume consistently prints 'Subrahmaṇya' (6 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0156-b0003"
+      },
+      {
+        "page_number": 163,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Sloka' appears without diacritics here, whereas this volume consistently prints 'Śloka' (3 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0163-b0005"
+      },
+      {
+        "page_number": 165,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'è' (U+00E8 LATIN SMALL LETTER E WITH GRAVE) appears only 1 time(s) in this book, here in '“èchcham”'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0165-b0003"
+      },
+      {
+        "page_number": 172,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Sutra' appears without diacritics here, whereas this volume consistently prints 'Sūtra' (7 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0172-b0005"
+      },
+      {
+        "page_number": 186,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Sivaskanda' appears without diacritics here, whereas this volume consistently prints 'Śivaskanda' (4 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0186-b0005"
+      },
+      {
+        "page_number": 187,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Andhra' appears without diacritics here, whereas this volume consistently prints 'Āndhra' (30 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0187-b0005"
+      },
+      {
+        "page_number": 190,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Udaiyendram' appears without diacritics here, whereas this volume consistently prints 'Udaiyēndram' (4 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0190-b0005"
+      },
+      {
+        "page_number": 204,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'û' (U+00FB LATIN SMALL LETTER U WITH CIRCUMFLEX) appears only 2 time(s) in this book, here in 'Chûtapallava'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0204-b0005"
+      },
+      {
+        "page_number": 208,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Mahendravarman' appears without diacritics here, whereas this volume consistently prints 'Mahēndravarman' (8 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0208-b0036"
+      },
+      {
+        "page_number": 208,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Mahendravarman' appears without diacritics here, whereas this volume consistently prints 'Mahēndravarman' (8 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0208-b0038"
+      },
+      {
+        "page_number": 215,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'ç' (U+00E7 LATIN SMALL LETTER C WITH CEDILLA) appears only 2 time(s) in this book, here in 'ça'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0215-b0003"
+      },
+      {
+        "page_number": 233,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Pulumavi' appears without diacritics here, whereas this volume consistently prints 'Pulumāvi' (5 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0233-b0004"
+      },
+      {
+        "page_number": 240,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Nagas' appears without diacritics here, whereas this volume consistently prints 'Nāgas' (16 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0240-b0003"
+      },
+      {
+        "page_number": 243,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'î' (U+00EE LATIN SMALL LETTER I WITH CIRCUMFLEX) appears only 2 time(s) in this book, here in 'Kuḍîmiyāmalai'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0243-b0003"
+      },
+      {
+        "page_number": 254,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Baladeva' appears without diacritics here, whereas this volume consistently prints 'Baladēva' (8 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0254-b0003"
+      },
+      {
+        "page_number": 277,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'Ṇ' (U+1E46 LATIN CAPITAL LETTER N WITH DOT BELOW) appears only 1 time(s) in this book, here in 'MĀṆIKKAVĀŚAKAR.'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0277-b0004"
+      },
+      {
+        "page_number": 277,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'̐' (U+0310 COMBINING CANDRABINDU) appears only 1 time(s) in this book, here in 'Perum̐turai'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0277-b0005"
+      },
+      {
+        "page_number": 286,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Lingayats' appears without diacritics here, whereas this volume consistently prints 'Lingāyats' (9 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0286-b0003"
+      },
+      {
+        "page_number": 307,
+        "severity": "informational",
+        "category": "footnote_compositor_variant",
+        "message": "Page 307 has inline note callout(s) [] vs. labelled footnote(s) ['1'].",
+        "expected_action": "Confirmed against scan as original compositor apparatus discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "apparatus_parity",
+        "block_id": "p0307-b0004"
+      },
+      {
+        "page_number": 351,
+        "severity": "informational",
+        "category": "footnote_compositor_variant",
+        "message": "Page 351 has inline note callout(s) ['1'] vs. labelled footnote(s) ['7'].",
+        "expected_action": "Confirmed against scan as original compositor apparatus discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "apparatus_parity",
+        "block_id": "p0351-b0005"
+      },
+      {
+        "page_number": 376,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'á' (U+00E1 LATIN SMALL LETTER A WITH ACUTE) appears only 2 time(s) in this book, here in 'Káreoi'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0376-b0003"
+      },
+      {
+        "page_number": 402,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Sivaji' appears without diacritics here, whereas this volume consistently prints 'Śivāji' (6 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0402-b0004"
+      },
+      {
+        "page_number": 406,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Gajabahu' appears without diacritics here, whereas this volume consistently prints 'Gajabāhu' (19 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0406-b0003"
+      },
+      {
+        "page_number": 414,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Maharajah' appears without diacritics here, whereas this volume consistently prints 'Mahārājah' (7 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0414-b0003"
+      },
+      {
+        "page_number": 424,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'ʻ' (U+02BB MODIFIER LETTER TURNED COMMA) appears only 1 time(s) in this book, here in 'Maʻbir'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0424-b0004"
+      },
+      {
+        "page_number": 436,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Andhra' appears without diacritics here, whereas this volume consistently prints 'Āndhra' (30 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0436-b0003"
+      },
+      {
+        "page_number": 458,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Sudra' appears without diacritics here, whereas this volume consistently prints 'Śūdra' (3 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0458-b0003"
+      },
+      {
+        "page_number": 460,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Vaishnava' appears without diacritics here, whereas this volume consistently prints 'Vaishṇava' (45 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0460-b0012"
+      },
+      {
+        "page_number": 461,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'î' (U+00EE LATIN SMALL LETTER I WITH CIRCUMFLEX) appears only 2 time(s) in this book, here in 'Gîta,'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0461-b0049"
+      },
+      {
+        "page_number": 464,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'û' (U+00FB LATIN SMALL LETTER U WITH CIRCUMFLEX) appears only 2 time(s) in this book, here in 'Kûn-Pandya,'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0464-b0061"
+      },
+      {
+        "page_number": 464,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'ì' (U+00EC LATIN SMALL LETTER I WITH GRAVE) appears only 1 time(s) in this book, here in 'Sanvìra,'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0464-b0064"
+      },
+      {
+        "page_number": 467,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'Ū' (U+016A LATIN CAPITAL LETTER U WITH MACRON) appears only 2 time(s) in this book, here in 'Ūr,'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0467-b0004"
+      }
+    ],
+    "taxonomy": {
+      "version": "taxonomy-v1",
+      "tier": {
+        "code": "community",
+        "label": "Community Edition",
+        "contract": "Complete, readable edition scoring 70+ with open validator review items linked to exact page scans in the Proofing Workbench."
+      },
+      "provenance_tags": [
+        {
+          "id": "reader:gemini-4-hydrogen",
+          "axis": "provenance",
+          "label": "Read: Gemini 4 Hydrogen",
+          "detail": "Models: gemini-4-hydrogen (465/465 pp.) · reader_profile=transliteration"
+        },
+        {
+          "id": "source:jp2_originals",
+          "axis": "provenance",
+          "label": "Source: Camera JP2 Originals",
+          "detail": "sources/contributions-south-india-indian-culture-aiyangar-1923.originals.pdf"
+        },
+        {
+          "id": "audit:scan_triage",
+          "axis": "provenance",
+          "label": "Scan-Triaged: 2 fixes · 39 pp. checked",
+          "detail": "2 anchored emendation(s) applied; 39 machine re-read / scan-check page(s) in proof_ledger.json"
+        },
+        {
+          "id": "human:0pct",
+          "axis": "provenance",
+          "label": "Human Proofed: 0% (Machine + Scan-Crop Only)",
+          "detail": "0 of 465 extracted pages signed off by a human reviewer"
+        },
+        {
+          "id": "tables:structured",
+          "axis": "provenance",
+          "label": "Tables: 1 Structured (No Printed Totals)",
+          "detail": "1 structured table(s) extracted; none carry printed summation rows"
+        }
+      ],
+      "diplomatic_and_script_tags": [
+        {
+          "id": "method:diplomatic",
+          "axis": "diplomatic",
+          "label": "Diplomatic Orthography",
+          "detail": "Preserves printed historical spelling, ligatures, and scan-confirmed compositor variants"
+        },
+        {
+          "id": "script:latin",
+          "axis": "diplomatic",
+          "label": "Script: Latin",
+          "detail": "Declared script: Latin"
+        },
+        {
+          "id": "script:diacritics",
+          "axis": "diplomatic",
+          "label": "IAST / Diacritics",
+          "detail": "Contains accented Romanization and scholarly transliteration diacritics"
+        },
+        {
+          "id": "apparatus:critical",
+          "axis": "diplomatic",
+          "label": "Critical Apparatus",
+          "detail": "Linked apparatus with 203 footnotes and 0 margin/shoulder notes"
+        }
+      ],
+      "archival_tags": {
+        "period_covered": "300 BCE-1600 CE",
+        "regions": [
+          "South India",
+          "Tamilakam",
+          "Kanchi",
+          "Deccan",
+          "Southeast Asia"
+        ],
+        "subjects": [
+          "Cultural History",
+          "Pallavas",
+          "Bhakti",
+          "Saivism",
+          "Vaishnavism",
+          "Greater India",
+          "Administration"
+        ],
+        "artifacts": [
+          "1 Statistical Tables",
+          "6 Archival Plates",
+          "203 Footnotes",
+          "Linked Index"
+        ]
+      }
+    }
+  }
+}

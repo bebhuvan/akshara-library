@@ -1,0 +1,65 @@
+{
+  "retrieved_at": "2026-12-03T15:25:52Z",
+  "retrieved_from": "https://archive.org/metadata/somecontribution00krisuoft/metadata",
+  "metadata": {
+    "title": "Some contributions of South India to Indian culture",
+    "creator": "Krishnaswami Aiyangar, Sakkottai, 1871-1947",
+    "subject": [
+      "Civilization, Indian (East Indian)",
+      "Saivism",
+      "Pallavas",
+      "India -- History"
+    ],
+    "description": [
+      "Bibliographical footnotes",
+      "26"
+    ],
+    "publisher": "[Calcutta] University of Calcutta",
+    "date": "1923",
+    "language": "eng",
+    "sponsor": "msn",
+    "contributor": "Robarts - University of Toronto",
+    "scanningcenter": "uoft",
+    "mediatype": "texts",
+    "collection": [
+      "robarts",
+      "toronto",
+      "university_of_toronto"
+    ],
+    "call_number": "AFF-0853",
+    "updatedate": "2007-12-19 16:57:54",
+    "updater": "lexw@archive.org",
+    "identifier": "somecontribution00krisuoft",
+    "uploader": "lexw@archive.org",
+    "addeddate": "2007-12-19 16:58:06",
+    "publicdate": "2007-12-19 16:58:44",
+    "imagecount": "478",
+    "ppi": "400",
+    "camera": "Canon 5D",
+    "operator": "julie82@archive.org",
+    "scanner": "scribe23",
+    "scandate": "20071219190819",
+    "identifier-access": "http://www.archive.org/details/somecontribution00krisuoft",
+    "identifier-ark": "ark:/13960/t18k7845k",
+    "curatestate": "approved",
+    "curatecode": "ut",
+    "sponsordate": "20080531",
+    "curation": "[curator]julie@archive.org[/curator][date]20080603171040[/date][state]approved[/state]",
+    "foldoutcount": "0",
+    "scanfactors": "33",
+    "repub_state": "4",
+    "filesxml": [
+      "Wed Aug 19 3:51:57 UTC 2009",
+      "Sat Dec 26 6:32:07 UTC 2020"
+    ],
+    "backup_location": "ia903601_17",
+    "openlibrary_edition": "OL23332987M",
+    "openlibrary_work": "OL1770485W",
+    "external-identifier": "urn:oclc:record:1157568408",
+    "ocr_module_version": "0.0.21",
+    "ocr_converted": "abbyy-to-hocr 1.1.37",
+    "page_number_confidence": "99",
+    "page_number_module_version": "1.0.3",
+    "pdf_module_version": "0.0.23"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "sections": [
+    {
+      "kind": "frontmatter",
+      "title": "Frontmatter",
+      "start_page": 1,
+      "end_page": 7,
+      "start_block_id": "p0007-b0001",
+      "end_block_id": "p0007-b0003"
+    },
+    {
+      "kind": "frontmatter",
+      "title": "EARLY HISTORY OF VAISHNAVISM IN SOUTH INDIA",
+      "start_page": 7,
+      "end_page": 12,
+      "start_block_id": "p0007-b0005",
+      "end_block_id": "p0011-b0001"
+    },
+    {
+      "kind": "frontmatter",
+      "title": "PREFACE",
+      "start_page": 13,
+      "end_page": 16,
+      "start_block_id": "p0013-b0001",
+      "end_block_id": "p0016-b0008"
+    },
+    {
+      "kind": "frontmatter",
+      "title": "Syllabus of Lectures",
+      "start_page": 17,
+      "end_page": 18,
+      "start_block_id": "p0017-b0001",
+      "end_block_id": "p0018-b0004"
+    },
+    {
+      "kind": "chapter",
+      "title": "LECTURE I: VAISHNAVISM: WHAT IT IS",
+      "start_page": 19,
+      "end_page": 40,
+      "start_block_id": "p0019-b0001",
+      "end_block_id": "p0040-b0004"
+    },
+    {
+      "kind": "chapter",
+      "title": "LECTURE II: SPECIFIC QUESTION OF ALVAR KULASEKHARA",
+      "start_page": 41,
+      "end_page": 59,
+      "start_block_id": "p0041-b0001",
+      "end_block_id": "p0059-b0004"
+    },
+    {
+      "kind": "chapter",
+      "title": "LECTURE III: WAS NAM ALVAR THE LAST OF THEM ALL ?",
+      "start_page": 60,
+      "end_page": 84,
+      "start_block_id": "p0060-b0001",
+      "end_block_id": "p0084-b0002"
+    },
+    {
+      "kind": "chapter",
+      "title": "LECTURE IV: THE FIRST ALVARS",
+      "start_page": 85,
+      "end_page": 116,
+      "start_block_id": "p0085-b0001",
+      "end_block_id": "p0116-b0004"
+    },
+    {
+      "kind": "backmatter",
+      "title": "ERRATA.",
+      "start_page": 117,
+      "end_page": 118,
+      "start_block_id": "p0117-b0001",
+      "end_block_id": "p0118-b0005"
+    },
+    {
+      "kind": "index",
+      "title": "INDEX",
+      "start_page": 119,
+      "end_page": 130,
+      "start_block_id": "p0119-b0001",
+      "end_block_id": "p0130-b0009"
+    },
+    {
+      "kind": "backmatter",
+      "title": "OTHER WORKS AND PUBLICATIONS BY THE AUTHOR",
+      "start_page": 131,
+      "end_page": 138,
+      "start_block_id": "p0131-b0001",
+      "end_block_id": "p0131-b0016"
+    }
+  ]
+}

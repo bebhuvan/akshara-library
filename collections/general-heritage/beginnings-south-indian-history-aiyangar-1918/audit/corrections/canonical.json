@@ -1,0 +1,73 @@
+{
+  "version": "correction-v2",
+  "book_id": "beginnings-south-indian-history-aiyangar-1918",
+  "corrections": [
+    {
+      "correction_id": "audit-2026-12-04-p0223-b0003",
+      "page_number": 223,
+      "block_id_hint": "p0223-b0003",
+      "anchor_text": "which, from what could be known of it, does not visualise this political division has therefore necessarily to be rejected. The question therefore now is whethe",
+      "op": "set_text",
+      "replacement_tagged_text": "which, from what could be known of it, does not visualise this political division has therefore necessarily to be rejected. The question therefore now is whether the latter half of the 6th and the first half of the 7th century, fixed by Mr. Subramaniya Ayyar, or the 5th century to which Mr. Ragava Ayyangar assigns the Śangam, fit in with the political circumstances thus shadowed forth from the works of Paraṇar. The first alternative is very easily disposed of. The period of a century from 560 to 650 was the period when the great Pallavas were prominent political factors in the south, and practically the whole of the Tamil country was under their influence in the northern half. The southern enclave was equally indisputably in the hands of the Pāṇḍyas among whom the most prominent character was the famous Kūn Pāṇḍyan or Sundara Pāṇḍya or Niṅṛaśīr Neḍumāran. His contemporary of the north was Narasimhavarman I, Pallavamalla. Both of them had for their contemporaries alike the Tēvaram Hymners, Appar and Sambandar. There is no reflection of this political condition",
+      "reviewer": "scan-audit:antigravity",
+      "note": "300-DPI crop p.223 confirmed Niṅṛaśīr (dot above n, dot below r; not U+1E49).",
+      "created_at": "2026-12-04T02:13:00+00:00"
+    },
+    {
+      "correction_id": "audit-2026-12-04-p0212-b0003",
+      "page_number": 212,
+      "block_id_hint": "p0212-b0003",
+      "anchor_text": "it unmistakable that what they have to state in respect of a particular chieftain has reference to contemporary life. The other group, however, does not stand o",
+      "op": "set_text",
+      "replacement_tagged_text": "it unmistakable that what they have to state in respect of a particular chieftain has reference to contemporary life. The other group, however, does not stand on an altogether similar footing. Poems in this group do make similar references though they are always of an indirect character and do not give such clear evidence of contemporaneity in respect of their various statements. These works are Puṛānānūṛu, Ahanāūṛu, Pattuppāṭṭu, Padirruppatu, Aingurūnuṛu, Naṛṛiṇai, Kuṛuntokai, etc. <sup>15</sup>. I keep out from this group advisedly the two works Śilappadhikāram and Maṇimēkhalai to which I shall return later to see how far the almost contemptuous reference to them of Mr. Subramaniya Ayyar finds jurisdiction. Even so the number of poets and patrons that figure in the works are far too many to be dealt with in one thesis. I shall take occasion to",
+      "reviewer": "scan-audit:antigravity",
+      "note": "180-DPI scan p.212 (printed p. 192) confirmed period sits on baseline after raised callout 15 (<sup>15</sup>.).",
+      "created_at": "2026-12-04T02:13:00+00:00"
+    },
+    {
+      "correction_id": "audit-2026-12-04-p0080-b0008-type",
+      "page_number": 80,
+      "block_id_hint": "p0080-b0008",
+      "anchor_text": "(Mahābhārata II. 32. Sl. 16-23.)  (See also Sl. 70-76)",
+      "op": "set_type",
+      "replacement_type": "body",
+      "reviewer": "scan-audit:antigravity",
+      "note": "180-DPI scan p.80 confirmed '(Mahābhārata II. 32. Sl. 16-23.)' is the source attribution line under the Sanskrit verses, not a footnote.",
+      "created_at": "2026-12-04T05:45:00+00:00"
+    },
+    {
+      "correction_id": "audit-2026-12-04-p0141-b0004-type",
+      "page_number": 141,
+      "block_id_hint": "p0141-b0004",
+      "anchor_text": "சேரலர்சுள் ளியம்பேர்யாற்று வெண்ணுரைகலங்க யவனர்தந் தவிண்மாணன் கலம் பொன்னொடு வந்து கறியொடு பெயரும் வளங்கெழுமு சுரியரர்ப்பென. காட்டூர்த்தாயங்கண்ணன். Aham 148.",
+      "op": "set_type",
+      "replacement_type": "verse",
+      "reviewer": "scan-audit:antigravity",
+      "note": "180-DPI scan p.141 confirmed 'சேரலர்சுள்... Aham 148.' is a quoted Tamil verse block, not an unlabelled footnote.",
+      "created_at": "2026-12-04T05:45:00+00:00"
+    },
+    {
+      "correction_id": "audit-2026-12-04-p0249-b0004-type",
+      "page_number": 249,
+      "block_id_hint": "p0249-b0004",
+      "anchor_text": "ten poem. 40 ll. 13—15.) : 1 ; and the Kaḍambar being one among four Kudies (cultivators) in Puram. 335 ll. 7 and 8. 2. Kāppiyaṛṛukkāppiyanār on Kaḷangāykkaṇṇi ",
+      "op": "set_type",
+      "replacement_type": "footnote",
+      "reviewer": "scan-audit:antigravity",
+      "note": "180-DPI scan p.249 confirmed p0249-b0004 continues footnote 31 from p.248.",
+      "created_at": "2026-12-04T05:45:00+00:00",
+      "replacement_continues_from_prev": true
+    },
+    {
+      "correction_id": "audit-2026-12-04-p0278-b0016-type",
+      "page_number": 278,
+      "block_id_hint": "p0278-b0016",
+      "anchor_text": "P. 66 Madras Epigraphist Report for 1908.",
+      "op": "set_type",
+      "replacement_type": "body",
+      "reviewer": "scan-audit:antigravity",
+      "note": "180-DPI scan p.278 confirmed 'P. 66 Madras Epigraphist Report for 1908.' is the source line at the foot of the Pāṇḍya king-list, not an unlinked footnote.",
+      "created_at": "2026-12-04T05:45:00+00:00"
+    }
+  ]
+}

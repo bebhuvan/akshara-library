@@ -1,8 +1,42 @@
 {
   "version": "akshara-library-v1",
-  "book_count": 68,
-  "total_tables": 1308,
+  "book_count": 74,
+  "total_tables": 1316,
   "books": [
+    {
+      "book_id": "ancient-india-aiyangar-1911",
+      "title": "Ancient India",
+      "subtitle": "With an Introduction by Vincent A. Smith",
+      "authors": [
+        "S. Krishnaswami Aiyangar"
+      ],
+      "publication_year": 1911,
+      "collection": "general-heritage",
+      "edition_tier": "community",
+      "rubric_score": 99.8,
+      "pages": 490,
+      "tables_count": 1,
+      "footnotes_count": 307,
+      "archive_id": "ancientindia0000unse",
+      "path": "collections/general-heritage/ancient-india-aiyangar-1911"
+    },
+    {
+      "book_id": "beginnings-south-indian-history-aiyangar-1918",
+      "title": "The Beginnings of South Indian History",
+      "subtitle": "Madras University Special Lectures on Indian History and Archaeology, Second Series",
+      "authors": [
+        "S. Krishnaswami Aiyangar"
+      ],
+      "publication_year": 1918,
+      "collection": "general-heritage",
+      "edition_tier": "machine_checked",
+      "rubric_score": 100.0,
+      "pages": 406,
+      "tables_count": 2,
+      "footnotes_count": 175,
+      "archive_id": "beginningsofsout00krisuoft",
+      "path": "collections/general-heritage/beginnings-south-indian-history-aiyangar-1918"
+    },
     {
       "book_id": "brief-history-indian-peoples",
       "title": "A Brief History of the Indian Peoples",
@@ -55,6 +89,23 @@
       "path": "collections/general-heritage/comprehensive-history-india-v2"
     },
     {
+      "book_id": "contributions-south-india-indian-culture-aiyangar-1923",
+      "title": "Some Contributions of South India to Indian Culture",
+      "subtitle": "Calcutta University Readership Lectures",
+      "authors": [
+        "S. Krishnaswami Aiyangar"
+      ],
+      "publication_year": 1923,
+      "collection": "general-heritage",
+      "edition_tier": "community",
+      "rubric_score": 99.0,
+      "pages": 474,
+      "tables_count": 1,
+      "footnotes_count": 203,
+      "archive_id": "somecontribution00krisuoft",
+      "path": "collections/general-heritage/contributions-south-india-indian-culture-aiyangar-1923"
+    },
+    {
       "book_id": "early-history-of-india-1924",
       "title": "The Early History of India",
       "subtitle": "From 600 B.C. to the Muhammadan Conquest, Including the Invasion of Alexander the Great. Fourth edition, revised by S. M. Edwardes",
@@ -70,6 +121,23 @@
       "footnotes_count": 919,
       "archive_id": "earlyhistoryofin0000smit_e6k6",
       "path": "collections/general-heritage/early-history-of-india-1924"
+    },
+    {
+      "book_id": "early-history-vaishnavism-south-india-aiyangar-1920",
+      "title": "Early History of Vaishnavism in South India",
+      "subtitle": "Madras University Special Lectures on Indian History and Archaeology, Fourth Series",
+      "authors": [
+        "S. Krishnaswami Aiyangar"
+      ],
+      "publication_year": 1920,
+      "collection": "general-heritage",
+      "edition_tier": "community",
+      "rubric_score": 97.4,
+      "pages": 138,
+      "tables_count": 2,
+      "footnotes_count": 71,
+      "archive_id": "earlyhistoryofva00aiyauoft",
+      "path": "collections/general-heritage/early-history-vaishnavism-south-india-aiyangar-1920"
     },
     {
       "book_id": "india-what-can-it-teach-us",
@@ -274,6 +342,40 @@
       "footnotes_count": 110,
       "archive_id": "romantictalesfro00swyniala",
       "path": "collections/general-heritage/romantic-tales-panjab-swynnerton-1908"
+    },
+    {
+      "book_id": "sources-vijayanagar-history-aiyangar-1919",
+      "title": "Sources of Vijayanagar History",
+      "subtitle": "Selected and Edited for the University (The Madras University Historical Series, I)",
+      "authors": [
+        "S. Krishnaswami Aiyangar"
+      ],
+      "publication_year": 1919,
+      "collection": "general-heritage",
+      "edition_tier": "community",
+      "rubric_score": 97.2,
+      "pages": 422,
+      "tables_count": 1,
+      "footnotes_count": 96,
+      "archive_id": "sourcesofvijayan00krisrich",
+      "path": "collections/general-heritage/sources-vijayanagar-history-aiyangar-1919"
+    },
+    {
+      "book_id": "south-india-muhammadan-invaders-aiyangar-1921",
+      "title": "South India and Her Muhammadan Invaders",
+      "subtitle": "",
+      "authors": [
+        "S. Krishnaswami Aiyangar"
+      ],
+      "publication_year": 1921,
+      "collection": "general-heritage",
+      "edition_tier": "community",
+      "rubric_score": 99.8,
+      "pages": 316,
+      "tables_count": 1,
+      "footnotes_count": 231,
+      "archive_id": "southindiahermuh00krisuoft",
+      "path": "collections/general-heritage/south-india-muhammadan-invaders-aiyangar-1921"
     },
     {
       "book_id": "speeches-writings-sarojini-naidu",

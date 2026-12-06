@@ -1,6 +1,6 @@
 # Akshara Public-Domain Digital Library (`akshara-library`)
 
-**68 full scholarly editions · 1308 structured CSV/JSON statistical tables · CC BY 4.0**
+**74 full scholarly editions · 1316 structured CSV/JSON statistical tables · CC BY 4.0**
 
 Every edition in this repository is compiled from camera-original Archive.org JP2 scans with 100% diplomatic orthographic fidelity.
 
@@ -36,6 +36,8 @@ Typeset EPUB 3 (`<book_id>.epub`), Print PDF (`<book_id>.pdf`), and de-blotted `
 | [A Journey from Madras through the Countries of Mysore, Canara, and Malabar](collections/indian-economic-history/journey-from-madras-vol-ii/README.md) | Francis Buchanan | 1807 | `community` | 75.6 | 64 |
 | [A Journey from Madras through the Countries of Mysore, Canara, and Malabar](collections/indian-economic-history/journey-from-madras-vol-iii/README.md) | Francis Buchanan | 1807 | `community` | 78.0 | 70 |
 | [An Essay on the Economic Causes of Famines in India](collections/indian-economic-history/economic-causes-of-famines-in-india-ray-1909/README.md) | Satis Chandra Ray | 1909 | `community` | 99.8 | 4 |
+| [Ancient India](collections/general-heritage/ancient-india-aiyangar-1911/README.md) | S. Krishnaswami Aiyangar | 1911 | `community` | 99.8 | 1 |
+| [Early History of Vaishnavism in South India](collections/general-heritage/early-history-vaishnavism-south-india-aiyangar-1920/README.md) | S. Krishnaswami Aiyangar | 1920 | `community` | 97.4 | 2 |
 | [Early Travels in India, 1583–1619](collections/indian-economic-history/early-travels-in-india-1583-1619/README.md) | William Foster | 1921 | `community` | 100.0 | 0 |
 | [East India (Exchange and Currency): Announcements Concerning the Recommendations of the Committee on Indian Exchange and Currency (Cmd. 626)](collections/indian-economic-history/east-india-exchange-currency-1920/README.md) | Great Britain. India Office | 1920 | `machine_checked` | 100.0 | 0 |
 | [Economics in India](collections/indian-economic-history/economics-in-india-inaugural-lecture-jevons-1915/README.md) | H. Stanley Jevons | 1915 | `machine_checked` | 100.0 | 0 |
@@ -61,8 +63,12 @@ Typeset EPUB 3 (`<book_id>.epub`), Print PDF (`<book_id>.pdf`), and de-blotted `
 | [Report on Past Famines in the Bombay Presidency](collections/indian-economic-history/report-past-famines-bombay-etheridge-1868/README.md) | A. T. Etheridge | 1868 | `community` | 88.5 | 62 |
 | [Romantic Tales from the Panjab, with Indian Nights' Entertainment](collections/general-heritage/romantic-tales-panjab-swynnerton-1908/README.md) | Charles Swynnerton | 1908 | `community` | 97.0 | 0 |
 | [Some Aspects of Indian Commerce and Industry](collections/indian-economic-history/some-aspects-indian-commerce-industry-shirras-1911/README.md) | G. Findlay Shirras | 1911 | `machine_checked` | 100.0 | 2 |
+| [Some Contributions of South India to Indian Culture](collections/general-heritage/contributions-south-india-indian-culture-aiyangar-1923/README.md) | S. Krishnaswami Aiyangar | 1923 | `community` | 99.0 | 1 |
+| [Sources of Vijayanagar History](collections/general-heritage/sources-vijayanagar-history-aiyangar-1919/README.md) | S. Krishnaswami Aiyangar | 1919 | `community` | 97.2 | 1 |
+| [South India and Her Muhammadan Invaders](collections/general-heritage/south-india-muhammadan-invaders-aiyangar-1921/README.md) | S. Krishnaswami Aiyangar | 1921 | `community` | 99.8 | 1 |
 | [Speeches and Writings of Dadabhai Naoroji](collections/indian-economic-history/speeches-and-writings-naoroji-1918/README.md) | Dadabhai Naoroji | 1918 | `community` | 92.4 | 39 |
 | [Speeches and Writings of Sarojini Naidu](collections/general-heritage/speeches-writings-sarojini-naidu/README.md) | Sarojini Naidu | 1925 | `machine_checked` | 100.0 | 0 |
+| [The Beginnings of South Indian History](collections/general-heritage/beginnings-south-indian-history-aiyangar-1918/README.md) | S. Krishnaswami Aiyangar | 1918 | `machine_checked` | 100.0 | 2 |
 | [The Early History of India](collections/general-heritage/early-history-of-india-1924/README.md) | Vincent A. Smith | 1924 | `community` | 86.3 | 15 |
 | [The Early History of the Tea Industry in North-East India](collections/indian-economic-history/early-history-tea-industry/README.md) | Harold H. Mann | 1918 | `community` | 97.0 | 3 |
 | [The East India Trade in the XVIIth Century, in Its Political and Economic Aspects](collections/indian-economic-history/east-india-trade-17th-century-khan/README.md) | Shafaat Ahmad Khan | 1923 | `community` | 92.0 | 13 |

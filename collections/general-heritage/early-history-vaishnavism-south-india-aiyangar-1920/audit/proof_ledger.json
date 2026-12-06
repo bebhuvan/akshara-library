@@ -1,0 +1,288 @@
+{
+  "version": "proof-ledger-v3",
+  "book_id": "early-history-vaishnavism-south-india-aiyangar-1920",
+  "pages": {
+    "53": {
+      "page_number": 53,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "a9596381fbe994d8271d4bdf45fcedb1b2aadc8221168477be65cd732fc1d5c8",
+      "page_text_sha256": "267f4d38a30c1fcb8cadf25a7060f6eaab283fd2fa49e25fe66d260d7e3cb97f",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "verified_at": "2026-12-04T06:58:57.599600+00:00",
+      "evidence": {
+        "kind": "verify_hotspots",
+        "verify_id": "hotspots-g38f-v1",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "91d1477a1966758c2af7ed6d849d62a526ea4386688a2848ab525bfc342a1147",
+        "reread_block_ids": [
+          "p0053-b0002"
+        ],
+        "confirmed_block_ids": [
+          "p0053-b0002"
+        ],
+        "verdicts": [
+          "confirmed_original_compositor_ink"
+        ]
+      },
+      "additional_evidence": [
+        {
+          "kind": "scan_check",
+          "verify_id": "scan-check-2026-12-04-audit",
+          "base_run_id": "g4h-batch-v1",
+          "verifications_sha256": "bcf6e81ac037d5d4530922b2fb736b310aaaa11f8757327d73b3bbc72ce67fa1",
+          "reread_block_ids": [
+            "p0053-b0002"
+          ],
+          "confirmed_block_ids": [
+            "p0053-b0002"
+          ],
+          "verdicts": [
+            "printed_as_read"
+          ],
+          "confirmed_categories_by_block": {
+            "p0053-b0002": [
+              "orthographic_diacritic_drift"
+            ]
+          }
+        }
+      ]
+    },
+    "59": {
+      "page_number": 59,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "47f5451c2c35599ad5d4bd5cd37b827c4c30d96bab83f2ff6f012ed8b8b9b712",
+      "page_text_sha256": "c3f4d5d4043dd3a9dcf9e806a521e7de027b0ea268e11c49f49a5a8d3ce17863",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "verified_at": "2026-12-04T06:58:57.599600+00:00",
+      "evidence": {
+        "kind": "verify_hotspots",
+        "verify_id": "hotspots-g38f-v1",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "91d1477a1966758c2af7ed6d849d62a526ea4386688a2848ab525bfc342a1147",
+        "reread_block_ids": [
+          "apparatus"
+        ],
+        "confirmed_block_ids": [],
+        "verdicts": [
+          "inspected_apparatus"
+        ]
+      }
+    },
+    "63": {
+      "page_number": 63,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "db335dfc0b9f4abb0397bb336010891c64da08cf8fc646363383eb7bfec4713c",
+      "page_text_sha256": "57e723701a0b804a1171a02a7d83cfd8db5395027b1841c2cb1ec2d11c6feadd",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "verified_at": "2026-12-04T06:58:57.599600+00:00",
+      "evidence": {
+        "kind": "verify_hotspots",
+        "verify_id": "hotspots-g38f-v1",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "91d1477a1966758c2af7ed6d849d62a526ea4386688a2848ab525bfc342a1147",
+        "reread_block_ids": [
+          "apparatus"
+        ],
+        "confirmed_block_ids": [],
+        "verdicts": [
+          "inspected_apparatus"
+        ]
+      }
+    },
+    "85": {
+      "page_number": 85,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "00d0d5e27dfc5980f796fbdc9460740e162de9883603ad1df14fad334af50379",
+      "page_text_sha256": "4fd88ce20cde5b6d573e64a0bb5434a2ac6067bfd00318b85fec631406ea5496",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "verified_at": "2026-12-04T06:58:57.599600+00:00",
+      "evidence": {
+        "kind": "verify_hotspots",
+        "verify_id": "hotspots-g38f-v1",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "91d1477a1966758c2af7ed6d849d62a526ea4386688a2848ab525bfc342a1147",
+        "reread_block_ids": [
+          "p0085-b0004"
+        ],
+        "confirmed_block_ids": [
+          "p0085-b0004"
+        ],
+        "verdicts": [
+          "confirmed_original_compositor_ink"
+        ]
+      },
+      "additional_evidence": [
+        {
+          "kind": "scan_check",
+          "verify_id": "scan-check-2026-12-04-audit",
+          "base_run_id": "g4h-batch-v1",
+          "verifications_sha256": "bcf6e81ac037d5d4530922b2fb736b310aaaa11f8757327d73b3bbc72ce67fa1",
+          "reread_block_ids": [
+            "p0085-b0004"
+          ],
+          "confirmed_block_ids": [
+            "p0085-b0004"
+          ],
+          "verdicts": [
+            "printed_as_read"
+          ],
+          "confirmed_categories_by_block": {
+            "p0085-b0004": [
+              "orthographic_diacritic_drift"
+            ]
+          }
+        }
+      ]
+    },
+    "119": {
+      "page_number": 119,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "dece519d9d4a8c429ef956734d0d15c827861e880ad920023cb5db6c72662a79",
+      "page_text_sha256": "c37f07b5ae917ed17b759c1747ece663c7ab648fb0186e60bc14152ea65f0506",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "verified_at": "2026-12-04T06:58:57.599600+00:00",
+      "evidence": {
+        "kind": "verify_hotspots",
+        "verify_id": "hotspots-g38f-v1",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "91d1477a1966758c2af7ed6d849d62a526ea4386688a2848ab525bfc342a1147",
+        "reread_block_ids": [
+          "p0119-b0011"
+        ],
+        "confirmed_block_ids": [
+          "p0119-b0011"
+        ],
+        "verdicts": [
+          "confirmed_original_compositor_ink"
+        ]
+      }
+    },
+    "121": {
+      "page_number": 121,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "eb75ef62bb2b721819266d926b702a27b4898be7480f1e62e50b1310716cfbec",
+      "page_text_sha256": "d7e35203a9977869fcac04e3962360949767c358afece9372ecc832f7b41b12e",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "verified_at": "2026-12-04T06:58:57.599600+00:00",
+      "evidence": {
+        "kind": "verify_hotspots",
+        "verify_id": "hotspots-g38f-v1",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "91d1477a1966758c2af7ed6d849d62a526ea4386688a2848ab525bfc342a1147",
+        "reread_block_ids": [
+          "p0121-b0022"
+        ],
+        "confirmed_block_ids": [
+          "p0121-b0022"
+        ],
+        "verdicts": [
+          "confirmed_original_compositor_ink"
+        ]
+      }
+    },
+    "126": {
+      "page_number": 126,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "a4d96036b1feeb566245ba2a785eaff44f04391768cd5fd576f2d87ac86b54a1",
+      "page_text_sha256": "29f4d317d3ec130c17cf16a23fd64150aae1b2593d16b1d4f15e2add799d0d99",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "verified_at": "2026-12-04T06:58:57.599600+00:00",
+      "evidence": {
+        "kind": "verify_hotspots",
+        "verify_id": "hotspots-g38f-v1",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "91d1477a1966758c2af7ed6d849d62a526ea4386688a2848ab525bfc342a1147",
+        "reread_block_ids": [
+          "p0126-b0003"
+        ],
+        "confirmed_block_ids": [
+          "p0126-b0003"
+        ],
+        "verdicts": [
+          "confirmed_original_compositor_ink"
+        ]
+      }
+    },
+    "127": {
+      "page_number": 127,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "dd3660672be3c188e37535fc886f9ebcf54235b75f2f4004d24f2f4a424ce12a",
+      "page_text_sha256": "5c58f69a5b9052f65dff653c3be5961ff0f379549b1d1fe2d7b0b0198cfd890a",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "verified_at": "2026-12-04T06:58:57.599600+00:00",
+      "evidence": {
+        "kind": "verify_hotspots",
+        "verify_id": "hotspots-g38f-v1",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "91d1477a1966758c2af7ed6d849d62a526ea4386688a2848ab525bfc342a1147",
+        "reread_block_ids": [
+          "p0127-b0010",
+          "p0127-b0014"
+        ],
+        "confirmed_block_ids": [
+          "p0127-b0010",
+          "p0127-b0014"
+        ],
+        "verdicts": [
+          "confirmed_original_compositor_ink"
+        ]
+      }
+    },
+    "128": {
+      "page_number": 128,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "46588f81385e8106a6c5c586e1234b8158820fad42a544f96c29798f4fa5f4f1",
+      "page_text_sha256": "4e7cb1cd3c01519417ce26208ef0cd543f6f7d58682945d2466b571d5065fbec",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "verified_at": "2026-12-04T06:58:57.599600+00:00",
+      "evidence": {
+        "kind": "verify_hotspots",
+        "verify_id": "hotspots-g38f-v1",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "91d1477a1966758c2af7ed6d849d62a526ea4386688a2848ab525bfc342a1147",
+        "reread_block_ids": [
+          "p0128-b0027"
+        ],
+        "confirmed_block_ids": [
+          "p0128-b0027"
+        ],
+        "verdicts": [
+          "confirmed_original_compositor_ink"
+        ]
+      }
+    },
+    "129": {
+      "page_number": 129,
+      "status": "machine_reread",
+      "signoff_method": "machine_reread",
+      "source_page_sha256": "3c451786fddc568fa690269b0bc650896d85ed4aa9ba0982f3c6bbfbd0c9ac49",
+      "page_text_sha256": "90fd7ff5745e802dfbea700d2cbd91ae4f68bcf77b8f11ecb964eef727396aee",
+      "reviewer": "surgical-vlm-450dpi:gemini-3.8-flash",
+      "verified_at": "2026-12-04T06:58:57.599600+00:00",
+      "evidence": {
+        "kind": "verify_hotspots",
+        "verify_id": "hotspots-g38f-v1",
+        "base_run_id": "g4h-batch-v1",
+        "verifications_sha256": "91d1477a1966758c2af7ed6d849d62a526ea4386688a2848ab525bfc342a1147",
+        "reread_block_ids": [
+          "p0129-b0019"
+        ],
+        "confirmed_block_ids": [
+          "p0129-b0019"
+        ],
+        "verdicts": [
+          "confirmed_original_compositor_ink"
+        ]
+      }
+    }
+  }
+}

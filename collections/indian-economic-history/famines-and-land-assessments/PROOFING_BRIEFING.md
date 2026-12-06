@@ -111,9 +111,9 @@ Pick any short section below in the Proofing Studio, compare against the scan, a
 | Appendix G: Speech of the Hon. the Maharaja of Darbhanga | `161–164` | 4 | 0 | 0 / 4 |
 | Appendix H: Speech of the Hon. Sir Harnam Singh | `164–167` | 4 | 0 | 0 / 4 |
 | Appendix I: Proposal of a Permanent Settlement in Northern | `167–181` | 15 | 0 | 0 / 15 |
-| Appendix J: Proposal of Do. in the Central Provinces | `181–187` | 7 | 0 | 0 / 7 |
-| Appendix K: Proposal of Do. in Madras | `188–195` | 8 | 0 | 0 / 8 |
-| Appendix L: Proposal of Do. in Bombay | `196–201` | 6 | 0 | 0 / 6 |
+| Appendix J: Proposal of a Permanent Settlement in the Cent | `181–187` | 7 | 0 | 0 / 7 |
+| Appendix K: Proposal of a Permanent Settlement in Madras | `188–195` | 8 | 0 | 0 / 8 |
+| Appendix L: Proposal of a Permanent Settlement in Bombay | `196–201` | 6 | 0 | 0 / 6 |
 | Appendix M: Sir Louis Mallet's Minute | `201–210` | 10 | 0 | 0 / 10 |
 | Appendix N: Sir Louis Mallet's Further Minute | `211–217` | 7 | 0 | 0 / 7 |
 | Appendix O: Lord Salisbury on Indian Land Revenue | `218–225` | 8 | 1 | 0 / 8 |
