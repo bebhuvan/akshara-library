@@ -1,0 +1,7 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+private-diary-ananda-ranga-pillai-vol-9,tbl-004,Table 4,225,187,1,data,,Money due from Arumpâtai Râmalinga Pillai,2,Column 2,"11,000 rupees.",,Rs,False,True
+private-diary-ananda-ranga-pillai-vol-9,tbl-004,Table 4,225,187,2,data,,Money due from Sâlidân Mudali,2,Column 2,"6,100 rupees.",,Rs,False,True
+private-diary-ananda-ranga-pillai-vol-9,tbl-004,Table 4,225,187,3,data,,Money due from Êkâmbara Mudali,2,Column 2,"20,000 rupees.",,Rs,False,True
+private-diary-ananda-ranga-pillai-vol-9,tbl-004,Table 4,225,187,4,data,,Money due from Bâpu Chetti,2,Column 2,"3,342 rupees and 5 fanams",,Rs,False,True
+private-diary-ananda-ranga-pillai-vol-9,tbl-004,Table 4,225,187,5,data,,Money due from Tiruvêngadanâtha Mudali,2,Column 2,720 rupees.,,Rs,False,True
+private-diary-ananda-ranga-pillai-vol-9,tbl-004,Table 4,225,187,6,total,,Total in chakrams from five persons,2,Column 2,"41,762 rupees and 5 fanams",,Rs,False,True

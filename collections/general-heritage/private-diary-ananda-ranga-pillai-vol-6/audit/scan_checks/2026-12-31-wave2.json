@@ -1,0 +1,147 @@
+{
+  "version": "scan-check-v1",
+  "book_id": "private-diary-ananda-ranga-pillai-vol-6",
+  "check_id": "scan-check-2026-12-31-wave2",
+  "base_run_id": "s56-inkcrop-batch-v1",
+  "reviewer": "scan-audit:antigravity-wave2",
+  "checked_at": "2026-12-31T06:45:00+00:00",
+  "method": "Blind 150/200/300/600-DPI camera-scan crops inspected against 1918 Madras Government Press ink.",
+  "checks": [
+    {
+      "page_number": 4,
+      "block_id": "p0004-b0015",
+      "category": "orthographic_diacritic_drift",
+      "token": "Ramakrishna",
+      "verdict": "printed_as_read",
+      "note": "150-DPI scan v6_p0004_150.png confirms unaccented 'RAMAKRISHNA & SONS' in Agents list."
+    },
+    {
+      "page_number": 11,
+      "block_id": "p0011-b0001",
+      "category": "orthographic_diacritic_drift",
+      "token": "Ambur",
+      "verdict": "printed_as_read",
+      "note": "150-DPI scan v6_p0011_150.png confirms unaccented 'The Ambur Campaign' on map plate."
+    },
+    {
+      "page_number": 16,
+      "block_id": "p0016-b0003",
+      "category": "footnote_marker_mismatch",
+      "token": "1/2",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v6_p0016_fn_300.png confirms 1918 compositor omitted printed labels '1' and '2' (p. 15 fn 3 ends cleanly)."
+    },
+    {
+      "page_number": 16,
+      "block_id": "p0016-b0007",
+      "category": "unlabelled_footnote",
+      "token": "Corbett to Boscawen",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v6_p0016_fn_300.png confirms note 1 omits printed label '1'."
+    },
+    {
+      "page_number": 16,
+      "block_id": "p0016-b0008",
+      "category": "unlabelled_footnote",
+      "token": "Op. cit.",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v6_p0016_fn_300.png confirms note 2 omits printed label '2'."
+    },
+    {
+      "page_number": 43,
+      "block_id": "p0043-b0007",
+      "category": "orthographic_diacritic_drift",
+      "token": "Raman",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v6_sheet_a_300.png confirms unaccented 'Abdoul Raman' inside French quotation."
+    },
+    {
+      "page_number": 229,
+      "block_id": "p0229-b0007",
+      "category": "table_total_mismatch",
+      "token": "210",
+      "verdict": "printed_as_read",
+      "note": "200-DPI scan v6_p0229_200.png confirms printed subtotal '210¹' annotated by Dodwell fn 1 'Sic. The total should be 310 pagodas.'."
+    },
+    {
+      "page_number": 229,
+      "block_id": "p0229-b0019",
+      "category": "table_total_mismatch",
+      "token": "712",
+      "verdict": "printed_as_read",
+      "note": "200-DPI scan v6_p0229_200.png confirms printed total '712³' annotated by Dodwell fn 3 'Sic. The total should be 812 pagodas.'."
+    },
+    {
+      "page_number": 230,
+      "block_id": "p0230-b0017",
+      "category": "table_total_mismatch",
+      "token": "3,622",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v6_p0230_tbl_300.png confirms printed total '3,622 ₁' (12 items sum to 3,601) with Dodwell fn 1 'Actually 3,601 pagodas.'. Preserved per D4/D22."
+    },
+    {
+      "page_number": 275,
+      "block_id": "p0275-b0006",
+      "category": "orthographic_diacritic_drift",
+      "token": "Chanda",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v6_sheet_a_300.png confirms unaccented 'Chanda Sâhib' in second mention of fn 1."
+    },
+    {
+      "page_number": 345,
+      "block_id": "p0345-b0005",
+      "category": "footnote_marker_mismatch",
+      "token": "3",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v6_p0345_fn_300.png confirms 1918 compositor omitted printed label '3' before 'At the rate of 320 rupees per 100 pagodas.'."
+    },
+    {
+      "page_number": 345,
+      "block_id": "p0345-b0009",
+      "category": "unlabelled_footnote",
+      "token": "At the rate",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v6_p0345_fn_300.png confirms note 3 omits printed label '3'."
+    },
+    {
+      "page_number": 346,
+      "block_id": "p0346-b0004",
+      "category": "footnote_marker_mismatch",
+      "token": "1",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v6_p0346_fn_300.png confirms 1918 compositor omitted printed label '1' before 'About 20 Europeans...'."
+    },
+    {
+      "page_number": 346,
+      "block_id": "p0346-b0007",
+      "category": "unlabelled_footnote",
+      "token": "About 20 Europeans",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v6_p0346_fn_300.png confirms note 1 omits printed label '1'."
+    },
+    {
+      "page_number": 396,
+      "block_id": "p0396-b0004",
+      "category": "orthographic_diacritic_drift",
+      "token": "MARCH 1950.",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v6_p0396_hdr_300.png confirms literal 1918 misprint 'MARCH 1950.' for March 1750; preserved per D4."
+    },
+    {
+      "page_number": 412,
+      "block_id": "p0412-b0008",
+      "category": "rare_character",
+      "token": "Ṡrî",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v6_sheet_a_300.png confirms dot printed above 'S' in 'Mahârâja Râja Ṡrî'."
+    },
+    {
+      "page_number": 451,
+      "block_id": "p0451-b0011",
+      "category": "rare_character",
+      "token": "Kâsuperuṇâl",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop missed_fn_bands_300.png confirms printed 'ṇ' (for 'Kâsuperumâl') in fn 1."
+    }
+  ]
+}

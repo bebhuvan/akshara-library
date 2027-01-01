@@ -1,0 +1,19 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+private-diary-ananda-ranga-pillai-vol-9,tbl-001,Horoscopes for the birth of his son and daughter.,44,6,1,data,,Row 1,2,Column 2,Venus.,,,False,False
+private-diary-ananda-ranga-pillai-vol-9,tbl-001,Horoscopes for the birth of his son and daughter.,44,6,1,data,,Row 1,3,Column 3,"Saturn, Mars.",,,False,False
+private-diary-ananda-ranga-pillai-vol-9,tbl-001,Horoscopes for the birth of his son and daughter.,44,6,1,data,,Row 1,4,Column 4,,,,True,False
+private-diary-ananda-ranga-pillai-vol-9,tbl-001,Horoscopes for the birth of his son and daughter.,44,6,2,data,,"Jupiter,Mercury. Kêtu, Sun",2,Column 2,Appâvu’s horoscope.,,,False,False
+private-diary-ananda-ranga-pillai-vol-9,tbl-001,Horoscopes for the birth of his son and daughter.,44,6,2,data,,"Jupiter,Mercury. Kêtu, Sun",3,Column 3,,,,True,False
+private-diary-ananda-ranga-pillai-vol-9,tbl-001,Horoscopes for the birth of his son and daughter.,44,6,2,data,,"Jupiter,Mercury. Kêtu, Sun",4,Column 4,,,,True,False
+private-diary-ananda-ranga-pillai-vol-9,tbl-001,Horoscopes for the birth of his son and daughter.,44,6,3,data,,Lagna Moon,2,Column 2,,,,True,False
+private-diary-ananda-ranga-pillai-vol-9,tbl-001,Horoscopes for the birth of his son and daughter.,44,6,3,data,,Lagna Moon,3,Column 3,,,,True,False
+private-diary-ananda-ranga-pillai-vol-9,tbl-001,Horoscopes for the birth of his son and daughter.,44,6,3,data,,Lagna Moon,4,Column 4,Râhu.,,,False,False
+private-diary-ananda-ranga-pillai-vol-9,tbl-001,Horoscopes for the birth of his son and daughter.,45,6,5,data,,Row 5,2,Column 2,,,,True,False
+private-diary-ananda-ranga-pillai-vol-9,tbl-001,Horoscopes for the birth of his son and daughter.,45,6,5,data,,Row 5,3,Column 3,,,,True,False
+private-diary-ananda-ranga-pillai-vol-9,tbl-001,Horoscopes for the birth of his son and daughter.,45,6,5,data,,Row 5,4,Column 4,"Jupiter, Râhu.",,,False,False
+private-diary-ananda-ranga-pillai-vol-9,tbl-001,Horoscopes for the birth of his son and daughter.,45,6,6,data,,Row 6,2,Column 2,Kulandai’s horoscope.,,,False,False
+private-diary-ananda-ranga-pillai-vol-9,tbl-001,Horoscopes for the birth of his son and daughter.,45,6,6,data,,Row 6,3,Column 3,,,,True,False
+private-diary-ananda-ranga-pillai-vol-9,tbl-001,Horoscopes for the birth of his son and daughter.,45,6,6,data,,Row 6,4,Column 4,"Mars, Saturn.",,,False,False
+private-diary-ananda-ranga-pillai-vol-9,tbl-001,Horoscopes for the birth of his son and daughter.,45,6,8,data,,Kêtu,2,Column 2,Moon.,,,False,False
+private-diary-ananda-ranga-pillai-vol-9,tbl-001,Horoscopes for the birth of his son and daughter.,45,6,8,data,,Kêtu,3,Column 3,"Sun, Mercury.",,,False,False
+private-diary-ananda-ranga-pillai-vol-9,tbl-001,Horoscopes for the birth of his son and daughter.,45,6,8,data,,Kêtu,4,Column 4,Venus.,,,False,False

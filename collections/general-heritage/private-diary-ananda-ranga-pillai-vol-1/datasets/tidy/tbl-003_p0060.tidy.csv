@@ -1,0 +1,4 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+private-diary-ananda-ranga-pillai-vol-1,tbl-003,Table 3,60,10,1,data,,To Kanakarâya Mudali,2,Re.,½,0.5,,False,False
+private-diary-ananda-ranga-pillai-vol-1,tbl-003,Table 3,60,10,2,data,,To the chief of the peons,2,Re.,⅛,0.125,,False,False
+private-diary-ananda-ranga-pillai-vol-1,tbl-003,Table 3,60,10,3,data,,For charity,2,Re.,⅛,0.125,,False,False

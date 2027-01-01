@@ -1,0 +1,8 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+private-diary-ananda-ranga-pillai-vol-1,tbl-007,Table 7,158,108,3,data,Frankincense,Horses,2,For the Company.—,123,123.0,,False,False
+private-diary-ananda-ranga-pillai-vol-1,tbl-007,Table 7,159,108,5,data,For Chandernagore—,Bales of cotton,2,For the Company.—,148,148.0,,False,False
+private-diary-ananda-ranga-pillai-vol-1,tbl-007,Table 7,159,108,6,header,For Chandernagore—,Row 6,2,For the Company.—,candies.,,,False,False
+private-diary-ananda-ranga-pillai-vol-1,tbl-007,Table 7,159,108,7,data,For Chandernagore—,Frankincense,2,For the Company.—,20,20.0,,False,False
+private-diary-ananda-ranga-pillai-vol-1,tbl-007,Table 7,159,108,8,data,For Chandernagore—,Benjamin,2,For the Company.—,10,10.0,,False,False
+private-diary-ananda-ranga-pillai-vol-1,tbl-007,Table 7,159,108,9,data,For Chandernagore—,Brazil wood,2,For the Company.—,30 or 35,,,False,False
+private-diary-ananda-ranga-pillai-vol-1,tbl-007,Table 7,159,108,10,data,For Chandernagore—,Resin,2,For the Company.—,10 or 15,,,False,False

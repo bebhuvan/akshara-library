@@ -1,0 +1,15 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+private-diary-ananda-ranga-pillai-vol-4,tbl-004,Table 4,337,315,1,data,,Ariyânkuppam to Karukkalâmpâkkam,2,Column 2,2⅜,2.375,,False,False
+private-diary-ananda-ranga-pillai-vol-4,tbl-004,Table 4,337,315,1,data,,Ariyânkuppam to Karukkalâmpâkkam,3,Column 3,miles.,,,False,False
+private-diary-ananda-ranga-pillai-vol-4,tbl-004,Table 4,337,315,2,data,,Karukkalâmpâkkam to Sellânjêri,2,Column 2,2,2.0,,False,False
+private-diary-ananda-ranga-pillai-vol-4,tbl-004,Table 4,337,315,2,data,,Karukkalâmpâkkam to Sellânjêri,3,Column 3,„,,,False,False
+private-diary-ananda-ranga-pillai-vol-4,tbl-004,Table 4,337,315,3,data,,Sellânjêri to Tûkkanâmpâkkam,2,Column 2,1⅓,1.333333,,False,False
+private-diary-ananda-ranga-pillai-vol-4,tbl-004,Table 4,337,315,3,data,,Sellânjêri to Tûkkanâmpâkkam,3,Column 3,„,,,False,False
+private-diary-ananda-ranga-pillai-vol-4,tbl-004,Table 4,337,315,4,data,,Tûkkanâmpâkkam to Tirupanambakkam,2,Column 2,2⅔,2.666667,,False,False
+private-diary-ananda-ranga-pillai-vol-4,tbl-004,Table 4,337,315,4,data,,Tûkkanâmpâkkam to Tirupanambakkam,3,Column 3,„,,,False,False
+private-diary-ananda-ranga-pillai-vol-4,tbl-004,Table 4,337,315,5,data,,Tirupanâmbakkam to Kuruvinattam,2,Column 2,1⅓,1.333333,,False,False
+private-diary-ananda-ranga-pillai-vol-4,tbl-004,Table 4,337,315,5,data,,Tirupanâmbakkam to Kuruvinattam,3,Column 3,„,,,False,False
+private-diary-ananda-ranga-pillai-vol-4,tbl-004,Table 4,337,315,6,data,,Kuruvinattam to Purasakuppam,2,Column 2,²⁄₈,,,False,False
+private-diary-ananda-ranga-pillai-vol-4,tbl-004,Table 4,337,315,6,data,,Kuruvinattam to Purasakuppam,3,Column 3,„,,,False,False
+private-diary-ananda-ranga-pillai-vol-4,tbl-004,Table 4,337,315,7,data,,Purasakuppam to Pâdirikuppam Châvadi,2,Column 2,:⅓,,,False,False
+private-diary-ananda-ranga-pillai-vol-4,tbl-004,Table 4,337,315,7,data,,Purasakuppam to Pâdirikuppam Châvadi,3,Column 3,„,,,False,False

@@ -1,0 +1,37 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+land-and-labour-deccan-village-study-1,tbl-100,Table 100,177,145,1,data,,Number of families in group,2,Group I (Solvent from land alone.),8,8.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-100,Table 100,177,145,1,data,,Number of families in group,3,Group II (Solvent from land and labour.),28,28.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-100,Table 100,177,145,1,data,,Number of families in group,4,Group III (Insolvent.),67,67.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-100,Table 100,177,145,2,data,,Number of population in group,2,Group I (Solvent from land alone.),25,25.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-100,Table 100,177,145,2,data,,Number of population in group,3,Group II (Solvent from land and labour.),137,137.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-100,Table 100,177,145,2,data,,Number of population in group,4,Group III (Insolvent.),452,452.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-100,Table 100,177,145,3,subheader,,Income,2,Group I (Solvent from land alone.),Rs.,,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-100,Table 100,177,145,3,subheader,,Income,3,Group II (Solvent from land and labour.),Rs.,,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-100,Table 100,177,145,3,subheader,,Income,4,Group III (Insolvent.),Rs.,,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-100,Table 100,177,145,4,data,,(a) From land,2,Group I (Solvent from land alone.),"1,699",1699.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-100,Table 100,177,145,4,data,,(a) From land,3,Group II (Solvent from land and labour.),"1,740",1740.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-100,Table 100,177,145,4,data,,(a) From land,4,Group III (Insolvent.),"4,899",4899.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-100,Table 100,177,145,5,data,,"(b) From labour, etc",2,Group I (Solvent from land alone.),232,232.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-100,Table 100,177,145,5,data,,"(b) From labour, etc",3,Group II (Solvent from land and labour.),"6,710",6710.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-100,Table 100,177,145,5,data,,"(b) From labour, etc",4,Group III (Insolvent.),"6,169",6169.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-100,Table 100,177,145,6,subtotal,,Total,2,Group I (Solvent from land alone.),"1,931",1931.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-100,Table 100,177,145,6,subtotal,,Total,3,Group II (Solvent from land and labour.),"8,450",8450.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-100,Table 100,177,145,6,subtotal,,Total,4,Group III (Insolvent.),"11,068",11068.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-100,Table 100,177,145,8,data,Expenditure,(a) Personal and baluta,2,Group I (Solvent from land alone.),"1,200",1200.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-100,Table 100,177,145,8,data,Expenditure,(a) Personal and baluta,3,Group II (Solvent from land and labour.),"6,238",6238.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-100,Table 100,177,145,8,data,Expenditure,(a) Personal and baluta,4,Group III (Insolvent.),"15,178",15178.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-100,Table 100,177,145,9,data,Expenditure,(b) Interest,2,Group I (Solvent from land alone.),54,54.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-100,Table 100,177,145,9,data,Expenditure,(b) Interest,3,Group II (Solvent from land and labour.),652,652.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-100,Table 100,177,145,9,data,Expenditure,(b) Interest,4,Group III (Insolvent.),"1,809",1809.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-100,Table 100,177,145,10,total,,Total,2,Group I (Solvent from land alone.),"1,254",1254.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-100,Table 100,177,145,10,total,,Total,3,Group II (Solvent from land and labour.),"6,890",6890.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-100,Table 100,177,145,10,total,,Total,4,Group III (Insolvent.),"16,987",16987.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-100,Table 100,177,145,11,data,Expenditure,Excess (+) or deficiency (—),2,Group I (Solvent from land alone.),+677,677.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-100,Table 100,177,145,11,data,Expenditure,Excess (+) or deficiency (—),3,Group II (Solvent from land and labour.),+1560,1560.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-100,Table 100,177,145,11,data,Expenditure,Excess (+) or deficiency (—),4,Group III (Insolvent.),—5919,-5919.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-100,Table 100,177,145,12,data,Expenditure,Excess or deficiency per family,2,Group I (Solvent from land alone.),+85,85.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-100,Table 100,177,145,12,data,Expenditure,Excess or deficiency per family,3,Group II (Solvent from land and labour.),+56,56.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-100,Table 100,177,145,12,data,Expenditure,Excess or deficiency per family,4,Group III (Insolvent.),—88,-88.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-100,Table 100,177,145,13,data,Expenditure,Excess or deficiency per head,2,Group I (Solvent from land alone.),+27,27.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-100,Table 100,177,145,13,data,Expenditure,Excess or deficiency per head,3,Group II (Solvent from land and labour.),+11,11.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-100,Table 100,177,145,13,data,Expenditure,Excess or deficiency per head,4,Group III (Insolvent.),—13,-13.0,,False,True

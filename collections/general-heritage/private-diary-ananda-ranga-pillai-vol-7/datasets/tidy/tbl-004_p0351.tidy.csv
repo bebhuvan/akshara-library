@@ -1,0 +1,10 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+private-diary-ananda-ranga-pillai-vol-7,tbl-004,Table 4,351,317,1,data,,279 candies and 428 pounds of copper bars at 91 Porto Novo pagodas per candy,2,Pagodas.,"25,470",25470.0,,False,False
+private-diary-ananda-ranga-pillai-vol-7,tbl-004,Table 4,351,317,1,data,,279 candies and 428 pounds of copper bars at 91 Porto Novo pagodas per candy,3,Fanams.,3,3.0,,False,False
+private-diary-ananda-ranga-pillai-vol-7,tbl-004,Table 4,351,317,1,data,,279 candies and 428 pounds of copper bars at 91 Porto Novo pagodas per candy,4,Cash.,25,25.0,,False,False
+private-diary-ananda-ranga-pillai-vol-7,tbl-004,Table 4,351,317,2,data,,Batta on star pagodas at 3 per cent,2,Pagodas.,764,764.0,,False,False
+private-diary-ananda-ranga-pillai-vol-7,tbl-004,Table 4,351,317,2,data,,Batta on star pagodas at 3 per cent,3,Fanams.,2½,2.5,,False,False
+private-diary-ananda-ranga-pillai-vol-7,tbl-004,Table 4,351,317,2,data,,Batta on star pagodas at 3 per cent,4,Cash.,...,,,True,False
+private-diary-ananda-ranga-pillai-vol-7,tbl-004,Table 4,351,317,3,data,,"Therefore the cost is star pagodas or at 350 rupees per 100 pagodas 76,471 rupees and 57 cash",2,Pagodas.,"24,706",24706.0,,False,False
+private-diary-ananda-ranga-pillai-vol-7,tbl-004,Table 4,351,317,3,data,,"Therefore the cost is star pagodas or at 350 rupees per 100 pagodas 76,471 rupees and 57 cash",3,Fanams.,...,,,True,False
+private-diary-ananda-ranga-pillai-vol-7,tbl-004,Table 4,351,317,3,data,,"Therefore the cost is star pagodas or at 350 rupees per 100 pagodas 76,471 rupees and 57 cash",4,Cash.,57,57.0,,False,False

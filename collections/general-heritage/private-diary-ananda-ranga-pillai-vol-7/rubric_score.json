@@ -1,0 +1,46 @@
+{
+  "version": "rubric-v2",
+  "book_id": "private-diary-ananda-ranga-pillai-vol-7",
+  "run_id": "s56-inkcrop-batch-v1",
+  "total_score": 92.0,
+  "max_score": 100.0,
+  "recommended_gate": "community",
+  "pillars": {
+    "structural_completeness": {
+      "score": 22.0,
+      "max": 25.0,
+      "deductions": [
+        "-3.0: 1 suspected text omission page(s) vs. OCR witness"
+      ]
+    },
+    "apparatus_fidelity": {
+      "score": 25.0,
+      "max": 25.0,
+      "deductions": []
+    },
+    "tabular_accuracy": {
+      "score": 25.0,
+      "max": 25.0,
+      "deductions": []
+    },
+    "orthographic_fidelity": {
+      "score": 20.0,
+      "max": 25.0,
+      "deductions": [
+        "-5.0: 101 `<unclear>` ink span(s) awaiting scan check"
+      ]
+    }
+  },
+  "issue_counts_by_code": {
+    "suspected_text_omission": 1,
+    "unclear_ink_span": 101,
+    "footnote_compositor_variant": 2,
+    "rare_character": 8,
+    "table_compositor_arithmetic_variant": 1
+  },
+  "human_proof_coverage": 0.0,
+  "scan_audit_coverage": 0.0242,
+  "next_actions": [
+    "Audit 1 page(s) flagged for low alphabetic coverage vs. OCR witness."
+  ]
+}

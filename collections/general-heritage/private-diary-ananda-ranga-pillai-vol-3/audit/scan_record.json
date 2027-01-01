@@ -1,0 +1,76 @@
+{
+  "retrieved_at": "2026-12-30T13:11:33Z",
+  "retrieved_from": "https://archive.org/metadata/diaryofanandaran03anan/metadata",
+  "metadata": {
+    "title": "The diary of Ananda Ranga Pillai",
+    "volume": "3",
+    "creator": [
+      "Anantarankam Pillai, 1709-1761",
+      "Dodwell, Henry, 1879-1946"
+    ],
+    "subject": [
+      "Dupleix, Joseph-François, marquis, 1697-1763",
+      "French -- India",
+      "India -- History 1526-1765"
+    ],
+    "publisher": "Madras : Printed by the Superintendent, Government Press",
+    "date": "1900",
+    "language": "eng",
+    "copyright-evidence-operator": "tomworkman",
+    "possible-copyright-status": "NOT_IN_COPYRIGHT",
+    "copyright-region": "US",
+    "copyright-evidence": "Evidence reported by tomworkman for item diaryofanandaran03anan on June 26, 2008: no visible notice of copyright; stated date is 1914.",
+    "copyright-evidence-date": "20080626045103",
+    "sponsor": "MSN",
+    "contributor": "University of California Libraries",
+    "scanningcenter": "la",
+    "mediatype": "texts",
+    "call_number": "SRLF_UCLA:LAGE-502234",
+    "collection-library": "SRLF_UCLA",
+    "identifier-bib": "LAGE-502234",
+    "repub_state": "4",
+    "updatedate": "2008-06-26 04:51:10",
+    "updater": "tomworkman",
+    "identifier": "diaryofanandaran03anan",
+    "uploader": "tomworkman@archive.org",
+    "addeddate": "2008-06-26 04:51:12",
+    "publicdate": "2008-06-26 04:51:18",
+    "ppi": "400",
+    "camera": "Canon 5D",
+    "operator": "scanner-tanya-passidore@archive.org",
+    "scanner": "scribe3.la.archive.org",
+    "scandate": "20080628032209",
+    "imagecount": "526",
+    "foldoutcount": "1",
+    "identifier-access": "http://www.archive.org/details/diaryofanandaran03anan",
+    "identifier-ark": "ark:/13960/t4sj1m88t",
+    "scanfactors": "12",
+    "curatestate": "approved",
+    "sponsordate": "20080630",
+    "curation": "[curator]julie@archive.org[/curator][date]20080722050018[/date][state]approved[/state]",
+    "collection": [
+      "cdl",
+      "americana"
+    ],
+    "backup_location": "ia903602_3",
+    "external-identifier": "urn:oclc:record:1042966725",
+    "filesxml": [
+      "Thu Dec 24 0:43:19 UTC 2020",
+      "Thu Dec 31 22:04:06 UTC 2020"
+    ],
+    "ocr_module_version": "0.0.14",
+    "ocr_converted": "abbyy-to-hocr 1.1.11",
+    "page_number_confidence": "95",
+    "oclc-id": "4388343",
+    "description": [
+      "12 v. ; 23 cm",
+      "Cover title: The private diary of Ananda Ranga Pillai from 1736 to 1761",
+      "Title on spine: Ananda Ranga Pillai's diary from 1736 to 1761",
+      "Some vols. have corrigenda or errata slips inserted",
+      "Includes name indexes"
+    ],
+    "associated-names": "Dodwell, Henry, 1879-1946",
+    "page_number_module_version": "1.0.5",
+    "pdf_module_version": "0.0.23"
+  }
+}

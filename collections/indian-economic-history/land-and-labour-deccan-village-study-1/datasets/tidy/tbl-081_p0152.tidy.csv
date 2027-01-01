@@ -1,0 +1,31 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+land-and-labour-deccan-village-study-1,tbl-081,Table 81,152,120,1,data,,105 bullocks at Rs. 60 per animal,2,Rs.,"6,300",6300.0,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-081,Table 81,152,120,1,data,,105 bullocks at Rs. 60 per animal,3,a.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-081,Table 81,152,120,1,data,,105 bullocks at Rs. 60 per animal,4,p.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-081,Table 81,153,120,2,data,,3 bulls at Rs. 90 per animal,2,Rs.,270,270.0,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-081,Table 81,153,120,2,data,,3 bulls at Rs. 90 per animal,3,a.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-081,Table 81,153,120,2,data,,3 bulls at Rs. 90 per animal,4,p.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-081,Table 81,153,120,3,data,,36 cows in milk at Rs. 40 per animal,2,Rs.,"1,440",1440.0,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-081,Table 81,153,120,3,data,,36 cows in milk at Rs. 40 per animal,3,a.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-081,Table 81,153,120,3,data,,36 cows in milk at Rs. 40 per animal,4,p.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-081,Table 81,153,120,4,data,,24 dry cows at Rs. 15 per animal,2,Rs.,360,360.0,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-081,Table 81,153,120,4,data,,24 dry cows at Rs. 15 per animal,3,a.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-081,Table 81,153,120,4,data,,24 dry cows at Rs. 15 per animal,4,p.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-081,Table 81,153,120,5,data,,58 calves at Rs. 8 per animal,2,Rs.,464,464.0,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-081,Table 81,153,120,5,data,,58 calves at Rs. 8 per animal,3,a.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-081,Table 81,153,120,5,data,,58 calves at Rs. 8 per animal,4,p.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-081,Table 81,153,120,6,data,,22 she-buffaloes in milk at Rs. 60 per animal,2,Rs.,"1,320",1320.0,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-081,Table 81,153,120,6,data,,22 she-buffaloes in milk at Rs. 60 per animal,3,a.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-081,Table 81,153,120,6,data,,22 she-buffaloes in milk at Rs. 60 per animal,4,p.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-081,Table 81,153,120,7,data,,14 she-buffaloes dry at Rs. 20 per animal,2,Rs.,280,280.0,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-081,Table 81,153,120,7,data,,14 she-buffaloes dry at Rs. 20 per animal,3,a.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-081,Table 81,153,120,7,data,,14 she-buffaloes dry at Rs. 20 per animal,4,p.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-081,Table 81,153,120,8,data,,22 buffalo calves at Rs. 5 per animal,2,Rs.,110,110.0,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-081,Table 81,153,120,8,data,,22 buffalo calves at Rs. 5 per animal,3,a.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-081,Table 81,153,120,8,data,,22 buffalo calves at Rs. 5 per animal,4,p.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-081,Table 81,153,120,9,data,,11 goats at Rs. 4 per animal,2,Rs.,44,44.0,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-081,Table 81,153,120,9,data,,11 goats at Rs. 4 per animal,3,a.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-081,Table 81,153,120,9,data,,11 goats at Rs. 4 per animal,4,p.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-081,Table 81,153,120,10,total,,Total,2,Rs.,"10,588",10588.0,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-081,Table 81,153,120,10,total,,Total,3,a.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-081,Table 81,153,120,10,total,,Total,4,p.,0,0.0,,False,True

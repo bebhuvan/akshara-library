@@ -1,0 +1,132 @@
+{
+  "sections": [
+    {
+      "kind": "frontmatter",
+      "title": "Title and Imprint",
+      "start_page": 9,
+      "end_page": 10,
+      "start_block_id": "p0009-b0002",
+      "end_block_id": "p0010-b0004"
+    },
+    {
+      "kind": "frontmatter",
+      "title": "Preface",
+      "start_page": 11,
+      "end_page": 12,
+      "start_block_id": "p0011-b0001",
+      "end_block_id": "p0012-b0015"
+    },
+    {
+      "kind": "frontmatter",
+      "title": "Table of Contents",
+      "start_page": 13,
+      "end_page": 13,
+      "start_block_id": "p0013-b0001",
+      "end_block_id": "p0013-b0037"
+    },
+    {
+      "kind": "frontmatter",
+      "title": "Frontispiece (Plate I)",
+      "start_page": 15,
+      "end_page": 15,
+      "start_block_id": "p0015-b0001",
+      "end_block_id": "p0015-b0003"
+    },
+    {
+      "kind": "chapter",
+      "title": "Chapter I. Introduction",
+      "start_page": 17,
+      "end_page": 24,
+      "start_block_id": "p0017-b0001",
+      "end_block_id": "p0024-b0009"
+    },
+    {
+      "kind": "chapter",
+      "title": "Chapter II. The Physical Characters of the Village of Pimpla Soudagar",
+      "start_page": 25,
+      "end_page": 57,
+      "start_block_id": "p0025-b0001",
+      "end_block_id": "p0057-b0005"
+    },
+    {
+      "kind": "chapter",
+      "title": "Chapter III. The Land and its Divisions, and the Holdings",
+      "start_page": 58,
+      "end_page": 82,
+      "start_block_id": "p0058-b0001",
+      "end_block_id": "p0082-b0004"
+    },
+    {
+      "kind": "chapter",
+      "title": "Chapter IV. Vegetation, Crops and Cultivation of the Village",
+      "start_page": 83,
+      "end_page": 145,
+      "start_block_id": "p0083-b0001",
+      "end_block_id": "p0145-b0005"
+    },
+    {
+      "kind": "chapter",
+      "title": "Chapter V. The Agricultural Stock of the Village",
+      "start_page": 146,
+      "end_page": 153,
+      "start_block_id": "p0146-b0001",
+      "end_block_id": "p0153-b0013"
+    },
+    {
+      "kind": "chapter",
+      "title": "Chapter VI. The People of the Village",
+      "start_page": 154,
+      "end_page": 178,
+      "start_block_id": "p0154-b0001",
+      "end_block_id": "p0178-b0005"
+    },
+    {
+      "kind": "chapter",
+      "title": "Chapter VII. General Conclusions",
+      "start_page": 179,
+      "end_page": 188,
+      "start_block_id": "p0179-b0001",
+      "end_block_id": "p0188-b0003"
+    },
+    {
+      "kind": "appendix",
+      "title": "Appendix A. Analyses of River Water at Pimpla Soudagar",
+      "start_page": 189,
+      "end_page": 189,
+      "start_block_id": "p0189-b0002",
+      "end_block_id": "p0189-b0030"
+    },
+    {
+      "kind": "appendix",
+      "title": "Appendix B. Analyses of Well Water at Pimpla Soudagar",
+      "start_page": 190,
+      "end_page": 195,
+      "start_block_id": "p0190-b0002",
+      "end_block_id": "p0195-b0015"
+    },
+    {
+      "kind": "appendix",
+      "title": "Appendix C. Record and Decision of the Inam Commission relating to the Inam of Pimpla Soudagar granted to Rango Pandit Khole",
+      "start_page": 196,
+      "end_page": 200,
+      "start_block_id": "p0196-b0001",
+      "end_block_id": "p0200-b0003"
+    },
+    {
+      "kind": "appendix",
+      "title": "Appendix D. List of Herbaceous Plants in Village of Pimpla Soudagar",
+      "start_page": 201,
+      "end_page": 209,
+      "start_block_id": "p0201-b0001",
+      "end_block_id": "p0209-b0014"
+    },
+    {
+      "kind": "index",
+      "title": "Index",
+      "start_page": 211,
+      "end_page": 216,
+      "start_block_id": "p0211-b0001",
+      "end_block_id": "p0216-b0036"
+    }
+  ]
+}

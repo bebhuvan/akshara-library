@@ -1,0 +1,11 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+land-and-labour-deccan-village-study-1,tbl-015,"Well No. 1. (Capacity of well—54,150 gallons.)",49,25,1,data,,August 1914,2,Volume of water : Gallons.,"36,122",36122.0,gallons,False,False
+land-and-labour-deccan-village-study-1,tbl-015,"Well No. 1. (Capacity of well—54,150 gallons.)",49,25,1,data,,August 1914,3,Percentage of volume in August.,100.0 per cent.,100.0,%,False,False
+land-and-labour-deccan-village-study-1,tbl-015,"Well No. 1. (Capacity of well—54,150 gallons.)",49,25,2,data,,October 1914,2,Volume of water : Gallons.,"29,089",29089.0,gallons,False,False
+land-and-labour-deccan-village-study-1,tbl-015,"Well No. 1. (Capacity of well—54,150 gallons.)",49,25,2,data,,October 1914,3,Percentage of volume in August.,80.6 per cent.,80.6,%,False,False
+land-and-labour-deccan-village-study-1,tbl-015,"Well No. 1. (Capacity of well—54,150 gallons.)",49,25,3,data,,January 1914,2,Volume of water : Gallons.,"24,046",24046.0,gallons,False,False
+land-and-labour-deccan-village-study-1,tbl-015,"Well No. 1. (Capacity of well—54,150 gallons.)",49,25,3,data,,January 1914,3,Percentage of volume in August.,66.8 per cent.,66.8,%,False,False
+land-and-labour-deccan-village-study-1,tbl-015,"Well No. 1. (Capacity of well—54,150 gallons.)",49,25,4,data,,March 1914,2,Volume of water : Gallons.,"21,380",21380.0,gallons,False,False
+land-and-labour-deccan-village-study-1,tbl-015,"Well No. 1. (Capacity of well—54,150 gallons.)",49,25,4,data,,March 1914,3,Percentage of volume in August.,59.4 per cent.,59.4,%,False,False
+land-and-labour-deccan-village-study-1,tbl-015,"Well No. 1. (Capacity of well—54,150 gallons.)",49,25,5,data,,May 1914,2,Volume of water : Gallons.,"16,378",16378.0,gallons,False,False
+land-and-labour-deccan-village-study-1,tbl-015,"Well No. 1. (Capacity of well—54,150 gallons.)",49,25,5,data,,May 1914,3,Percentage of volume in August.,45.5 per cent.,45.5,%,False,False

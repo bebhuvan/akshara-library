@@ -1,0 +1,31 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+land-and-labour-deccan-village-study-1,tbl-089,Table 89,164,132,1,data,,(1) Ramoshi or watchman,2,Annual Baluta. :: Grain in pounds.,"1,920",1920.0,GBP,False,True
+land-and-labour-deccan-village-study-1,tbl-089,Table 89,164,132,1,data,,(1) Ramoshi or watchman,3,Annual Baluta. :: Bundles of Jowar fodder.,"1,000",1000.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-089,Table 89,164,132,2,data,,(2) Sutar or carpenter,2,Annual Baluta. :: Grain in pounds.,"1,920",1920.0,GBP,False,True
+land-and-labour-deccan-village-study-1,tbl-089,Table 89,164,132,2,data,,(2) Sutar or carpenter,3,Annual Baluta. :: Bundles of Jowar fodder.,"1,000",1000.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-089,Table 89,164,132,3,data,,(3) Navi or barber,2,Annual Baluta. :: Grain in pounds.,"1,920",1920.0,GBP,False,True
+land-and-labour-deccan-village-study-1,tbl-089,Table 89,164,132,3,data,,(3) Navi or barber,3,Annual Baluta. :: Bundles of Jowar fodder.,"1,000",1000.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-089,Table 89,164,132,4,data,,(4) Chambhar or shoemaker,2,Annual Baluta. :: Grain in pounds.,960,960.0,GBP,False,True
+land-and-labour-deccan-village-study-1,tbl-089,Table 89,164,132,4,data,,(4) Chambhar or shoemaker,3,Annual Baluta. :: Bundles of Jowar fodder.,500,500.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-089,Table 89,164,132,5,data,,(5) Ferryman (at the river across the road leading to the village),2,Annual Baluta. :: Grain in pounds.,480,480.0,GBP,False,True
+land-and-labour-deccan-village-study-1,tbl-089,Table 89,164,132,5,data,,(5) Ferryman (at the river across the road leading to the village),3,Annual Baluta. :: Bundles of Jowar fodder.,250,250.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-089,Table 89,164,132,6,data,,(6) Mahars (see above),2,Annual Baluta. :: Grain in pounds.,480,480.0,GBP,False,True
+land-and-labour-deccan-village-study-1,tbl-089,Table 89,164,132,6,data,,(6) Mahars (see above),3,Annual Baluta. :: Bundles of Jowar fodder.,250,250.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-089,Table 89,164,132,7,data,,(7) Mangs or ropemakers,2,Annual Baluta. :: Grain in pounds.,240,240.0,GBP,False,True
+land-and-labour-deccan-village-study-1,tbl-089,Table 89,164,132,7,data,,(7) Mangs or ropemakers,3,Annual Baluta. :: Bundles of Jowar fodder.,125,125.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-089,Table 89,164,132,8,carry_forward,,Carried forward,2,Annual Baluta. :: Grain in pounds.,"7,920",7920.0,GBP,False,True
+land-and-labour-deccan-village-study-1,tbl-089,Table 89,164,132,8,carry_forward,,Carried forward,3,Annual Baluta. :: Bundles of Jowar fodder.,"4,125",4125.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-089,Table 89,165,132,9,carry_forward,,Brought forward,2,Annual Baluta. :: Grain in pounds.,"7,920",7920.0,GBP,False,True
+land-and-labour-deccan-village-study-1,tbl-089,Table 89,165,132,9,carry_forward,,Brought forward,3,Annual Baluta. :: Bundles of Jowar fodder.,"4,125",4125.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-089,Table 89,165,132,10,data,,(8) Mohamedan butcher,2,Annual Baluta. :: Grain in pounds.,240,240.0,GBP,False,True
+land-and-labour-deccan-village-study-1,tbl-089,Table 89,165,132,10,data,,(8) Mohamedan butcher,3,Annual Baluta. :: Bundles of Jowar fodder.,125,125.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-089,Table 89,165,132,11,data,,(9) Parit or washerman,2,Annual Baluta. :: Grain in pounds.,120,120.0,GBP,False,True
+land-and-labour-deccan-village-study-1,tbl-089,Table 89,165,132,11,data,,(9) Parit or washerman,3,Annual Baluta. :: Bundles of Jowar fodder.,60,60.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-089,Table 89,165,132,12,data,,(10) Gurao or priest of the temple,2,Annual Baluta. :: Grain in pounds.,120,120.0,GBP,False,True
+land-and-labour-deccan-village-study-1,tbl-089,Table 89,165,132,12,data,,(10) Gurao or priest of the temple,3,Annual Baluta. :: Bundles of Jowar fodder.,60,60.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-089,Table 89,165,132,13,data,,(11) Koli (provides water to officers coming to the village),2,Annual Baluta. :: Grain in pounds.,120,120.0,GBP,False,True
+land-and-labour-deccan-village-study-1,tbl-089,Table 89,165,132,13,data,,(11) Koli (provides water to officers coming to the village),3,Annual Baluta. :: Bundles of Jowar fodder.,60,60.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-089,Table 89,165,132,14,data,,(12) Sonar or goldsmith,2,Annual Baluta. :: Grain in pounds.,60,60.0,GBP,False,True
+land-and-labour-deccan-village-study-1,tbl-089,Table 89,165,132,14,data,,(12) Sonar or goldsmith,3,Annual Baluta. :: Bundles of Jowar fodder.,30,30.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-089,Table 89,165,132,15,total,,Row 15,2,Annual Baluta. :: Grain in pounds.,"8,580",8580.0,GBP,False,True
+land-and-labour-deccan-village-study-1,tbl-089,Table 89,165,132,15,total,,Row 15,3,Annual Baluta. :: Bundles of Jowar fodder.,"4,460",4460.0,,False,True

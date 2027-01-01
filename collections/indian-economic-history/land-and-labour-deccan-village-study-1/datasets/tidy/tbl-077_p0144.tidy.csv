@@ -1,0 +1,85 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,1,data,,Jowar,2,Area. :: Acres.,346,346.0,acres,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,1,data,,Jowar,3,Profit per acre. :: Rs.,14,14.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,1,data,,Jowar,4,Profit per acre. :: a.,8,8.0,acres,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,1,data,,Jowar,5,Profit per acre. :: p.,0,0.0,acres,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,1,data,,Jowar,6,Total profit for village. :: Rs.,"5,017",5017.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,1,data,,Jowar,7,Total profit for village. :: a.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,1,data,,Jowar,8,Total profit for village. :: p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,2,data,,Bajri and Tur,2,Area. :: Acres.,79,79.0,acres,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,2,data,,Bajri and Tur,3,Profit per acre. :: Rs.,10,10.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,2,data,,Bajri and Tur,4,Profit per acre. :: a.,8,8.0,acres,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,2,data,,Bajri and Tur,5,Profit per acre. :: p.,0,0.0,acres,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,2,data,,Bajri and Tur,6,Total profit for village. :: Rs.,679,679.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,2,data,,Bajri and Tur,7,Total profit for village. :: a.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,2,data,,Bajri and Tur,8,Total profit for village. :: p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,3,data,,Rice,2,Area. :: Acres.,6,6.0,acres,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,3,data,,Rice,3,Profit per acre. :: Rs.,16,16.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,3,data,,Rice,4,Profit per acre. :: a.,0,0.0,acres,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,3,data,,Rice,5,Profit per acre. :: p.,0,0.0,acres,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,3,data,,Rice,6,Total profit for village. :: Rs.,96,96.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,3,data,,Rice,7,Total profit for village. :: a.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,3,data,,Rice,8,Total profit for village. :: p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,4,data,,Wheat,2,Area. :: Acres.,55,55.0,acres,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,4,data,,Wheat,3,Profit per acre. :: Rs.,12,12.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,4,data,,Wheat,4,Profit per acre. :: a.,0,0.0,acres,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,4,data,,Wheat,5,Profit per acre. :: p.,0,0.0,acres,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,4,data,,Wheat,6,Total profit for village. :: Rs.,660,660.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,4,data,,Wheat,7,Total profit for village. :: a.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,4,data,,Wheat,8,Total profit for village. :: p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,5,data,,Peas,2,Area. :: Acres.,41,41.0,acres,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,5,data,,Peas,3,Profit per acre. :: Rs.,26,26.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,5,data,,Peas,4,Profit per acre. :: a.,8,8.0,acres,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,5,data,,Peas,5,Profit per acre. :: p.,0,0.0,acres,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,5,data,,Peas,6,Total profit for village. :: Rs.,"1,086",1086.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,5,data,,Peas,7,Total profit for village. :: a.,8,8.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,5,data,,Peas,8,Total profit for village. :: p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,6,data,,Other pulses,2,Area. :: Acres.,54,54.0,acres,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,6,data,,Other pulses,3,Profit per acre. :: Rs.,10,10.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,6,data,,Other pulses,4,Profit per acre. :: a.,0,0.0,acres,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,6,data,,Other pulses,5,Profit per acre. :: p.,0,0.0,acres,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,6,data,,Other pulses,6,Total profit for village. :: Rs.,540,540.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,6,data,,Other pulses,7,Total profit for village. :: a.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,6,data,,Other pulses,8,Total profit for village. :: p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,7,data,,Carrots and Peas,2,Area. :: Acres.,78,78.0,acres,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,7,data,,Carrots and Peas,3,Profit per acre. :: Rs.,29,29.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,7,data,,Carrots and Peas,4,Profit per acre. :: a.,8,8.0,acres,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,7,data,,Carrots and Peas,5,Profit per acre. :: p.,0,0.0,acres,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,7,data,,Carrots and Peas,6,Total profit for village. :: Rs.,"2,301",2301.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,7,data,,Carrots and Peas,7,Total profit for village. :: a.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,7,data,,Carrots and Peas,8,Total profit for village. :: p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,8,data,,Other vegetables,2,Area. :: Acres.,7,7.0,acres,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,8,data,,Other vegetables,3,Profit per acre. :: Rs.,10,10.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,8,data,,Other vegetables,4,Profit per acre. :: a.,0,0.0,acres,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,8,data,,Other vegetables,5,Profit per acre. :: p.,0,0.0,acres,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,8,data,,Other vegetables,6,Total profit for village. :: Rs.,70,70.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,8,data,,Other vegetables,7,Total profit for village. :: a.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,8,data,,Other vegetables,8,Total profit for village. :: p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,9,data,,Niger seed,2,Area. :: Acres.,68,68.0,acres,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,9,data,,Niger seed,3,Profit per acre. :: Rs.,6,6.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,9,data,,Niger seed,4,Profit per acre. :: a.,0,0.0,acres,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,9,data,,Niger seed,5,Profit per acre. :: p.,0,0.0,acres,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,9,data,,Niger seed,6,Total profit for village. :: Rs.,408,408.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,9,data,,Niger seed,7,Total profit for village. :: a.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,9,data,,Niger seed,8,Total profit for village. :: p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,10,data,,Groundnut,2,Area. :: Acres.,9,9.0,acres,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,10,data,,Groundnut,3,Profit per acre. :: Rs.,24,24.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,10,data,,Groundnut,4,Profit per acre. :: a.,0,0.0,acres,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,10,data,,Groundnut,5,Profit per acre. :: p.,0,0.0,acres,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,10,data,,Groundnut,6,Total profit for village. :: Rs.,216,216.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,10,data,,Groundnut,7,Total profit for village. :: a.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,10,data,,Groundnut,8,Total profit for village. :: p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,11,data,,Sugarcane,2,Area. :: Acres.,7,7.0,acres,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,11,data,,Sugarcane,3,Profit per acre. :: Rs.,100,100.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,11,data,,Sugarcane,4,Profit per acre. :: a.,0,0.0,acres,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,11,data,,Sugarcane,5,Profit per acre. :: p.,0,0.0,acres,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,11,data,,Sugarcane,6,Total profit for village. :: Rs.,700,700.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,11,data,,Sugarcane,7,Total profit for village. :: a.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,11,data,,Sugarcane,8,Total profit for village. :: p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,12,total,,Row 12,2,Area. :: Acres.,750,750.0,acres,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,12,total,,Row 12,3,Profit per acre. :: Rs.,,,Rs,True,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,12,total,,Row 12,4,Profit per acre. :: a.,,,acres,True,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,12,total,,Row 12,5,Profit per acre. :: p.,,,acres,True,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,12,total,,Row 12,6,Total profit for village. :: Rs.,"11,823",11823.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,12,total,,Row 12,7,Total profit for village. :: a.,8,8.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-077,Table 77,144,114,12,total,,Row 12,8,Total profit for village. :: p.,0,0.0,,False,False

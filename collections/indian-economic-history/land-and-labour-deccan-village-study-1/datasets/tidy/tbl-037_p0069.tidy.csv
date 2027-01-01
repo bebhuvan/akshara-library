@@ -1,0 +1,11 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+land-and-labour-deccan-village-study-1,tbl-037,Table 37,69,45,1,subtotal,,Total number of holdings (including those of inam land and joint holdings.),2,Column 2,156,156.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-037,Table 37,69,45,2,subtotal,,"Total number of holdings, excluding joint holdings held by one of the joint holders",2,Column 2,140,140.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-037,Table 37,69,45,3,subtotal,,"Total number of holdings, held under inam rights",2,Column 2,40,40.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-037,Table 37,69,45,4,data,,Number of holders (including inamdars and joint holdings) with more than 40 acres,2,Column 2,1,1.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-037,Table 37,69,45,5,data,,Number of holders (including inamdars and joint holdings) with 30 to 40 acres,2,Column 2,1,1.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-037,Table 37,69,45,6,data,,Number of holders (including inamdars and joint holdings) with 20 to 30 acres,2,Column 2,9,9.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-037,Table 37,70,45,7,data,,Number of holders (including inamdars and joint holdings) with 10 to 20 acres,2,Column 2,18,18.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-037,Table 37,70,45,8,data,,Number of holders (including inamdars and joint holdings) with 5 to 10 acres,2,Column 2,34,34.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-037,Table 37,70,45,9,data,,Number of holders (including inamdars and joint holdings) with 1 to 5 acres,2,Column 2,71,71.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-037,Table 37,70,45,10,data,,Number of holders (including inamdars and joint holders) with less than 1 acre,2,Column 2,22,22.0,,False,False

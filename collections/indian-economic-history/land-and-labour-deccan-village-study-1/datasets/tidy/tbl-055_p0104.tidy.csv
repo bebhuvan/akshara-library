@@ -1,0 +1,23 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+land-and-labour-deccan-village-study-1,tbl-055,Table 55,104,74,1,data,,(1) Jowar followed by bajri,2,Column 2,15% of area.,,%,False,False
+land-and-labour-deccan-village-study-1,tbl-055,Table 55,104,74,2,data,,(2) Bajri followed by jowar,2,Column 2,15% of area.,,%,False,False
+land-and-labour-deccan-village-study-1,tbl-055,Table 55,104,74,3,data,,(3) Jowar followed by jowar,2,Column 2,10% of area.,,%,False,False
+land-and-labour-deccan-village-study-1,tbl-055,Table 55,104,74,4,data,,(4) Jowar followed by carrots,2,Column 2,9% of area.,,%,False,False
+land-and-labour-deccan-village-study-1,tbl-055,Table 55,104,74,5,data,,(5) Carrots followed by jowar,2,Column 2,9% of area.,,%,False,False
+land-and-labour-deccan-village-study-1,tbl-055,Table 55,104,74,6,data,,(6) Bajri followed by bajri,2,Column 2,8% of area.,,%,False,False
+land-and-labour-deccan-village-study-1,tbl-055,Table 55,104,74,7,data,,(7) Carrots followed by bajri,2,Column 2,8% of area.,,%,False,False
+land-and-labour-deccan-village-study-1,tbl-055,Table 55,104,74,8,data,,(8) Jowar followed by niger seed,2,Column 2,8% of area.,,%,False,False
+land-and-labour-deccan-village-study-1,tbl-055,Table 55,104,74,9,data,,(9) Bajri followed by fallow,2,Column 2,5% of area.,,%,False,False
+land-and-labour-deccan-village-study-1,tbl-055,Table 55,104,74,10,data,,(10) Jowar followed by fallow,2,Column 2,2% of area.,,%,False,False
+land-and-labour-deccan-village-study-1,tbl-055,Table 55,104,74,11,data,,(11) Wheat followed by jowar,2,Column 2,2% of area.,,%,False,False
+land-and-labour-deccan-village-study-1,tbl-055,Table 55,104,74,12,data,,(12) Jowar followed by wheat,2,Column 2,2% of area.,,%,False,False
+land-and-labour-deccan-village-study-1,tbl-055,Table 55,104,74,13,data,,(13) Bajri followed by carrots,2,Column 2,1% of area.,,%,False,False
+land-and-labour-deccan-village-study-1,tbl-055,Table 55,104,74,14,data,,(14) Bajri followed by wheat,2,Column 2,1% of area.,,%,False,False
+land-and-labour-deccan-village-study-1,tbl-055,Table 55,104,74,15,data,,(15) Carrots followed by wheat,2,Column 2,1% of area.,,%,False,False
+land-and-labour-deccan-village-study-1,tbl-055,Table 55,104,74,16,data,,(16) Peas followed by jowar,2,Column 2,1% of area.,,%,False,False
+land-and-labour-deccan-village-study-1,tbl-055,Table 55,104,74,17,data,,(17) Jowar followed by groundnut,2,Column 2,½% of area.,,%,False,False
+land-and-labour-deccan-village-study-1,tbl-055,Table 55,104,74,18,data,,(18) Groundnut followed by jowar,2,Column 2,½% of area.,,%,False,False
+land-and-labour-deccan-village-study-1,tbl-055,Table 55,104,74,19,data,,(19) Bajri followed by groundnut,2,Column 2,½% of area.,,%,False,False
+land-and-labour-deccan-village-study-1,tbl-055,Table 55,104,74,20,data,,(20) Groundnut followed by bajri,2,Column 2,½% of area.,,%,False,False
+land-and-labour-deccan-village-study-1,tbl-055,Table 55,104,74,21,data,,(21) Carrots followed by gram,2,Column 2,½% of area.,,%,False,False
+land-and-labour-deccan-village-study-1,tbl-055,Table 55,104,74,22,data,,(22) Wheat followed by gram,2,Column 2,½% of area.,,%,False,False

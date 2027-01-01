@@ -1,0 +1,77 @@
+{
+  "retrieved_at": "2026-12-30T07:03:21Z",
+  "retrieved_from": "https://archive.org/metadata/landlabourindecc00mannrich/metadata",
+  "metadata": {
+    "title": "Land and labour in a Deccan village",
+    "creator": [
+      "Mann, Harold H. (Harold Hart), b. 1872",
+      "Sahasrabuddhe, Dattatraya Lakshman, rao bahadur, 1881-",
+      "Kanitkar, Narayan Vinayak, 1887-",
+      "Tamhane, Vinayak Atmaram, rao bahadur, 1884-"
+    ],
+    "subject": [
+      "Agriculture",
+      "Land tenure"
+    ],
+    "publisher": "London, Bombay, H. Milford, Oxford University Press",
+    "date": "1917",
+    "language": "eng",
+    "lccn": "20000508",
+    "page-progression": "lr",
+    "possible-copyright-status": "NOT_IN_COPYRIGHT",
+    "sponsor": "MSN",
+    "contributor": "University of California Libraries",
+    "scanningcenter": "rich",
+    "mediatype": "texts",
+    "collection": [
+      "cdl",
+      "americana"
+    ],
+    "collection-library": "nrlf_ucb",
+    "identifier-bib": "GLAD-50667382",
+    "copyright-evidence-operator": "judyjordan",
+    "copyright-region": "US",
+    "copyright-evidence": "Evidence reported by judyjordan for item landlabourindecc00mannrich on June 7, 2007: no visible notice of copyright; stated date is 1908.",
+    "copyright-evidence-date": "20070607174930",
+    "repub_state": "4",
+    "updatedate": [
+      "2007-06-07 17:49:34",
+      "2013-04-18 17:10:23"
+    ],
+    "updater": [
+      "judyjordan",
+      "Tracey Gutierres"
+    ],
+    "publicdate": "2007-06-07 17:49:42",
+    "imagecount": "228",
+    "ppi": "500",
+    "lcamid": "320094",
+    "rcamid": "332287",
+    "camera": "1Ds",
+    "operator": "scanner-mark-graves@archive.org",
+    "scanner": "rich2",
+    "scandate": "20070608223642",
+    "identifier-ark": "ark:/13960/t7pn90r93",
+    "bookplateleaf": "0005",
+    "curation": "[curator]marcus@archive.org[/curator][date]20070706053832[/date][state]approved[/state]",
+    "sponsordate": "20070630",
+    "filesxml": "Thu Mar 18 3:48:06 UTC 2010",
+    "identifier": "landlabourindecc00mannrich",
+    "uploader": "associate-tracey-gutierres@archive.org",
+    "addeddate": "2013-04-18 17:10:23",
+    "identifier-access": "http://archive.org/details/landlabourindecc00mannrich",
+    "foldoutcount": "0",
+    "backup_location": "ia903601_1",
+    "external-identifier": "urn:oclc:record:1047416678",
+    "oclc-id": [
+      "5304592",
+      "233704789"
+    ],
+    "description": "v, 184 p. inc. tables. 23 cm",
+    "associated-names": "Sahasrabuddhe, Dattatraya Lakshman, rao bahadur, 1881-; Kanitkar, Narayan Vinayak, 1887-; Tamhane, Vinayak Atmaram, rao bahadur, 1884-",
+    "ocr_module_version": "0.0.21",
+    "ocr_converted": "abbyy-to-hocr 1.1.37",
+    "page_number_confidence": "74",
+    "page_number_module_version": "1.0.3"
+  }
+}

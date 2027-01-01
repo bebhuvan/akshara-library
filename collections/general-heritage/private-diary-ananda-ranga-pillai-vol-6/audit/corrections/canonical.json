@@ -1,0 +1,157 @@
+{
+  "version": "correction-v2",
+  "book_id": "private-diary-ananda-ranga-pillai-vol-6",
+  "corrections": [
+    {
+      "correction_id": "wave2-2026-12-31-p0027-b0006",
+      "page_number": 27,
+      "block_id_hint": "p0027-b0006",
+      "anchor_text": "<sup>1</sup> <i>7th</i> [<i>Arppiśi</i>], <i>Vibhava.</i> The transcript has ‘ Purattâsi ’ by error.",
+      "op": "set_text",
+      "replacement_tagged_text": "<sup>1</sup> <i>7th</i> [<i>Arppisi</i>], <i>Vibhava.</i> The transcript has ‘ Purattâsi ’ by error.",
+      "reviewer": "scan-audit:antigravity-wave2",
+      "note": "600-DPI crop micro_600_b.png confirms plain italic 's' in 'Arppisi', not 'ś'.",
+      "created_at": "2026-12-31T06:45:00+00:00"
+    },
+    {
+      "correction_id": "wave2-2026-12-31-p0030-b0007",
+      "page_number": 30,
+      "block_id_hint": "p0030-b0007",
+      "anchor_text": "<sup>1</sup> <i>9th Arppiśi, Vibhava.</i>",
+      "op": "set_text",
+      "replacement_tagged_text": "<sup>1</sup> <i>9th Arppisi, Vibhava.</i>",
+      "reviewer": "scan-audit:antigravity-wave2",
+      "note": "600-DPI crop micro_600_b.png confirms plain italic 's' in 'Arppisi', not 'ś'.",
+      "created_at": "2026-12-31T06:45:00+00:00"
+    },
+    {
+      "correction_id": "wave2-2026-12-31-p0140-b0005",
+      "page_number": 140,
+      "block_id_hint": "p0140-b0005",
+      "anchor_text": "Mudalis fled from Merkânam to my village",
+      "op": "split_block",
+      "split_blocks": [
+        {
+          "type": "body",
+          "tagged_text": "A time ago the Mudalis fled from Merkânam to my village of Pudupattu owing to the injustice<sup>2</sup> of the palace. Qâdir Husain Khân Sâhib, the Navâit Jaghirdar of Merkânam, hearing of their complaints, has forgiven them 2,200 chakrams, being the balance due since his father received the jaghir. Rich and poor have alike visited him and been forgiven 300 or 400 [chakrams ?] which was the enhanced rate due for the years <i>Prabhava</i> and <i>Vibhava</i>. Besides this cowles have also been written, settling equitably the rates of <i>vâram</i><sup>3</sup> and the salt dues; and Sultân Khân, a Pathan horseman, was sent with them to Pudupêttu to read the cowle to the ryots, and settle with them, and induce them to return to Merkânam and till the ground in peace. Accordingly Sultân Khân brought the cowles yesterday and read them to Bhûmiyappa Mudali, etc., who, having made an agreement with the help of Mullâ Sâhib of Kûnimêdu, wrote me a letter of thanks,"
+        },
+        {
+          "type": "footnote",
+          "note_label": "1",
+          "tagged_text": "<sup>1</sup> In 1747 this man is referred to as ‘Commandant of the Black Military.’ (<i>Fort St. David Cons.</i>, February 21, 1747.) A return at the India Office, dated January 31, 1749 (Fac. Rec., Fort St. David, vol. 10, ff. 315, etc.) shows him as one of six commandants of sepoys, peons, etc."
+        },
+        {
+          "type": "footnote",
+          "note_label": "2",
+          "tagged_text": "<sup>2</sup> Reading <i>ittêrram</i> for <i>itturam</i>."
+        },
+        {
+          "type": "footnote",
+          "note_label": "3",
+          "tagged_text": "<sup>3</sup> The rate at which the produce of the land should be divided between landlord and cultivator."
+        }
+      ],
+      "reviewer": "scan-audit:antigravity-wave2",
+      "note": "200/300-DPI scans v6_p0140_200.png and v6_p0140_fn_300.png recover truncated lower half of body prose and footnotes 1–3.",
+      "created_at": "2026-12-31T06:45:00+00:00"
+    },
+    {
+      "correction_id": "wave2-2026-12-31-p0184-b0006",
+      "page_number": 184,
+      "block_id_hint": "p0184-b0006",
+      "anchor_text": "",
+      "op": "set_text",
+      "replacement_note_label": "1",
+      "replacement_tagged_text": "<sup>1</sup> An interesting confirmation of the Fort St. David despatch to the Company, dated August 30, 1749:—The rendition has ‘occasioned universal joy among the late inhabitants who thronged there in great numbers immediately on hoisting the English flag.’",
+      "reviewer": "scan-audit:antigravity-wave2",
+      "note": "300-DPI crop v6_p0184_bot_300.png recovers empty ink_crop-clipped footnote 1.",
+      "created_at": "2026-12-31T06:45:00+00:00"
+    },
+    {
+      "correction_id": "wave2-2026-12-31-p0288-b0006",
+      "page_number": 288,
+      "block_id_hint": "p0288-b0006",
+      "anchor_text": "",
+      "op": "set_text",
+      "replacement_note_label": "1",
+      "replacement_tagged_text": "<sup>1</sup> If my identification is correct—Ranga Pillai writes ‘Dâbolattiyai’—this was the husband of Rose Albert, and so brother-in-law to Dupleix.",
+      "reviewer": "scan-audit:antigravity-wave2",
+      "note": "300-DPI crop v6_p0288_fn_300.png recovers empty ink_crop-clipped footnote 1 ('Rose' has lightly inked o).",
+      "created_at": "2026-12-31T06:45:00+00:00"
+    },
+    {
+      "correction_id": "wave2-2026-12-31-p0288-b0007",
+      "page_number": 288,
+      "block_id_hint": "p0288-b0007",
+      "anchor_text": "",
+      "op": "set_text",
+      "replacement_note_label": "2",
+      "replacement_tagged_text": "<sup>2</sup> <i>6th Kârttigai, Sukla.</i>",
+      "reviewer": "scan-audit:antigravity-wave2",
+      "note": "300-DPI crop v6_p0288_fn_300.png recovers empty ink_crop-clipped footnote 2.",
+      "created_at": "2026-12-31T06:45:00+00:00"
+    },
+    {
+      "correction_id": "wave2-2026-12-31-p0359-b0008",
+      "page_number": 359,
+      "block_id_hint": "p0359-b0008",
+      "anchor_text": "18th Márgali, Sukla.",
+      "op": "set_text",
+      "replacement_tagged_text": "<sup>1</sup> <i>18th Mârgali, Sukla.</i>",
+      "reviewer": "scan-audit:antigravity-wave2",
+      "note": "300-DPI crop missed_fn_bands_300.png confirms circumflex 'â' in 'Mârgali', not acute 'á'.",
+      "created_at": "2026-12-31T06:45:00+00:00"
+    },
+    {
+      "correction_id": "wave2-2026-12-31-p0360-b0007",
+      "page_number": 360,
+      "block_id_hint": "p0360-b0007",
+      "anchor_text": "",
+      "op": "set_text",
+      "replacement_note_label": "1",
+      "replacement_tagged_text": "<sup>1</sup> The account is obscure. Apparently the dispute related to the marriage of an adopted child. A bride-gift is property presented to the bride by her family; a bride-price is presented to the bride by the husband’s family.",
+      "reviewer": "scan-audit:antigravity-wave2",
+      "note": "300-DPI crop v6_p0360_bot_300.png recovers empty ink_crop-clipped footnote 1.",
+      "created_at": "2026-12-31T06:45:00+00:00"
+    },
+    {
+      "correction_id": "wave2-2026-12-31-p0396-b0004",
+      "page_number": 396,
+      "block_id_hint": "p0396-b0004",
+      "anchor_text": "MARCH 1950.",
+      "op": "set_text",
+      "replacement_tagged_text": "MARCH 1950.",
+      "reviewer": "scan-audit:antigravity-wave2",
+      "note": "300-DPI crop v6_p0396_hdr_300.png confirms literal 1918 compositor misprint 'MARCH 1950.' (clear chipped '0'); preserved per D4.",
+      "created_at": "2026-12-31T06:45:00+00:00"
+    },
+    {
+      "correction_id": "pubprep-2027-01-01-p0011-b0003",
+      "page_number": 11,
+      "block_id_hint": "p0011-b0003",
+      "anchor_text": "Map of the Ambur campaign area showing carriage roads",
+      "op": "set_type",
+      "replacement_type": "illustration",
+      "replacement_bbox": [
+        24,
+        88,
+        942,
+        943
+      ],
+      "reviewer": "scan-audit:antigravity-publish-prep",
+      "note": "200-DPI crop vol6_p11_map_bbox.png: accounting for pad_norm=8 ([16, 80, 950, 951]), capture full 4-sided map border (y=90..950.7) while stopping strictly above Survey Office imprint (y0=954).",
+      "created_at": "2027-01-01T08:40:00+05:30"
+    },
+    {
+      "correction_id": "pubprep-2027-01-01-p0084-b0009",
+      "page_number": 84,
+      "block_id_hint": "p0084-b0009",
+      "anchor_text": "those wishing to cultivate land within the said limits, according to clause (3)",
+      "op": "set_text",
+      "replacement_tagged_text": "(4) those wishing to cultivate land within the said limits, according to clause (3), must execute an agreement before the notary, and pay such yearly rent as the arbitrators may decide;",
+      "reviewer": "scan-audit:antigravity-publish-prep",
+      "note": "280-DPI crop highsig_03.png confirms legible closing parenthesis in '(4)'.",
+      "created_at": "2027-01-01T08:40:00+05:30"
+    }
+  ]
+}

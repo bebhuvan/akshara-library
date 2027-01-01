@@ -1,0 +1,92 @@
+{
+  "sections": [
+    {
+      "kind": "introduction",
+      "title": "Introduction",
+      "start_page": 9,
+      "end_page": 32,
+      "start_block_id": "p0009-b0001",
+      "end_block_id": "p0032-b0003"
+    },
+    {
+      "kind": "frontmatter",
+      "title": "Errata",
+      "start_page": 33,
+      "end_page": 33,
+      "start_block_id": "p0033-b0001",
+      "end_block_id": "p0033-b0013"
+    },
+    {
+      "kind": "chapter",
+      "title": "April 1750",
+      "start_page": 35,
+      "end_page": 133,
+      "start_block_id": "p0035-b0001",
+      "end_block_id": "p0133-b0004"
+    },
+    {
+      "kind": "chapter",
+      "title": "May 1750",
+      "start_page": 134,
+      "end_page": 249,
+      "start_block_id": "p0134-b0004",
+      "end_block_id": "p0249-b0004"
+    },
+    {
+      "kind": "chapter",
+      "title": "June 1750",
+      "start_page": 250,
+      "end_page": 326,
+      "start_block_id": "p0250-b0004",
+      "end_block_id": "p0326-b0005"
+    },
+    {
+      "kind": "chapter",
+      "title": "July 1750",
+      "start_page": 327,
+      "end_page": 371,
+      "start_block_id": "p0327-b0004",
+      "end_block_id": "p0371-b0006"
+    },
+    {
+      "kind": "chapter",
+      "title": "August 1750",
+      "start_page": 372,
+      "end_page": 397,
+      "start_block_id": "p0372-b0004",
+      "end_block_id": "p0397-b0004"
+    },
+    {
+      "kind": "chapter",
+      "title": "September 1750",
+      "start_page": 398,
+      "end_page": 426,
+      "start_block_id": "p0398-b0004",
+      "end_block_id": "p0426-b0005"
+    },
+    {
+      "kind": "chapter",
+      "title": "October 1750",
+      "start_page": 427,
+      "end_page": 458,
+      "start_block_id": "p0427-b0004",
+      "end_block_id": "p0458-b0004"
+    },
+    {
+      "kind": "chapter",
+      "title": "April 1751",
+      "start_page": 459,
+      "end_page": 478,
+      "start_block_id": "p0459-b0004",
+      "end_block_id": "p0478-b0004"
+    },
+    {
+      "kind": "index",
+      "title": "Nominal Index",
+      "start_page": 479,
+      "end_page": 499,
+      "start_block_id": "p0479-b0002",
+      "end_block_id": "p0499-b0016"
+    }
+  ]
+}

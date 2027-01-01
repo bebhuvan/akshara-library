@@ -1,0 +1,6 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+land-and-labour-deccan-village-study-1,tbl-013,Table 13,43,19,1,data,,(1) Medium black soil,2,Column 2,691,691.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-013,Table 13,43,19,2,data,,(2) Light black soil,2,Column 2,166,166.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-013,Table 13,43,19,3,data,,(3) Murmad soil,2,Column 2,56,56.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-013,Table 13,43,19,4,data,,(4) Yellow soil,2,Column 2,112,112.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-013,Table 13,43,19,5,total,,Row 5,2,Column 2,"1,025",1025.0,,False,True

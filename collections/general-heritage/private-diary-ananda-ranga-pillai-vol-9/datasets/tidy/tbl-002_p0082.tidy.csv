@@ -1,0 +1,6 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+private-diary-ananda-ranga-pillai-vol-9,tbl-002,Table 2,82,44,1,data,,A turra valued at,2,Pagodas.,240,240.0,,False,False
+private-diary-ananda-ranga-pillai-vol-9,tbl-002,Table 2,82,44,2,data,,A sarpêch valued at,2,Pagodas.,75,75.0,,False,False
+private-diary-ananda-ranga-pillai-vol-9,tbl-002,Table 2,82,44,3,data,,A pendant valued at,2,Pagodas.,175,175.0,,False,False
+private-diary-ananda-ranga-pillai-vol-9,tbl-002,Table 2,82,44,4,data,,Another pendant valued at,2,Pagodas.,100,100.0,,False,False
+private-diary-ananda-ranga-pillai-vol-9,tbl-002,Table 2,82,44,5,total,,Altogether,2,Pagodas.,600,600.0,,False,False

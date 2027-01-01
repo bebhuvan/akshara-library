@@ -1,0 +1,9 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+land-and-labour-deccan-village-study-1,tbl-079,Table 79,149,117,1,data,,Cows,2,In milk.,36,36.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-079,Table 79,149,117,1,data,,Cows,3,Dry.,24,24.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-079,Table 79,149,117,1,data,,Cows,4,Total.,60,60.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-079,Table 79,149,117,1,data,,Cows,5,Percentage dry.,40 per cent.,40.0,%,False,False
+land-and-labour-deccan-village-study-1,tbl-079,Table 79,149,117,2,data,,Buffaloes,2,In milk.,22,22.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-079,Table 79,149,117,2,data,,Buffaloes,3,Dry.,14,14.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-079,Table 79,149,117,2,data,,Buffaloes,4,Total.,36,36.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-079,Table 79,149,117,2,data,,Buffaloes,5,Percentage dry.,39 per cent.,39.0,%,False,False

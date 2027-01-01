@@ -1,0 +1,6 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+land-and-labour-deccan-village-study-1,tbl-084,Table 84,158,126,1,data,,"Over 1,000 square feet",2,Number of this size.,1,1.0,count,False,False
+land-and-labour-deccan-village-study-1,tbl-084,Table 84,158,126,2,data,,"From 500 to 1,000 square feet",2,Number of this size.,8,8.0,count,False,False
+land-and-labour-deccan-village-study-1,tbl-084,Table 84,158,126,3,data,,From 200 to 500 square feet,2,Number of this size.,27,27.0,count,False,False
+land-and-labour-deccan-village-study-1,tbl-084,Table 84,158,126,4,data,,From 100 to 200 square feet,2,Number of this size.,33,33.0,count,False,False
+land-and-labour-deccan-village-study-1,tbl-084,Table 84,158,126,5,data,,Under 100 square feet,2,Number of this size.,42,42.0,count,False,False

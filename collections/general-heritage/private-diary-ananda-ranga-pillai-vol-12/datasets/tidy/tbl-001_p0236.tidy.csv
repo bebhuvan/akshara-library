@@ -1,0 +1,17 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+private-diary-ananda-ranga-pillai-vol-12,tbl-001,Table 1,236,208,1,data,,Rice,2,Column 2,1¼ or 1⅜ measures a fanam ;,,,False,False
+private-diary-ananda-ranga-pillai-vol-12,tbl-001,Table 1,236,208,2,data,,Dholl,2,Column 2,1⅛ measures a fanam ;,,,False,False
+private-diary-ananda-ranga-pillai-vol-12,tbl-001,Table 1,237,208,3,data,,Pulse,2,Column 2,1¾ measures a fanam ;,,,False,False
+private-diary-ananda-ranga-pillai-vol-12,tbl-001,Table 1,237,208,4,data,,Green gram,2,Column 2,1⅛ do.,1.125,,False,False
+private-diary-ananda-ranga-pillai-vol-12,tbl-001,Table 1,237,208,5,data,,Ragi,2,Column 2,1¾ do.,1.75,,False,False
+private-diary-ananda-ranga-pillai-vol-12,tbl-001,Table 1,237,208,6,data,,Black gram,2,Column 2,1¼ do.,1.25,,False,False
+private-diary-ananda-ranga-pillai-vol-12,tbl-001,Table 1,237,208,7,data,,Gingelly oil,2,Column 2,3 fanams a seer ;,,seers,False,False
+private-diary-ananda-ranga-pillai-vol-12,tbl-001,Table 1,237,208,8,data,,Castor oil,2,Column 2,2¾ do.,2.75,seers,False,False
+private-diary-ananda-ranga-pillai-vol-12,tbl-001,Table 1,237,208,9,data,,Ghi,2,Column 2,2 rupees and 5 fanams a tûkku ;,,Rs,False,False
+private-diary-ananda-ranga-pillai-vol-12,tbl-001,Table 1,237,208,10,data,,Tamarind,2,Column 2,2 fanams a tûkku ;,,,False,False
+private-diary-ananda-ranga-pillai-vol-12,tbl-001,Table 1,237,208,11,data,,Pepper,2,Column 2,1 rupee and 2½ fanams a tûkku ;,,Rs,False,False
+private-diary-ananda-ranga-pillai-vol-12,tbl-001,Table 1,237,208,12,data,,Chillies,2,Column 2,3 fanams a tûkku ;,,,False,False
+private-diary-ananda-ranga-pillai-vol-12,tbl-001,Table 1,237,208,13,data,,Turmeric,2,Column 2,1¼ do.,1.25,Rs,False,False
+private-diary-ananda-ranga-pillai-vol-12,tbl-001,Table 1,237,208,14,data,,Mustard,2,Column 2,2½ do.,2.5,Rs,False,False
+private-diary-ananda-ranga-pillai-vol-12,tbl-001,Table 1,237,208,15,data,,Cumin,2,Column 2,1 rupee and 6 fanams a tûkku ;,,Rs,False,False
+private-diary-ananda-ranga-pillai-vol-12,tbl-001,Table 1,237,208,16,data,,Fenugreek,2,Column 2,2½ fanams a tûkku.,,,False,False

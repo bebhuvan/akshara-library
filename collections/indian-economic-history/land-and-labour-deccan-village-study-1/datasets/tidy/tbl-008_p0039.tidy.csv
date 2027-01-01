@@ -1,0 +1,19 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+land-and-labour-deccan-village-study-1,tbl-008,Physical Analysis.,39,15,1,data,,Coarse Sand and Gravel,2,Column 2,(Over .16 mm in diameter),,,False,False
+land-and-labour-deccan-village-study-1,tbl-008,Physical Analysis.,39,15,1,data,,Coarse Sand and Gravel,3,Soil (0 to 9″ deep) %,6.7,6.7,%,False,False
+land-and-labour-deccan-village-study-1,tbl-008,Physical Analysis.,39,15,1,data,,Coarse Sand and Gravel,4,Subsoil (9″ to 18″ deep) %,5.8,5.8,%,False,False
+land-and-labour-deccan-village-study-1,tbl-008,Physical Analysis.,39,15,2,data,,Fine Sand,2,Column 2,(.07 mm to .16 mm „,,,False,False
+land-and-labour-deccan-village-study-1,tbl-008,Physical Analysis.,39,15,2,data,,Fine Sand,3,Soil (0 to 9″ deep) %,8.1,8.1,%,False,False
+land-and-labour-deccan-village-study-1,tbl-008,Physical Analysis.,39,15,2,data,,Fine Sand,4,Subsoil (9″ to 18″ deep) %,7.7,7.7,%,False,False
+land-and-labour-deccan-village-study-1,tbl-008,Physical Analysis.,39,15,3,data,,Coarse Silt,2,Column 2,(.03 mm to .07 mm „,,,False,False
+land-and-labour-deccan-village-study-1,tbl-008,Physical Analysis.,39,15,3,data,,Coarse Silt,3,Soil (0 to 9″ deep) %,8.4,8.4,%,False,False
+land-and-labour-deccan-village-study-1,tbl-008,Physical Analysis.,39,15,3,data,,Coarse Silt,4,Subsoil (9″ to 18″ deep) %,7.5,7.5,%,False,False
+land-and-labour-deccan-village-study-1,tbl-008,Physical Analysis.,39,15,4,data,,Medium Silt,2,Column 2,(.01 mm to .03 mm „,,,False,False
+land-and-labour-deccan-village-study-1,tbl-008,Physical Analysis.,39,15,4,data,,Medium Silt,3,Soil (0 to 9″ deep) %,10.7,10.7,%,False,False
+land-and-labour-deccan-village-study-1,tbl-008,Physical Analysis.,39,15,4,data,,Medium Silt,4,Subsoil (9″ to 18″ deep) %,13.6,13.6,%,False,False
+land-and-labour-deccan-village-study-1,tbl-008,Physical Analysis.,39,15,5,data,,Fine Silt,2,Column 2,(.008mm to .01 mm „,,,False,False
+land-and-labour-deccan-village-study-1,tbl-008,Physical Analysis.,39,15,5,data,,Fine Silt,3,Soil (0 to 9″ deep) %,61.2,61.2,%,False,False
+land-and-labour-deccan-village-study-1,tbl-008,Physical Analysis.,39,15,5,data,,Fine Silt,4,Subsoil (9″ to 18″ deep) %,59.7,59.7,%,False,False
+land-and-labour-deccan-village-study-1,tbl-008,Physical Analysis.,39,15,6,data,,Finest Silt and Clay,2,Column 2,(less than .008 mm „,,,False,False
+land-and-labour-deccan-village-study-1,tbl-008,Physical Analysis.,39,15,6,data,,Finest Silt and Clay,3,Soil (0 to 9″ deep) %,4.8,4.8,%,False,False
+land-and-labour-deccan-village-study-1,tbl-008,Physical Analysis.,39,15,6,data,,Finest Silt and Clay,4,Subsoil (9″ to 18″ deep) %,5.7,5.7,%,False,False

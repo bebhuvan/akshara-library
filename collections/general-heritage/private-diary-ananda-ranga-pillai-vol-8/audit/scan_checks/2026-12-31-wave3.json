@@ -1,0 +1,147 @@
+{
+  "version": "scan-check-v1",
+  "book_id": "private-diary-ananda-ranga-pillai-vol-8",
+  "check_id": "scan-check-2026-12-31-wave3",
+  "base_run_id": "s56-inkcrop-batch-v1",
+  "reviewer": "scan-audit:antigravity-wave3",
+  "checked_at": "2026-12-31T10:15:00+00:00",
+  "method": "Blind 180/200/300/600-DPI camera-scan crops inspected against 1922 Madras Government Press ink (UCLA 400-DPI scan).",
+  "checks": [
+    {
+      "page_number": 43,
+      "block_id": "p0043-b0008",
+      "category": "orthographic_diacritic_drift",
+      "token": "Guntur",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v8_p0043-b0008_300.png confirms unaccented 'Guntur' in fn 1."
+    },
+    {
+      "page_number": 78,
+      "block_id": "p0078-b0004",
+      "category": "footnote_marker_mismatch",
+      "token": "1",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v8_p0078_crop300.png confirms compositor omitted label '1' before '17th Âvani, Prajôtpatti.' (p. 77 fn 2 ends cleanly; D103 prevented cross-page theft)."
+    },
+    {
+      "page_number": 78,
+      "block_id": "p0078-b0006",
+      "category": "unlabelled_footnote",
+      "token": "17th Âvani",
+      "verdict": "printed_as_read",
+      "note": "Scan confirms note 1 omits printed superscript label '1'."
+    },
+    {
+      "page_number": 110,
+      "block_id": "p0110-b0006",
+      "category": "orthographic_diacritic_drift",
+      "token": "Chanda",
+      "verdict": "printed_as_read",
+      "note": "600-DPI crop v8_p0110_chanda_600.png confirms unaccented 'Chanda Saëb' inside French quotation."
+    },
+    {
+      "page_number": 110,
+      "block_id": "p0110-b0006",
+      "category": "rare_character",
+      "token": "á",
+      "verdict": "printed_as_read",
+      "note": "600-DPI crop v8_p0110_chanda_600.png confirms literal acute 'á' in 'après vous á la nation' (contrasting with grave 'à' below)."
+    },
+    {
+      "page_number": 173,
+      "block_id": "p0173-b0005",
+      "category": "footnote_marker_mismatch",
+      "token": "3",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v8_p0173_crop300.png confirms compositor omitted label '3' before '3rd Âdi, Ângîrasa.' (D103 prevented cross-page theft)."
+    },
+    {
+      "page_number": 173,
+      "block_id": "p0173-b0008",
+      "category": "unlabelled_footnote",
+      "token": "3rd Âdi",
+      "verdict": "printed_as_read",
+      "note": "Scan confirms note 3 omits printed superscript label '3'."
+    },
+    {
+      "page_number": 273,
+      "block_id": "p0273-b0005",
+      "category": "orthographic_diacritic_drift",
+      "token": "Nasir",
+      "verdict": "printed_as_read",
+      "note": "200-DPI scan vol-8_p0273_200.png confirms unaccented italic 'Nasir Janguvai konra pêttai' in fn 1."
+    },
+    {
+      "page_number": 347,
+      "block_id": "p0347-b0006",
+      "category": "footnote_marker_mismatch",
+      "token": "1",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v8_p0347_crop300.png confirms compositor omitted label '1' before '19th Chittirai, Srîmukha.' (p. 346 fn 2 ends cleanly)."
+    },
+    {
+      "page_number": 347,
+      "block_id": "p0347-b0007",
+      "category": "unlabelled_footnote",
+      "token": "19th Chittirai",
+      "verdict": "printed_as_read",
+      "note": "Scan confirms note 1 omits printed superscript label '1'."
+    },
+    {
+      "page_number": 366,
+      "block_id": "p0366-b0008",
+      "category": "orthographic_diacritic_drift",
+      "token": "Nizam",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v8_p0366-b0008_300.png confirms unaccented 'Nizam’s' (plus literal 'Mêmoires', 'situèe', 'montague')."
+    },
+    {
+      "page_number": 373,
+      "block_id": "p0373-b0007",
+      "category": "orthographic_diacritic_drift",
+      "token": "Srimukha",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v8_p0373-b0007_300.png confirms plain italic 'Srimukha' in fn 2."
+    },
+    {
+      "page_number": 391,
+      "block_id": "p0391-b0006",
+      "category": "orthographic_diacritic_drift",
+      "token": "Guntur",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v8_p0391-b0006_300.png confirms unaccented 'Guntur'."
+    },
+    {
+      "page_number": 424,
+      "block_id": "p0424-b0006",
+      "category": "rare_character",
+      "token": "Ádi,",
+      "verdict": "printed_as_read",
+      "note": "600-DPI crop v8_p0424_srimukha_600.png confirms literal acute capital 'Á' in '21st Ádi'."
+    },
+    {
+      "page_number": 431,
+      "block_id": "p0431-b0006",
+      "category": "orthographic_diacritic_drift",
+      "token": "Srimukha",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v8_p0431-b0006_300.png confirms plain italic 'Srimukha' in fn 1."
+    },
+    {
+      "page_number": 483,
+      "block_id": "p0483-b0007",
+      "category": "figure_caption_check",
+      "token": "KHÂN BAHÂDÚR",
+      "verdict": "printed_as_read",
+      "note": "150-DPI scan v8_p0483_full.png confirms Salabat Jang seal 'fig-001' inscription matches alt_text verbatim."
+    },
+    {
+      "page_number": 493,
+      "block_id": "p0493-b0017",
+      "category": "rare_character",
+      "token": "Duvelær,",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v8_p0493-b0017_300.png confirms fused 'æ' ligature in 'Duvelær, M.'."
+    }
+  ]
+}

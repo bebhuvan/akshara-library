@@ -1,0 +1,81 @@
+{
+  "version": "correction-v2",
+  "book_id": "private-diary-ananda-ranga-pillai-vol-1",
+  "corrections": [
+    {
+      "correction_id": "wave1-2026-12-31-p0051-b0005",
+      "page_number": 51,
+      "block_id_hint": "p0051-b0005",
+      "anchor_text": "Preamble—M. Dulaurens appointed to Council—M. Dumeslier dissatisfied with arrangements—Remonstrates with Governor—Resigns—Arrival and state reception of charter",
+      "op": "set_text",
+      "replacement_tagged_text": "Preamble—M. Dulaurens appointed to Council—M. Dumeslier dissatisfied with arrangements—Remonstrates with Governor—Resigns—Arrival and state reception of charter authorizing coining of money—Cost of obtaining this—Contracts for supply of piece-goods to Company— Merchants of old Company receive portion of these—Illness and death of Mâdavarâya Piḷḷai—Arrangements for working mint—Poṭṭi Pattan pays bribe for employment—Kanakarâya Mudali illicitly shares in profits—Remarks of diarist touching this—Appointment of a merchant for the mint—Shares allotted to him and others—Rates fixed for coining—Division of profits—Working expenses, present and past— Results of working—Bribe paid to Governor—Coining done for merchants—Diarist proceeds to Porto Novo—Sailing of <i>Maure</i>— M. Signard speaks to diarist as to succeeding Kanakarâya Mudali— He visits Governor and members of Council—Conversation with M. Delorme—Arrangements as to cargo of <i>Sankarapârik</i>—She sails— Allegations against diarist of short lading—Defends himself—Governor finally satisfied—Arrival of <i>Phénix</i>—Her cargo—Treatment of French in China—Letters to friends from M. Lenoir—Departure of brother to Madras—Arrival of <i>Phelippeaux</i>—Meeting of Council to read despatches—MM. Dulaurens and de Choisy appointed by Governor members of Council—Arrival of <i>Duc de Bourbon</i>—Cargo landed by her and <i>Phelippeaux</i>—Contents of letter from M. Lenoir—Decision of Company regarding M. Dumeslier—Conversation with him—He states how M. Dumas obtained appointment as Governor—Bribe paid for this.",
+      "reviewer": "scan-audit:antigravity-wave1",
+      "note": "300-DPI crop v1_p51_potti_300.png confirms underdots in both Piḷḷai and Poṭṭi.",
+      "created_at": "2026-12-31T04:40:00+00:00"
+    },
+    {
+      "correction_id": "wave1-2026-12-31-p0063-b0010",
+      "page_number": 63,
+      "block_id_hint": "p0063-b0010",
+      "anchor_text": null,
+      "op": "split_block",
+      "split_blocks": [
+        {
+          "type": "margin_note",
+          "tagged_text": "She sails for Manilla."
+        },
+        {
+          "type": "body",
+          "tagged_text": "[<i>Wednesday</i>], <i>27th March 1737, or 18th Panguni of Naḷa.</i>—The <i>Sankarapârik</i>, having anchored off Mylapore, embarked the consignments awaiting shipment there, and set sail for Manilla to-day."
+        }
+      ],
+      "reviewer": "scan-audit:antigravity-wave1",
+      "note": "300-DPI crop v1_p63_bottom_300.png recovers silently dropped bottom entry and margin note.",
+      "created_at": "2026-12-31T04:40:00+00:00"
+    },
+    {
+      "correction_id": "wave1-2026-12-31-p0228-b0005",
+      "page_number": 228,
+      "block_id_hint": "p0228-b0005",
+      "anchor_text": "spective of caste or creed ; that there shall be no bar or restriction in the case of any particular sect ; and that all shall be allowed unrestrained enjoyment",
+      "op": "set_text",
+      "replacement_tagged_text": "spective of caste or creed ; that there shall be no bar or restriction in the case of any particular sect ; and that all shall be allowed unrestrained enjoyment of the streets, so long as the laws of the State are not infringed. The new Madras street has been thrown open to the public as a highway, in order that the left-hand caste may share the benefit of it equally with the right-hand. We therefore give publicity to the order authorizing the free passage of all traders and Cheṭṭis along the Vazhudâvûr or Madras roads, on horseback, or in palanquins. Men of all castes, right-hand, or left-hand, are hereby informed that they can, after entering the town-gates, repair to their respective streets by either of the roads running on the right or the left of the town-wall. Whoever, whether of the higher classes or not, contravenes this order, shall be deemed guilty of disturbing the public peace, and shall be liable to the penalty attaching to that offence. In order that no one may plead ignorance of the existence of this notice, copies of it will be posted at all public places in the town. Issued by order of the Supreme Council, under date the 31st July 1741.",
+      "reviewer": "scan-audit:antigravity-wave1",
+      "note": "300-DPI crop v1_p228_chettis_300.png confirms underdots in Cheṭṭis.",
+      "created_at": "2026-12-31T04:40:00+00:00"
+    },
+    {
+      "correction_id": "pubprep-2027-01-01-p0036-b0004",
+      "page_number": 36,
+      "block_id_hint": "p0036-b0004",
+      "anchor_text": "Kanakarâya Mudali has appa",
+      "op": "set_text",
+      "replacement_tagged_text": "struck—Assumes, on these, title of Nâdir Shâh—Punishment for\ncalling him by other name—Reflections on fate of Emperor—\nBeheading of Emperor contradicted—Reported later on to have\nbeen re-instated—Retirement of Nâdir Shâh—Effects of the invasion\n—English ship lands certain letters—Father Lolière appointed\nbishop of Siam—Governor and others offer congratulations—Diarist\nand Muttaiya Piḷḷai do the same—Former goes to Governor—Meets\nthe dubâsh, who relates a conversation with his master and mentions\nthat Kanakarâya Mudali has apparently made insinuations against\nhim—Reflections on hearing this—Order prohibiting commission of\nnuisances in town—Arrival of <i>Maure</i> from Mocha—Account of cargo\nsold there—Arrival of <i>Duc d'Orleans</i>—News brought by her—\n<i>Phelippeaux</i> driven off her course by gale—Execution of a European\n—Supreme Council directs use of Arcot rupee in certain transactions\n—A lunar eclipse—Death of son of Kanakarâya Mudali—Ill effect\non career of his father of evil planet under which he was born—\nSubsequent good fortune on advent of planet Venus—Predictions of\nastrologer who cast horoscope—Funeral of deceased—Misfortunes\nwhich occurred immediately afterwards—Ships which sailed for\nFrance prior to 1st November—Their cargoes—Return of <i>Jupitre</i> to\nMascareigne—Her cargo and passengers—Death of M. Vincens—\nDetection of system of thefts instigated by late chief of peons—\nPunishment of actual offenders—Arrival of Francisco Pereira on\nprivate errand—Mysterious occurrences at house of an invalid\nChristian—Sorcerers employed to exorcise evil spirits—Priests on\nhearing of this remonstrate—Kanakarâya Mudali retorts—Silence\nof priests—Arrival of <i>Duc d'Orleans</i>—Particulars of cargo—\nDeparture of Francisco Pereira for Trichinopoly—Remarks regarding him ... ... ... ... ... ... ... ... ... 80—109",
+      "reviewer": "scan-audit:antigravity-publish-prep",
+      "note": "280-DPI crop highsig_00.png confirms legible 'apparently' and 'Phelippeaux' on p. xxviii TOC.",
+      "created_at": "2027-01-01T08:40:00+05:30"
+    },
+    {
+      "correction_id": "pubprep-2027-01-01-p0036-b0007",
+      "page_number": 36,
+      "block_id_hint": "p0036-b0007",
+      "anchor_text": "Why only one ship sa",
+      "op": "set_text",
+      "replacement_tagged_text": "Sailing of <i>Duc d'Orleans</i>—Her cargo—Cargo of <i>St. Joseph</i> for\ntransfer to <i>Jupitre</i>—Why only one ship sailed for France—<i>Maurepas</i>\ndetained for want of cargo—<i>Phelippeaux</i> wrecked—Arrival of Imâm\nṢâḥib—Visits Governor—Details of state entry and visit—Letters\nto Governor from M. Martinville, and France—News regarding\nEuropean affairs in latter—Prospect of war with England—Conversion of caste boy to Christianity—Consecration of Bishop Lolière—\nGifts for Governor from Râjâ of Tanjore—Contracts for goods for\nCompany—Arrival of <i>St. Geran</i>—Arrival of a ship from Manilla—\nSailing of <i>Chinna Sungurâm</i>—Presents for Governor from Ḥusain",
+      "reviewer": "scan-audit:antigravity-publish-prep",
+      "note": "280-DPI crop highsig_00.png confirms legible 'sailed' on p. xxviii TOC.",
+      "created_at": "2027-01-01T08:40:00+05:30"
+    },
+    {
+      "correction_id": "pubprep-2027-01-01-p0493-b0012",
+      "page_number": 493,
+      "block_id_hint": "p0493-b0012",
+      "anchor_text": "Tiruvêngaḍa Piḷḷai alias Appâvu (nephew of Ânanda Ranga Piḷḷai)",
+      "op": "set_text",
+      "replacement_tagged_text": "Tiruvêngaḍa Piḷḷai <i>alias</i> Appâvu (nephew of Ânanda Ranga Piḷḷai),\nxiii, 241.",
+      "reviewer": "scan-audit:antigravity-publish-prep",
+      "note": "280-DPI crop highsig_00.png confirms crisp trailing comma after closing parenthesis.",
+      "created_at": "2027-01-01T08:40:00+05:30"
+    }
+  ]
+}

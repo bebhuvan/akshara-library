@@ -1,0 +1,10 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+land-and-labour-deccan-village-study-1,tbl-087,Table 87,161,129,1,data,,From land,2,Column 2,Rs.,,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-087,Table 87,161,129,1,data,,From land,3,Column 3,"7,947",7947.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-087,Table 87,161,129,1,data,,From land,4,Column 4,,,,True,False
+land-and-labour-deccan-village-study-1,tbl-087,Table 87,161,129,2,data,,From other sources,2,Column 2,Rs.,,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-087,Table 87,161,129,2,data,,From other sources,3,Column 3,"13,503",13503.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-087,Table 87,161,129,2,data,,From other sources,4,Column 4,,,,True,False
+land-and-labour-deccan-village-study-1,tbl-087,Table 87,161,129,3,data,,Proportion from land,2,Column 2,,,,True,False
+land-and-labour-deccan-village-study-1,tbl-087,Table 87,161,129,3,data,,Proportion from land,3,Column 3,37.0,37.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-087,Table 87,161,129,3,data,,Proportion from land,4,Column 4,per cent.,,%,False,False

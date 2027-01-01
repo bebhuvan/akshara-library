@@ -1,0 +1,214 @@
+{
+  "version": "correction-v2",
+  "book_id": "private-diary-ananda-ranga-pillai-vol-3",
+  "corrections": [
+    {
+      "correction_id": "wave1-2026-12-31-p0123-b0007",
+      "page_number": 123,
+      "block_id_hint": "p0123-b0007",
+      "anchor_text": null,
+      "op": "split_block",
+      "split_blocks": [
+        {
+          "type": "margin_note",
+          "tagged_text": "Exultation of the Governor."
+        },
+        {
+          "type": "margin_note",
+          "tagged_text": "Diarist receives details of the battle."
+        },
+        {
+          "type": "body",
+          "tagged_text": "This news was communicated to me, with every indication of joy, by the Governor, who sent for me at 6, on his return from a drive. I said : “ Did I not tell you that your good fortune would enable you to vanquish your enemies ? When Maḥfuz K͟hân went to fight in Malabar, he was defeated, and escaped to Trichinopoly, with only twenty-five horsemen. In the Tanjore campaign, also, he was, as you know, worsted, and put to flight. When he went to the north, to offer battle to the hill tribes, he was again overcome, and fled to Arcot. He has had lessons of this kind, on half-a-dozen occasions, and it is no new thing for him to sustain defeat. Consequently, he was routed at Madras, too. I have already told you that he would come to his senses, and sue for peace. You will see my prediction fulfilled. His father will write to him, saying : ‘ You have not listened to my advice. I have had enough of your exploits ; you must return.’ To avoid scandal, Maḥfuz K͟hân will give out that he is going back to Arcot, because his old father is ill there.” The Governor then spoke with exultation of the victory, and with scorn of Maḥfuz K͟hân."
+        },
+        {
+          "type": "body",
+          "tagged_text": "I afterwards received a letter from Guruvappa Cheṭṭi, giving details of the battle. In this, it was stated that 100 men, and fifty or sixty horses had been killed. In every essential, it agreed with what the Governor had told me. I have caused a copy of it to be made in the correspondence register, for the purpose of reference."
+        }
+      ],
+      "reviewer": "scan-audit:antigravity-wave1",
+      "note": "300-DPI crops v3_p123_top_300.png and v3_p123_bot_300.png recover entire omitted p. 77 body and two margin notes.",
+      "created_at": "2026-12-31T04:40:00+00:00"
+    },
+    {
+      "correction_id": "wave1-2026-12-31-p0222-b0006",
+      "page_number": 222,
+      "block_id_hint": "p0222-b0006",
+      "anchor_text": "Killedar of Vazhudavur writes of a quarrel with M. ’Ali Khan.",
+      "op": "set_text",
+      "replacement_tagged_text": "Killedar of Vazhudavur writes of a quarrel with M. ’Alî Khan.",
+      "reviewer": "scan-audit:antigravity-wave1",
+      "note": "300-DPI contact sheet vol3_drift_sheet_2.png confirms circumflex in 'M. ’Alî Khan.' (Vazhudavur & Khan unaccented).",
+      "created_at": "2026-12-31T04:40:00+00:00"
+    },
+    {
+      "correction_id": "wave1-2026-12-31-p0250-b0004",
+      "page_number": 250,
+      "block_id_hint": "p0250-b0004",
+      "anchor_text": "either go to Arcot, or, impelled by their fears, move further westwards, and turn from there eastwards.” He exclaimed: “ Yes, it must be as you say; else, why s",
+      "op": "set_text",
+      "replacement_tagged_text": "either go to Arcot, or, impelled by their fears, move further westwards, and turn from there eastwards.” He exclaimed: “ Yes, it must be as you say; else, why should they keep at such a distance ? ” He then said : “ How many boats are there at Cuddalore ? In what state is the river ? Is there any bridge by which it can be crossed ? On which side of the stream is the battery ? ” I replied : “ There is a battery on the southern bank of the river, and another on the northern. On the western side of the river, there are boats, etc., and near the water’s edge there are the dwellings of fishermen and East Indians.” On hearing this, he said : “ Are you well acquainted with the locality ? ” I answered : “ I have travelled, by boat, from Cuddalore to Fort St. David, some ten or twenty times, and I have been from Fort St. David to Cuddalore, by the same kind of conveyance. I saw the place on these occasions, but did not take any special notice of it.” He then said : “ I visited it once, when Mr. Pitt was there, and I have the same recollection of it as you. With all that; as these matters must be properly inquired into, send fitting persons to do this.” He then asked me for a plan of the road leading from Koṇḍûr Tope, where Muḥammad ’Alî K͟hân had his camp, to Ariyânkuppam. I accordingly gave him a sketch of two different routes between those places; the one a little circuitous, without marshy ground, and fields ; the other short, but",
+      "reviewer": "scan-audit:antigravity-wave1",
+      "note": "300-DPI crop v3_p250_khan_300.png confirms single horizontal digraph bar (U+035F), not double low line (U+0333).",
+      "created_at": "2026-12-31T04:40:00+00:00"
+    },
+    {
+      "correction_id": "wave1-2026-12-31-p0492-b0004",
+      "page_number": 492,
+      "block_id_hint": "p0492-b0004",
+      "anchor_text": "According to Orme, the exit of the river was, in 1747, about quarter of a mile south of St. Thomé. This would place it, approximately, at the point marked * on ",
+      "op": "set_text",
+      "replacement_tagged_text": "According to Orme, the exit of the river was, in 1747, about quarter of a mile south of St. Thomé. This would place it, approximately, at the point marked * on the map. All south of this, as far as the position which Paradis occupied prior to assuming the offensive, was a strip of sand varying, apparently, from 100 to 150 yards, or perhaps somewhat more, in width, and having on one side the sea, and on the other the backwater formed by the river. The distance that his force would have to traverse between the spot whence he began to advance, and that where his men first fell upon their opponents could not, as will be seen from a reference to the map, have been anything less than ¾ of a mile; whether the troops waded across, or took the more easy and expeditious line along the sands. There was nothing tactical about the movement. It was merely a bold rush, and as, to be effective, this must have been a rapid one, there could not have been any real wading on the part of those making it, although there may have been splashing through very shallow water. Paradis’ force of Europeans, which clearly led—for Ranga Pillai, Orme, and Malleson, all agree in mentioning a volley, followed by an immediate charge— could not, as the number of men comprising it was so small, have possibly shown a wide front. As the system of attack in those days was advancing in ranks, usually double, and",
+      "reviewer": "scan-audit:antigravity-wave1",
+      "note": "200-DPI scan v3_p492_full.png confirms '*' is a literal map-reference symbol (parallel to '× × ×' on p. 491), not a footnote callout.",
+      "created_at": "2026-12-31T04:40:00+00:00"
+    },
+    {
+      "correction_id": "wave1-2026-12-31-bbox-p0123-b0003",
+      "page_number": 123,
+      "block_id_hint": "p0123-b0003",
+      "anchor_text": "Chap. XXXIII. —— 1746.",
+      "op": "set_type",
+      "replacement_type": "margin_note",
+      "replacement_bbox": [
+        832,
+        113,
+        932,
+        170
+      ],
+      "reviewer": "scan-audit:antigravity-wave1",
+      "note": "Scan-measured 0..1000 bbox on v3_p123_grid.png to order and attach p. 123 margin notes to exact paragraphs (D74 Round 1 fix).",
+      "created_at": "2026-12-31T05:22:00+00:00"
+    },
+    {
+      "correction_id": "wave1-2026-12-31-bbox-p0123-b0004",
+      "page_number": 123,
+      "block_id_hint": "p0123-b0004",
+      "anchor_text": "This news told by the Governor, to diarist.",
+      "op": "set_type",
+      "replacement_type": "margin_note",
+      "replacement_bbox": [
+        828,
+        170,
+        928,
+        215
+      ],
+      "reviewer": "scan-audit:antigravity-wave1",
+      "note": "Scan-measured 0..1000 bbox on v3_p123_grid.png to order and attach p. 123 margin notes to exact paragraphs (D74 Round 1 fix).",
+      "created_at": "2026-12-31T05:22:00+00:00"
+    },
+    {
+      "correction_id": "wave1-2026-12-31-bbox-p0123-b0005",
+      "page_number": 123,
+      "block_id_hint": "p0123-b0005",
+      "anchor_text": "Who enumerates the previous reverses of Mahfuz Khan.",
+      "op": "set_type",
+      "replacement_type": "margin_note",
+      "replacement_bbox": [
+        828,
+        228,
+        945,
+        298
+      ],
+      "reviewer": "scan-audit:antigravity-wave1",
+      "note": "Scan-measured 0..1000 bbox on v3_p123_grid.png to order and attach p. 123 margin notes to exact paragraphs (D74 Round 1 fix).",
+      "created_at": "2026-12-31T05:22:00+00:00"
+    },
+    {
+      "correction_id": "wave1-2026-12-31-bbox-p0123-b0006",
+      "page_number": 123,
+      "block_id_hint": "p0123-b0006",
+      "anchor_text": "And expresses his opinion as to what he will do.",
+      "op": "set_type",
+      "replacement_type": "margin_note",
+      "replacement_bbox": [
+        830,
+        502,
+        930,
+        558
+      ],
+      "reviewer": "scan-audit:antigravity-wave1",
+      "note": "Scan-measured 0..1000 bbox on v3_p123_grid.png to order and attach p. 123 margin notes to exact paragraphs (D74 Round 1 fix).",
+      "created_at": "2026-12-31T05:22:00+00:00"
+    },
+    {
+      "correction_id": "wave1-2026-12-31-bbox-p0123-b0007-s1",
+      "page_number": 123,
+      "block_id_hint": "p0123-b0007-s1",
+      "anchor_text": "Exultation of the Governor.",
+      "op": "set_type",
+      "replacement_type": "margin_note",
+      "replacement_bbox": [
+        830,
+        700,
+        930,
+        742
+      ],
+      "reviewer": "scan-audit:antigravity-wave1",
+      "note": "Scan-measured 0..1000 bbox on v3_p123_grid.png to order and attach p. 123 margin notes to exact paragraphs (D74 Round 1 fix).",
+      "created_at": "2026-12-31T05:22:00+00:00"
+    },
+    {
+      "correction_id": "wave1-2026-12-31-bbox-p0123-b0007-s2",
+      "page_number": 123,
+      "block_id_hint": "p0123-b0007-s2",
+      "anchor_text": "Diarist receives details of the battle.",
+      "op": "set_type",
+      "replacement_type": "margin_note",
+      "replacement_bbox": [
+        832,
+        756,
+        925,
+        815
+      ],
+      "reviewer": "scan-audit:antigravity-wave1",
+      "note": "Scan-measured 0..1000 bbox on v3_p123_grid.png to order and attach p. 123 margin notes to exact paragraphs (D74 Round 1 fix).",
+      "created_at": "2026-12-31T05:22:00+00:00"
+    },
+    {
+      "correction_id": "wave1-2026-12-31-bbox-p0123-b0007-s3",
+      "page_number": 123,
+      "block_id_hint": "p0123-b0007-s3",
+      "anchor_text": "This news was communicated to me, with every indication of joy",
+      "op": "set_type",
+      "replacement_type": "body",
+      "replacement_bbox": [
+        40,
+        108,
+        825,
+        750
+      ],
+      "reviewer": "scan-audit:antigravity-wave1",
+      "note": "Scan-measured 0..1000 bbox on v3_p123_grid.png to order and attach p. 123 margin notes to exact paragraphs (D74 Round 1 fix).",
+      "created_at": "2026-12-31T05:22:00+00:00"
+    },
+    {
+      "correction_id": "wave1-2026-12-31-bbox-p0123-b0007-s4",
+      "page_number": 123,
+      "block_id_hint": "p0123-b0007-s4",
+      "anchor_text": "I afterwards received a letter from Guruvappa Cheṭṭi",
+      "op": "set_type",
+      "replacement_type": "body",
+      "replacement_bbox": [
+        40,
+        752,
+        825,
+        948
+      ],
+      "reviewer": "scan-audit:antigravity-wave1",
+      "note": "Scan-measured 0..1000 bbox on v3_p123_grid.png to order and attach p. 123 margin notes to exact paragraphs (D74 Round 1 fix).",
+      "created_at": "2026-12-31T05:22:00+00:00"
+    },
+    {
+      "correction_id": "pubprep-2027-01-01-p0023-b0008",
+      "page_number": 23,
+      "block_id_hint": "p0023-b0008",
+      "anchor_text": "regardingMr. Barneval, and others",
+      "op": "set_text",
+      "replacement_tagged_text": "Letter to Governor, from Muḥammad Miyân—Condemns the\nattitude of Maḥfuz K͟hân—And refers to secrets which he desires\nto communicate—Governor takes steps to obtain the release of\nChandâ Sâḥib—What the <i>Princess Marie</i> brought from Madras—\nReport regarding Mr. Barneval, and others—Diarist occupies a new\nstorehouse—And performs the usual ceremonies—He visits the\nagent of Kâsi Dâs Bukkanji—Conversation between them—Promise made by diarist—Governor inquires as to news from Arcot—\nConverses with diarist—Who flatters him much—Governor gives the\npedigrees of many of the French in Pondichery—Diarist informs\nGovernor that ’Alî Naqî desires to visit him—Asks permission to\nintroduce H. Tarwâḍi—And obtains leave to direct certain persons\nto depart—V. Subbaiyan writes that the Nawâb thinks of attacking\nMadras—Relates a conversation between Ḥusain Sâḥib and the\nFrench captives—States that Ḥusain Sâḥib wished him to go to\nPondichery—And says that the idea of war is dying out—The reply\nwhich is sent to this—Governor directs diarist to write to the\nNawâb regarding the restoration of Madras—But, at his suggestion,\ndefers any action—Subsequent conversation between them—Letter\nfrom the Killedar of Karunguzhi —Diarist translates this to the\nGovernor—Reply of M. G͟hulâm Husain to the letter announcing\ncapture of Madras—Expresses his satisfaction—And refers to\ncertain monetary matters—Governor sends diarist a letter from",
+      "reviewer": "scan-audit:antigravity-publish-prep",
+      "note": "280-DPI crop highsig_01.png confirms legible 'Report regarding Mr. Barneval' (with printed word space) and 'Letter'.",
+      "created_at": "2027-01-01T08:40:00+05:30"
+    }
+  ]
+}

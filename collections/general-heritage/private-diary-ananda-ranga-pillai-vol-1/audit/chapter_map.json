@@ -1,0 +1,188 @@
+{
+  "sections": [
+    {
+      "kind": "frontmatter",
+      "title": "Frontmatter",
+      "start_page": 1,
+      "end_page": 11,
+      "start_block_id": "p0001-b0002",
+      "end_block_id": "p0011-b0022"
+    },
+    {
+      "kind": "frontmatter",
+      "title": "Prefatory Note",
+      "start_page": 13,
+      "end_page": 14,
+      "start_block_id": "p0013-b0001",
+      "end_block_id": "p0014-b0004"
+    },
+    {
+      "kind": "frontmatter",
+      "title": "General Introduction",
+      "start_page": 15,
+      "end_page": 27,
+      "start_block_id": "p0015-b0001",
+      "end_block_id": "p0027-b0004"
+    },
+    {
+      "kind": "frontmatter",
+      "title": "Introduction to Vol. I",
+      "start_page": 29,
+      "end_page": 31,
+      "start_block_id": "p0029-b0002",
+      "end_block_id": "p0031-b0005"
+    },
+    {
+      "kind": "frontmatter",
+      "title": "Table of Contents",
+      "start_page": 33,
+      "end_page": 50,
+      "start_block_id": "p0033-b0001",
+      "end_block_id": "p0050-b0007"
+    },
+    {
+      "kind": "chapter",
+      "title": "Chapter I. From September 6th, 1736, to June 17th, 1737",
+      "start_page": 51,
+      "end_page": 72,
+      "start_block_id": "p0051-b0001",
+      "end_block_id": "p0072-b0005"
+    },
+    {
+      "kind": "chapter",
+      "title": "Chapter II. From June 20th, 1737, to June 11th, 1738",
+      "start_page": 73,
+      "end_page": 96,
+      "start_block_id": "p0073-b0003",
+      "end_block_id": "p0096-b0009"
+    },
+    {
+      "kind": "chapter",
+      "title": "Chapter III. From July 9th, 1738, to November 29th, 1738",
+      "start_page": 97,
+      "end_page": 129,
+      "start_block_id": "p0097-b0003",
+      "end_block_id": "p0129-b0007"
+    },
+    {
+      "kind": "chapter",
+      "title": "Chapter IV. From February 8th, 1739, to February 13th, 1740",
+      "start_page": 130,
+      "end_page": 159,
+      "start_block_id": "p0130-b0003",
+      "end_block_id": "p0159-b0014"
+    },
+    {
+      "kind": "chapter",
+      "title": "Chapter V. From February 15th, 1740, to December 17th, 1740",
+      "start_page": 160,
+      "end_page": 186,
+      "start_block_id": "p0160-b0003",
+      "end_block_id": "p0186-b0006"
+    },
+    {
+      "kind": "chapter",
+      "title": "Chapter VI. From December 25th, 1740, to April 14th, 1741",
+      "start_page": 187,
+      "end_page": 213,
+      "start_block_id": "p0187-b0004",
+      "end_block_id": "p0213-b0011"
+    },
+    {
+      "kind": "chapter",
+      "title": "Chapter VII. From April 17th, 1741, to May 25th, 1742",
+      "start_page": 214,
+      "end_page": 242,
+      "start_block_id": "p0214-b0003",
+      "end_block_id": "p0242-b0005"
+    },
+    {
+      "kind": "chapter",
+      "title": "Chapter VIII. From June 5th, 1742, to April 9th, 1743",
+      "start_page": 243,
+      "end_page": 269,
+      "start_block_id": "p0243-b0004",
+      "end_block_id": "p0269-b0007"
+    },
+    {
+      "kind": "chapter",
+      "title": "Chapter IX. From May 8th, 1743, to February 3rd, 1744",
+      "start_page": 270,
+      "end_page": 298,
+      "start_block_id": "p0270-b0003",
+      "end_block_id": "p0298-b0009"
+    },
+    {
+      "kind": "chapter",
+      "title": "Chapter X. From February 8th, 1744, to August 29th, 1745",
+      "start_page": 299,
+      "end_page": 324,
+      "start_block_id": "p0299-b0004",
+      "end_block_id": "p0324-b0010"
+    },
+    {
+      "kind": "chapter",
+      "title": "Chapter XI. From September 10th, 1745, to February 6th, 1746",
+      "start_page": 325,
+      "end_page": 351,
+      "start_block_id": "p0325-b0003",
+      "end_block_id": "p0351-b0005"
+    },
+    {
+      "kind": "chapter",
+      "title": "Chapter XII. From February 7th, 1746, to March 16th, 1746",
+      "start_page": 352,
+      "end_page": 380,
+      "start_block_id": "p0352-b0003",
+      "end_block_id": "p0380-b0004"
+    },
+    {
+      "kind": "chapter",
+      "title": "Chapter XIII. From March 17th, 1746, to March 30th, 1746",
+      "start_page": 381,
+      "end_page": 410,
+      "start_block_id": "p0381-b0003",
+      "end_block_id": "p0410-b0008"
+    },
+    {
+      "kind": "chapter",
+      "title": "Chapter XIV. From March 31st, 1746, to April 11th, 1746",
+      "start_page": 411,
+      "end_page": 434,
+      "start_block_id": "p0411-b0003",
+      "end_block_id": "p0434-b0006"
+    },
+    {
+      "kind": "chapter",
+      "title": "Chapter XV. From April 12th, 1746, to April 22nd, 1746",
+      "start_page": 435,
+      "end_page": 462,
+      "start_block_id": "p0435-b0003",
+      "end_block_id": "p0462-b0007"
+    },
+    {
+      "kind": "appendix",
+      "title": "Appendix I. Note on the Particular Island Referred to Where “Masukkarai” Appears",
+      "start_page": 463,
+      "end_page": 467,
+      "start_block_id": "p0463-b0002",
+      "end_block_id": "p0467-b0005"
+    },
+    {
+      "kind": "appendix",
+      "title": "Appendix II. Accounts in Orme’s “History” of the Murders of Ṣafdar ’Alî K͟hân and His Son",
+      "start_page": 468,
+      "end_page": 472,
+      "start_block_id": "p0468-b0002",
+      "end_block_id": "p0472-b0006"
+    },
+    {
+      "kind": "index",
+      "title": "Nominal Index",
+      "start_page": 473,
+      "end_page": 495,
+      "start_block_id": "p0473-b0002",
+      "end_block_id": "p0495-b0017"
+    }
+  ]
+}

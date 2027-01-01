@@ -1,0 +1,66 @@
+{
+  "retrieved_at": "2026-12-30T11:46:14Z",
+  "retrieved_from": "https://archive.org/metadata/privatediaryofan02ananuoft/metadata",
+  "metadata": {
+    "title": "Private diary of Ananda Ranga Pillai : dubash to Joseph François Dupleix, a record of matters political, historical, social, and personal, from 1736 to 1761",
+    "volume": "2",
+    "creator": [
+      "Anantarankam Pillai, 1709-1761",
+      "Price, John Frederick, Sir"
+    ],
+    "subject": [
+      "Dupleix, Joseph François",
+      "India -- History"
+    ],
+    "description": "26",
+    "publisher": "Madras : Gov't Press",
+    "date": "1904",
+    "language": "eng",
+    "copyright-evidence-operator": "AlexAitken",
+    "possible-copyright-status": "NOT_IN_COPYRIGHT",
+    "copyright-region": "US",
+    "copyright-evidence": "Evidence reported by AlexAitken for item privatediaryofan02ananuoft on April 7, 2008: no visible notice of copyright; stated date is 1907.",
+    "copyright-evidence-date": "20080407205042",
+    "sponsor": "MSN",
+    "contributor": "Robarts - University of Toronto",
+    "scanningcenter": "uoft",
+    "mediatype": "texts",
+    "collection": [
+      "robarts",
+      "toronto",
+      "university_of_toronto"
+    ],
+    "call_number": "AEW-1793",
+    "updatedate": "2008-04-07 20:51:16",
+    "updater": "AlexAitken",
+    "identifier": "privatediaryofan02ananuoft",
+    "uploader": "alexaitken@archive.org",
+    "addeddate": "2008-04-07 20:51:18",
+    "publicdate": "2008-04-07 20:51:22",
+    "imagecount": "480",
+    "ppi": "400",
+    "camera": "Canon 5D",
+    "operator": "scanner-julian-freeman@archive.org",
+    "scanner": "scribe19.toronto.archive.org",
+    "scandate": "20080409130518",
+    "foldoutcount": "0",
+    "identifier-access": "http://www.archive.org/details/privatediaryofan02ananuoft",
+    "identifier-ark": "ark:/13960/t3zs2sh45",
+    "bookplateleaf": "0008",
+    "curation": "[curator]sharda@archive.org[/curator][date]20080412195611[/date][state]approved[/state][comment]170[/comment]",
+    "sponsordate": "20080430",
+    "filesxml": [
+      "Wed Aug 19 3:23:51 UTC 2009",
+      "Fri Dec 25 20:38:37 UTC 2020"
+    ],
+    "repub_state": "4",
+    "backup_location": "ia903601_30",
+    "external-identifier": "urn:oclc:record:848415726",
+    "associated-names": "Price, John Frederick, Sir",
+    "ocr_module_version": "0.0.21",
+    "ocr_converted": "abbyy-to-hocr 1.1.37",
+    "page_number_confidence": "92",
+    "page_number_module_version": "1.0.3",
+    "pdf_module_version": "0.0.23"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "version": "rubric-v2",
+  "book_id": "land-and-labour-deccan-village-study-1",
+  "run_id": "s56-inkcrop-batch-v1",
+  "total_score": 97.3,
+  "max_score": 100.0,
+  "recommended_gate": "community",
+  "pillars": {
+    "structural_completeness": {
+      "score": 25.0,
+      "max": 25.0,
+      "deductions": []
+    },
+    "apparatus_fidelity": {
+      "score": 25.0,
+      "max": 25.0,
+      "deductions": []
+    },
+    "tabular_accuracy": {
+      "score": 23.5,
+      "max": 25.0,
+      "deductions": [
+        "-1.5: 1 ragged table geometry warning(s)"
+      ]
+    },
+    "orthographic_fidelity": {
+      "score": 23.8,
+      "max": 25.0,
+      "deductions": [
+        "-1.2: 6 `<unclear>` ink span(s) awaiting scan check"
+      ]
+    }
+  },
+  "issue_counts_by_code": {
+    "unclear_ink_span": 6,
+    "table_ragged_columns": 1,
+    "rare_character": 12,
+    "table_compositor_arithmetic_variant": 13,
+    "script_character_confirmed": 1
+  },
+  "human_proof_coverage": 0.0,
+  "scan_audit_coverage": 0.0962,
+  "next_actions": [
+    "Inspect flagged statistical table cells via akshara review-sheets or Akshara Proofing Studio."
+  ]
+}

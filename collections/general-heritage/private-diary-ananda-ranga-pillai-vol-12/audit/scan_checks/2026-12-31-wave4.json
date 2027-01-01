@@ -1,0 +1,139 @@
+{
+  "version": "scan-check-v1",
+  "book_id": "private-diary-ananda-ranga-pillai-vol-12",
+  "check_id": "scan-check-2026-12-31-wave4",
+  "base_run_id": "s56-inkcrop-batch-v1",
+  "reviewer": "scan-audit:antigravity-wave4",
+  "checked_at": "2026-12-31T12:20:00+00:00",
+  "method": "Blind 150/300/400-DPI crops from dli.csl.6633 slice 2904..3358 (1928 Madras Government Press).",
+  "checks": [
+    {
+      "page_number": 2,
+      "block_id": "p0002-b0007",
+      "category": "footnote_marker_mismatch",
+      "token": "1, 2",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v12_p0002_300.png confirms tipped-in CORRIGENDA slip literally quotes “¹” and “²” inside 'Alter reference figure “¹” in the last line into “²”.' (validator false alarm on quoted text)."
+    },
+    {
+      "page_number": 26,
+      "block_id": "p0026-b0003",
+      "category": "orthographic_diacritic_drift",
+      "token": "Brahmans",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v12_p0026-b0003_orthogra_300.png confirms plain 'Brahmans’'."
+    },
+    {
+      "page_number": 27,
+      "block_id": "p0027-b0006",
+      "category": "rare_character",
+      "token": "Îswaran",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v12_p0027-b0006_rare_cha_300.png confirms circumflex capital 'Î'."
+    },
+    {
+      "page_number": 37,
+      "block_id": "p0037-b0006",
+      "category": "rare_character",
+      "token": "Ûshtu",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v12_p0037-b0006_rare_cha_300.png confirms circumflex capital 'Û'."
+    },
+    {
+      "page_number": 54,
+      "block_id": "p0054-b0005",
+      "category": "orthographic_diacritic_drift",
+      "token": "Sastri",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v12_p0054-b0005_orthogra_300.png confirms plain 'Sastri'."
+    },
+    {
+      "page_number": 57,
+      "block_id": "p0057-b0005",
+      "category": "rare_character",
+      "token": "Nizám",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v12_p0057-b0005_rare_cha_300.png confirms acute 'á' on line 4 (vs circumflex 'â' on lines 9 and 17)."
+    },
+    {
+      "page_number": 118,
+      "block_id": "p0118-b0007",
+      "category": "orthographic_diacritic_drift",
+      "token": "Kalatti",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v12_p0118-b0007_orthogra_300.png confirms plain 'Kalatti'."
+    },
+    {
+      "page_number": 148,
+      "block_id": "p0148-b0009",
+      "category": "footnote_marker_mismatch",
+      "token": "1",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v12_p0148_bot300.png confirms orphan printed footnote '¹ i.e., Dubois’.' with 0 body callouts — the exact erratum documented on tipped-in CORRIGENDA slip (p. 2): 'Page 120.—Delete footnote “¹ i.e., Dubois’ ”.'."
+    },
+    {
+      "page_number": 259,
+      "block_id": "p0259-b0004",
+      "category": "orthographic_diacritic_drift",
+      "token": "Nayakkan",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v12_p0259-b0004_orthogra_300.png confirms plain 'Nayakkan’s'."
+    },
+    {
+      "page_number": 351,
+      "block_id": "p0351-b0011",
+      "category": "orthographic_diacritic_drift",
+      "token": "Regiment",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v12_p0351-b0011_orthogra_300.png confirms both 'M. Lally’s Regiment' and 'Lorraine Regiment' are plain ASCII."
+    },
+    {
+      "page_number": 405,
+      "block_id": "p0405-b0006",
+      "category": "rare_character",
+      "token": "matters·",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v12_p0405-b0006_middot_300.png confirms raised middle dot '·' (U+00B7) after 'matters'."
+    },
+    {
+      "page_number": 407,
+      "block_id": "p0407-b0004",
+      "category": "orthographic_diacritic_drift",
+      "token": "Sahib",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v12_p0407-b0004_orthogra_300.png confirms plain 'Razâ Sahib’s'."
+    },
+    {
+      "page_number": 416,
+      "block_id": "p0416-b0005",
+      "category": "script_anomaly",
+      "token": "thereforǝ",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v12_p0416-b0005_script_a_300.png confirms turned metal 'e' sort ('thereforǝ', U+01DD). Preserved per D4."
+    },
+    {
+      "page_number": 416,
+      "block_id": "p0416-b0005",
+      "category": "rare_character",
+      "token": "thereforǝ",
+      "verdict": "printed_as_read",
+      "note": "Same turned metal sort confirmed on v12_p0416-b0005_script_a_300.png."
+    },
+    {
+      "page_number": 416,
+      "block_id": "p0416-b0011",
+      "category": "rare_character",
+      "token": "1750.",
+      "verdict": "printed_as_read",
+      "note": "400-DPI crop v12_p0416_fn3_400.png confirms compositor misprint 'September 12, 1750.' for 1760 (facing p. 417 header also prints '1750]')."
+    },
+    {
+      "page_number": 454,
+      "block_id": "p0454-b0007",
+      "category": "rare_character",
+      "token": "Ûshtu,",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v12_p0454-b0007_rare_cha_300.png confirms circumflex capital 'Û' in Nominal Index."
+    }
+  ]
+}

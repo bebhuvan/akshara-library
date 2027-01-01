@@ -1,0 +1,5 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+private-diary-ananda-ranga-pillai-vol-1,tbl-001,Table 1,59,9,1,data,,Sungu Sêshâchala Cheṭṭi obtains,2,Shares.,3,3.0,,False,False
+private-diary-ananda-ranga-pillai-vol-1,tbl-001,Table 1,59,9,2,data,,Kanakarâya Mudali obtains,2,Shares.,1,1.0,,False,False
+private-diary-ananda-ranga-pillai-vol-1,tbl-001,Table 1,59,9,3,data,,Tiruviti Bâlu Cheṭṭi obtains,2,Shares.,½,0.5,,False,False
+private-diary-ananda-ranga-pillai-vol-1,tbl-001,Table 1,59,9,4,data,,Guṇṭûri Venkanna Cheṭṭi obtains,2,Shares.,½,0.5,,False,False

@@ -1,0 +1,1691 @@
+{
+  "version": "edition-manifest-v2",
+  "book_id": "private-diary-ananda-ranga-pillai-vol-11",
+  "run_id": "s56-inkcrop-batch-v1",
+  "run_kind": "canonical",
+  "is_partial_pages": false,
+  "is_preview": false,
+  "collection": "general-heritage",
+  "edition_tier": "community",
+  "rubric_score": 92.0,
+  "cover_archetype": "court_and_chronicle",
+  "cover_palette": "Lapis Chronicle",
+  "edition_root": "library/general-heritage/private-diary-ananda-ranga-pillai-vol-11",
+  "outputs": {
+    "book_ast": "library/general-heritage/private-diary-ananda-ranga-pillai-vol-11/book_ast.json",
+    "rubric_score": "library/general-heritage/private-diary-ananda-ranga-pillai-vol-11/rubric_score.json",
+    "editorial_note": "library/general-heritage/private-diary-ananda-ranga-pillai-vol-11/EDITORIAL_NOTE.md",
+    "edition_report": "library/general-heritage/private-diary-ananda-ranga-pillai-vol-11/EDITION_REPORT.md",
+    "proofing_briefing": "library/general-heritage/private-diary-ananda-ranga-pillai-vol-11/PROOFING_BRIEFING.md",
+    "cover_svg": "library/general-heritage/private-diary-ananda-ranga-pillai-vol-11/cover.svg",
+    "cover_webp": "library/general-heritage/private-diary-ananda-ranga-pillai-vol-11/cover.webp",
+    "web_index": "library/general-heritage/private-diary-ananda-ranga-pillai-vol-11/web/index.html",
+    "hugo_dir": "library/general-heritage/private-diary-ananda-ranga-pillai-vol-11/web/hugo",
+    "hugo_manifest": "library/general-heritage/private-diary-ananda-ranga-pillai-vol-11/web/hugo/hugo_manifest.json",
+    "epub3": "library/general-heritage/private-diary-ananda-ranga-pillai-vol-11/epub/private-diary-ananda-ranga-pillai-vol-11.epub",
+    "markdown": "library/general-heritage/private-diary-ananda-ranga-pillai-vol-11/markdown/private-diary-ananda-ranga-pillai-vol-11.md",
+    "tei_xml": "library/general-heritage/private-diary-ananda-ranga-pillai-vol-11/tei/private-diary-ananda-ranga-pillai-vol-11.tei.xml",
+    "print_source": "library/general-heritage/private-diary-ananda-ranga-pillai-vol-11/print/private-diary-ananda-ranga-pillai-vol-11.typ",
+    "pdf": "library/general-heritage/private-diary-ananda-ranga-pillai-vol-11/print/private-diary-ananda-ranga-pillai-vol-11.pdf",
+    "onepage_html": "library/general-heritage/private-diary-ananda-ranga-pillai-vol-11/html/private-diary-ananda-ranga-pillai-vol-11.html",
+    "datasets": "library/general-heritage/private-diary-ananda-ranga-pillai-vol-11/datasets/tables_manifest.json",
+    "datapackage": "library/general-heritage/private-diary-ananda-ranga-pillai-vol-11/datasets/datapackage.json"
+  },
+  "post_compile_validation": {
+    "ok": true,
+    "valid": true,
+    "edition_root": "library/general-heritage/private-diary-ananda-ranga-pillai-vol-11",
+    "error_count": 0,
+    "errors": []
+  },
+  "taxonomy": {
+    "version": "taxonomy-v1",
+    "tier": {
+      "code": "community",
+      "label": "Community Edition",
+      "contract": "Complete, readable edition scoring 70+ with open validator review items linked to exact page scans in the Proofing Workbench."
+    },
+    "provenance_tags": [
+      {
+        "id": "reader:claude-sonnet-5-6",
+        "axis": "provenance",
+        "label": "Read: claude-sonnet-5-6",
+        "detail": "Models: claude-sonnet-5-6 (512/512 pp.) · reader_profile=transliteration"
+      },
+      {
+        "id": "source:jp2_originals",
+        "axis": "provenance",
+        "label": "Source: Camera JP2 Originals",
+        "detail": "sources/private-diary-ananda-ranga-pillai-vol-11.originals.pdf"
+      },
+      {
+        "id": "audit:scan_triage",
+        "axis": "provenance",
+        "label": "Scan-Triaged: 28 fixes · 20 pp. checked",
+        "detail": "28 anchored emendation(s) applied; 20 machine re-read / scan-check page(s) in proof_ledger.json"
+      },
+      {
+        "id": "human:0pct",
+        "axis": "provenance",
+        "label": "Human Proofed: 0% (Machine + Scan-Crop Only)",
+        "detail": "0 of 512 extracted pages signed off by a human reviewer"
+      },
+      {
+        "id": "tables:arithmetic",
+        "axis": "provenance",
+        "label": "Tables: 1/1 Arithmetic-Checked",
+        "detail": "1 of 1 tables pass arithmetic & column checks; 1 printed compositor discrepancy(ies) confirmed on scan"
+      }
+    ],
+    "diplomatic_and_script_tags": [
+      {
+        "id": "method:diplomatic",
+        "axis": "diplomatic",
+        "label": "Diplomatic Orthography",
+        "detail": "Preserves printed historical spelling, ligatures, and scan-confirmed compositor variants"
+      },
+      {
+        "id": "script:latin",
+        "axis": "diplomatic",
+        "label": "Script: Latin",
+        "detail": "Declared script: Latin"
+      },
+      {
+        "id": "script:diacritics",
+        "axis": "diplomatic",
+        "label": "IAST / Diacritics",
+        "detail": "Contains accented Romanization and scholarly transliteration diacritics"
+      },
+      {
+        "id": "apparatus:critical",
+        "axis": "diplomatic",
+        "label": "Critical Apparatus",
+        "detail": "Linked apparatus with 858 footnotes and 0 margin/shoulder notes"
+      }
+    ],
+    "archival_tags": {
+      "period_covered": "1757-1759",
+      "regions": [
+        "Pondicherry",
+        "Carnatic",
+        "Madras",
+        "South India"
+      ],
+      "subjects": [
+        "Diaries",
+        "French India",
+        "Colonial History",
+        "Trade And Currency",
+        "Carnatic Wars"
+      ],
+      "artifacts": [
+        "3 Statistical Tables",
+        "858 Footnotes",
+        "Linked Index"
+      ]
+    }
+  },
+  "quality_summary": {
+    "readiness": {
+      "eligible_tier": "community",
+      "community_edition_ready": true,
+      "machine_checked_ready": false,
+      "source_certified_ready": false,
+      "critical_blockers": 0,
+      "open_hotspots": 120,
+      "extracted_page_count": 512,
+      "p1_proofed_page_count": 0,
+      "reread_page_count": 20,
+      "machine_reread_page_count": 20,
+      "human_verified_page_count": 0,
+      "two_person_verified_page_count": 0,
+      "unevidenced_stamp_count": 0,
+      "reread_pages": [
+        24,
+        29,
+        42,
+        43,
+        51,
+        104,
+        122,
+        140,
+        154,
+        240,
+        295,
+        403,
+        404,
+        417,
+        418,
+        438,
+        446,
+        471,
+        488,
+        504
+      ],
+      "human_verified_pages": [],
+      "stale_proof_page_count": 0,
+      "provenance_statement": "Automated reading (120 open review items); 20 of 512 pages had flagged passages re-read against the scan; no pages yet checked by a person."
+    },
+    "validation_summary": {
+      "critical": 0,
+      "review": 120,
+      "informational": 16,
+      "total": 136
+    },
+    "corrections": {
+      "applied": 28,
+      "unmatched": 0,
+      "details": [
+        {
+          "correction_id": "wave4-2026-12-31-p0044-b0011",
+          "page_number": 44,
+          "matched_block_id": "p0044-b0011",
+          "op": "split_block",
+          "status": "applied"
+        },
+        {
+          "correction_id": "wave4-2026-12-31-p0145-b0006",
+          "page_number": 145,
+          "matched_block_id": "p0145-b0006",
+          "op": "split_block",
+          "status": "applied"
+        },
+        {
+          "correction_id": "wave4-2026-12-31-p0145-b0007",
+          "page_number": 145,
+          "matched_block_id": "p0145-b0007",
+          "op": "drop_residue",
+          "status": "applied"
+        },
+        {
+          "correction_id": "wave4-2026-12-31-p0213-b0004",
+          "page_number": 213,
+          "matched_block_id": "p0213-b0004",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "wave4-2026-12-31-p0241-b0005",
+          "page_number": 241,
+          "matched_block_id": "p0241-b0005",
+          "op": "split_block",
+          "status": "applied"
+        },
+        {
+          "correction_id": "pubprep-2027-01-01-p0331-b0010",
+          "page_number": 331,
+          "matched_block_id": "p0331-b0010",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "aes-2006-wrapper-p0001-b0001",
+          "page_number": 1,
+          "matched_block_id": "p0001-b0001",
+          "op": "drop_residue",
+          "status": "applied"
+        },
+        {
+          "correction_id": "aes-2006-wrapper-p0001-b0002",
+          "page_number": 1,
+          "matched_block_id": "p0001-b0002",
+          "op": "drop_residue",
+          "status": "applied"
+        },
+        {
+          "correction_id": "aes-2006-wrapper-p0001-b0003",
+          "page_number": 1,
+          "matched_block_id": "p0001-b0003",
+          "op": "drop_residue",
+          "status": "applied"
+        },
+        {
+          "correction_id": "aes-2006-wrapper-p0001-b0004",
+          "page_number": 1,
+          "matched_block_id": "p0001-b0004",
+          "op": "drop_residue",
+          "status": "applied"
+        },
+        {
+          "correction_id": "aes-2006-wrapper-p0005-b0001",
+          "page_number": 5,
+          "matched_block_id": "p0005-b0001",
+          "op": "drop_residue",
+          "status": "applied"
+        },
+        {
+          "correction_id": "aes-2006-wrapper-p0007-b0001",
+          "page_number": 7,
+          "matched_block_id": "p0007-b0001",
+          "op": "drop_residue",
+          "status": "applied"
+        },
+        {
+          "correction_id": "aes-2006-wrapper-p0007-b0002",
+          "page_number": 7,
+          "matched_block_id": "p0007-b0002",
+          "op": "drop_residue",
+          "status": "applied"
+        },
+        {
+          "correction_id": "aes-2006-wrapper-p0007-b0003",
+          "page_number": 7,
+          "matched_block_id": "p0007-b0003",
+          "op": "drop_residue",
+          "status": "applied"
+        },
+        {
+          "correction_id": "aes-2006-wrapper-p0007-b0004",
+          "page_number": 7,
+          "matched_block_id": "p0007-b0004",
+          "op": "drop_residue",
+          "status": "applied"
+        },
+        {
+          "correction_id": "aes-2006-wrapper-p0007-b0005",
+          "page_number": 7,
+          "matched_block_id": "p0007-b0005",
+          "op": "drop_residue",
+          "status": "applied"
+        },
+        {
+          "correction_id": "aes-2006-wrapper-p0007-b0006",
+          "page_number": 7,
+          "matched_block_id": "p0007-b0006",
+          "op": "drop_residue",
+          "status": "applied"
+        },
+        {
+          "correction_id": "aes-2006-wrapper-p0007-b0007",
+          "page_number": 7,
+          "matched_block_id": "p0007-b0007",
+          "op": "drop_residue",
+          "status": "applied"
+        },
+        {
+          "correction_id": "aes-2006-wrapper-p0007-b0008",
+          "page_number": 7,
+          "matched_block_id": "p0007-b0008",
+          "op": "drop_residue",
+          "status": "applied"
+        },
+        {
+          "correction_id": "aes-2006-wrapper-p0008-b0001",
+          "page_number": 8,
+          "matched_block_id": "p0008-b0001",
+          "op": "drop_residue",
+          "status": "applied"
+        },
+        {
+          "correction_id": "aes-2006-wrapper-p0008-b0002",
+          "page_number": 8,
+          "matched_block_id": "p0008-b0002",
+          "op": "drop_residue",
+          "status": "applied"
+        },
+        {
+          "correction_id": "aes-2006-wrapper-p0008-b0003",
+          "page_number": 8,
+          "matched_block_id": "p0008-b0003",
+          "op": "drop_residue",
+          "status": "applied"
+        },
+        {
+          "correction_id": "aes-2006-wrapper-p0008-b0004",
+          "page_number": 8,
+          "matched_block_id": "p0008-b0004",
+          "op": "drop_residue",
+          "status": "applied"
+        },
+        {
+          "correction_id": "aes-2006-wrapper-p0008-b0005",
+          "page_number": 8,
+          "matched_block_id": "p0008-b0005",
+          "op": "drop_residue",
+          "status": "applied"
+        },
+        {
+          "correction_id": "aes-2006-wrapper-p0008-b0006",
+          "page_number": 8,
+          "matched_block_id": "p0008-b0006",
+          "op": "drop_residue",
+          "status": "applied"
+        },
+        {
+          "correction_id": "aes-2006-wrapper-p0008-b0007",
+          "page_number": 8,
+          "matched_block_id": "p0008-b0007",
+          "op": "drop_residue",
+          "status": "applied"
+        },
+        {
+          "correction_id": "aes-2006-wrapper-p0008-b0009",
+          "page_number": 8,
+          "matched_block_id": "p0008-b0009",
+          "op": "drop_residue",
+          "status": "applied"
+        },
+        {
+          "correction_id": "aes-2006-wrapper-p0008-b0010",
+          "page_number": 8,
+          "matched_block_id": "p0008-b0010",
+          "op": "drop_residue",
+          "status": "applied"
+        }
+      ]
+    },
+    "review_items": [
+      {
+        "page_number": 7,
+        "severity": "review",
+        "category": "suspected_text_omission",
+        "message": "Page 7 extracted 0 alphabetic chars vs. 263 in the embedded OCR witness (0%).",
+        "expected_action": "Compare page transcription against scan to ensure no paragraph or column was dropped.",
+        "validator": "witness_coverage",
+        "block_id": "p0007-b0008"
+      },
+      {
+        "page_number": 9,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>21</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0009-b0077"
+      },
+      {
+        "page_number": 9,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>13</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0009-b0084"
+      },
+      {
+        "page_number": 9,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>14</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0009-b0085"
+      },
+      {
+        "page_number": 9,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>20</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0009-b0086"
+      },
+      {
+        "page_number": 33,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>9</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0033-b0003"
+      },
+      {
+        "page_number": 37,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>a</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0037-b0004"
+      },
+      {
+        "page_number": 37,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>n</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0037-b0007"
+      },
+      {
+        "page_number": 40,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>;</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0040-b0005"
+      },
+      {
+        "page_number": 48,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>i</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0048-b0005"
+      },
+      {
+        "page_number": 55,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>Â</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0055-b0002"
+      },
+      {
+        "page_number": 55,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>-</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0055-b0005"
+      },
+      {
+        "page_number": 63,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>f</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0063-b0005"
+      },
+      {
+        "page_number": 76,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>T</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0076-b0005"
+      },
+      {
+        "page_number": 99,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>f</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0099-b0005"
+      },
+      {
+        "page_number": 117,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>6</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0117-b0014"
+      },
+      {
+        "page_number": 118,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>r</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0118-b0004"
+      },
+      {
+        "page_number": 126,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>f</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0126-b0004"
+      },
+      {
+        "page_number": 127,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>]</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0127-b0001"
+      },
+      {
+        "page_number": 141,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>c</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0141-b0004"
+      },
+      {
+        "page_number": 145,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>p</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0145-b0004"
+      },
+      {
+        "page_number": 152,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>h</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0152-b0004"
+      },
+      {
+        "page_number": 153,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>‘</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0153-b0005"
+      },
+      {
+        "page_number": 153,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>·</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0153-b0005"
+      },
+      {
+        "page_number": 160,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>I</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0160-b0006"
+      },
+      {
+        "page_number": 183,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>m</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0183-b0004"
+      },
+      {
+        "page_number": 183,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>a</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0183-b0004"
+      },
+      {
+        "page_number": 183,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>e</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0183-b0004"
+      },
+      {
+        "page_number": 183,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>h</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0183-b0004"
+      },
+      {
+        "page_number": 183,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>met</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0183-b0004"
+      },
+      {
+        "page_number": 189,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>[1</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0189-b0001"
+      },
+      {
+        "page_number": 196,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>I</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0196-b0005"
+      },
+      {
+        "page_number": 200,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>f</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0200-b0006"
+      },
+      {
+        "page_number": 206,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>A</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0206-b0002"
+      },
+      {
+        "page_number": 206,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>hâ</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0206-b0006"
+      },
+      {
+        "page_number": 208,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>d</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0208-b0010"
+      },
+      {
+        "page_number": 210,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>Bahudánya</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0210-b0007"
+      },
+      {
+        "page_number": 229,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>s</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0229-b0023"
+      },
+      {
+        "page_number": 232,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>c</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0232-b0004"
+      },
+      {
+        "page_number": 241,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>‘</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0241-b0005-s1"
+      },
+      {
+        "page_number": 249,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>i</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0249-b0005"
+      },
+      {
+        "page_number": 250,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>2</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0250-b0011"
+      },
+      {
+        "page_number": 252,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>n</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0252-b0005"
+      },
+      {
+        "page_number": 252,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>2</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0252-b0006"
+      },
+      {
+        "page_number": 252,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>â</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0252-b0007"
+      },
+      {
+        "page_number": 264,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>m</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0264-b0005"
+      },
+      {
+        "page_number": 267,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>y</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0267-b0004"
+      },
+      {
+        "page_number": 268,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>]</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0268-b0008"
+      },
+      {
+        "page_number": 270,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>a</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0270-b0009"
+      },
+      {
+        "page_number": 272,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>4</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0272-b0004"
+      },
+      {
+        "page_number": 274,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>I</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0274-b0006"
+      },
+      {
+        "page_number": 274,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>r</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0274-b0006"
+      },
+      {
+        "page_number": 274,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>r</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0274-b0006"
+      },
+      {
+        "page_number": 274,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>â</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0274-b0008"
+      },
+      {
+        "page_number": 291,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>hâ</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0291-b0007"
+      },
+      {
+        "page_number": 293,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>.</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0293-b0006"
+      },
+      {
+        "page_number": 293,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>v</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0293-b0010"
+      },
+      {
+        "page_number": 293,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>â</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0293-b0010"
+      },
+      {
+        "page_number": 296,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>Bahudânya</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0296-b0008"
+      },
+      {
+        "page_number": 300,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>â</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0300-b0005"
+      },
+      {
+        "page_number": 304,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>c</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0304-b0004"
+      },
+      {
+        "page_number": 305,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>r</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0305-b0004"
+      },
+      {
+        "page_number": 332,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>2</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0332-b0008"
+      },
+      {
+        "page_number": 333,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>d</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0333-b0004"
+      },
+      {
+        "page_number": 338,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>I</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0338-b0005"
+      },
+      {
+        "page_number": 346,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>Arombôtai</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0346-b0006"
+      },
+      {
+        "page_number": 346,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>Pramâdhi</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0346-b0007"
+      },
+      {
+        "page_number": 348,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>o</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0348-b0008"
+      },
+      {
+        "page_number": 351,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>r</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0351-b0006"
+      },
+      {
+        "page_number": 352,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>M</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0352-b0003"
+      },
+      {
+        "page_number": 352,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>o</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0352-b0005"
+      },
+      {
+        "page_number": 352,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>n</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0352-b0005"
+      },
+      {
+        "page_number": 352,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>â</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0352-b0006"
+      },
+      {
+        "page_number": 360,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>â</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0360-b0005"
+      },
+      {
+        "page_number": 363,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>]</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0363-b0001"
+      },
+      {
+        "page_number": 369,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>e</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0369-b0004"
+      },
+      {
+        "page_number": 369,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>e</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0369-b0006"
+      },
+      {
+        "page_number": 374,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>,</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0374-b0005"
+      },
+      {
+        "page_number": 376,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>d</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0376-b0005"
+      },
+      {
+        "page_number": 398,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>F</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0398-b0002"
+      },
+      {
+        "page_number": 405,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>h</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0405-b0004"
+      },
+      {
+        "page_number": 406,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>1</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0406-b0016"
+      },
+      {
+        "page_number": 406,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>r</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0406-b0017"
+      },
+      {
+        "page_number": 414,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>I</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0414-b0005"
+      },
+      {
+        "page_number": 416,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>t</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0416-b0005"
+      },
+      {
+        "page_number": 421,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>r</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0421-b0004"
+      },
+      {
+        "page_number": 422,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>m</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0422-b0004"
+      },
+      {
+        "page_number": 429,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>f</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0429-b0004"
+      },
+      {
+        "page_number": 429,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>A</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0429-b0004"
+      },
+      {
+        "page_number": 434,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>]</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0434-b0003"
+      },
+      {
+        "page_number": 434,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>d</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0434-b0006"
+      },
+      {
+        "page_number": 434,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>h</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0434-b0007"
+      },
+      {
+        "page_number": 435,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>n</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0435-b0005"
+      },
+      {
+        "page_number": 455,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>in</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0455-b0007"
+      },
+      {
+        "page_number": 463,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>kâ</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0463-b0010"
+      },
+      {
+        "page_number": 479,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>g</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0479-b0007"
+      },
+      {
+        "page_number": 491,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>d</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0491-b0004"
+      },
+      {
+        "page_number": 491,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>p</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0491-b0005"
+      },
+      {
+        "page_number": 492,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>.</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0492-b0005"
+      },
+      {
+        "page_number": 493,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>p</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0493-b0005"
+      },
+      {
+        "page_number": 495,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>X</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0495-b0001"
+      },
+      {
+        "page_number": 498,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>6</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0498-b0004"
+      },
+      {
+        "page_number": 498,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>1</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0498-b0017"
+      },
+      {
+        "page_number": 498,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>o</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0498-b0028"
+      },
+      {
+        "page_number": 498,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>1</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0498-b0033"
+      },
+      {
+        "page_number": 500,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>o</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0500-b0032"
+      },
+      {
+        "page_number": 503,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>r</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0503-b0016"
+      },
+      {
+        "page_number": 503,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>9</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0503-b0041"
+      },
+      {
+        "page_number": 504,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>k</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0504-b0023"
+      },
+      {
+        "page_number": 504,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>8</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0504-b0035"
+      },
+      {
+        "page_number": 509,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>2</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0509-b0010"
+      },
+      {
+        "page_number": 509,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>6</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0509-b0025"
+      },
+      {
+        "page_number": 509,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>6</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0509-b0025"
+      },
+      {
+        "page_number": 509,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>2</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0509-b0025"
+      },
+      {
+        "page_number": 509,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>8</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0509-b0042"
+      },
+      {
+        "page_number": 509,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>0</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0509-b0042"
+      },
+      {
+        "page_number": 509,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>2</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0509-b0042"
+      },
+      {
+        "page_number": 511,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>0</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0511-b0022"
+      },
+      {
+        "page_number": 511,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>R</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0511-b0034"
+      },
+      {
+        "page_number": 516,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>d</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0516-b0015"
+      },
+      {
+        "page_number": 24,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'œ' (U+0153 LATIN SMALL LIGATURE OE) appears only 1 time(s) in this book, here in 'manœuvres'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0024-b0003"
+      },
+      {
+        "page_number": 29,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'Á' (U+00C1 LATIN CAPITAL LETTER A WITH ACUTE) appears only 2 time(s) in this book, here in 'ÁNANDA'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0029-b0001"
+      },
+      {
+        "page_number": 42,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Srirangam' appears without diacritics here, whereas this volume consistently prints 'Srîrangam' (37 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0042-b0027"
+      },
+      {
+        "page_number": 43,
+        "severity": "informational",
+        "category": "table_compositor_arithmetic_variant",
+        "message": "Column 2 states total 500000 but its 3 contributing cells sum to 500060 (difference 60).",
+        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "table_arithmetic",
+        "block_id": "p0043-b0007"
+      },
+      {
+        "page_number": 51,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Ramachandra' appears without diacritics here, whereas this volume consistently prints 'Râmachandra' (9 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0051-b0005"
+      },
+      {
+        "page_number": 104,
+        "severity": "informational",
+        "category": "footnote_compositor_variant",
+        "message": "Page 104 has inline note callout(s) ['1', '2', '3', '4', '5'] vs. labelled footnote(s) ['1', '2', '3', '4'].",
+        "expected_action": "Confirmed against scan as original compositor apparatus discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "apparatus_parity",
+        "block_id": "p0104-b0008"
+      },
+      {
+        "page_number": 122,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'ē' (U+0113 LATIN SMALL LETTER E WITH MACRON) appears only 1 time(s) in this book, here in 'Marēchal-de-camp'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0122-b0004"
+      },
+      {
+        "page_number": 140,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'Á' (U+00C1 LATIN CAPITAL LETTER A WITH ACUTE) appears only 2 time(s) in this book, here in 'Áni'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0140-b0005"
+      },
+      {
+        "page_number": 154,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'Ê' (U+00CA LATIN CAPITAL LETTER E WITH CIRCUMFLEX) appears only 2 time(s) in this book, here in 'Êndapalle'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0154-b0007"
+      },
+      {
+        "page_number": 240,
+        "severity": "informational",
+        "category": "footnote_compositor_variant",
+        "message": "Page 240 has inline note callout(s) ['1', '2', '3', '4'] vs. labelled footnote(s) ['1', '2', '3', '3'].",
+        "expected_action": "Confirmed against scan as original compositor apparatus discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "apparatus_parity",
+        "block_id": "p0240-b0006"
+      },
+      {
+        "page_number": 295,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Bahudanya' appears without diacritics here, whereas this volume consistently prints 'Bahudânya' (139 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0295-b0008"
+      },
+      {
+        "page_number": 438,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Avani' appears without diacritics here, whereas this volume consistently prints 'Âvani' (70 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0438-b0008"
+      },
+      {
+        "page_number": 446,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Turaiyur' appears without diacritics here, whereas this volume consistently prints 'Turaiyûr' (6 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0446-b0005"
+      },
+      {
+        "page_number": 471,
+        "severity": "informational",
+        "category": "orthographic_compositor_variant",
+        "message": "Token 'Srirangam' appears without diacritics here, whereas this volume consistently prints 'Srîrangam' (37 occurrences).",
+        "expected_action": "Confirmed against scan as original compositor orthography (preserved per AGENTS.md §D4).",
+        "validator": "orthographic_drift",
+        "block_id": "p0471-b0009"
+      },
+      {
+        "page_number": 488,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'À' (U+00C0 LATIN CAPITAL LETTER A WITH GRAVE) appears only 1 time(s) in this book, here in 'À'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0488-b0008"
+      },
+      {
+        "page_number": 504,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'Ê' (U+00CA LATIN CAPITAL LETTER E WITH CIRCUMFLEX) appears only 2 time(s) in this book, here in 'Êndapalli,'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0504-b0035"
+      }
+    ],
+    "taxonomy": {
+      "version": "taxonomy-v1",
+      "tier": {
+        "code": "community",
+        "label": "Community Edition",
+        "contract": "Complete, readable edition scoring 70+ with open validator review items linked to exact page scans in the Proofing Workbench."
+      },
+      "provenance_tags": [
+        {
+          "id": "reader:claude-sonnet-5-6",
+          "axis": "provenance",
+          "label": "Read: claude-sonnet-5-6",
+          "detail": "Models: claude-sonnet-5-6 (512/512 pp.) · reader_profile=transliteration"
+        },
+        {
+          "id": "source:jp2_originals",
+          "axis": "provenance",
+          "label": "Source: Camera JP2 Originals",
+          "detail": "sources/private-diary-ananda-ranga-pillai-vol-11.originals.pdf"
+        },
+        {
+          "id": "audit:scan_triage",
+          "axis": "provenance",
+          "label": "Scan-Triaged: 28 fixes · 20 pp. checked",
+          "detail": "28 anchored emendation(s) applied; 20 machine re-read / scan-check page(s) in proof_ledger.json"
+        },
+        {
+          "id": "human:0pct",
+          "axis": "provenance",
+          "label": "Human Proofed: 0% (Machine + Scan-Crop Only)",
+          "detail": "0 of 512 extracted pages signed off by a human reviewer"
+        },
+        {
+          "id": "tables:arithmetic",
+          "axis": "provenance",
+          "label": "Tables: 1/1 Arithmetic-Checked",
+          "detail": "1 of 1 tables pass arithmetic & column checks; 1 printed compositor discrepancy(ies) confirmed on scan"
+        }
+      ],
+      "diplomatic_and_script_tags": [
+        {
+          "id": "method:diplomatic",
+          "axis": "diplomatic",
+          "label": "Diplomatic Orthography",
+          "detail": "Preserves printed historical spelling, ligatures, and scan-confirmed compositor variants"
+        },
+        {
+          "id": "script:latin",
+          "axis": "diplomatic",
+          "label": "Script: Latin",
+          "detail": "Declared script: Latin"
+        },
+        {
+          "id": "script:diacritics",
+          "axis": "diplomatic",
+          "label": "IAST / Diacritics",
+          "detail": "Contains accented Romanization and scholarly transliteration diacritics"
+        },
+        {
+          "id": "apparatus:critical",
+          "axis": "diplomatic",
+          "label": "Critical Apparatus",
+          "detail": "Linked apparatus with 858 footnotes and 0 margin/shoulder notes"
+        }
+      ],
+      "archival_tags": {
+        "period_covered": "1757-1759",
+        "regions": [
+          "Pondicherry",
+          "Carnatic",
+          "Madras",
+          "South India"
+        ],
+        "subjects": [
+          "Diaries",
+          "French India",
+          "Colonial History",
+          "Trade And Currency",
+          "Carnatic Wars"
+        ],
+        "artifacts": [
+          "3 Statistical Tables",
+          "858 Footnotes",
+          "Linked Index"
+        ]
+      }
+    }
+  }
+}

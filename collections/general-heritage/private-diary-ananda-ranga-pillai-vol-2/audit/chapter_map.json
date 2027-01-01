@@ -1,0 +1,164 @@
+{
+  "sections": [
+    {
+      "kind": "frontmatter",
+      "title": "Frontmatter",
+      "start_page": 1,
+      "end_page": 9,
+      "start_block_id": "p0001-b0002",
+      "end_block_id": "p0009-b0020"
+    },
+    {
+      "kind": "frontmatter",
+      "title": "Introduction to Volume II",
+      "start_page": 11,
+      "end_page": 12,
+      "start_block_id": "p0011-b0002",
+      "end_block_id": "p0012-b0009"
+    },
+    {
+      "kind": "frontmatter",
+      "title": "Table of Contents",
+      "start_page": 13,
+      "end_page": 36,
+      "start_block_id": "p0013-b0001",
+      "end_block_id": "p0036-b0008"
+    },
+    {
+      "kind": "chapter",
+      "title": "Chapter XVI. From April 23rd, 1746, to May 17th, 1746",
+      "start_page": 37,
+      "end_page": 65,
+      "start_block_id": "p0037-b0001",
+      "end_block_id": "p0065-b0007"
+    },
+    {
+      "kind": "chapter",
+      "title": "Chapter XVII. From May 20th, 1746, to June 11th, 1746",
+      "start_page": 66,
+      "end_page": 94,
+      "start_block_id": "p0066-b0003",
+      "end_block_id": "p0094-b0004"
+    },
+    {
+      "kind": "chapter",
+      "title": "Chapter XVIII. From June 12th, 1746, to June 20th, 1746",
+      "start_page": 95,
+      "end_page": 118,
+      "start_block_id": "p0095-b0003",
+      "end_block_id": "p0118-b0007"
+    },
+    {
+      "kind": "chapter",
+      "title": "Chapter XIX. From June 21st, 1746, to July 5th, 1746",
+      "start_page": 119,
+      "end_page": 143,
+      "start_block_id": "p0119-b0004",
+      "end_block_id": "p0143-b0004"
+    },
+    {
+      "kind": "chapter",
+      "title": "Chapter XX. From July 8th, 1746, to July 17th, 1746",
+      "start_page": 144,
+      "end_page": 168,
+      "start_block_id": "p0144-b0003",
+      "end_block_id": "p0168-b0007"
+    },
+    {
+      "kind": "chapter",
+      "title": "Chapter XXI. From July 18th, 1746, to July 30th, 1746",
+      "start_page": 169,
+      "end_page": 194,
+      "start_block_id": "p0169-b0003",
+      "end_block_id": "p0194-b0007"
+    },
+    {
+      "kind": "chapter",
+      "title": "Chapter XXII. From July 31st, 1746, to August 10th, 1746",
+      "start_page": 195,
+      "end_page": 219,
+      "start_block_id": "p0195-b0003",
+      "end_block_id": "p0219-b0009"
+    },
+    {
+      "kind": "chapter",
+      "title": "Chapter XXIII. From August 11th, 1746, to August 17th, 1746",
+      "start_page": 220,
+      "end_page": 247,
+      "start_block_id": "p0220-b0003",
+      "end_block_id": "p0247-b0007"
+    },
+    {
+      "kind": "chapter",
+      "title": "Chapter XXIV. From August 18th, 1746, to August 25th, 1746",
+      "start_page": 248,
+      "end_page": 274,
+      "start_block_id": "p0248-b0003",
+      "end_block_id": "p0274-b0009"
+    },
+    {
+      "kind": "chapter",
+      "title": "Chapter XXV. From August 26th, 1746, to September 2nd, 1746",
+      "start_page": 275,
+      "end_page": 302,
+      "start_block_id": "p0275-b0003",
+      "end_block_id": "p0302-b0007"
+    },
+    {
+      "kind": "chapter",
+      "title": "Chapter XXVI. From September 3rd, 1746, to September 11th, 1746",
+      "start_page": 303,
+      "end_page": 332,
+      "start_block_id": "p0303-b0003",
+      "end_block_id": "p0332-b0008"
+    },
+    {
+      "kind": "chapter",
+      "title": "Chapter XXVII. From September 12th, 1746, to September 23rd, 1746",
+      "start_page": 333,
+      "end_page": 358,
+      "start_block_id": "p0333-b0003",
+      "end_block_id": "p0358-b0010"
+    },
+    {
+      "kind": "chapter",
+      "title": "Chapter XXVIII. From September 24th, 1746, to September 30th, 1746",
+      "start_page": 359,
+      "end_page": 389,
+      "start_block_id": "p0359-b0003",
+      "end_block_id": "p0389-b0008"
+    },
+    {
+      "kind": "chapter",
+      "title": "Chapter XXIX. From October 1st, 1746, to October 10th, 1746",
+      "start_page": 390,
+      "end_page": 414,
+      "start_block_id": "p0390-b0003",
+      "end_block_id": "p0414-b0012"
+    },
+    {
+      "kind": "chapter",
+      "title": "Chapter XXX. From October 11th, 1746, to October 18th, 1746",
+      "start_page": 415,
+      "end_page": 441,
+      "start_block_id": "p0415-b0003",
+      "end_block_id": "p0441-b0005"
+    },
+    {
+      "kind": "appendix",
+      "title": "Appendix",
+      "start_page": 443,
+      "end_page": 452,
+      "start_block_id": "p0443-b0002",
+      "end_block_id": "p0452-b0010"
+    },
+    {
+      "kind": "index",
+      "title": "Nominal Index",
+      "start_page": 453,
+      "end_page": 469,
+      "start_block_id": "p0453-b0002",
+      "end_block_id": "p0469-b0012"
+    }
+  ]
+}

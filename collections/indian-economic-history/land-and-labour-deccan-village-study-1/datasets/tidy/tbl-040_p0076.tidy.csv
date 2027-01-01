@@ -1,0 +1,33 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+land-and-labour-deccan-village-study-1,tbl-040,Table 40,76,50,1,data,,Above 40 acres,2,Holdings. :: Number.,1,1.0,count,False,True
+land-and-labour-deccan-village-study-1,tbl-040,Table 40,76,50,1,data,,Above 40 acres,3,Holdings. :: Percentage of total number. %,0.7,0.7,count,False,True
+land-and-labour-deccan-village-study-1,tbl-040,Table 40,76,50,1,data,,Above 40 acres,4,Areas cultivated by a single man. :: Number.,2,2.0,count,False,True
+land-and-labour-deccan-village-study-1,tbl-040,Table 40,76,50,1,data,,Above 40 acres,5,Areas cultivated by a single man. :: Percentage of total number. %,1.8,1.8,count,False,True
+land-and-labour-deccan-village-study-1,tbl-040,Table 40,76,50,2,data,,30 to 40 acres,2,Holdings. :: Number.,2,2.0,count,False,True
+land-and-labour-deccan-village-study-1,tbl-040,Table 40,76,50,2,data,,30 to 40 acres,3,Holdings. :: Percentage of total number. %,1.4,1.4,count,False,True
+land-and-labour-deccan-village-study-1,tbl-040,Table 40,76,50,2,data,,30 to 40 acres,4,Areas cultivated by a single man. :: Number.,2,2.0,count,False,True
+land-and-labour-deccan-village-study-1,tbl-040,Table 40,76,50,2,data,,30 to 40 acres,5,Areas cultivated by a single man. :: Percentage of total number. %,1.8,1.8,count,False,True
+land-and-labour-deccan-village-study-1,tbl-040,Table 40,76,50,3,data,,20 to 30 acres,2,Holdings. :: Number.,7,7.0,count,False,True
+land-and-labour-deccan-village-study-1,tbl-040,Table 40,76,50,3,data,,20 to 30 acres,3,Holdings. :: Percentage of total number. %,5.0,5.0,count,False,True
+land-and-labour-deccan-village-study-1,tbl-040,Table 40,76,50,3,data,,20 to 30 acres,4,Areas cultivated by a single man. :: Number.,11,11.0,count,False,True
+land-and-labour-deccan-village-study-1,tbl-040,Table 40,76,50,3,data,,20 to 30 acres,5,Areas cultivated by a single man. :: Percentage of total number. %,10.1,10.1,count,False,True
+land-and-labour-deccan-village-study-1,tbl-040,Table 40,76,50,4,data,,10 to 20 acres,2,Holdings. :: Number.,14,14.0,count,False,True
+land-and-labour-deccan-village-study-1,tbl-040,Table 40,76,50,4,data,,10 to 20 acres,3,Holdings. :: Percentage of total number. %,10.0,10.0,count,False,True
+land-and-labour-deccan-village-study-1,tbl-040,Table 40,76,50,4,data,,10 to 20 acres,4,Areas cultivated by a single man. :: Number.,10,10.0,count,False,True
+land-and-labour-deccan-village-study-1,tbl-040,Table 40,76,50,4,data,,10 to 20 acres,5,Areas cultivated by a single man. :: Percentage of total number. %,9.2,9.2,count,False,True
+land-and-labour-deccan-village-study-1,tbl-040,Table 40,76,50,5,data,,5 to 10 acres,2,Holdings. :: Number.,38,38.0,count,False,True
+land-and-labour-deccan-village-study-1,tbl-040,Table 40,76,50,5,data,,5 to 10 acres,3,Holdings. :: Percentage of total number. %,27.2,27.2,count,False,True
+land-and-labour-deccan-village-study-1,tbl-040,Table 40,76,50,5,data,,5 to 10 acres,4,Areas cultivated by a single man. :: Number.,37,37.0,count,False,True
+land-and-labour-deccan-village-study-1,tbl-040,Table 40,76,50,5,data,,5 to 10 acres,5,Areas cultivated by a single man. :: Percentage of total number. %,34.0,34.0,count,False,True
+land-and-labour-deccan-village-study-1,tbl-040,Table 40,76,50,6,data,,1 to 5 acres,2,Holdings. :: Number.,62,62.0,count,False,True
+land-and-labour-deccan-village-study-1,tbl-040,Table 40,76,50,6,data,,1 to 5 acres,3,Holdings. :: Percentage of total number. %,44.3,44.3,count,False,True
+land-and-labour-deccan-village-study-1,tbl-040,Table 40,76,50,6,data,,1 to 5 acres,4,Areas cultivated by a single man. :: Number.,39,39.0,count,False,True
+land-and-labour-deccan-village-study-1,tbl-040,Table 40,76,50,6,data,,1 to 5 acres,5,Areas cultivated by a single man. :: Percentage of total number. %,35.8,35.8,count,False,True
+land-and-labour-deccan-village-study-1,tbl-040,Table 40,76,50,7,data,,Under one acre,2,Holdings. :: Number.,16,16.0,count,False,True
+land-and-labour-deccan-village-study-1,tbl-040,Table 40,76,50,7,data,,Under one acre,3,Holdings. :: Percentage of total number. %,11.4,11.4,count,False,True
+land-and-labour-deccan-village-study-1,tbl-040,Table 40,76,50,7,data,,Under one acre,4,Areas cultivated by a single man. :: Number.,8,8.0,count,False,True
+land-and-labour-deccan-village-study-1,tbl-040,Table 40,76,50,7,data,,Under one acre,5,Areas cultivated by a single man. :: Percentage of total number. %,7.3,7.3,count,False,True
+land-and-labour-deccan-village-study-1,tbl-040,Table 40,76,50,8,total,,Row 8,2,Holdings. :: Number.,140,140.0,count,False,True
+land-and-labour-deccan-village-study-1,tbl-040,Table 40,76,50,8,total,,Row 8,3,Holdings. :: Percentage of total number. %,,,count,True,True
+land-and-labour-deccan-village-study-1,tbl-040,Table 40,76,50,8,total,,Row 8,4,Areas cultivated by a single man. :: Number.,109,109.0,count,False,True
+land-and-labour-deccan-village-study-1,tbl-040,Table 40,76,50,8,total,,Row 8,5,Areas cultivated by a single man. :: Percentage of total number. %,,,count,True,True

@@ -1,0 +1,11 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+land-and-labour-deccan-village-study-1,tbl-016,"Well No. 2. (Capacity of well—31,750 gallons).",49,25,1,data,,August 1914,2,Volume of water : Gallons.,"28,917",28917.0,gallons,False,False
+land-and-labour-deccan-village-study-1,tbl-016,"Well No. 2. (Capacity of well—31,750 gallons).",49,25,1,data,,August 1914,3,Percentage of volume in August.,100.0 per cent.,100.0,%,False,False
+land-and-labour-deccan-village-study-1,tbl-016,"Well No. 2. (Capacity of well—31,750 gallons).",49,25,2,data,,October 1914,2,Volume of water : Gallons.,"26,082",26082.0,gallons,False,False
+land-and-labour-deccan-village-study-1,tbl-016,"Well No. 2. (Capacity of well—31,750 gallons).",49,25,2,data,,October 1914,3,Percentage of volume in August.,89.0 per cent.,89.0,%,False,False
+land-and-labour-deccan-village-study-1,tbl-016,"Well No. 2. (Capacity of well—31,750 gallons).",49,25,3,data,,January 1914,2,Volume of water : Gallons.,"23,247",23247.0,gallons,False,False
+land-and-labour-deccan-village-study-1,tbl-016,"Well No. 2. (Capacity of well—31,750 gallons).",49,25,3,data,,January 1914,3,Percentage of volume in August.,80.2 per cent.,80.2,%,False,False
+land-and-labour-deccan-village-study-1,tbl-016,"Well No. 2. (Capacity of well—31,750 gallons).",49,25,4,data,,March 1914,2,Volume of water : Gallons.,"17,011",17011.0,gallons,False,False
+land-and-labour-deccan-village-study-1,tbl-016,"Well No. 2. (Capacity of well—31,750 gallons).",49,25,4,data,,March 1914,3,Percentage of volume in August.,58.7 per cent.,58.7,%,False,False
+land-and-labour-deccan-village-study-1,tbl-016,"Well No. 2. (Capacity of well—31,750 gallons).",49,25,5,data,,May 1914,2,Volume of water : Gallons.,"5,670",5670.0,gallons,False,False
+land-and-labour-deccan-village-study-1,tbl-016,"Well No. 2. (Capacity of well—31,750 gallons).",49,25,5,data,,May 1914,3,Percentage of volume in August.,19.6 per cent.,19.6,%,False,False

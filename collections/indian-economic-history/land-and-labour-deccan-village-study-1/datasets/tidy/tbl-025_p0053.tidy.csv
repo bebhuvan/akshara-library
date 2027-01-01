@@ -1,0 +1,11 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+land-and-labour-deccan-village-study-1,tbl-025,"Well No. 11. (Capacity of well—86,946 gallons).",53,29,1,data,,August 1914,2,Volume of water : :: Gallons .,"84,197",84197.0,gallons,False,False
+land-and-labour-deccan-village-study-1,tbl-025,"Well No. 11. (Capacity of well—86,946 gallons).",53,29,1,data,,August 1914,3,Percentage of :: volume in August.,100.0 per cent.,100.0,%,False,False
+land-and-labour-deccan-village-study-1,tbl-025,"Well No. 11. (Capacity of well—86,946 gallons).",53,29,2,data,,October 1914,2,Volume of water : :: Gallons .,"76,137",76137.0,gallons,False,False
+land-and-labour-deccan-village-study-1,tbl-025,"Well No. 11. (Capacity of well—86,946 gallons).",53,29,2,data,,October 1914,3,Percentage of :: volume in August.,90.4 per cent.,90.4,%,False,False
+land-and-labour-deccan-village-study-1,tbl-025,"Well No. 11. (Capacity of well—86,946 gallons).",53,29,3,data,,January 1914,2,Volume of water : :: Gallons .,"50,899",50899.0,gallons,False,False
+land-and-labour-deccan-village-study-1,tbl-025,"Well No. 11. (Capacity of well—86,946 gallons).",53,29,3,data,,January 1914,3,Percentage of :: volume in August.,60.4 per cent.,60.4,%,False,False
+land-and-labour-deccan-village-study-1,tbl-025,"Well No. 11. (Capacity of well—86,946 gallons).",53,29,4,data,,March 1914,2,Volume of water : :: Gallons .,"40,536",40536.0,gallons,False,False
+land-and-labour-deccan-village-study-1,tbl-025,"Well No. 11. (Capacity of well—86,946 gallons).",53,29,4,data,,March 1914,3,Percentage of :: volume in August.,48.1 per cent.,48.1,%,False,False
+land-and-labour-deccan-village-study-1,tbl-025,"Well No. 11. (Capacity of well—86,946 gallons).",53,29,5,data,,May 1914,2,Volume of water : :: Gallons .,"31,703",31703.0,gallons,False,False
+land-and-labour-deccan-village-study-1,tbl-025,"Well No. 11. (Capacity of well—86,946 gallons).",53,29,5,data,,May 1914,3,Percentage of :: volume in August.,37.6 per cent.,37.6,%,False,False

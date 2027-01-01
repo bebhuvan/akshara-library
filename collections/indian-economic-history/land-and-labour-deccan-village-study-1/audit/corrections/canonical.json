@@ -1,0 +1,836 @@
+{
+  "version": "correction-v2",
+  "book_id": "land-and-labour-deccan-village-study-1",
+  "corrections": [
+    {
+      "correction_id": "wave5-2026-12-31-p0011-b0004",
+      "page_number": 11,
+      "block_id_hint": "p0011-b0004",
+      "anchor_text": "numerous economic and economicagricultural questions",
+      "op": "set_text",
+      "replacement_tagged_text": "It seemed, in fact, that the close study of a single village might give helpful data in approaching many of the matters which arise when any of the numerous economic and economic-agricultural questions in the Deccan are considered. And on suggesting to my assistants at the Poona Agricultural College that such a close study of a single village would be valuable, they volunteered to carry it out. Led by Messrs. D. L. Sahasrabuddhe, B.Sc., L.Ag., N. V. Kanitkar, B.Sc., B.Ag., V. A. Tamhane, B.Sc., L.Ag., they undertook the very long, laborious, and painstaking investigation of which an account is given in the following pages.",
+      "reviewer": "scan-audit:antigravity-wave5",
+      "note": "toc_p011.png (180 DPI) confirms printed hyphenated compound 'economic- / agricultural' across the line break (restored hyphen).",
+      "created_at": "2026-12-31T13:15:00+00:00"
+    },
+    {
+      "correction_id": "wave5-2026-12-31-p0013-b0007",
+      "page_number": 13,
+      "block_id_hint": "p0013-b0007",
+      "anchor_text": "Physical Character of the Village of Pimpla",
+      "op": "set_text",
+      "replacement_tagged_text": "<sc>Chapter II.</sc> Physical Character of the Village of Pimpla\nSoudagar.",
+      "reviewer": "scan-audit:antigravity-wave5",
+      "note": "toc_p013.png / ustrip_01.png (U02): 'of' is crisp and legible.",
+      "created_at": "2026-12-31T13:15:00+00:00"
+    },
+    {
+      "correction_id": "wave5-2026-12-31-p0021-b0003",
+      "page_number": 21,
+      "block_id_hint": "p0021-b0003",
+      "anchor_text": "Map showing the village of Pimpla-Savdagar in relation to Poona, with",
+      "op": "set_text",
+      "replacement_tagged_text": "Map showing the village of Pimpla-Savdagar in relation to Poona, with the Indrayani, Pawana, Mula and Mutha rivers, the G.I.P. and M. & S.M. railways, roads, and the places Lohogaon, Chinchvad, Bhosari, Dapudi, Kirkee, Yeravada, Ghorpadi, Aundh, Ganesh-Khind and Bavdhan B.",
+      "replacement_bbox": [
+        10,
+        62,
+        962,
+        985
+      ],
+      "reviewer": "scan-audit:antigravity-wave5",
+      "note": "grid_p021.png: expanded bottom edge (x1_raw 929->962) so 'Scale 2 Miles to an Inch.' is no longer sliced horizontally; kept above main caption.",
+      "created_at": "2026-12-31T13:15:00+00:00"
+    },
+    {
+      "correction_id": "wave5-2026-12-31-p0031-b0001",
+      "page_number": 31,
+      "block_id_hint": "p0031-b0001",
+      "anchor_text": "Plate IV.\nTo face Page 11.)",
+      "op": "set_text",
+      "replacement_tagged_text": "P<sc>late</sc> IV.\nTo <i>face Page</i> 11.)",
+      "reviewer": "scan-audit:antigravity-wave5",
+      "note": "grid_p031.png: 'T' in 'To face Page 11.)' is printed and legible (missing '(' in print preserved).",
+      "created_at": "2026-12-31T13:15:00+00:00"
+    },
+    {
+      "correction_id": "wave5-2026-12-31-p0031-b0002",
+      "page_number": 31,
+      "block_id_hint": "p0031-b0002",
+      "anchor_text": "Hand-drawn soil map of the village of Pimpla Soudagar, with hatched an",
+      "op": "set_text",
+      "replacement_tagged_text": "Hand-drawn soil map of the village of Pimpla Soudagar, with hatched and cross-hatched soil zones, the Pawana R. with flow arrows, the Bombay Road, section lines A–B, C–D, E–F and G–H, small circles, and a north pointer. Map lettering includes \"PAWANA R.\" and \"BOMBAY ROAD.\"",
+      "replacement_bbox": [
+        8,
+        78,
+        902,
+        980
+      ],
+      "reviewer": "scan-audit:antigravity-wave5",
+      "note": "grid_p031.png: expanded bottom/right edges (x1_raw 863->902, y0_raw 82->78, y1_raw 973->980) so endpoint 'D' and bottom frame line are no longer clipped.",
+      "created_at": "2026-12-31T13:15:00+00:00"
+    },
+    {
+      "correction_id": "wave5-2026-12-31-p0035-b0004",
+      "page_number": 35,
+      "block_id_hint": "p0035-b0004",
+      "anchor_text": "Section A–B of soil and subsoil levels, with lines for soil, sub-soil,",
+      "op": "set_text",
+      "replacement_tagged_text": "Section A–B of soil and subsoil levels, with lines for soil, sub-soil, muyum and rock. Labels: Soil (clipped at the left edge), Subsoil, Muyum, ROCK, SOIL, Muyum, Rock, Subsoil, A, B. Levels from A to B: 108·20, 111·25, 115·15, 117·05, 114·56, 112·90, 112·49, 110·16, 117·97, 112·09, 120·89, 124·34, 127·24, 130·35, 135·81, 143·14, 145·84.",
+      "replacement_bbox": [
+        0,
+        68,
+        452,
+        940
+      ],
+      "reviewer": "scan-audit:antigravity-wave5",
+      "note": "grid_p035.png: expanded Plate V Section AB crop to include complete 'DATUM LINE 100 FT BELOW.' and top-right 'Soil.'/'Muyum.'; resolved '<unclear>Sub-soil</unclear>' to 'Subsoil' (clearly inked on fig-005).",
+      "created_at": "2026-12-31T13:15:00+00:00"
+    },
+    {
+      "correction_id": "wave5-2026-12-31-p0035-b0007",
+      "page_number": 35,
+      "block_id_hint": "p0035-b0007",
+      "anchor_text": "Section C–D of soil and subsoil levels. Labels: Soil, Sub-soil, ROCK,",
+      "op": "set_text",
+      "replacement_tagged_text": "Section C–D of soil and subsoil levels. Labels: Soil, Sub-soil, ROCK, SOIL, Muyum, ROCK, Soil, Limy deposit, C, D. Levels from C to D: 110·61, 113·07, 115·57, 118·38, 119·20, 120·06, 123·82, 126·21, 129·57, 132·62, 137·92, 145·19, 147·81.",
+      "replacement_bbox": [
+        445,
+        48,
+        916,
+        955
+      ],
+      "reviewer": "scan-audit:antigravity-wave5",
+      "note": "grid_p035.png: expanded Plate V Section CD crop on left (y1_raw 896->955) to recover complete legend box and expanded bottom (x1_raw 886->916) to recover CD's complete datum line (axis-aligned bbox cannot fully separate AB's datum line from CD's overlapping top-right peak on the tilted 1917 lithograph).",
+      "created_at": "2026-12-31T13:15:00+00:00"
+    },
+    {
+      "correction_id": "wave5-2026-12-31-p0036-b0002",
+      "page_number": 36,
+      "block_id_hint": "p0036-b0002",
+      "anchor_text": "Two sectional diagrams, E–F (datum line 90 ft. below) and G–H (datum l",
+      "op": "set_text",
+      "replacement_tagged_text": "Two sectional diagrams, E–F (datum line 90 ft. below) and G–H (datum line 100 ft. below), showing soil, sub-soil, muyum and rock levels with spot heights, with a boxed key and scales (verticals 1″–20′, horizontals 1″–1000′).",
+      "replacement_bbox": [
+        55,
+        65,
+        868,
+        958
+      ],
+      "reviewer": "scan-audit:antigravity-wave5",
+      "note": "grid_p036.png: slightly padded Plate VI crop on left/bottom (y1_raw 940->958, x1_raw 859->868) so 'E', 'G', and 'H' are unclipped, while keeping y0_raw=65 to exclude '(To face Page 13.)' edge.",
+      "created_at": "2026-12-31T13:15:00+00:00"
+    },
+    {
+      "correction_id": "wave5-2026-12-31-p0038-b0011",
+      "page_number": 38,
+      "block_id_hint": "p0038-b0011",
+      "anchor_text": "decayed trap rock as carried by water to lower levels",
+      "op": "set_text",
+      "replacement_tagged_text": "The greater part of the village land, as is the case with most of the valley villages in this part of the Deccan, is composed of black soil. This material, variously called black cotton soil, or <i>regur</i>, derived from the finer portions of decayed trap rock as carried by water to lower levels, is not by any means always similar. Where the finest material and clay predominate it forms one of the most clayey soils in the world, contracting enormously when dry and forming masses as hard as iron, and consisting of a slimy jelly-like mass when saturated with water. Where the clay is not present in this amount, the special characters of the soil are exhibited to a smaller degree, but they are not dissimilar in kind. The heavier and more clayey black soils are characteristic of the eastern part of the Deccan (as would be expected) for there the slopes are less steep, the water, carrying alluvium, has had further to run, and hence the materials deposited are of a finer texture. As one proceeds to the west, the soils, though still black and possessing the characters above described in a measure, are less heavy and are usually styled ‘medium black soil’ or ‘light black soil,’ according to the amount of clay which they contain, or rather to the force (in bullocks) required to plough the land.",
+      "reviewer": "scan-audit:antigravity-wave5",
+      "note": "ustrip_01.png (U06): 'o' in 'lower' broken on left arc but unambiguously 'o'.",
+      "created_at": "2026-12-31T13:15:00+00:00"
+    },
+    {
+      "correction_id": "wave5-2026-12-31-p0049-b0003",
+      "page_number": 49,
+      "block_id_hint": "p0049-b0003",
+      "anchor_text": "taken in the morning and so were not influenced",
+      "op": "set_text",
+      "replacement_tagged_text": "The alteration in the amount of the water in the wells at different times of the year is a better indication of the effect of season than the depth from the surface, and for each well is as follows. The measurements were taken in the morning and so were not influenced appreciably by the water with drawn.",
+      "reviewer": "scan-audit:antigravity-wave5",
+      "note": "ustrip_01.png (U07): 'were not' clearly legible (light ink on 'r'/'o').",
+      "created_at": "2026-12-31T13:15:00+00:00"
+    },
+    {
+      "correction_id": "wave5-2026-12-31-p0050-b0018",
+      "page_number": 50,
+      "block_id_hint": "p0050-b0018",
+      "anchor_text": "May 1914 | 22,416 | 45.9 per cent.",
+      "op": "set_cells",
+      "replacement_cells": [
+        {
+          "text": "May 1914",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "22,416",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "45.9 per cent.",
+          "colspan": 1,
+          "rowspan": 1
+        }
+      ],
+      "reviewer": "scan-audit:antigravity-wave5",
+      "note": "600-DPI crop zoom_p050_22416.png confirms '22,416' (ink shape favors '6': blotted left arc, open upper-right, NOT '8'; both 22,416 and 22,418 round to 45.9% of 48,801).",
+      "created_at": "2026-12-31T13:15:00+00:00"
+    },
+    {
+      "correction_id": "wave5-2026-12-31-p0051-b0006",
+      "page_number": 51,
+      "block_id_hint": "p0051-b0006",
+      "anchor_text": "from the side furthest from the river.",
+      "op": "set_text",
+      "replacement_tagged_text": "The other well in Survey No. 71 is of great interest. It is near the <i>gaothan</i>, is not used for crops, but is surrounded by trees, is not <i>pucca</i> built, as owing to the rocky character of the situation this is not needed, and it is the largest well in the village area. It is less than 500 feet from the river and again the water enters it from the south, that is to say, from the side furthest from the river.",
+      "reviewer": "scan-audit:antigravity-wave5",
+      "note": "ustrip_02.png (U09): 'r' in 'river' is crisp and legible.",
+      "created_at": "2026-12-31T13:15:00+00:00"
+    },
+    {
+      "correction_id": "wave5-2026-12-31-p0055-b0003",
+      "page_number": 55,
+      "block_id_hint": "p0055-b0003",
+      "anchor_text": "in a place where the water supply is so entirely",
+      "op": "set_text",
+      "replacement_tagged_text": "in fact, sulphates are entirely absent. On the whole, except in the most superficial supplies the total amount of salts present in the soil varies very little, far less than one would anticipate in a place where the water supply is so entirely restricted to one season.",
+      "reviewer": "scan-audit:antigravity-wave5",
+      "note": "ustrip_02.png (U10): 'where' is completely clear.",
+      "created_at": "2026-12-31T13:15:00+00:00"
+    },
+    {
+      "correction_id": "wave5-2026-12-31-p0055-b0004",
+      "page_number": 55,
+      "block_id_hint": "p0055-b0004",
+      "anchor_text": "crops which need a moderate amount of water",
+      "op": "set_text",
+      "replacement_tagged_text": "All the waters are suitable for irrigation, and can be used without danger, and the water supply is sufficient in most of them for <i>rabi</i> or cold weather crops, and in five or six of them for crops which need a moderate amount of water in the hot weather. Most of the wells are not, however, largely used for irrigation, and this is attributed by the people to the following causes :—",
+      "reviewer": "scan-audit:antigravity-wave5",
+      "note": "ustrip_02.png (U11): 'o' in 'moderate' lightly chipped on left, clearly 'o'.",
+      "created_at": "2026-12-31T13:15:00+00:00"
+    },
+    {
+      "correction_id": "wave5-2026-12-31-p0055-b0006",
+      "page_number": 55,
+      "block_id_hint": "p0055-b0006",
+      "anchor_text": "keep the necessary bullocks, etc., for the irrigation",
+      "op": "set_text",
+      "replacement_tagged_text": "(2) Owing to the actual supply being small, it is not considered to be a paying proposition to keep the necessary bullocks, etc., for the irrigation of the limited area which could be irrigated.",
+      "reviewer": "scan-audit:antigravity-wave5",
+      "note": "ustrip_02.png (U12): both 'r's in 'necessary' and 'irrigation' clearly legible.",
+      "created_at": "2026-12-31T13:15:00+00:00"
+    },
+    {
+      "correction_id": "wave5-2026-12-31-p0056-b0004",
+      "page_number": 56,
+      "block_id_hint": "p0056-b0004",
+      "anchor_text": "by one of the inamdars, has been of great service",
+      "op": "set_text",
+      "replacement_tagged_text": "This deep gullying near the banks of a river is, however one of the characteristic features of almost every river valley in the Deccan. It can be seen everywhere, and the deeper and richer the land the more serious is the damage unless special precautions are taken and embankments made. In the village at present very few embankments exist except in the south-east corner, and there is only one protecting the land on the banks of the river from washing and gullying. This, however, built a good many years ago by one of the inamdars, has been of great service in preventing damage by the western <i>nala</i> near the mouth of which it was constructed.",
+      "reviewer": "scan-audit:antigravity-wave5",
+      "note": "ustrip_02.png (U13): 's' in 'inamdars,' chipped slightly on right but clearly 's'.",
+      "created_at": "2026-12-31T13:15:00+00:00"
+    },
+    {
+      "correction_id": "wave5-2026-12-31-p0059-b0008",
+      "page_number": 59,
+      "block_id_hint": "p0059-b0008",
+      "anchor_text": "have taken the following measure-ments",
+      "op": "set_text",
+      "replacement_tagged_text": "<sup>*</sup> In interpreting the records we have taken the following measure-ments :— 1 <i>takka</i>=48 <i>rukka</i>, 1 <i>rukka</i>=4⅔ acres, 1 <i>takka</i>=224 acres. These are calculated from our knowledge of the village area both formerly and at present.",
+      "reviewer": "scan-audit:antigravity-wave5",
+      "note": "ustrip_03.png (U14): 'm' in 'measure-ments' is completely crisp.",
+      "created_at": "2026-12-31T13:15:00+00:00"
+    },
+    {
+      "correction_id": "wave5-2026-12-31-p0064-b0005",
+      "page_number": 64,
+      "block_id_hint": "p0064-b0005",
+      "anchor_text": "(1) To local Officers :—",
+      "op": "set_cells",
+      "replacement_cells": [
+        {
+          "text": "(1) To local Officers :—",
+          "colspan": 5
+        }
+      ],
+      "reviewer": "scan-audit:antigravity-wave5",
+      "note": "tbl_p064.png (300 DPI): section header '(1) To local Officers :—' spans the 5-col table; widening from colspan=3 to colspan=5 matches (2) header and stops ast_tables.py ditto-folding on rows p0064-b0014..p0065-b0006.",
+      "created_at": "2026-12-31T13:15:00+00:00"
+    },
+    {
+      "correction_id": "wave5-2026-12-31-p0064-b0006",
+      "page_number": 64,
+      "block_id_hint": "p0064-b0006",
+      "anchor_text": "(a) Deshmukh (1) | Rs. | 25",
+      "op": "set_cells",
+      "replacement_cells": [
+        {
+          "text": "(a) Deshmukh (1)"
+        },
+        {
+          "text": "Rs."
+        },
+        {
+          "text": "25",
+          "colspan": 3
+        }
+      ],
+      "reviewer": "scan-audit:antigravity-wave5",
+      "note": "tbl_p064.png (300 DPI): Rs.-only row padded via colspan=3 on '25' to match 5-col Rs.-a.-p. body width of table.",
+      "created_at": "2026-12-31T13:15:00+00:00"
+    },
+    {
+      "correction_id": "wave5-2026-12-31-p0064-b0007",
+      "page_number": 64,
+      "block_id_hint": "p0064-b0007",
+      "anchor_text": "(b) Deshmukh (2) | „ | 8",
+      "op": "set_cells",
+      "replacement_cells": [
+        {
+          "text": "(b) Deshmukh (2)"
+        },
+        {
+          "text": "„"
+        },
+        {
+          "text": "8",
+          "colspan": 3
+        }
+      ],
+      "reviewer": "scan-audit:antigravity-wave5",
+      "note": "tbl_p064.png (300 DPI): Rs.-only row padded via colspan=3 on '8' to match 5-col Rs.-a.-p. body width of table.",
+      "created_at": "2026-12-31T13:15:00+00:00"
+    },
+    {
+      "correction_id": "wave5-2026-12-31-p0064-b0008",
+      "page_number": 64,
+      "block_id_hint": "p0064-b0008",
+      "anchor_text": "(c) Deshpande | „ | 25",
+      "op": "set_cells",
+      "replacement_cells": [
+        {
+          "text": "(c) Deshpande"
+        },
+        {
+          "text": "„"
+        },
+        {
+          "text": "25",
+          "colspan": 3
+        }
+      ],
+      "reviewer": "scan-audit:antigravity-wave5",
+      "note": "tbl_p064.png (300 DPI): Rs.-only row padded via colspan=3 on '25' to match 5-col Rs.-a.-p. body width of table.",
+      "created_at": "2026-12-31T13:15:00+00:00"
+    },
+    {
+      "correction_id": "wave5-2026-12-31-p0064-b0009",
+      "page_number": 64,
+      "block_id_hint": "p0064-b0009",
+      "anchor_text": "(d) Sar Patil | „ | 13",
+      "op": "set_cells",
+      "replacement_cells": [
+        {
+          "text": "(d) Sar Patil"
+        },
+        {
+          "text": "„"
+        },
+        {
+          "text": "13",
+          "colspan": 3
+        }
+      ],
+      "reviewer": "scan-audit:antigravity-wave5",
+      "note": "tbl_p064.png (300 DPI): Rs.-only row padded via colspan=3 on '13' to match 5-col Rs.-a.-p. body width of table.",
+      "created_at": "2026-12-31T13:15:00+00:00"
+    },
+    {
+      "correction_id": "wave5-2026-12-31-p0064-b0010",
+      "page_number": 64,
+      "block_id_hint": "p0064-b0010",
+      "anchor_text": "(e) Village Kulkarni | „ | 16",
+      "op": "set_cells",
+      "replacement_cells": [
+        {
+          "text": "(e) Village Kulkarni"
+        },
+        {
+          "text": "„"
+        },
+        {
+          "text": "16",
+          "colspan": 3
+        }
+      ],
+      "reviewer": "scan-audit:antigravity-wave5",
+      "note": "tbl_p064.png (300 DPI): Rs.-only row padded via colspan=3 on '16' to match 5-col Rs.-a.-p. body width of table.",
+      "created_at": "2026-12-31T13:15:00+00:00"
+    },
+    {
+      "correction_id": "wave5-2026-12-31-p0064-b0011",
+      "page_number": 64,
+      "block_id_hint": "p0064-b0011",
+      "anchor_text": "Total | Rs. | 87",
+      "op": "set_cells",
+      "replacement_cells": [
+        {
+          "text": "Total"
+        },
+        {
+          "text": "Rs."
+        },
+        {
+          "text": "87",
+          "colspan": 3
+        }
+      ],
+      "reviewer": "scan-audit:antigravity-wave5",
+      "note": "tbl_p064.png (300 DPI): Rs.-only row padded via colspan=3 on '87' to match 5-col Rs.-a.-p. body width of table.",
+      "created_at": "2026-12-31T13:15:00+00:00"
+    },
+    {
+      "correction_id": "wave5-2026-12-31-p0064-b0015",
+      "page_number": 64,
+      "block_id_hint": "p0064-b0015",
+      "anchor_text": "A wandering group (३ झुंडो)",
+      "op": "set_cells",
+      "replacement_cells": [
+        {
+          "text": "(c) A wandering group (३ झुंडी)\nof <i>Gosavis</i><sup>*</sup>",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "„",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "28",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "4",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "0",
+          "colspan": 1,
+          "rowspan": 1
+        }
+      ],
+      "reviewer": "scan-audit:antigravity-wave5",
+      "note": "400-DPI crop dev_p064.png confirms Marathi Devanagari '(३ झुंडी)' (U+0940 vowel sign II, no top horn of U+094B 'ो'); VLM misread as '(३ झुंडो)'. Adjacent '(सरकार वाब)' preserved as inked per D4.",
+      "created_at": "2026-12-31T13:15:00+00:00"
+    },
+    {
+      "correction_id": "wave5-2026-12-31-p0064-b0016",
+      "page_number": 64,
+      "block_id_hint": "p0064-b0016",
+      "anchor_text": "private note to us makes the following suggestion",
+      "op": "set_text",
+      "replacement_tagged_text": "<sup>*</sup> We are not sure of the nature of this expense. Mr. Keatinge in a private note to us makes the following suggestion :— “ I do not know what were the circumstances in this case : but the Peshwas enrolled regiments of <i>gosavis</i> and in some cases special contributions were levied from villages to pay for them. I would suggest that it may have been so in this case and that the money levied may have been for the support of this irregular force and not for a wandering group of <i>Gosavis</i>.”",
+      "reviewer": "scan-audit:antigravity-wave5",
+      "note": "tbl_p064.png / ustrip_03.png (U15): 's' in 'suggestion' lightly inked on left, clearly 's'.",
+      "created_at": "2026-12-31T13:15:00+00:00"
+    },
+    {
+      "correction_id": "wave5-2026-12-31-p0066-b0003",
+      "page_number": 66,
+      "block_id_hint": "p0066-b0003",
+      "anchor_text": "Pagri of condolence to Khanderao",
+      "op": "set_cells",
+      "replacement_cells": [
+        {
+          "text": "(4) <i>Pagri</i> of condolence to Khanderao"
+        },
+        {
+          "text": "Rs."
+        },
+        {
+          "text": "4"
+        },
+        {
+          "text": "0"
+        },
+        {
+          "text": "0"
+        }
+      ],
+      "reviewer": "scan-audit:antigravity-wave5",
+      "note": "tbl_p066_top.png (300 DPI): split fused 'Rs. 4' into separate currency ('Rs.') and rupees ('4') cells to align with continuation rows p0065-b0011..b0013 (5 cols).",
+      "created_at": "2026-12-31T13:15:00+00:00"
+    },
+    {
+      "correction_id": "wave5-2026-12-31-p0066-b0004",
+      "page_number": 66,
+      "block_id_hint": "p0066-b0004",
+      "anchor_text": "(5) To Koli who did not get his annual\nbaluta (present of grain, etc.,) on\naccount of a riot | „ 7 | 0 | 0",
+      "op": "set_cells",
+      "replacement_cells": [
+        {
+          "text": "(5) To <i>Koli</i> who did not get his annual\n<i>baluta</i> (present of grain, etc.,) on\naccount of a riot"
+        },
+        {
+          "text": "„"
+        },
+        {
+          "text": "7"
+        },
+        {
+          "text": "0"
+        },
+        {
+          "text": "0"
+        }
+      ],
+      "reviewer": "scan-audit:antigravity-wave5",
+      "note": "tbl_p066_top.png (300 DPI): split fused '„ 7' into separate ditto ('„') and rupees ('7') cells to align with continuation rows p0065-b0011..b0013 (5 cols).",
+      "created_at": "2026-12-31T13:15:00+00:00"
+    },
+    {
+      "correction_id": "wave5-2026-12-31-p0071-b0002",
+      "page_number": 71,
+      "block_id_hint": "p0071-b0002",
+      "anchor_text": "Map of Pimpla Savadagar village beside the Pawana River, with field bo",
+      "op": "set_text",
+      "replacement_tagged_text": "Map of Pimpla Savadagar village beside the Pawana River, with field boundaries, watercourses, direction-of-flow arrows and a north-point, showing scattered fragments of three holdings marked by squares, circles and triangles. River label: PAWANA R.",
+      "replacement_bbox": [
+        0,
+        98,
+        832,
+        965
+      ],
+      "reviewer": "scan-audit:antigravity-wave5",
+      "note": "grid_p071.png: padded Plate VII top/bottom/sides to recover full 'PAWANA R.' and intact outer frame lines.",
+      "created_at": "2026-12-31T13:15:00+00:00"
+    },
+    {
+      "correction_id": "wave5-2026-12-31-p0079-b0003",
+      "page_number": 79,
+      "block_id_hint": "p0079-b0003",
+      "anchor_text": "Village map of PIMPLA—SAVADAGAR, printed sideways, showing field bound",
+      "op": "set_text",
+      "replacement_tagged_text": "Village map of PIMPLA—SAVADAGAR, printed sideways, showing field boundaries, water channels, the PAWANA river with flow arrows, a north pointer, and plots marked with black squares, circles and triangles; scale 1″ = 1650′.",
+      "replacement_bbox": [
+        0,
+        95,
+        858,
+        968
+      ],
+      "reviewer": "scan-audit:antigravity-wave5",
+      "note": "grid_p079.png: padded Plate VIII top/sides to recover intact outer frame and 'PAWANA' ('R.' is obscured by original tape/fold on rawplate_p079.png), and capped bottom at x1_raw=858 (accounting for crop padding) to trim stray clipped caption slivers.",
+      "created_at": "2026-12-31T13:15:00+00:00"
+    },
+    {
+      "correction_id": "wave5-2026-12-31-p0082-b0003",
+      "page_number": 82,
+      "block_id_hint": "p0082-b0003",
+      "anchor_text": "do with the scheme, unless the conditions",
+      "op": "set_text",
+      "replacement_tagged_text": "of ten will refuse to have anything to do with the scheme, unless the conditions (as in the canal irrigation tracts) are altogether exceptional.",
+      "reviewer": "scan-audit:antigravity-wave5",
+      "note": "ustrip_03.png (U18): 's' in 'unless' faint on lower edge, clearly 's'.",
+      "created_at": "2026-12-31T13:15:00+00:00"
+    },
+    {
+      "correction_id": "wave5-2026-12-31-p0088-b0009",
+      "page_number": 88,
+      "block_id_hint": "p0088-b0009",
+      "anchor_text": "6. Vásanvel .. Cocculus villosa.",
+      "op": "set_text",
+      "replacement_tagged_text": "6. <i>Vȧsanvel</i> .. <i>Cocculus villosa.</i>",
+      "reviewer": "scan-audit:antigravity-wave5",
+      "note": "600-DPI crop zoom_p088_vasanvel.png confirms centered solid dot above italic 'a' ('Vȧsanvel', U+0227); VLM misread as acute 'á' (U+00E1).",
+      "created_at": "2026-12-31T13:15:00+00:00"
+    },
+    {
+      "correction_id": "wave5-2026-12-31-p0095-b0003",
+      "page_number": 95,
+      "block_id_hint": "p0095-b0003",
+      "anchor_text": "for any other extra work which they do.",
+      "op": "set_text",
+      "replacement_tagged_text": "<i>baluta</i>) one <i>palla</i> (280 pounds) of grain and five hundred sheaves of <i>jowari</i> or <i>bajri</i> with the heads of corn on them. Beyond this they are paid in cash for new implements required, and for any other extra work which they do. The bigger cultivators are first attended to, and generally pay extra for the concession.",
+      "reviewer": "scan-audit:antigravity-wave5",
+      "note": "ustrip_03.png (U20): 'work' is completely crisp.",
+      "created_at": "2026-12-31T13:15:00+00:00"
+    },
+    {
+      "correction_id": "wave5-2026-12-31-p0095-b0006",
+      "page_number": 95,
+      "block_id_hint": "p0095-b0006",
+      "anchor_text": "which still hold plenty of moisture.",
+      "op": "set_text",
+      "replacement_tagged_text": "(1) The heavy seed drill is a somewhat peculiar implement. It is exactly like the ordinary drill, only having a body double the size in order to sow the seed very deeply during the <i>rabi</i> season. At this season (September and October) it is essential to put in seed very deep, say, four to six inches, into the parts of the soil which still hold plenty of moisture. Hence the heavy seed drill, which is worked by two, and even occasionally by three pairs of bullocks.",
+      "reviewer": "scan-audit:antigravity-wave5",
+      "note": "ustrip_03.png (U21): 'moisture.' is completely crisp.",
+      "created_at": "2026-12-31T13:15:00+00:00"
+    },
+    {
+      "correction_id": "wave5-2026-12-31-p0097-b0012",
+      "page_number": 97,
+      "block_id_hint": "p0097-b0012",
+      "anchor_text": "Bajri | 191 | 250 | 273 | 273 | 183 | 129 | 48 | 75",
+      "op": "set_cells",
+      "replacement_cells": [
+        {
+          "text": "Bajri",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "191",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "250",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "273",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "273",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "183",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "129",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "49",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "75",
+          "colspan": 1,
+          "rowspan": 1
+        }
+      ],
+      "reviewer": "scan-audit:antigravity-wave5",
+      "note": "900-DPI crop zoom_p097_49.png confirms Bajri 1914-15 prints '49' (rounded top curve, open lower-left, matching adjacent '29'); VLM misread as '4<unclear>8</unclear>'.",
+      "created_at": "2026-12-31T13:15:00+00:00"
+    },
+    {
+      "correction_id": "wave5-2026-12-31-p0102-b0003",
+      "page_number": 102,
+      "block_id_hint": "p0102-b0003",
+      "anchor_text": "The gram, on the other hand, is a complement",
+      "op": "set_text",
+      "replacement_tagged_text": "form the staple cultivations of the village. It forms essentially a complement to the <i>bajri</i> crop, while at the same time being the chief pulse eaten in the village. The gram, on the other hand, is a complement to the wheat cultivation, and will, on the whole, be found to rise and fall in area, in close correspondence with the wheat. The peas, again, are a market crop, chiefly being reaped in the green condition for sale as a vegetable. As these serve such different purposes no general conclusions as to this class of crops are possible.",
+      "reviewer": "scan-audit:antigravity-wave5",
+      "note": "ustrip_04.png (U24): 'other' is completely crisp.",
+      "created_at": "2026-12-31T13:15:00+00:00"
+    },
+    {
+      "correction_id": "wave5-2026-12-31-p0110-b0005",
+      "page_number": 110,
+      "block_id_hint": "p0110-b0005",
+      "anchor_text": "and the results which we present are, throughout",
+      "op": "set_text",
+      "replacement_tagged_text": "The quality of the seed used by the people in the <i>kharif</i> season was examined by our friend, the late Mr. G. D. Mehta. He collected samples of seed of all kinds actually being sown, from a large number of cultivators, and the results which we present are, throughout, his work. He found that the quality of the <i>jowar</i> seed was very variable, both as to purity and power of germination. The examination of thirty-six samples of <i>jowar</i> seed actually being sown in the <i>kharif</i> season gave the following results :—",
+      "reviewer": "scan-audit:antigravity-wave5",
+      "note": "ustrip_04.png (U25): 'r' in 'results' faint top arm, clearly 'r'.",
+      "created_at": "2026-12-31T13:15:00+00:00"
+    },
+    {
+      "correction_id": "wave5-2026-12-31-p0116-b0012",
+      "page_number": 116,
+      "block_id_hint": "p0116-b0012",
+      "anchor_text": "70 to 80% | 31",
+      "op": "set_cells",
+      "replacement_cells": [
+        {
+          "text": "70 to 80%",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "31",
+          "colspan": 1,
+          "rowspan": 1
+        }
+      ],
+      "reviewer": "scan-audit:antigravity-wave5",
+      "note": "ustrip_04.png (U26): '70 to 80%' (broken upper-right arc on '8', unambiguously '8').",
+      "created_at": "2026-12-31T13:15:00+00:00"
+    },
+    {
+      "correction_id": "wave5-2026-12-31-p0124-b0004",
+      "page_number": 124,
+      "block_id_hint": "p0124-b0004",
+      "anchor_text": "at least 2½ inches of rain in October",
+      "op": "set_text",
+      "replacement_tagged_text": "We feel that there is a considerable amount of justice in their contention. We may consider that with a <i>rabi</i> crop like wheat, on medium black soil, there should be at least 2½ inches of rain in October, 1 inch of rain in November and, perhaps, half an inch in December (although this last is less important) to secure a first class crop. How far this has been supplied in recent years as compared with those of twenty years previously is indicated by the following statement of rainfall for fourteen years previous to 1890, and for fourteen years previous to 1914 in Poona. We take Poona as the nearest place for which accurate records are kept and published :—",
+      "reviewer": "scan-audit:antigravity-wave5",
+      "note": "ustrip_05.png (U27): 'inches of' clearly legible (light ink on 'c'/'f').",
+      "created_at": "2026-12-31T13:15:00+00:00"
+    },
+    {
+      "correction_id": "wave5-2026-12-31-p0124-b0006",
+      "page_number": 124,
+      "block_id_hint": "p0124-b0006",
+      "anchor_text": "October. | Novem-\nber. | Decem-\nber. | Year. | October. | Novem-\nber. | Decem-\nber.",
+      "op": "set_cells",
+      "replacement_cells": [
+        {
+          "text": "October.",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "Novem-\nber.",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "Decem-\nber.",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "Year.",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "October.",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "Novem-\nber.",
+          "colspan": 1,
+          "rowspan": 1
+        },
+        {
+          "text": "Decem-\nber.",
+          "colspan": 1,
+          "rowspan": 1
+        }
+      ],
+      "reviewer": "scan-audit:antigravity-wave5",
+      "note": "ustrip_05.png (U28): 'October.' and 'Novem-ber.' clearly legible (lightly inked 'o'/'v').",
+      "created_at": "2026-12-31T13:15:00+00:00"
+    },
+    {
+      "correction_id": "wave5-2026-12-31-p0151-b0007",
+      "page_number": 151,
+      "block_id_hint": "p0151-b0007",
+      "anchor_text": "from the stubbles in the fields after removal",
+      "op": "set_text",
+      "replacement_tagged_text": "<i>Feeding of the Cattle and Buffaloes.</i>—The public grazing area in the village is very small—only 4¼ acres for 284 animals. But they spend their time in getting what they can from the boundaries of fields, from the stubbles in the fields after removal of the crops, and from the uncultivated and fallow area where a little grass fodder grows. All such unoccupied land is enjoyed in common by the whole of the village cattle.",
+      "reviewer": "scan-audit:antigravity-wave5",
+      "note": "ustrip_05.png (U29): 'the' and 'grass' clearly legible (broken arch on 'h' of 'the').",
+      "created_at": "2026-12-31T13:15:00+00:00"
+    },
+    {
+      "correction_id": "wave5-2026-12-31-p0160-b0003",
+      "page_number": 160,
+      "block_id_hint": "p0160-b0003",
+      "anchor_text": "The actual return to the man is practically",
+      "op": "set_text",
+      "replacement_tagged_text": "means practically six annas per day for the man, twelve annas per day for the pair of bullocks. The actual return to the man is practically a labourer’s wage.",
+      "reviewer": "scan-audit:antigravity-wave5",
+      "note": "ustrip_05.png (U30): 'the' is crisp (tiny white speck in 'h').",
+      "created_at": "2026-12-31T13:15:00+00:00"
+    },
+    {
+      "correction_id": "wave5-2026-12-31-p0164-b0004",
+      "page_number": 164,
+      "block_id_hint": "p0164-b0004",
+      "anchor_text": "whole, which makes it difficult to find out",
+      "op": "set_text",
+      "replacement_tagged_text": "<i>Expenditure on Balutas.</i>—In the organisation of a ryotwari village in the Deccan, as we have already noted, the village servants are paid by an annual charge against the crops which are grown, which every cultivator must give. The amount is termed <i>baluta</i>. The actual amount is a fixed amount of grain and fodder on the crops grown for grain and fodder ; on the other crops it is nominally a similar charge; in the latter cases, however, it is commuted for a quantity of grain and fodder to cover what is supposed to be the due amount— but this introduces an indefiniteness into the whole, which makes it difficult to find out exactly what is given. By comparing the account of the transaction given by the receivers of the <i>baluta</i> and by those on whom it is charged, we have got the following as the approximate amounts recorded by those to whom it is due :—",
+      "reviewer": "scan-audit:antigravity-wave5",
+      "note": "ustrip_05.png (U31): 'e' in 'makes' faint top, clearly 'e'.",
+      "created_at": "2026-12-31T13:15:00+00:00"
+    },
+    {
+      "correction_id": "wave5-2026-12-31-p0165-b0016",
+      "page_number": 165,
+      "block_id_hint": "p0165-b0016",
+      "anchor_text": "annual compulsory charges amount to 2.8 per cent.",
+      "op": "set_text",
+      "replacement_tagged_text": "We shall see later that the capital value of the land is not greater than Rs. 80 per acre, and thus the annual compulsory charges amount to 2.8 per cent. on the capital value.",
+      "reviewer": "scan-audit:antigravity-wave5",
+      "note": "ustrip_06.png (U32): 'compulsory' and 'value.' are completely legible.",
+      "created_at": "2026-12-31T13:15:00+00:00"
+    },
+    {
+      "correction_id": "wave5-2026-12-31-p0168-b0011",
+      "page_number": 168,
+      "block_id_hint": "p0168-b0011",
+      "anchor_text": "income per family in the village should be",
+      "op": "set_text",
+      "replacement_tagged_text": "Seeing that the average family consists, as has been already seen, of five persons, it would appear that, after paying all interest charges on debts and after payment of all <i>balutas</i>, each village family should have an income of Rs. 200 per annum if it is to maintain itself. In other words, the <i>nett</i> income per family in the village should be of this amount.",
+      "reviewer": "scan-audit:antigravity-wave5",
+      "note": "ustrip_06.png (U33): 'f' in 'family' is a larger/heavier sort but unmistakably 'f'.",
+      "created_at": "2026-12-31T13:15:00+00:00"
+    },
+    {
+      "correction_id": "wave5-2026-12-31-p0174-b0013",
+      "page_number": 174,
+      "block_id_hint": "p0174-b0013",
+      "anchor_text": "who work at Kirkee and elsewhere are counted.",
+      "op": "set_text",
+      "replacement_tagged_text": "<i>Group III.</i>—The third is by far the largest group in the village. It consists of those who cannot pay their way and live according to the village standard, even when the earnings of those who work at Kirkee and elsewhere are counted. The group consists, as already indicated, of 67 families. Of these 14 have no income from land, and hence the whole of their income is wages for labour. The group consists of 56 Maratha families and seven <i>mahar</i> families, while one <i>mang</i> family, one <i>chambhar</i> family and the Mohamedan family belong to this group.",
+      "reviewer": "scan-audit:antigravity-wave5",
+      "note": "ustrip_06.png (U34): 'are' is completely crisp.",
+      "created_at": "2026-12-31T13:15:00+00:00"
+    },
+    {
+      "correction_id": "wave5-2026-12-31-p0187-b0003",
+      "page_number": 187,
+      "block_id_hint": "p0187-b0003",
+      "anchor_text": "certain that improvements would be welcome",
+      "op": "set_text",
+      "replacement_tagged_text": "The stimulus for it must come from outside, but if properly applied we are certain that improvements would be welcome and carried out. At present, however, the Agricultural Department is small, its investigations on the best methods of dealing with dry land, and especially with dry shallow land on the Deccan, are only in a very early stage. It will have to be increased both as to its investigating staff and as to its district staff to an enormous extent before the thousands of similar villages similar to Pimpla Soudagar can come under the influence of progressive methods.",
+      "reviewer": "scan-audit:antigravity-wave5",
+      "note": "ustrip_06.png (U36): 'improvements' (chipped bottom 's') and 'would' clearly legible; authentic dup phrase 'similar villages similar to Pimpla Soudagar' preserved.",
+      "created_at": "2026-12-31T13:15:00+00:00"
+    },
+    {
+      "correction_id": "wave5-2026-12-31-p0190-b0003",
+      "page_number": 190,
+      "block_id_hint": "p0190-b0003",
+      "anchor_text": "Analyses of Well Water at Pimpla Soudagar.",
+      "op": "set_text",
+      "replacement_tagged_text": "Analyses of Well Water at Pimpla Soudagar.",
+      "reviewer": "scan-audit:antigravity-wave5",
+      "note": "ustrip_07.png (U37): 'Soudagar.' is completely crisp.",
+      "created_at": "2026-12-31T13:15:00+00:00"
+    },
+    {
+      "correction_id": "wave5-2026-12-31-p0197-b0003",
+      "page_number": 197,
+      "block_id_hint": "p0197-b0003",
+      "anchor_text": "entire village of Pimplay Sowdagur, except its ancient",
+      "op": "set_text",
+      "replacement_tagged_text": "I. A sunnud, dated the 9th June 1819, from Captain Henry Dundas Robertson, Collector of Poona, to the address of Rungo Bappooji Kholey Banekar, as follows :—“ As a reward for the services you have performed under Captain Briggs, Collector of Khandesh, the entire village of Pimplay Sowdagur, except its ancient Hucks and Inams in the Haweillee Turuff of the Poona Prant, is hereby granted to you in Inam, to be enjoyed by you and by your sons, that is to say, for two generations.”",
+      "reviewer": "scan-audit:antigravity-wave5",
+      "note": "ustrip_07.png (U38): 'Sowdagur' is completely crisp.",
+      "created_at": "2026-12-31T13:15:00+00:00"
+    },
+    {
+      "correction_id": "wave5-2026-12-31-p0211-b0061",
+      "page_number": 211,
+      "block_id_hint": "p0211-b0061",
+      "anchor_text": "Carts and carting,—64, 66, 119,",
+      "op": "set_text",
+      "replacement_tagged_text": "Carts and carting,—64, 66, 119,\n126, 127, 149.",
+      "reviewer": "scan-audit:antigravity-wave5",
+      "note": "ustrip_07.png (U39): '126' is crisp (tiny ink speck left of '1').",
+      "created_at": "2026-12-31T13:15:00+00:00"
+    }
+  ]
+}

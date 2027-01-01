@@ -1,0 +1,24 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+private-diary-ananda-ranga-pillai-vol-11,tbl-002,Table 2,41,13,1,data,,Musiri âmuru,2,Column 2,"10,000",10000.0,,False,False
+private-diary-ananda-ranga-pillai-vol-11,tbl-002,Table 2,42,13,2,data,,Tottiyam,2,Column 2,"10,000",10000.0,,False,False
+private-diary-ananda-ranga-pillai-vol-11,tbl-002,Table 2,42,13,3,data,,Nâyakanallûr. Ayilûr. Kattalai,2,Column 2,"4,000",4000.0,,False,False
+private-diary-ananda-ranga-pillai-vol-11,tbl-002,Table 2,42,13,4,data,,Krishnarâyapuram,2,Column 2,"6,000",6000.0,,False,False
+private-diary-ananda-ranga-pillai-vol-11,tbl-002,Table 2,42,13,5,data,,Vittukkatti,2,Column 2,"10,000",10000.0,,False,False
+private-diary-ananda-ranga-pillai-vol-11,tbl-002,Table 2,42,13,6,data,,Bichândârkôil,2,Column 2,"5,000",5000.0,,False,False
+private-diary-ananda-ranga-pillai-vol-11,tbl-002,Table 2,42,13,7,data,,Lâlgudi,2,Column 2,"3,000",3000.0,,False,False
+private-diary-ananda-ranga-pillai-vol-11,tbl-002,Table 2,42,13,8,data,,Kôil country,2,Column 2,"15,000",15000.0,,False,False
+private-diary-ananda-ranga-pillai-vol-11,tbl-002,Table 2,42,13,9,subtotal,,Loss on the jamabandi,2,Column 2,"63,000",63000.0,,False,False
+private-diary-ananda-ranga-pillai-vol-11,tbl-002,Table 2,42,13,10,data,,"Loss on the price of grain, owing to its cheapness and by the difference in rates between pagodas and rupees at the last jamabandi",2,Column 2,"10,000",10000.0,,False,False
+private-diary-ananda-ranga-pillai-vol-11,tbl-002,Table 2,42,13,11,total,,Total,2,Column 2,"73,000",73000.0,,False,False
+private-diary-ananda-ranga-pillai-vol-11,tbl-002,Table 2,42,13,12,data,,Row 12,2,Column 2,pagodas,,,False,False
+private-diary-ananda-ranga-pillai-vol-11,tbl-002,Table 2,42,13,13,data,,Collections in the country for five years,2,Column 2,"4,90,000",490000.0,,False,False
+private-diary-ananda-ranga-pillai-vol-11,tbl-002,Table 2,42,13,14,data,,Dîwâni amount,2,Column 2,"4,00,000",400000.0,,False,False
+private-diary-ananda-ranga-pillai-vol-11,tbl-002,Table 2,42,13,15,data,,Establishment,2,Column 2,"30,000",30000.0,,False,False
+private-diary-ananda-ranga-pillai-vol-11,tbl-002,Table 2,42,13,16,total,,Total,2,Column 2,"4,30,000",430000.0,,False,False
+private-diary-ananda-ranga-pillai-vol-11,tbl-002,Table 2,43,13,17,data,,Gain for five years,2,Column 2,60.000,60.0,,False,False
+private-diary-ananda-ranga-pillai-vol-11,tbl-002,Table 2,43,13,18,data,,Amount stolen by Kallars in the Musiri country when the army marched from Pondichery to Trichinopoly,2,Column 2,"2,00,000",200000.0,,False,False
+private-diary-ananda-ranga-pillai-vol-11,tbl-002,Table 2,43,13,19,data,,In the Vittukkatti country,2,Column 2,"3,00,000",300000.0,,False,False
+private-diary-ananda-ranga-pillai-vol-11,tbl-002,Table 2,43,13,20,total,,Total,2,Column 2,"5,00,000",500000.0,,False,False
+private-diary-ananda-ranga-pillai-vol-11,tbl-002,Table 2,43,13,22,data,Quantity (of grain ?) which M. Guillard ordered the ryots to give as vâram at the rate of 40 per cent. when he went there :—,Lâlgudi country,2,Column 2,30 per cent.,30.0,%,False,False
+private-diary-ananda-ranga-pillai-vol-11,tbl-002,Table 2,43,13,23,data,Quantity (of grain ?) which M. Guillard ordered the ryots to give as vâram at the rate of 40 per cent. when he went there :—,Vittukkatti country,2,Column 2,20 per cent.,20.0,%,False,False
+private-diary-ananda-ranga-pillai-vol-11,tbl-002,Table 2,43,13,24,data,Quantity (of grain ?) which M. Guillard ordered the ryots to give as vâram at the rate of 40 per cent. when he went there :—,Tottiyam country,2,Column 2,15 per cent.,15.0,%,False,False

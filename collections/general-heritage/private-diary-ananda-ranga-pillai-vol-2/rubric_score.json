@@ -1,0 +1,42 @@
+{
+  "version": "rubric-v2",
+  "book_id": "private-diary-ananda-ranga-pillai-vol-2",
+  "run_id": "s56-inkcrop-batch-v1",
+  "total_score": 95.0,
+  "max_score": 100.0,
+  "recommended_gate": "community",
+  "pillars": {
+    "structural_completeness": {
+      "score": 25.0,
+      "max": 25.0,
+      "deductions": []
+    },
+    "apparatus_fidelity": {
+      "score": 25.0,
+      "max": 25.0,
+      "deductions": []
+    },
+    "tabular_accuracy": {
+      "score": 25.0,
+      "max": 25.0,
+      "deductions": []
+    },
+    "orthographic_fidelity": {
+      "score": 20.0,
+      "max": 25.0,
+      "deductions": [
+        "-5.0: 170 `<unclear>` ink span(s) awaiting scan check"
+      ]
+    }
+  },
+  "issue_counts_by_code": {
+    "unclear_ink_span": 170,
+    "orthographic_compositor_variant": 75,
+    "rare_character": 11
+  },
+  "human_proof_coverage": 0.0,
+  "scan_audit_coverage": 0.1218,
+  "next_actions": [
+    "Ready to ship as Community Edition! Human page-proof coverage is 0.0% (pages re-read 12.2%) toward Source-Certified."
+  ]
+}

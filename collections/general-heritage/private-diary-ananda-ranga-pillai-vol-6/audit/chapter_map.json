@@ -1,0 +1,18 @@
+{
+  "sections": [
+    {"kind": "frontmatter", "title": "Frontmatter", "start_page": 1, "end_page": 6, "start_block_id": "p0001-b0001", "end_block_id": "p0005-b0009"},
+    {"kind": "introduction", "title": "Introduction", "start_page": 7, "end_page": 24, "start_block_id": "p0007-b0001", "end_block_id": "p0024-b0004"},
+    {"kind": "chapter", "title": "October 1748", "start_page": 25, "end_page": 63, "start_block_id": "p0025-b0001", "end_block_id": "p0063-b0005"},
+    {"kind": "chapter", "title": "November 1748", "start_page": 64, "end_page": 120, "start_block_id": "p0064-b0004", "end_block_id": "p0120-b0005"},
+    {"kind": "chapter", "title": "June 1749", "start_page": 121, "end_page": 128, "start_block_id": "p0121-b0004", "end_block_id": "p0128-b0004"},
+    {"kind": "chapter", "title": "July 1749", "start_page": 129, "end_page": 177, "start_block_id": "p0129-b0004", "end_block_id": "p0177-b0004"},
+    {"kind": "chapter", "title": "September 1749", "start_page": 178, "end_page": 214, "start_block_id": "p0178-b0004", "end_block_id": "p0214-b0004"},
+    {"kind": "chapter", "title": "October 1749", "start_page": 215, "end_page": 252, "start_block_id": "p0215-b0004", "end_block_id": "p0252-b0010"},
+    {"kind": "chapter", "title": "November 1749", "start_page": 253, "end_page": 305, "start_block_id": "p0253-b0004", "end_block_id": "p0305-b0007"},
+    {"kind": "chapter", "title": "December 1749", "start_page": 306, "end_page": 368, "start_block_id": "p0306-b0004", "end_block_id": "p0368-b0007"},
+    {"kind": "chapter", "title": "January 1750", "start_page": 369, "end_page": 384, "start_block_id": "p0369-b0004", "end_block_id": "p0384-b0005"},
+    {"kind": "chapter", "title": "February 1750", "start_page": 385, "end_page": 395, "start_block_id": "p0385-b0004", "end_block_id": "p0395-b0006"},
+    {"kind": "chapter", "title": "March 1750", "start_page": 396, "end_page": 467, "start_block_id": "p0396-b0004", "end_block_id": "p0467-b0005"},
+    {"kind": "index", "title": "Nominal Index", "start_page": 469, "end_page": 490, "start_block_id": "p0469-b0002", "end_block_id": "p0490-b0014"}
+  ]
+}

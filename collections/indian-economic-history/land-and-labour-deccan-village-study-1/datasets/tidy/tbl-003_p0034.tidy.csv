@@ -1,0 +1,13 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+land-and-labour-deccan-village-study-1,tbl-003,Table 3,34,12,1,data,,Coarse sand and Gravel,2,Column 2,(Over .16 mm in diameter).,,,False,False
+land-and-labour-deccan-village-study-1,tbl-003,Table 3,34,12,1,data,,Coarse sand and Gravel,3,Column 3,17.48%,17.48,%,False,False
+land-and-labour-deccan-village-study-1,tbl-003,Table 3,34,12,2,data,,Fine Sand,2,Column 2,(.07 mm to .16 mm „ ),,,False,False
+land-and-labour-deccan-village-study-1,tbl-003,Table 3,34,12,2,data,,Fine Sand,3,Column 3,60.78%,60.78,%,False,False
+land-and-labour-deccan-village-study-1,tbl-003,Table 3,34,12,3,data,,Coarse Silt,2,Column 2,(.03 mm to .07 mm „ ),,,False,False
+land-and-labour-deccan-village-study-1,tbl-003,Table 3,34,12,3,data,,Coarse Silt,3,Column 3,11.35%,11.35,%,False,False
+land-and-labour-deccan-village-study-1,tbl-003,Table 3,34,12,4,data,,Medium Silt,2,Column 2,(.01 mm to .03 mm „ ),,,False,False
+land-and-labour-deccan-village-study-1,tbl-003,Table 3,34,12,4,data,,Medium Silt,3,Column 3,4.21%,4.21,%,False,False
+land-and-labour-deccan-village-study-1,tbl-003,Table 3,34,12,5,data,,Fine Silt,2,Column 2,(.008 mm to .01 mm „ ),,,False,False
+land-and-labour-deccan-village-study-1,tbl-003,Table 3,34,12,5,data,,Fine Silt,3,Column 3,3.07%,3.07,%,False,False
+land-and-labour-deccan-village-study-1,tbl-003,Table 3,34,12,6,data,,Finest Silt and Clay,2,Column 2,less than .008 mm „ ),,,False,False
+land-and-labour-deccan-village-study-1,tbl-003,Table 3,34,12,6,data,,Finest Silt and Clay,3,Column 3,3.11%,3.11,%,False,False

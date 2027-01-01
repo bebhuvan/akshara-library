@@ -1,0 +1,9 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+land-and-labour-deccan-village-study-1,tbl-090,Table 90,165,133,1,data,,"Government land assessment, —average per acre assessed",2,Column 2,Rs.,,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-090,Table 90,165,133,1,data,,"Government land assessment, —average per acre assessed",3,Column 3,1.63,1.63,,False,True
+land-and-labour-deccan-village-study-1,tbl-090,Table 90,165,133,2,data,,"Local cesses, average per acre",2,Column 2,Rs.,,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-090,Table 90,165,133,2,data,,"Local cesses, average per acre",3,Column 3,0.10,0.1,,False,True
+land-and-labour-deccan-village-study-1,tbl-090,Table 90,165,133,3,data,,"Balutas, average per acre assessed",2,Column 2,Rs.,,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-090,Table 90,165,133,3,data,,"Balutas, average per acre assessed",3,Column 3,0.52,0.52,,False,True
+land-and-labour-deccan-village-study-1,tbl-090,Table 90,165,133,4,total,,Total,2,Column 2,Rs.,,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-090,Table 90,165,133,4,total,,Total,3,Column 3,2.25,2.25,,False,True

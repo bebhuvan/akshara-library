@@ -1,0 +1,16 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+land-and-labour-deccan-village-study-1,tbl-030,Table 30,66,42,1,subtotal,,Total assessed revenue,2,1770-71,Rs. 801,801.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-030,Table 30,66,42,1,subtotal,,Total assessed revenue,3,1791-92,Rs. 792-8,,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-030,Table 30,66,42,1,subtotal,,Total assessed revenue,4,1797-98,"Rs. 1,087-2",,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-030,Table 30,66,42,1,subtotal,,Total assessed revenue,5,1811-12,"Rs. 1,158",1158.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-030,Table 30,66,42,1,subtotal,,Total assessed revenue,6,1829-30,Rs. 889,889.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-030,Table 30,66,42,2,data,,Expenses,2,1770-71,„ 74,,,False,False
+land-and-labour-deccan-village-study-1,tbl-030,Table 30,66,42,2,data,,Expenses,3,1791-92,„ 202,,,False,False
+land-and-labour-deccan-village-study-1,tbl-030,Table 30,66,42,2,data,,Expenses,4,1797-98,„ 697-2,,,False,False
+land-and-labour-deccan-village-study-1,tbl-030,Table 30,66,42,2,data,,Expenses,5,1811-12,„ 310,,,False,False
+land-and-labour-deccan-village-study-1,tbl-030,Table 30,66,42,2,data,,Expenses,6,1829-30,„ 186,,,False,False
+land-and-labour-deccan-village-study-1,tbl-030,Table 30,66,42,3,data,,Nett revenue,2,1770-71,„ 727,,,False,False
+land-and-labour-deccan-village-study-1,tbl-030,Table 30,66,42,3,data,,Nett revenue,3,1791-92,„ 590-8,,,False,False
+land-and-labour-deccan-village-study-1,tbl-030,Table 30,66,42,3,data,,Nett revenue,4,1797-98,„ 390,,,False,False
+land-and-labour-deccan-village-study-1,tbl-030,Table 30,66,42,3,data,,Nett revenue,5,1811-12,„ 848,,,False,False
+land-and-labour-deccan-village-study-1,tbl-030,Table 30,66,42,3,data,,Nett revenue,6,1829-30,„ 703,,,False,False

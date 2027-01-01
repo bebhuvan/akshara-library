@@ -1,0 +1,7 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+private-diary-ananda-ranga-pillai-vol-1,tbl-002,Table 2,59,9,1,data,,The goldsmiths receive,2,Rs.,13 5⁄32,13.15625,Rs,False,False
+private-diary-ananda-ranga-pillai-vol-1,tbl-002,Table 2,59,9,2,data,,The stamper receives,2,Rs.,27⁄32,0.84375,Rs,False,False
+private-diary-ananda-ranga-pillai-vol-1,tbl-002,Table 2,59,9,3,data,,The mint-master receives,2,Rs.,1¼,1.25,Rs,False,False
+private-diary-ananda-ranga-pillai-vol-1,tbl-002,Table 2,59,9,4,data,,"The chief dubâsh, Kanakarâya Mudali, receives",2,Rs.,½,0.5,Rs,False,False
+private-diary-ananda-ranga-pillai-vol-1,tbl-002,Table 2,59,9,5,data,,The chief of the peons receives,2,Rs.,⅛,0.125,Rs,False,False
+private-diary-ananda-ranga-pillai-vol-1,tbl-002,Table 2,59,9,6,data,,For charity,2,Rs.,⅛,0.125,Rs,False,False

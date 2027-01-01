@@ -1,0 +1,6 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+private-diary-ananda-ranga-pillai-vol-6,tbl-004,Table 4,252,228,1,data,,Scarlet broad-cloth,2,Column 2,4 pieces.,,,False,False
+private-diary-ananda-ranga-pillai-vol-6,tbl-004,Table 4,252,228,2,data,,Green broad-cloth,2,Column 2,2 pieces.,,,False,False
+private-diary-ananda-ranga-pillai-vol-6,tbl-004,Table 4,252,228,3,data,,Rosewater,2,Column 2,2 chests.,,chests,False,False
+private-diary-ananda-ranga-pillai-vol-6,tbl-004,Table 4,252,228,4,data,,Small knives,2,Column 2,2,2.0,,False,False
+private-diary-ananda-ranga-pillai-vol-6,tbl-004,Table 4,252,228,5,data,,Scissors,2,Column 2,2 pairs.,,,False,False

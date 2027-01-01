@@ -1,0 +1,4 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+land-and-labour-deccan-village-study-1,tbl-031,Table 31,67,43,1,subtotal,,Total assessed revenue,2,1849-50,"Rs. 1,115",1115.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-031,Table 31,67,43,1,subtotal,,Total assessed revenue,3,1886-87,"Rs. 1,128",1128.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-031,Table 31,67,43,1,subtotal,,Total assessed revenue,4,1914-15,"Rs, 1,660",1660.0,Rs,False,False

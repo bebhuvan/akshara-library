@@ -1,0 +1,5 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+private-diary-ananda-ranga-pillai-vol-4,tbl-008,Table 8,430,408,1,data,,"From the out-villages including Olukarai, Murungampâkkam and Ariyânkuppam",2,Column 2,100 garse,,,False,False
+private-diary-ananda-ranga-pillai-vol-4,tbl-008,Table 8,430,408,2,data,,Alisapâkkam,2,Column 2,20 or 25 garse,,,False,False
+private-diary-ananda-ranga-pillai-vol-4,tbl-008,Table 8,430,408,3,data,,From the northward,2,Column 2,30 or 34 garse,,,False,False
+private-diary-ananda-ranga-pillai-vol-4,tbl-008,Table 8,430,408,4,data,,Already in stock,2,Column 2,27 or 30 garse,,,False,False

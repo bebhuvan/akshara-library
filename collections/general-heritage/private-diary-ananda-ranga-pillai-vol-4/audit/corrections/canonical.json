@@ -1,0 +1,393 @@
+{
+  "version": "correction-v2",
+  "book_id": "private-diary-ananda-ranga-pillai-vol-4",
+  "corrections": [
+    {
+      "correction_id": "wave2-2026-12-31-p0010-b0004",
+      "page_number": 10,
+      "block_id_hint": "p0010-b0004",
+      "anchor_text": "My references to the records at Pondichery",
+      "op": "set_type",
+      "replacement_type": "body",
+      "reviewer": "scan-audit:antigravity-wave2",
+      "note": "Frontmatter p. 10 (printed iv) scan confirms N.B. paragraph is body prose in the Prefatory Note, not a footnote.",
+      "created_at": "2026-12-31T06:45:00+00:00"
+    },
+    {
+      "correction_id": "wave2-2026-12-31-p0196-b0005",
+      "page_number": 196,
+      "block_id_hint": "p0196-b0005",
+      "anchor_text": "letter from vakíl Subbayyan",
+      "op": "set_text",
+      "replacement_tagged_text": "<i>Friday, October 20.</i><sup>2</sup>—At eight o’clock last night I received a letter from vakîl Subbayyan who is with Nawâb Anwar-ud-dîn’s camp at Trichinopoly. When I went to the Governor this morning I told him the contents, which are as follows : ‘The gumasta of Gôvardhana Dâs has sent a dalayet and parwâna from Nâwâb Anwar-ud-dîn to the Governor about the seizure of a Guzarâti’s property at Kârikâl. When Anwar-ud-dîn learnt that owing to the English requests Nâsîr Jang had resolved to come into these parts, he wrote to Mahfuz Khân to hinder this, saying that what between French arrogance, English cowardice, and the famine, the country was ruined and could not bear the expense of his army.",
+      "reviewer": "scan-audit:antigravity-wave2",
+      "note": "300-DPI crop v4_sheet_b_300.png confirms circumflex 'vakîl', not acute 'vakíl'.",
+      "created_at": "2026-12-31T06:45:00+00:00"
+    },
+    {
+      "correction_id": "wave2-2026-12-31-p0227-b0005",
+      "page_number": 227,
+      "block_id_hint": "p0227-b0005",
+      "anchor_text": "agreement with Hārisankar Tarwâdi",
+      "op": "set_text",
+      "replacement_tagged_text": "The letters were sealed and sent to Mysore by some Brâhmans. Two were sent to Sêndamangalam with my letters and the Governor’s, to Kuppayyan’s brother, Mainville and Changeac. I signed an agreement with Harisankar Tarwâdi to pay out of the Company’s cash the cost of remittance, the principal and the interest for the bill on Kâsi Dâs Bukkanji’s gumasta on receiving Venkatanâranappa Ayyan’s receipt. I have kept a copy of the agreement",
+      "reviewer": "scan-audit:antigravity-wave2",
+      "note": "300-DPI crop v4_sheet_b_300.png confirms plain 'a' in 'Harisankar' (no macron).",
+      "created_at": "2026-12-31T06:45:00+00:00"
+    },
+    {
+      "correction_id": "wave2-2026-12-31-p0232-b0006",
+      "page_number": 232,
+      "block_id_hint": "p0232-b0006",
+      "anchor_text": "Louët at this time was chief of Mahé",
+      "op": "split_block",
+      "split_blocks": [
+        {
+          "type": "footnote",
+          "note_label": "2",
+          "tagged_text": "<sup>2</sup> Louët at this time was chief of Mahé where he had put in the whole or almost the whole, of his service. He is said to have been of good family, but ‘extrêmement partisan des coutumes Malabares, dont il n’avait pas honte de faire usage.’ Cultru, pp. 46 and 48."
+        },
+        {
+          "type": "footnote",
+          "note_label": "3",
+          "tagged_text": "<sup>3</sup> A letter of this date from the Pondichery Council to Mahé is preserved at Pondichery (<i>P.R.—No. 61</i>). ’Abd-ul-rahmân was apparently claiming money due about 1740 for the services at Mahé of his company of Sepoys."
+        }
+      ],
+      "reviewer": "scan-audit:antigravity-wave2",
+      "note": "300-DPI crop v4_p0232_fn_300.png recovers silently dropped footnote 3.",
+      "created_at": "2026-12-31T06:45:00+00:00"
+    },
+    {
+      "correction_id": "wave2-2026-12-31-p0269-b0008",
+      "page_number": 269,
+      "block_id_hint": "p0269-b0008",
+      "anchor_text": "Chinnappanshenshômpandigai",
+      "op": "split_block",
+      "split_blocks": [
+        {
+          "type": "footnote",
+          "note_label": "3",
+          "tagged_text": "<sup>3</sup> Ranga Pillai says ‘ Chinnappanshenshômpandigai.’ December 3 is the feast of St. Francis Xavier, who is called in Tamil ‘ Savariyappar.’ Either Ranga Pillai or the transcriber has made a mistake over the name."
+        },
+        {
+          "type": "footnote",
+          "note_label": "4",
+          "tagged_text": "<sup>4</sup> <i>i.e.</i>, an account of the grain, etc., passed through the Choultry as Land Custom House."
+        }
+      ],
+      "reviewer": "scan-audit:antigravity-wave2",
+      "note": "300-DPI crop v4_p0269_fn_300.png recovers silently dropped footnote 4.",
+      "created_at": "2026-12-31T06:45:00+00:00"
+    },
+    {
+      "correction_id": "wave2-2026-12-31-p0373-b0005",
+      "page_number": 373,
+      "block_id_hint": "p0373-b0005",
+      "anchor_text": "Orme nor Duff appear to be right",
+      "op": "set_type",
+      "replacement_type": "footnote",
+      "replacement_continues_from_prev": true,
+      "reviewer": "scan-audit:antigravity-wave2",
+      "note": "300-DPI check confirms p. 373 (printed 351) footnote continues p. 372 footnote 1; marks continues_from_prev=true.",
+      "created_at": "2026-12-31T06:45:00+00:00"
+    },
+    {
+      "correction_id": "wave2-2026-12-31-p0400-b0006",
+      "page_number": 400,
+      "block_id_hint": "p0400-b0006",
+      "anchor_text": "",
+      "op": "set_text",
+      "replacement_note_label": "1",
+      "replacement_tagged_text": "<sup>1</sup> This report is much more correct than most. Mutyâlu hired 300, not 200, horse; and advanced 3,000 rupees, not pagodas. He borrowed the latter from a shroff, not from the Pathâns. <i>Country correspondence</i>, 1748, pp. 9–10.",
+      "reviewer": "scan-audit:antigravity-wave2",
+      "note": "300-DPI crop v4_p0400_bot_300.png recovers empty ink_crop-clipped footnote 1.",
+      "created_at": "2026-12-31T06:45:00+00:00"
+    },
+    {
+      "correction_id": "wave2-2026-12-31-p0503-b0004",
+      "page_number": 503,
+      "block_id_hint": "p0503-b0004",
+      "anchor_text": "Abd-nl-hai Khân, 78.",
+      "op": "set_text",
+      "replacement_tagged_text": "’Abd-ul-hai Khân, 78.",
+      "reviewer": "scan-audit:antigravity-wave2",
+      "note": "300-DPI crop v4_sheet_c_300.png confirms '’Abd-ul-hai' (u, not n) without extra space after apostrophe.",
+      "created_at": "2026-12-31T06:45:00+00:00"
+    },
+    {
+      "correction_id": "wave2-2026-12-31-p0536-b0001",
+      "page_number": 536,
+      "block_id_hint": "p0536-b0001",
+      "anchor_text": "Blind-stamped monogram device in a square frame, set among horizontal blind-tooled rules on a dark cloth book cover",
+      "op": "drop_residue",
+      "reviewer": "scan-audit:antigravity-wave2",
+      "note": "AES 2006 reprint cloth back-cover binding emblem (modern publisher binding, outside book text).",
+      "created_at": "2026-12-31T08:40:00+00:00"
+    },
+    {
+      "correction_id": "pubprep-2027-01-01-p0170-b0005",
+      "page_number": 170,
+      "block_id_hint": "p0170-b0005",
+      "anchor_text": "Encore ne seroient ce que des gueux.",
+      "op": "set_text",
+      "replacement_tagged_text": "<sup>1</sup> ‘Encore ne seroient ce que des gueux.’ <i>Registre du Cons. Souv.</i> (September 3, 1705), i. 25.",
+      "reviewer": "scan-audit:antigravity-publish-prep",
+      "note": "280-DPI crop highsig_02.png confirms legible opening parenthesis '(September 3, 1705)'.",
+      "created_at": "2027-01-01T08:40:00+05:30"
+    },
+    {
+      "correction_id": "pubprep-2027-01-01-p0262-b0007",
+      "page_number": 262,
+      "block_id_hint": "p0262-b0007",
+      "anchor_text": "19th Kârttigai, Prabhava.",
+      "op": "set_text",
+      "replacement_note_label": "1",
+      "replacement_tagged_text": "<sup><unclear>1</unclear></sup> 19th Kârttigai, Prabhava.",
+      "reviewer": "scan-audit:antigravity-publish-prep",
+      "note": "500-DPI crop micro_500dpi.png confirms inked bottom serif of superscript '1' linking to 'Friday, December 1.1' in body.",
+      "created_at": "2027-01-01T08:40:00+05:30"
+    },
+    {
+      "correction_id": "pubprep-2027-01-01-p0262-b0008",
+      "page_number": 262,
+      "block_id_hint": "p0262-b0008",
+      "anchor_text": "anga Pillai says ‘the outside godown,’; I suppose the verandah is meant.",
+      "op": "set_text",
+      "replacement_tagged_text": "<sup>2</sup> <unclear>R</unclear>anga Pillai says ‘the outside godown,’; I suppose the verandah is meant.",
+      "reviewer": "scan-audit:antigravity-publish-prep",
+      "note": "500-DPI crop micro_500dpi.png confirms inked upper-left loop of 'R' in 'Ranga Pillai'.",
+      "created_at": "2027-01-01T08:40:00+05:30"
+    },
+    {
+      "correction_id": "pubprep-2027-01-01-p0356-b0004",
+      "page_number": 356,
+      "block_id_hint": "p0356-b0004",
+      "anchor_text": "Rangappa’s younger brother, Tiruvêngadam",
+      "op": "set_text",
+      "replacement_tagged_text": "matter with him; but Rangappan need not mourn over that matter now.’ He added, ‘Rangappa’s younger brother, Tiruvêngadam, is good for nothing. He is always running after women, has got diseased, and does no business at all.’ I heard the same story from Peddu Nâyakkan who told me all that passed yesterday between the Governor and Appu Mudali.",
+      "reviewer": "scan-audit:antigravity-publish-prep",
+      "note": "280-DPI crop highsig_02.png confirms crisp comma after 'Tiruvêngadam,'.",
+      "created_at": "2027-01-01T08:40:00+05:30"
+    },
+    {
+      "correction_id": "aes-2006-wrapper-p0001-b0001",
+      "page_number": 1,
+      "block_id_hint": "p0001-b0001",
+      "anchor_text": "Small blind-stamped ornamental emblem in a square frame at the head of the cloth binding",
+      "op": "drop_residue",
+      "reviewer": "scan-audit:antigravity-publish-prep",
+      "note": "Exclude modern 2006 Asian Educational Services commercial reprint wrapper leaf (pp. 1–8); authentic Madras Government Press edition begins on PDF p. 9.",
+      "created_at": "2027-01-01T08:40:00+05:30"
+    },
+    {
+      "correction_id": "aes-2006-wrapper-p0001-b0002",
+      "page_number": 1,
+      "block_id_hint": "p0001-b0002",
+      "anchor_text": "THE PRIVATE DIARY OF ANANDA RANGA PILLAI",
+      "op": "drop_residue",
+      "reviewer": "scan-audit:antigravity-publish-prep",
+      "note": "Exclude modern 2006 Asian Educational Services commercial reprint wrapper leaf (pp. 1–8); authentic Madras Government Press edition begins on PDF p. 9.",
+      "created_at": "2027-01-01T08:40:00+05:30"
+    },
+    {
+      "correction_id": "aes-2006-wrapper-p0001-b0003",
+      "page_number": 1,
+      "block_id_hint": "p0001-b0003",
+      "anchor_text": "DUBASH TO JOSEPH F. DUPLEIX",
+      "op": "drop_residue",
+      "reviewer": "scan-audit:antigravity-publish-prep",
+      "note": "Exclude modern 2006 Asian Educational Services commercial reprint wrapper leaf (pp. 1–8); authentic Madras Government Press edition begins on PDF p. 9.",
+      "created_at": "2027-01-01T08:40:00+05:30"
+    },
+    {
+      "correction_id": "aes-2006-wrapper-p0001-b0004",
+      "page_number": 1,
+      "block_id_hint": "p0001-b0004",
+      "anchor_text": "A RECORD OF MATTERS POLITICAL, HISTORICAL, SOCIAL AND PERSONAL FROM 1736 to 1761",
+      "op": "drop_residue",
+      "reviewer": "scan-audit:antigravity-publish-prep",
+      "note": "Exclude modern 2006 Asian Educational Services commercial reprint wrapper leaf (pp. 1–8); authentic Madras Government Press edition begins on PDF p. 9.",
+      "created_at": "2027-01-01T08:40:00+05:30"
+    },
+    {
+      "correction_id": "aes-2006-wrapper-p0005-b0001",
+      "page_number": 5,
+      "block_id_hint": "p0005-b0001",
+      "anchor_text": "THE PRIVATE DIARY OF ANANDA RANGA PILLAI",
+      "op": "drop_residue",
+      "reviewer": "scan-audit:antigravity-publish-prep",
+      "note": "Exclude modern 2006 Asian Educational Services commercial reprint wrapper leaf (pp. 1–8); authentic Madras Government Press edition begins on PDF p. 9.",
+      "created_at": "2027-01-01T08:40:00+05:30"
+    },
+    {
+      "correction_id": "aes-2006-wrapper-p0007-b0001",
+      "page_number": 7,
+      "block_id_hint": "p0007-b0001",
+      "anchor_text": "THE PRIVATE DIARY OF ANANDA RANGA PILLAI",
+      "op": "drop_residue",
+      "reviewer": "scan-audit:antigravity-publish-prep",
+      "note": "Exclude modern 2006 Asian Educational Services commercial reprint wrapper leaf (pp. 1–8); authentic Madras Government Press edition begins on PDF p. 9.",
+      "created_at": "2027-01-01T08:40:00+05:30"
+    },
+    {
+      "correction_id": "aes-2006-wrapper-p0007-b0002",
+      "page_number": 7,
+      "block_id_hint": "p0007-b0002",
+      "anchor_text": "DUBASH TO JOSEPH FRANÇOIS DUPLEIX GOVERNOR OF PONDICHERRY",
+      "op": "drop_residue",
+      "reviewer": "scan-audit:antigravity-publish-prep",
+      "note": "Exclude modern 2006 Asian Educational Services commercial reprint wrapper leaf (pp. 1–8); authentic Madras Government Press edition begins on PDF p. 9.",
+      "created_at": "2027-01-01T08:40:00+05:30"
+    },
+    {
+      "correction_id": "aes-2006-wrapper-p0007-b0003",
+      "page_number": 7,
+      "block_id_hint": "p0007-b0003",
+      "anchor_text": "A RECORD OF MATTERS: POLITICAL, HISTORICAL, SOCIAL, AND PERSONAL FROM 1736 to 1761",
+      "op": "drop_residue",
+      "reviewer": "scan-audit:antigravity-publish-prep",
+      "note": "Exclude modern 2006 Asian Educational Services commercial reprint wrapper leaf (pp. 1–8); authentic Madras Government Press edition begins on PDF p. 9.",
+      "created_at": "2027-01-01T08:40:00+05:30"
+    },
+    {
+      "correction_id": "aes-2006-wrapper-p0007-b0004",
+      "page_number": 7,
+      "block_id_hint": "p0007-b0004",
+      "anchor_text": "TRANSLATED FROM THE TAMIL BY ORDER OF THE GOVERNMENT OF MADRAS",
+      "op": "drop_residue",
+      "reviewer": "scan-audit:antigravity-publish-prep",
+      "note": "Exclude modern 2006 Asian Educational Services commercial reprint wrapper leaf (pp. 1–8); authentic Madras Government Press edition begins on PDF p. 9.",
+      "created_at": "2027-01-01T08:40:00+05:30"
+    },
+    {
+      "correction_id": "aes-2006-wrapper-p0007-b0005",
+      "page_number": 7,
+      "block_id_hint": "p0007-b0005",
+      "anchor_text": "EDITED BY HENRY DODWELL",
+      "op": "drop_residue",
+      "reviewer": "scan-audit:antigravity-publish-prep",
+      "note": "Exclude modern 2006 Asian Educational Services commercial reprint wrapper leaf (pp. 1–8); authentic Madras Government Press edition begins on PDF p. 9.",
+      "created_at": "2027-01-01T08:40:00+05:30"
+    },
+    {
+      "correction_id": "aes-2006-wrapper-p0007-b0006",
+      "page_number": 7,
+      "block_id_hint": "p0007-b0006",
+      "anchor_text": "IN 12 VOLUMES VOL. IV (MARCH 1747 - MARCH 1748)",
+      "op": "drop_residue",
+      "reviewer": "scan-audit:antigravity-publish-prep",
+      "note": "Exclude modern 2006 Asian Educational Services commercial reprint wrapper leaf (pp. 1–8); authentic Madras Government Press edition begins on PDF p. 9.",
+      "created_at": "2027-01-01T08:40:00+05:30"
+    },
+    {
+      "correction_id": "aes-2006-wrapper-p0007-b0007",
+      "page_number": 7,
+      "block_id_hint": "p0007-b0007",
+      "anchor_text": "Publisher's monogram device with interlocking letters 'aes' in a rounded square frame",
+      "op": "drop_residue",
+      "reviewer": "scan-audit:antigravity-publish-prep",
+      "note": "Exclude modern 2006 Asian Educational Services commercial reprint wrapper leaf (pp. 1–8); authentic Madras Government Press edition begins on PDF p. 9.",
+      "created_at": "2027-01-01T08:40:00+05:30"
+    },
+    {
+      "correction_id": "aes-2006-wrapper-p0007-b0008",
+      "page_number": 7,
+      "block_id_hint": "p0007-b0008",
+      "anchor_text": "ASIAN EDUCATIONAL SERVICES\nNEW DELHI • CHENNAI • KOLKATA • 2006",
+      "op": "drop_residue",
+      "reviewer": "scan-audit:antigravity-publish-prep",
+      "note": "Exclude modern 2006 Asian Educational Services commercial reprint wrapper leaf (pp. 1–8); authentic Madras Government Press edition begins on PDF p. 9.",
+      "created_at": "2027-01-01T08:40:00+05:30"
+    },
+    {
+      "correction_id": "aes-2006-wrapper-p0008-b0001",
+      "page_number": 8,
+      "block_id_hint": "p0008-b0001",
+      "anchor_text": "ASIAN EDUCATIONAL SERVICES",
+      "op": "drop_residue",
+      "reviewer": "scan-audit:antigravity-publish-prep",
+      "note": "Exclude modern 2006 Asian Educational Services commercial reprint wrapper leaf (pp. 1–8); authentic Madras Government Press edition begins on PDF p. 9.",
+      "created_at": "2027-01-01T08:40:00+05:30"
+    },
+    {
+      "correction_id": "aes-2006-wrapper-p0008-b0002",
+      "page_number": 8,
+      "block_id_hint": "p0008-b0002",
+      "anchor_text": "* 31, HAUZ KHAS VILLAGE, NEW DELHI - 110 016\nTel. : +91-11- 26560187, 26568594 Fax : 011-26855499, 26494946\nemail : asian_jj@vsnl.com",
+      "op": "drop_residue",
+      "reviewer": "scan-audit:antigravity-publish-prep",
+      "note": "Exclude modern 2006 Asian Educational Services commercial reprint wrapper leaf (pp. 1–8); authentic Madras Government Press edition begins on PDF p. 9.",
+      "created_at": "2027-01-01T08:40:00+05:30"
+    },
+    {
+      "correction_id": "aes-2006-wrapper-p0008-b0003",
+      "page_number": 8,
+      "block_id_hint": "p0008-b0003",
+      "anchor_text": "* 19, (NEW NO. 40), FIRST STREET, BALAJI NAGAR,\nROYAPETTAH, CHENNAI - 600 014\nTel. : +91- 44 - 28133040 / 09382293487 Fax : 044 - 28131391\nemail : asianeds@md3.vsnl.net.in",
+      "op": "drop_residue",
+      "reviewer": "scan-audit:antigravity-publish-prep",
+      "note": "Exclude modern 2006 Asian Educational Services commercial reprint wrapper leaf (pp. 1–8); authentic Madras Government Press edition begins on PDF p. 9.",
+      "created_at": "2027-01-01T08:40:00+05:30"
+    },
+    {
+      "correction_id": "aes-2006-wrapper-p0008-b0004",
+      "page_number": 8,
+      "block_id_hint": "p0008-b0004",
+      "anchor_text": "Exclusive distributors for East India :",
+      "op": "drop_residue",
+      "reviewer": "scan-audit:antigravity-publish-prep",
+      "note": "Exclude modern 2006 Asian Educational Services commercial reprint wrapper leaf (pp. 1–8); authentic Madras Government Press edition begins on PDF p. 9.",
+      "created_at": "2027-01-01T08:40:00+05:30"
+    },
+    {
+      "correction_id": "aes-2006-wrapper-p0008-b0005",
+      "page_number": 8,
+      "block_id_hint": "p0008-b0005",
+      "anchor_text": "* ASIAN EDUCATIONAL BOOKS DISTRIBUTORS\n19/30/1, 1-B, K. B. SARANI (MALL ROAD),\n1ST FLOOR, DUM DUM, KOLKATA - 700 080\nTel : +91-9831184121 / 9831642440",
+      "op": "drop_residue",
+      "reviewer": "scan-audit:antigravity-publish-prep",
+      "note": "Exclude modern 2006 Asian Educational Services commercial reprint wrapper leaf (pp. 1–8); authentic Madras Government Press edition begins on PDF p. 9.",
+      "created_at": "2027-01-01T08:40:00+05:30"
+    },
+    {
+      "correction_id": "aes-2006-wrapper-p0008-b0006",
+      "page_number": 8,
+      "block_id_hint": "p0008-b0006",
+      "anchor_text": "www.asianeds.com",
+      "op": "drop_residue",
+      "reviewer": "scan-audit:antigravity-publish-prep",
+      "note": "Exclude modern 2006 Asian Educational Services commercial reprint wrapper leaf (pp. 1–8); authentic Madras Government Press edition begins on PDF p. 9.",
+      "created_at": "2027-01-01T08:40:00+05:30"
+    },
+    {
+      "correction_id": "aes-2006-wrapper-p0008-b0007",
+      "page_number": 8,
+      "block_id_hint": "p0008-b0007",
+      "anchor_text": "Printed and Hand-bound in India",
+      "op": "drop_residue",
+      "reviewer": "scan-audit:antigravity-publish-prep",
+      "note": "Exclude modern 2006 Asian Educational Services commercial reprint wrapper leaf (pp. 1–8); authentic Madras Government Press edition begins on PDF p. 9.",
+      "created_at": "2027-01-01T08:40:00+05:30"
+    },
+    {
+      "correction_id": "aes-2006-wrapper-p0008-b0009",
+      "page_number": 8,
+      "block_id_hint": "p0008-b0009",
+      "anchor_text": "Pri... t)\nFirst P... adras, 1922\nAES First Reprint : New Delhi, 1985\nAES Second Reprint : New Delhi, 2006\nISBN : 81-206-0181-5",
+      "op": "drop_residue",
+      "reviewer": "scan-audit:antigravity-publish-prep",
+      "note": "Exclude modern 2006 Asian Educational Services commercial reprint wrapper leaf (pp. 1–8); authentic Madras Government Press edition begins on PDF p. 9.",
+      "created_at": "2027-01-01T08:40:00+05:30"
+    },
+    {
+      "correction_id": "aes-2006-wrapper-p0008-b0010",
+      "page_number": 8,
+      "block_id_hint": "p0008-b0010",
+      "anchor_text": "Published by Gautam Jetley\nfor ASIAN EDUCATIONAL SERVICES\n31, Hauz Khas Village, New Delhi - 110 016.\nProcessed by AES Publications Pvt. Ltd., New Delhi-110016\nPrinted at Chaudhary Offset Process, Delhi - 110 051",
+      "op": "drop_residue",
+      "reviewer": "scan-audit:antigravity-publish-prep",
+      "note": "Exclude modern 2006 Asian Educational Services commercial reprint wrapper leaf (pp. 1–8); authentic Madras Government Press edition begins on PDF p. 9.",
+      "created_at": "2027-01-01T08:40:00+05:30"
+    }
+  ]
+}

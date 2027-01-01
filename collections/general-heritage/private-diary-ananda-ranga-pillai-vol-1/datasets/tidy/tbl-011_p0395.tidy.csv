@@ -1,0 +1,11 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+private-diary-ananda-ranga-pillai-vol-1,tbl-011,Table 11,395,345,1,data,,Outstanding assets,2,Pagodas.,"25,685",25685.0,,False,False
+private-diary-ananda-ranga-pillai-vol-1,tbl-011,Table 11,395,345,2,data,,"Gold jewellery, including value of stones",2,Pagodas.,"6,850⅝",6850.625,,False,False
+private-diary-ananda-ranga-pillai-vol-1,tbl-011,Table 11,395,345,3,data,,Silver jewellery,2,Pagodas.,"1,005¾",1005.75,,False,False
+private-diary-ananda-ranga-pillai-vol-1,tbl-011,Table 11,395,345,4,data,,Laced cloths,2,Pagodas.,468½,468.5,,False,False
+private-diary-ananda-ranga-pillai-vol-1,tbl-011,Table 11,395,345,5,data,,"Cash in hand, Pondichery pagodas, eight touches",2,Pagodas.,"7,652",7652.0,,False,False
+private-diary-ananda-ranga-pillai-vol-1,tbl-011,Table 11,395,345,6,data,,Rupees 800,2,Pagodas.,[ ],,,False,False
+private-diary-ananda-ranga-pillai-vol-1,tbl-011,Table 11,395,345,7,total,,Total,2,Pagodas.,[ ],,,False,False
+private-diary-ananda-ranga-pillai-vol-1,tbl-011,Table 11,395,345,9,data,Deduct—,Debts to be paid,2,Pagodas.,[ ],,,False,False
+private-diary-ananda-ranga-pillai-vol-1,tbl-011,Table 11,395,345,10,total,,Net assets,2,Pagodas.,[ ],,,False,False
+private-diary-ananda-ranga-pillai-vol-1,tbl-011,Table 11,395,345,11,data,Deduct—,"Outstanding arrears, the recovery of which is doubtful",2,Pagodas.,"3,410",3410.0,,False,False

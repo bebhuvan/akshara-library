@@ -1,0 +1,37 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+private-diary-ananda-ranga-pillai-vol-6,tbl-002,Table 2,228,204,1,data,,9 rubies in the turra,2,Column 2,50,50.0,,False,True
+private-diary-ananda-ranga-pillai-vol-6,tbl-002,Table 2,228,204,1,data,,9 rubies in the turra,3,Column 3,pagodas.,,,False,True
+private-diary-ananda-ranga-pillai-vol-6,tbl-002,Table 2,228,204,2,data,,Small rubies,2,Column 2,20,20.0,,False,True
+private-diary-ananda-ranga-pillai-vol-6,tbl-002,Table 2,228,204,2,data,,Small rubies,3,Column 3,„,,,False,True
+private-diary-ananda-ranga-pillai-vol-6,tbl-002,Table 2,229,204,3,data,,28 diamonds weighing 10 manjâdis,2,Column 2,100,100.0,,False,True
+private-diary-ananda-ranga-pillai-vol-6,tbl-002,Table 2,229,204,3,data,,28 diamonds weighing 10 manjâdis,3,Column 3,pagodas.,,,False,True
+private-diary-ananda-ranga-pillai-vol-6,tbl-002,Table 2,229,204,4,data,,5 pearls,2,Column 2,15,15.0,,False,True
+private-diary-ananda-ranga-pillai-vol-6,tbl-002,Table 2,229,204,4,data,,5 pearls,3,Column 3,„,,,False,True
+private-diary-ananda-ranga-pillai-vol-6,tbl-002,Table 2,229,204,5,data,,The gold setting,2,Column 2,125,125.0,,False,True
+private-diary-ananda-ranga-pillai-vol-6,tbl-002,Table 2,229,204,5,data,,The gold setting,3,Column 3,„,,,False,True
+private-diary-ananda-ranga-pillai-vol-6,tbl-002,Table 2,229,204,6,subtotal,,Total value of the turra,2,Column 2,210,210.0,,False,True
+private-diary-ananda-ranga-pillai-vol-6,tbl-002,Table 2,229,204,6,subtotal,,Total value of the turra,3,Column 3,„,,,False,True
+private-diary-ananda-ranga-pillai-vol-6,tbl-002,Table 2,229,204,7,data,,36 diamonds in the breast ornament weighing 8 manjâdis,2,Column 2,110,110.0,,False,True
+private-diary-ananda-ranga-pillai-vol-6,tbl-002,Table 2,229,204,7,data,,36 diamonds in the breast ornament weighing 8 manjâdis,3,Column 3,pagodas.,,,False,True
+private-diary-ananda-ranga-pillai-vol-6,tbl-002,Table 2,229,204,8,data,,1 fine emerald in the pendant weighing 12 rattis,2,Column 2,72,72.0,,False,True
+private-diary-ananda-ranga-pillai-vol-6,tbl-002,Table 2,229,204,8,data,,1 fine emerald in the pendant weighing 12 rattis,3,Column 3,„,,,False,True
+private-diary-ananda-ranga-pillai-vol-6,tbl-002,Table 2,229,204,9,data,,"1 emerald of good water in the middle, weighing 20 rattis",2,Column 2,40,40.0,,False,True
+private-diary-ananda-ranga-pillai-vol-6,tbl-002,Table 2,229,204,9,data,,"1 emerald of good water in the middle, weighing 20 rattis",3,Column 3,„,,,False,True
+private-diary-ananda-ranga-pillai-vol-6,tbl-002,Table 2,229,204,10,data,,Gold,2,Column 2,10,10.0,,False,True
+private-diary-ananda-ranga-pillai-vol-6,tbl-002,Table 2,229,204,10,data,,Gold,3,Column 3,„,,,False,True
+private-diary-ananda-ranga-pillai-vol-6,tbl-002,Table 2,229,204,11,subtotal,,Total value of the breast ornament,2,Column 2,232,232.0,,False,True
+private-diary-ananda-ranga-pillai-vol-6,tbl-002,Table 2,229,204,11,subtotal,,Total value of the breast ornament,3,Column 3,„,,,False,True
+private-diary-ananda-ranga-pillai-vol-6,tbl-002,Table 2,229,204,12,data,,The emerald in the middle of the sarpech weighing 30 rattis,2,Column 2,100,100.0,,False,True
+private-diary-ananda-ranga-pillai-vol-6,tbl-002,Table 2,229,204,12,data,,The emerald in the middle of the sarpech weighing 30 rattis,3,Column 3,pagodas.,,,False,True
+private-diary-ananda-ranga-pillai-vol-6,tbl-002,Table 2,229,204,13,data,,2 rubies,2,Column 2,40,40.0,,False,True
+private-diary-ananda-ranga-pillai-vol-6,tbl-002,Table 2,229,204,13,data,,2 rubies,3,Column 3,„,,,False,True
+private-diary-ananda-ranga-pillai-vol-6,tbl-002,Table 2,229,204,14,data,,2 pearls,2,Column 2,30,30.0,,False,True
+private-diary-ananda-ranga-pillai-vol-6,tbl-002,Table 2,229,204,14,data,,2 pearls,3,Column 3,„,,,False,True
+private-diary-ananda-ranga-pillai-vol-6,tbl-002,Table 2,229,204,15,data,,28 diamonds weighing 7 manjâdis,2,Column 2,84,84.0,,False,True
+private-diary-ananda-ranga-pillai-vol-6,tbl-002,Table 2,229,204,15,data,,28 diamonds weighing 7 manjâdis,3,Column 3,„,,,False,True
+private-diary-ananda-ranga-pillai-vol-6,tbl-002,Table 2,229,204,16,data,,Gold,2,Column 2,16,16.0,,False,True
+private-diary-ananda-ranga-pillai-vol-6,tbl-002,Table 2,229,204,16,data,,Gold,3,Column 3,„,,,False,True
+private-diary-ananda-ranga-pillai-vol-6,tbl-002,Table 2,229,204,17,subtotal,,Total value of the sarpech,2,Column 2,270,270.0,,False,True
+private-diary-ananda-ranga-pillai-vol-6,tbl-002,Table 2,229,204,17,subtotal,,Total value of the sarpech,3,Column 3,„,,,False,True
+private-diary-ananda-ranga-pillai-vol-6,tbl-002,Table 2,229,204,18,total,,Total value of the three jewels,2,Column 2,712,712.0,,False,True
+private-diary-ananda-ranga-pillai-vol-6,tbl-002,Table 2,229,204,18,total,,Total value of the three jewels,3,Column 3,„,,,False,True

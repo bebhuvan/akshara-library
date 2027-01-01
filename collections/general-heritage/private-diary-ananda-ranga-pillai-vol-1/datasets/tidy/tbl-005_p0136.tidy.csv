@@ -1,0 +1,11 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+private-diary-ananda-ranga-pillai-vol-1,tbl-005,Table 5,136,86,1,data,,"Broad-cloth, one roll, presented to the son of the commandant of the fort at Âlambarai— yards 25¼, price pagodas",2,Pagodas.,...,,,True,True
+private-diary-ananda-ranga-pillai-vol-1,tbl-005,Table 5,136,86,2,data,,"Chinese lampas, two rolls",2,Pagodas.,16,16.0,,False,True
+private-diary-ananda-ranga-pillai-vol-1,tbl-005,Table 5,136,86,3,data,,Broad-cloth given to the master of the mint at Âlambarai—5 yards,2,Pagodas.,...,,,True,True
+private-diary-ananda-ranga-pillai-vol-1,tbl-005,Table 5,136,86,4,data,,Do. to the commander at Âlambarai—4 yards,2,Pagodas.,...,,,True,True
+private-diary-ananda-ranga-pillai-vol-1,tbl-005,Table 5,136,86,5,data,,"Do. to Muḥammad Ṣadr—5 yards, pagodas",2,Pagodas.,...,,,True,True
+private-diary-ananda-ranga-pillai-vol-1,tbl-005,Table 5,136,86,6,data,,Do. to Muḥammad Yâwar K̲h̲ân—5 yards,2,Pagodas.,...,,,True,True
+private-diary-ananda-ranga-pillai-vol-1,tbl-005,Table 5,136,86,7,data,,Do. to Îswaradan—3 yards,2,Pagodas.,...,,,True,True
+private-diary-ananda-ranga-pillai-vol-1,tbl-005,Table 5,136,86,8,data,,Do. to Qamr ’Alî K̲h̲ân (priest)—5 yards,2,Pagodas.,...,,,True,True
+private-diary-ananda-ranga-pillai-vol-1,tbl-005,Table 5,136,86,9,data,,Do. to three other persons—12 yards,2,Pagodas.,...,,,True,True
+private-diary-ananda-ranga-pillai-vol-1,tbl-005,Table 5,136,86,10,total,,Total yards of broad-cloth—39 yards,2,Pagodas.,...,,,True,True

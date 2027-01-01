@@ -1,0 +1,49 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+land-and-labour-deccan-village-study-1,tbl-092,Table 92,168,136,1,data,,Food,2,Man. :: Rs.,37,37.0,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-092,Table 92,168,136,1,data,,Food,3,Man. :: a.,8,8.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-092,Table 92,168,136,1,data,,Food,4,Man. :: p.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-092,Table 92,168,136,1,data,,Food,5,Woman. :: Rs.,30,30.0,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-092,Table 92,168,136,1,data,,Food,6,Woman. :: a.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-092,Table 92,168,136,1,data,,Food,7,Woman. :: p.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-092,Table 92,168,136,1,data,,Food,8,Child. :: Rs.,22,22.0,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-092,Table 92,168,136,1,data,,Food,9,Child. :: a.,8,8.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-092,Table 92,168,136,1,data,,Food,10,Child. :: p.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-092,Table 92,168,136,1,data,,Food,11,Family of 5 persons. :: Rs.,142,142.0,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-092,Table 92,168,136,1,data,,Food,12,Family of 5 persons. :: a.,8,8.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-092,Table 92,168,136,1,data,,Food,13,Family of 5 persons. :: p.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-092,Table 92,168,136,2,data,,Clothing,2,Man. :: Rs.,12,12.0,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-092,Table 92,168,136,2,data,,Clothing,3,Man. :: a.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-092,Table 92,168,136,2,data,,Clothing,4,Man. :: p.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-092,Table 92,168,136,2,data,,Clothing,5,Woman. :: Rs.,12,12.0,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-092,Table 92,168,136,2,data,,Clothing,6,Woman. :: a.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-092,Table 92,168,136,2,data,,Clothing,7,Woman. :: p.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-092,Table 92,168,136,2,data,,Clothing,8,Child. :: Rs.,6,6.0,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-092,Table 92,168,136,2,data,,Clothing,9,Child. :: a.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-092,Table 92,168,136,2,data,,Clothing,10,Child. :: p.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-092,Table 92,168,136,2,data,,Clothing,11,Family of 5 persons. :: Rs.,48,48.0,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-092,Table 92,168,136,2,data,,Clothing,12,Family of 5 persons. :: a.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-092,Table 92,168,136,2,data,,Clothing,13,Family of 5 persons. :: p.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-092,Table 92,168,136,3,data,,Other expenses (counting total income as Rs. 200-0-0),2,Man. :: Rs.,....,,Rs,True,True
+land-and-labour-deccan-village-study-1,tbl-092,Table 92,168,136,3,data,,Other expenses (counting total income as Rs. 200-0-0),3,Man. :: a.,,,,True,True
+land-and-labour-deccan-village-study-1,tbl-092,Table 92,168,136,3,data,,Other expenses (counting total income as Rs. 200-0-0),4,Man. :: p.,,,,True,True
+land-and-labour-deccan-village-study-1,tbl-092,Table 92,168,136,3,data,,Other expenses (counting total income as Rs. 200-0-0),5,Woman. :: Rs.,....,,Rs,True,True
+land-and-labour-deccan-village-study-1,tbl-092,Table 92,168,136,3,data,,Other expenses (counting total income as Rs. 200-0-0),6,Woman. :: a.,,,,True,True
+land-and-labour-deccan-village-study-1,tbl-092,Table 92,168,136,3,data,,Other expenses (counting total income as Rs. 200-0-0),7,Woman. :: p.,,,,True,True
+land-and-labour-deccan-village-study-1,tbl-092,Table 92,168,136,3,data,,Other expenses (counting total income as Rs. 200-0-0),8,Child. :: Rs.,....,,Rs,True,True
+land-and-labour-deccan-village-study-1,tbl-092,Table 92,168,136,3,data,,Other expenses (counting total income as Rs. 200-0-0),9,Child. :: a.,,,,True,True
+land-and-labour-deccan-village-study-1,tbl-092,Table 92,168,136,3,data,,Other expenses (counting total income as Rs. 200-0-0),10,Child. :: p.,,,,True,True
+land-and-labour-deccan-village-study-1,tbl-092,Table 92,168,136,3,data,,Other expenses (counting total income as Rs. 200-0-0),11,Family of 5 persons. :: Rs.,10,10.0,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-092,Table 92,168,136,3,data,,Other expenses (counting total income as Rs. 200-0-0),12,Family of 5 persons. :: a.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-092,Table 92,168,136,3,data,,Other expenses (counting total income as Rs. 200-0-0),13,Family of 5 persons. :: p.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-092,Table 92,168,136,4,total,,Row 4,2,Man. :: Rs.,,,Rs,True,True
+land-and-labour-deccan-village-study-1,tbl-092,Table 92,168,136,4,total,,Row 4,3,Man. :: a.,,,,True,True
+land-and-labour-deccan-village-study-1,tbl-092,Table 92,168,136,4,total,,Row 4,4,Man. :: p.,,,,True,True
+land-and-labour-deccan-village-study-1,tbl-092,Table 92,168,136,4,total,,Row 4,5,Woman. :: Rs.,,,Rs,True,True
+land-and-labour-deccan-village-study-1,tbl-092,Table 92,168,136,4,total,,Row 4,6,Woman. :: a.,,,,True,True
+land-and-labour-deccan-village-study-1,tbl-092,Table 92,168,136,4,total,,Row 4,7,Woman. :: p.,,,,True,True
+land-and-labour-deccan-village-study-1,tbl-092,Table 92,168,136,4,total,,Row 4,8,Child. :: Rs.,,,Rs,True,True
+land-and-labour-deccan-village-study-1,tbl-092,Table 92,168,136,4,total,,Row 4,9,Child. :: a.,,,,True,True
+land-and-labour-deccan-village-study-1,tbl-092,Table 92,168,136,4,total,,Row 4,10,Child. :: p.,,,,True,True
+land-and-labour-deccan-village-study-1,tbl-092,Table 92,168,136,4,total,,Row 4,11,Family of 5 persons. :: Rs.,200,200.0,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-092,Table 92,168,136,4,total,,Row 4,12,Family of 5 persons. :: a.,8,8.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-092,Table 92,168,136,4,total,,Row 4,13,Family of 5 persons. :: p.,0,0.0,,False,True

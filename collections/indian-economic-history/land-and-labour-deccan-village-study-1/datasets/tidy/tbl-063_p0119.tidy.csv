@@ -1,0 +1,97 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,2,data,Expenditure.—,"Seed (5 lbs. bajri, 8lbs. tur)",2,With hired labour. :: Rs.,0,0.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,2,data,Expenditure.—,"Seed (5 lbs. bajri, 8lbs. tur)",3,With hired labour. :: a.,9,9.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,2,data,Expenditure.—,"Seed (5 lbs. bajri, 8lbs. tur)",4,With hired labour. :: p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,2,data,Expenditure.—,"Seed (5 lbs. bajri, 8lbs. tur)",5,With cultivator’s own labour. :: Rs.,0,0.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,2,data,Expenditure.—,"Seed (5 lbs. bajri, 8lbs. tur)",6,With cultivator’s own labour. :: a.,9,9.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,2,data,Expenditure.—,"Seed (5 lbs. bajri, 8lbs. tur)",7,With cultivator’s own labour. :: p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,3,data,Expenditure.—,Manure (nil),2,With hired labour. :: Rs.,....,,Rs,True,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,3,data,Expenditure.—,Manure (nil),3,With hired labour. :: a.,,,,True,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,3,data,Expenditure.—,Manure (nil),4,With hired labour. :: p.,,,,True,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,3,data,Expenditure.—,Manure (nil),5,With cultivator’s own labour. :: Rs.,....,,Rs,True,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,3,data,Expenditure.—,Manure (nil),6,With cultivator’s own labour. :: a.,,,,True,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,3,data,Expenditure.—,Manure (nil),7,With cultivator’s own labour. :: p.,,,,True,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,5,data,Labour Cost,(a) One ploughing,2,With hired labour. :: Rs.,6,6.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,5,data,Labour Cost,(a) One ploughing,3,With hired labour. :: a.,4,4.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,5,data,Labour Cost,(a) One ploughing,4,With hired labour. :: p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,5,data,Labour Cost,(a) One ploughing,5,With cultivator’s own labour. :: Rs.,6,6.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,5,data,Labour Cost,(a) One ploughing,6,With cultivator’s own labour. :: a.,15,15.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,5,data,Labour Cost,(a) One ploughing,7,With cultivator’s own labour. :: p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,6,data,Labour Cost,(b) Two harrowings,2,With hired labour. :: Rs.,0,0.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,6,data,Labour Cost,(b) Two harrowings,3,With hired labour. :: a.,15,15.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,6,data,Labour Cost,(b) Two harrowings,4,With hired labour. :: p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,6,data,Labour Cost,(b) Two harrowings,5,With cultivator’s own labour. :: Rs.,,,Rs,True,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,6,data,Labour Cost,(b) Two harrowings,6,With cultivator’s own labour. :: a.,,,,True,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,6,data,Labour Cost,(b) Two harrowings,7,With cultivator’s own labour. :: p.,,,,True,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,7,data,Labour Cost,(c) Sowing and covering,2,With hired labour. :: Rs.,0,0.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,7,data,Labour Cost,(c) Sowing and covering,3,With hired labour. :: a.,7,7.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,7,data,Labour Cost,(c) Sowing and covering,4,With hired labour. :: p.,6,6.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,7,data,Labour Cost,(c) Sowing and covering,5,With cultivator’s own labour. :: Rs.,,,Rs,True,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,7,data,Labour Cost,(c) Sowing and covering,6,With cultivator’s own labour. :: a.,,,,True,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,7,data,Labour Cost,(c) Sowing and covering,7,With cultivator’s own labour. :: p.,,,,True,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,8,data,Labour Cost,(d) After cultivation,2,With hired labour. :: Rs.,0,0.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,8,data,Labour Cost,(d) After cultivation,3,With hired labour. :: a.,7,7.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,8,data,Labour Cost,(d) After cultivation,4,With hired labour. :: p.,6,6.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,8,data,Labour Cost,(d) After cultivation,5,With cultivator’s own labour. :: Rs.,,,Rs,True,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,8,data,Labour Cost,(d) After cultivation,6,With cultivator’s own labour. :: a.,,,,True,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,8,data,Labour Cost,(d) After cultivation,7,With cultivator’s own labour. :: p.,,,,True,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,9,data,Labour Cost,(e) Watching,2,With hired labour. :: Rs.,0,0.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,9,data,Labour Cost,(e) Watching,3,With hired labour. :: a.,15,15.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,9,data,Labour Cost,(e) Watching,4,With hired labour. :: p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,9,data,Labour Cost,(e) Watching,5,With cultivator’s own labour. :: Rs.,,,Rs,True,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,9,data,Labour Cost,(e) Watching,6,With cultivator’s own labour. :: a.,,,,True,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,9,data,Labour Cost,(e) Watching,7,With cultivator’s own labour. :: p.,,,,True,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,10,data,Labour Cost,"(f) Harvesting bajri, tying, stocking, threshing and winnowing",2,With hired labour. :: Rs.,3,3.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,10,data,Labour Cost,"(f) Harvesting bajri, tying, stocking, threshing and winnowing",3,With hired labour. :: a.,8,8.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,10,data,Labour Cost,"(f) Harvesting bajri, tying, stocking, threshing and winnowing",4,With hired labour. :: p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,10,data,Labour Cost,"(f) Harvesting bajri, tying, stocking, threshing and winnowing",5,With cultivator’s own labour. :: Rs.,,,Rs,True,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,10,data,Labour Cost,"(f) Harvesting bajri, tying, stocking, threshing and winnowing",6,With cultivator’s own labour. :: a.,,,,True,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,10,data,Labour Cost,"(f) Harvesting bajri, tying, stocking, threshing and winnowing",7,With cultivator’s own labour. :: p.,,,,True,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,11,data,Labour Cost,Assessment,2,With hired labour. :: Rs.,1,1.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,11,data,Labour Cost,Assessment,3,With hired labour. :: a.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,11,data,Labour Cost,Assessment,4,With hired labour. :: p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,11,data,Labour Cost,Assessment,5,With cultivator’s own labour. :: Rs.,1,1.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,11,data,Labour Cost,Assessment,6,With cultivator’s own labour. :: a.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,11,data,Labour Cost,Assessment,7,With cultivator’s own labour. :: p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,12,total,,Total Rs,2,With hired labour. :: Rs.,14,14.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,12,total,,Total Rs,3,With hired labour. :: a.,7,7.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,12,total,,Total Rs,4,With hired labour. :: p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,12,total,,Total Rs,5,With cultivator’s own labour. :: Rs.,Rs. 8,8.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,12,total,,Total Rs,6,With cultivator’s own labour. :: a.,8,8.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,12,total,,Total Rs,7,With cultivator’s own labour. :: p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,14,header,Income.—,Row 14,2,With hired labour. :: Rs.,,,Rs,True,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,14,header,Income.—,Row 14,3,With hired labour. :: a.,,,,True,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,14,header,Income.—,Row 14,4,With hired labour. :: p.,,,,True,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,14,header,Income.—,Row 14,5,With cultivator’s own labour. :: Rs.,Rs.,,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,14,header,Income.—,Row 14,6,With cultivator’s own labour. :: a.,a.,,,False,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,14,header,Income.—,Row 14,7,With cultivator’s own labour. :: p.,p.,,,False,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,15,data,Income.—,Value of bajri grain (average 420 pounds at 14 seers per rupee),2,With hired labour. :: Rs.,,,Rs,True,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,15,data,Income.—,Value of bajri grain (average 420 pounds at 14 seers per rupee),3,With hired labour. :: a.,,,,True,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,15,data,Income.—,Value of bajri grain (average 420 pounds at 14 seers per rupee),4,With hired labour. :: p.,,,,True,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,15,data,Income.—,Value of bajri grain (average 420 pounds at 14 seers per rupee),5,With cultivator’s own labour. :: Rs.,15,15.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,15,data,Income.—,Value of bajri grain (average 420 pounds at 14 seers per rupee),6,With cultivator’s own labour. :: a.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,15,data,Income.—,Value of bajri grain (average 420 pounds at 14 seers per rupee),7,With cultivator’s own labour. :: p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,16,data,Income.—,Value of tur grain (average 64 pounds at 12½ seers per rupee),2,With hired labour. :: Rs.,,,Rs,True,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,16,data,Income.—,Value of tur grain (average 64 pounds at 12½ seers per rupee),3,With hired labour. :: a.,,,,True,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,16,data,Income.—,Value of tur grain (average 64 pounds at 12½ seers per rupee),4,With hired labour. :: p.,,,,True,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,16,data,Income.—,Value of tur grain (average 64 pounds at 12½ seers per rupee),5,With cultivator’s own labour. :: Rs.,2,2.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,16,data,Income.—,Value of tur grain (average 64 pounds at 12½ seers per rupee),6,With cultivator’s own labour. :: a.,8,8.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,16,data,Income.—,Value of tur grain (average 64 pounds at 12½ seers per rupee),7,With cultivator’s own labour. :: p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,17,data,Income.—,Value of bajri straw (average 400 bundles),2,With hired labour. :: Rs.,,,Rs,True,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,17,data,Income.—,Value of bajri straw (average 400 bundles),3,With hired labour. :: a.,,,,True,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,17,data,Income.—,Value of bajri straw (average 400 bundles),4,With hired labour. :: p.,,,,True,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,17,data,Income.—,Value of bajri straw (average 400 bundles),5,With cultivator’s own labour. :: Rs.,3,3.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,17,data,Income.—,Value of bajri straw (average 400 bundles),6,With cultivator’s own labour. :: a.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,17,data,Income.—,Value of bajri straw (average 400 bundles),7,With cultivator’s own labour. :: p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,18,data,Income.—,"Value of tur husks, etc",2,With hired labour. :: Rs.,,,Rs,True,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,18,data,Income.—,"Value of tur husks, etc",3,With hired labour. :: a.,,,,True,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,18,data,Income.—,"Value of tur husks, etc",4,With hired labour. :: p.,,,,True,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,18,data,Income.—,"Value of tur husks, etc",5,With cultivator’s own labour. :: Rs.,1,1.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,18,data,Income.—,"Value of tur husks, etc",6,With cultivator’s own labour. :: a.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,18,data,Income.—,"Value of tur husks, etc",7,With cultivator’s own labour. :: p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,19,total,,Total Rs,2,With hired labour. :: Rs.,,,Rs,True,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,19,total,,Total Rs,3,With hired labour. :: a.,,,,True,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,19,total,,Total Rs,4,With hired labour. :: p.,,,,True,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,19,total,,Total Rs,5,With cultivator’s own labour. :: Rs.,21,21.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,19,total,,Total Rs,6,With cultivator’s own labour. :: a.,8,8.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-063,Table 63,119,89,19,total,,Total Rs,7,With cultivator’s own labour. :: p.,0,0.0,,False,False

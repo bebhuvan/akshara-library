@@ -1,0 +1,50 @@
+{
+  "version": "correction-v2",
+  "book_id": "private-diary-ananda-ranga-pillai-vol-12",
+  "corrections": [
+    {
+      "correction_id": "wave4-2026-12-31-p0032-b0009",
+      "page_number": 32,
+      "block_id_hint": "p0032-b0009",
+      "anchor_text": "24th Mási, Pramâdhi.",
+      "op": "set_text",
+      "replacement_tagged_text": "<sup>1</sup> <i>24th Mâsi, Pramâdhi.</i>",
+      "reviewer": "scan-audit:antigravity-wave4",
+      "note": "300-DPI crop v12_p0032-b0009_rare_cha_300.png confirms crisp italic circumflex 'â' in '24th Mâsi, Pramâdhi.' (VLM misread as acute 'á').",
+      "created_at": "2026-12-31T12:20:00+00:00"
+    },
+    {
+      "correction_id": "wave4-2026-12-31-p0154-b0007",
+      "page_number": 154,
+      "block_id_hint": "p0154-b0007",
+      "anchor_text": "Pidithikīsu, the text runs",
+      "op": "set_text",
+      "replacement_tagged_text": "<sup>1</sup> <i>Pidithikîsu</i>, the text runs—not a good transliteration of <i>Portuguese</i>; but the context makes the identification certain. Until the establishment of British supremacy, a bastard Portuguese dialect formed the <i>lingua franca</i> of the South-Indian coasts, and was the only language in which Clive could make himself intelligible to his sepoys. The present is, I think, an undoubted reference to its use by the Diarist as a means of communication with the French councillors.",
+      "reviewer": "scan-audit:antigravity-wave4",
+      "note": "300-DPI crop v12_p0154-b0007_rare_cha_300.png confirms crisp italic circumflex 'î' in 'Pidithikîsu,' (VLM misread as macron 'ī').",
+      "created_at": "2026-12-31T12:20:00+00:00"
+    },
+    {
+      "correction_id": "pubprep-2027-01-01-p0117-b0011",
+      "page_number": 117,
+      "block_id_hint": "p0117-b0011",
+      "anchor_text": "2 6th Vaig'si, Vikrama.",
+      "op": "set_text",
+      "replacement_tagged_text": "<sup>2</sup> <i>6th Vaig<unclear>â</unclear>si, Vikrama.</i>",
+      "reviewer": "scan-audit:antigravity-publish-prep",
+      "note": "280-DPI crop highsig_05.png confirms inked circumflex top of broken italic 'â' in 'Vaigâsi' (not an apostrophe).",
+      "created_at": "2027-01-01T08:40:00+05:30"
+    },
+    {
+      "correction_id": "pubprep-2027-01-01-p0384-b0009",
+      "page_number": 384,
+      "block_id_hint": "p0384-b0009",
+      "anchor_text": "0th Âvani, Vikrama.",
+      "op": "set_text",
+      "replacement_tagged_text": "<sup>1</sup> <i><unclear>2</unclear>0th Âvani, Vikrama.</i>",
+      "reviewer": "scan-audit:antigravity-publish-prep",
+      "note": "500-DPI crop micro_500dpi.png confirms inked bottom stroke of broken italic '2' in '20th Âvani, Vikrama.' (not a period).",
+      "created_at": "2027-01-01T08:40:00+05:30"
+    }
+  ]
+}

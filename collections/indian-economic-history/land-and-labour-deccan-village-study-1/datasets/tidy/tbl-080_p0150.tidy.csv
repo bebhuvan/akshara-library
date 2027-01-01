@@ -1,0 +1,13 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+land-and-labour-deccan-village-study-1,tbl-080,Table 80,150,118,1,subtotal,,Total solids,2,Cow's Milk. :: I%,11.0,11.0,%,False,False
+land-and-labour-deccan-village-study-1,tbl-080,Table 80,150,118,1,subtotal,,Total solids,3,Cow's Milk. :: II%,10.7,10.7,%,False,False
+land-and-labour-deccan-village-study-1,tbl-080,Table 80,150,118,1,subtotal,,Total solids,4,Buffalo's Milk. :: I%,14.4,14.4,%,False,False
+land-and-labour-deccan-village-study-1,tbl-080,Table 80,150,118,1,subtotal,,Total solids,5,Buffalo's Milk. :: II%,14.4,14.4,%,False,False
+land-and-labour-deccan-village-study-1,tbl-080,Table 80,150,118,2,data,,Fat,2,Cow's Milk. :: I%,4.5,4.5,%,False,False
+land-and-labour-deccan-village-study-1,tbl-080,Table 80,150,118,2,data,,Fat,3,Cow's Milk. :: II%,4.2,4.2,%,False,False
+land-and-labour-deccan-village-study-1,tbl-080,Table 80,150,118,2,data,,Fat,4,Buffalo's Milk. :: I%,6.2,6.2,%,False,False
+land-and-labour-deccan-village-study-1,tbl-080,Table 80,150,118,2,data,,Fat,5,Buffalo's Milk. :: II%,6.6,6.6,%,False,False
+land-and-labour-deccan-village-study-1,tbl-080,Table 80,150,118,3,data,,Solids not fat,2,Cow's Milk. :: I%,6.5,6.5,%,False,False
+land-and-labour-deccan-village-study-1,tbl-080,Table 80,150,118,3,data,,Solids not fat,3,Cow's Milk. :: II%,6.5,6.5,%,False,False
+land-and-labour-deccan-village-study-1,tbl-080,Table 80,150,118,3,data,,Solids not fat,4,Buffalo's Milk. :: I%,8.2,8.2,%,False,False
+land-and-labour-deccan-village-study-1,tbl-080,Table 80,150,118,3,data,,Solids not fat,5,Buffalo's Milk. :: II%,7.8,7.8,%,False,False

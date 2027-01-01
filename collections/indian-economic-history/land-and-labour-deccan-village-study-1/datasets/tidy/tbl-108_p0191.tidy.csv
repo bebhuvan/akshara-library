@@ -1,0 +1,55 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+land-and-labour-deccan-village-study-1,tbl-108,Well No. 4 (Survey No. 159).,191,159,1,subtotal,,Total soluble salts,2,Nov. 1913,36.0,36.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-108,Well No. 4 (Survey No. 159).,191,159,1,subtotal,,Total soluble salts,3,"Jan. 1914 :: Parts per 100,000",35.0,35.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-108,Well No. 4 (Survey No. 159).,191,159,1,subtotal,,Total soluble salts,4,"March 1914 :: Parts per 100,000",51.0,51.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-108,Well No. 4 (Survey No. 159).,191,159,1,subtotal,,Total soluble salts,5,"May 1914 :: Parts per 100,000",32.0,32.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-108,Well No. 4 (Survey No. 159).,191,159,1,subtotal,,Total soluble salts,6,Aug. 1914,40.0,40.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-108,Well No. 4 (Survey No. 159).,191,159,1,subtotal,,Total soluble salts,7,Oct. 1914,44.0,44.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-108,Well No. 4 (Survey No. 159).,191,159,3,data,Containing—,Calcium carbonate,2,Nov. 1913,9.0,9.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-108,Well No. 4 (Survey No. 159).,191,159,3,data,Containing—,Calcium carbonate,3,"Jan. 1914 :: Parts per 100,000",10.0,10.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-108,Well No. 4 (Survey No. 159).,191,159,3,data,Containing—,Calcium carbonate,4,"March 1914 :: Parts per 100,000",16.0,16.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-108,Well No. 4 (Survey No. 159).,191,159,3,data,Containing—,Calcium carbonate,5,"May 1914 :: Parts per 100,000",8.0,8.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-108,Well No. 4 (Survey No. 159).,191,159,3,data,Containing—,Calcium carbonate,6,Aug. 1914,8.0,8.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-108,Well No. 4 (Survey No. 159).,191,159,3,data,Containing—,Calcium carbonate,7,Oct. 1914,10.0,10.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-108,Well No. 4 (Survey No. 159).,191,159,4,data,Containing—,Magnesium carbonate,2,Nov. 1913,3.8,3.8,,False,False
+land-and-labour-deccan-village-study-1,tbl-108,Well No. 4 (Survey No. 159).,191,159,4,data,Containing—,Magnesium carbonate,3,"Jan. 1914 :: Parts per 100,000",6.8,6.8,,False,False
+land-and-labour-deccan-village-study-1,tbl-108,Well No. 4 (Survey No. 159).,191,159,4,data,Containing—,Magnesium carbonate,4,"March 1914 :: Parts per 100,000",8.3,8.3,,False,False
+land-and-labour-deccan-village-study-1,tbl-108,Well No. 4 (Survey No. 159).,191,159,4,data,Containing—,Magnesium carbonate,5,"May 1914 :: Parts per 100,000",7.6,7.6,,False,False
+land-and-labour-deccan-village-study-1,tbl-108,Well No. 4 (Survey No. 159).,191,159,4,data,Containing—,Magnesium carbonate,6,Aug. 1914,9.1,9.1,,False,False
+land-and-labour-deccan-village-study-1,tbl-108,Well No. 4 (Survey No. 159).,191,159,4,data,Containing—,Magnesium carbonate,7,Oct. 1914,6.0,6.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-108,Well No. 4 (Survey No. 159).,191,159,5,data,Containing—,Magnesium sulphate,2,Nov. 1913,..,,,True,False
+land-and-labour-deccan-village-study-1,tbl-108,Well No. 4 (Survey No. 159).,191,159,5,data,Containing—,Magnesium sulphate,3,"Jan. 1914 :: Parts per 100,000",..,,,True,False
+land-and-labour-deccan-village-study-1,tbl-108,Well No. 4 (Survey No. 159).,191,159,5,data,Containing—,Magnesium sulphate,4,"March 1914 :: Parts per 100,000",..,,,True,False
+land-and-labour-deccan-village-study-1,tbl-108,Well No. 4 (Survey No. 159).,191,159,5,data,Containing—,Magnesium sulphate,5,"May 1914 :: Parts per 100,000",2.0,2.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-108,Well No. 4 (Survey No. 159).,191,159,5,data,Containing—,Magnesium sulphate,6,Aug. 1914,..,,,True,False
+land-and-labour-deccan-village-study-1,tbl-108,Well No. 4 (Survey No. 159).,191,159,5,data,Containing—,Magnesium sulphate,7,Oct. 1914,..,,,True,False
+land-and-labour-deccan-village-study-1,tbl-108,Well No. 4 (Survey No. 159).,191,159,6,data,Containing—,Magnesium chloride,2,Nov. 1913,..,,,True,False
+land-and-labour-deccan-village-study-1,tbl-108,Well No. 4 (Survey No. 159).,191,159,6,data,Containing—,Magnesium chloride,3,"Jan. 1914 :: Parts per 100,000",..,,,True,False
+land-and-labour-deccan-village-study-1,tbl-108,Well No. 4 (Survey No. 159).,191,159,6,data,Containing—,Magnesium chloride,4,"March 1914 :: Parts per 100,000",..,,,True,False
+land-and-labour-deccan-village-study-1,tbl-108,Well No. 4 (Survey No. 159).,191,159,6,data,Containing—,Magnesium chloride,5,"May 1914 :: Parts per 100,000",..,,,True,False
+land-and-labour-deccan-village-study-1,tbl-108,Well No. 4 (Survey No. 159).,191,159,6,data,Containing—,Magnesium chloride,6,Aug. 1914,..,,,True,False
+land-and-labour-deccan-village-study-1,tbl-108,Well No. 4 (Survey No. 159).,191,159,6,data,Containing—,Magnesium chloride,7,Oct. 1914,..,,,True,False
+land-and-labour-deccan-village-study-1,tbl-108,Well No. 4 (Survey No. 159).,191,159,7,data,Containing—,Sodium carbonate,2,Nov. 1913,..,,,True,False
+land-and-labour-deccan-village-study-1,tbl-108,Well No. 4 (Survey No. 159).,191,159,7,data,Containing—,Sodium carbonate,3,"Jan. 1914 :: Parts per 100,000",..,,,True,False
+land-and-labour-deccan-village-study-1,tbl-108,Well No. 4 (Survey No. 159).,191,159,7,data,Containing—,Sodium carbonate,4,"March 1914 :: Parts per 100,000",5.3,5.3,,False,False
+land-and-labour-deccan-village-study-1,tbl-108,Well No. 4 (Survey No. 159).,191,159,7,data,Containing—,Sodium carbonate,5,"May 1914 :: Parts per 100,000",2.1,2.1,,False,False
+land-and-labour-deccan-village-study-1,tbl-108,Well No. 4 (Survey No. 159).,191,159,7,data,Containing—,Sodium carbonate,6,Aug. 1914,1.0,1.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-108,Well No. 4 (Survey No. 159).,191,159,7,data,Containing—,Sodium carbonate,7,Oct. 1914,..,,,True,False
+land-and-labour-deccan-village-study-1,tbl-108,Well No. 4 (Survey No. 159).,191,159,8,data,Containing—,Sodium bicarbonate,2,Nov. 1913,13.0,13.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-108,Well No. 4 (Survey No. 159).,191,159,8,data,Containing—,Sodium bicarbonate,3,"Jan. 1914 :: Parts per 100,000",9.9,9.9,,False,False
+land-and-labour-deccan-village-study-1,tbl-108,Well No. 4 (Survey No. 159).,191,159,8,data,Containing—,Sodium bicarbonate,4,"March 1914 :: Parts per 100,000",10.7,10.7,,False,False
+land-and-labour-deccan-village-study-1,tbl-108,Well No. 4 (Survey No. 159).,191,159,8,data,Containing—,Sodium bicarbonate,5,"May 1914 :: Parts per 100,000",..,,,True,False
+land-and-labour-deccan-village-study-1,tbl-108,Well No. 4 (Survey No. 159).,191,159,8,data,Containing—,Sodium bicarbonate,6,Aug. 1914,9.3,9.3,,False,False
+land-and-labour-deccan-village-study-1,tbl-108,Well No. 4 (Survey No. 159).,191,159,8,data,Containing—,Sodium bicarbonate,7,Oct. 1914,14.1,14.1,,False,False
+land-and-labour-deccan-village-study-1,tbl-108,Well No. 4 (Survey No. 159).,191,159,9,data,Containing—,Sodium sulphate,2,Nov. 1913,3.6,3.6,,False,False
+land-and-labour-deccan-village-study-1,tbl-108,Well No. 4 (Survey No. 159).,191,159,9,data,Containing—,Sodium sulphate,3,"Jan. 1914 :: Parts per 100,000",.6,,,False,False
+land-and-labour-deccan-village-study-1,tbl-108,Well No. 4 (Survey No. 159).,191,159,9,data,Containing—,Sodium sulphate,4,"March 1914 :: Parts per 100,000",1.8,1.8,,False,False
+land-and-labour-deccan-village-study-1,tbl-108,Well No. 4 (Survey No. 159).,191,159,9,data,Containing—,Sodium sulphate,5,"May 1914 :: Parts per 100,000",..,,,True,False
+land-and-labour-deccan-village-study-1,tbl-108,Well No. 4 (Survey No. 159).,191,159,9,data,Containing—,Sodium sulphate,6,Aug. 1914,2.4,2.4,,False,False
+land-and-labour-deccan-village-study-1,tbl-108,Well No. 4 (Survey No. 159).,191,159,9,data,Containing—,Sodium sulphate,7,Oct. 1914,2.4,2.4,,False,False
+land-and-labour-deccan-village-study-1,tbl-108,Well No. 4 (Survey No. 159).,191,159,10,data,Containing—,Sodium chloride,2,Nov. 1913,3.5,3.5,,False,False
+land-and-labour-deccan-village-study-1,tbl-108,Well No. 4 (Survey No. 159).,191,159,10,data,Containing—,Sodium chloride,3,"Jan. 1914 :: Parts per 100,000",4.7,4.7,,False,False
+land-and-labour-deccan-village-study-1,tbl-108,Well No. 4 (Survey No. 159).,191,159,10,data,Containing—,Sodium chloride,4,"March 1914 :: Parts per 100,000",4.7,4.7,,False,False
+land-and-labour-deccan-village-study-1,tbl-108,Well No. 4 (Survey No. 159).,191,159,10,data,Containing—,Sodium chloride,5,"May 1914 :: Parts per 100,000",7.1,7.1,,False,False
+land-and-labour-deccan-village-study-1,tbl-108,Well No. 4 (Survey No. 159).,191,159,10,data,Containing—,Sodium chloride,6,Aug. 1914,4.7,4.7,,False,False
+land-and-labour-deccan-village-study-1,tbl-108,Well No. 4 (Survey No. 159).,191,159,10,data,Containing—,Sodium chloride,7,Oct. 1914,4.7,4.7,,False,False

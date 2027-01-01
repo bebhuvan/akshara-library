@@ -1,7 +1,7 @@
 {
   "version": "akshara-library-v1",
-  "book_count": 83,
-  "total_tables": 1389,
+  "book_count": 96,
+  "total_tables": 1561,
   "books": [
     {
       "book_id": "ancient-india-aiyangar-1911",
@@ -362,6 +362,225 @@
       "footnotes_count": 216,
       "archive_id": "cu31924024114773",
       "path": "collections/general-heritage/people-of-india"
+    },
+    {
+      "book_id": "private-diary-ananda-ranga-pillai-vol-1",
+      "title": "The Private Diary of Ananda Ranga Pillai, Vol. I",
+      "subtitle": "Dubash to Joseph François Dupleix: A Record of Matters Political, Historical, Social, and Personal, from 1736 to 1761",
+      "authors": [
+        "Ananda Ranga Pillai",
+        "J. Frederick Price",
+        "K. Rangachari"
+      ],
+      "publication_year": 1904,
+      "collection": "general-heritage",
+      "edition_tier": "community",
+      "rubric_score": 95.0,
+      "pages": 500,
+      "tables_count": 12,
+      "footnotes_count": 296,
+      "archive_id": "privatediaryofan01ananuoft",
+      "path": "collections/general-heritage/private-diary-ananda-ranga-pillai-vol-1"
+    },
+    {
+      "book_id": "private-diary-ananda-ranga-pillai-vol-10",
+      "title": "The Private Diary of Ananda Ranga Pillai, Vol. X",
+      "subtitle": "Dubash to Joseph François Dupleix: A Record of Matters Political, Historical, Social, and Personal, from 1736 to 1761",
+      "authors": [
+        "Ananda Ranga Pillai",
+        "H. Dodwell"
+      ],
+      "publication_year": 1925,
+      "collection": "general-heritage",
+      "edition_tier": "community",
+      "rubric_score": 95.0,
+      "pages": 454,
+      "tables_count": 3,
+      "footnotes_count": 447,
+      "archive_id": "dli.csl.6633",
+      "path": "collections/general-heritage/private-diary-ananda-ranga-pillai-vol-10"
+    },
+    {
+      "book_id": "private-diary-ananda-ranga-pillai-vol-11",
+      "title": "The Private Diary of Ananda Ranga Pillai, Vol. XI",
+      "subtitle": "Dubash to Joseph François Dupleix: A Record of Matters Political, Historical, Social, and Personal, from 1736 to 1761",
+      "authors": [
+        "Ananda Ranga Pillai",
+        "H. Dodwell"
+      ],
+      "publication_year": 1927,
+      "collection": "general-heritage",
+      "edition_tier": "community",
+      "rubric_score": 92.0,
+      "pages": 520,
+      "tables_count": 3,
+      "footnotes_count": 858,
+      "archive_id": "the_private_dairy_of_ananda_ranga_pillai_volum11",
+      "path": "collections/general-heritage/private-diary-ananda-ranga-pillai-vol-11"
+    },
+    {
+      "book_id": "private-diary-ananda-ranga-pillai-vol-12",
+      "title": "The Private Diary of Ananda Ranga Pillai, Vol. XII",
+      "subtitle": "Dubash to Joseph François Dupleix: A Record of Matters Political, Historical, Social, and Personal, from 1736 to 1761",
+      "authors": [
+        "Ananda Ranga Pillai",
+        "H. Dodwell"
+      ],
+      "publication_year": 1928,
+      "collection": "general-heritage",
+      "edition_tier": "community",
+      "rubric_score": 95.0,
+      "pages": 455,
+      "tables_count": 1,
+      "footnotes_count": 469,
+      "archive_id": "dli.csl.6633",
+      "path": "collections/general-heritage/private-diary-ananda-ranga-pillai-vol-12"
+    },
+    {
+      "book_id": "private-diary-ananda-ranga-pillai-vol-2",
+      "title": "The Private Diary of Ananda Ranga Pillai, Vol. II",
+      "subtitle": "Dubash to Joseph François Dupleix: A Record of Matters Political, Historical, Social, and Personal, from 1736 to 1761",
+      "authors": [
+        "Ananda Ranga Pillai",
+        "J. Frederick Price",
+        "K. Rangachari"
+      ],
+      "publication_year": 1907,
+      "collection": "general-heritage",
+      "edition_tier": "community",
+      "rubric_score": 95.0,
+      "pages": 476,
+      "tables_count": 1,
+      "footnotes_count": 106,
+      "archive_id": "privatediaryofan02ananuoft",
+      "path": "collections/general-heritage/private-diary-ananda-ranga-pillai-vol-2"
+    },
+    {
+      "book_id": "private-diary-ananda-ranga-pillai-vol-3",
+      "title": "The Private Diary of Ananda Ranga Pillai, Vol. III",
+      "subtitle": "Dubash to Joseph François Dupleix: A Record of Matters Political, Historical, Social, and Personal, from 1736 to 1761",
+      "authors": [
+        "Ananda Ranga Pillai",
+        "J. Frederick Price",
+        "K. Rangachari"
+      ],
+      "publication_year": 1914,
+      "collection": "general-heritage",
+      "edition_tier": "community",
+      "rubric_score": 95.0,
+      "pages": 522,
+      "tables_count": 5,
+      "footnotes_count": 96,
+      "archive_id": "diaryofanandaran03anan",
+      "path": "collections/general-heritage/private-diary-ananda-ranga-pillai-vol-3"
+    },
+    {
+      "book_id": "private-diary-ananda-ranga-pillai-vol-4",
+      "title": "The Private Diary of Ananda Ranga Pillai, Vol. IV",
+      "subtitle": "Dubash to Joseph François Dupleix: A Record of Matters Political, Historical, Social, and Personal, from 1736 to 1761",
+      "authors": [
+        "Ananda Ranga Pillai",
+        "H. Dodwell"
+      ],
+      "publication_year": 1916,
+      "collection": "general-heritage",
+      "edition_tier": "community",
+      "rubric_score": 90.0,
+      "pages": 536,
+      "tables_count": 9,
+      "footnotes_count": 684,
+      "archive_id": "the_private_dairy_of_ananda_ranga_pillai_volume4",
+      "path": "collections/general-heritage/private-diary-ananda-ranga-pillai-vol-4"
+    },
+    {
+      "book_id": "private-diary-ananda-ranga-pillai-vol-5",
+      "title": "The Private Diary of Ananda Ranga Pillai, Vol. V",
+      "subtitle": "Dubash to Joseph François Dupleix: A Record of Matters Political, Historical, Social, and Personal, from 1736 to 1761",
+      "authors": [
+        "Ananda Ranga Pillai",
+        "H. Dodwell"
+      ],
+      "publication_year": 1917,
+      "collection": "general-heritage",
+      "edition_tier": "community",
+      "rubric_score": 95.0,
+      "pages": 504,
+      "tables_count": 0,
+      "footnotes_count": 410,
+      "archive_id": "diaryofanandaran05anan",
+      "path": "collections/general-heritage/private-diary-ananda-ranga-pillai-vol-5"
+    },
+    {
+      "book_id": "private-diary-ananda-ranga-pillai-vol-6",
+      "title": "The Private Diary of Ananda Ranga Pillai, Vol. VI",
+      "subtitle": "Dubash to Joseph François Dupleix: A Record of Matters Political, Historical, Social, and Personal, from 1736 to 1761",
+      "authors": [
+        "Ananda Ranga Pillai",
+        "H. Dodwell"
+      ],
+      "publication_year": 1918,
+      "collection": "general-heritage",
+      "edition_tier": "community",
+      "rubric_score": 95.0,
+      "pages": 494,
+      "tables_count": 4,
+      "footnotes_count": 433,
+      "archive_id": "diaryofanandaran06anan",
+      "path": "collections/general-heritage/private-diary-ananda-ranga-pillai-vol-6"
+    },
+    {
+      "book_id": "private-diary-ananda-ranga-pillai-vol-7",
+      "title": "The Private Diary of Ananda Ranga Pillai, Vol. VII",
+      "subtitle": "Dubash to Joseph François Dupleix: A Record of Matters Political, Historical, Social, and Personal, from 1736 to 1761",
+      "authors": [
+        "Ananda Ranga Pillai",
+        "H. Dodwell"
+      ],
+      "publication_year": 1919,
+      "collection": "general-heritage",
+      "edition_tier": "community",
+      "rubric_score": 92.0,
+      "pages": 504,
+      "tables_count": 8,
+      "footnotes_count": 385,
+      "archive_id": "the_private_dairy_of_ananda_ranga_pillai_volume7",
+      "path": "collections/general-heritage/private-diary-ananda-ranga-pillai-vol-7"
+    },
+    {
+      "book_id": "private-diary-ananda-ranga-pillai-vol-8",
+      "title": "The Private Diary of Ananda Ranga Pillai, Vol. VIII",
+      "subtitle": "Dubash to Joseph François Dupleix: A Record of Matters Political, Historical, Social, and Personal, from 1736 to 1761",
+      "authors": [
+        "Ananda Ranga Pillai",
+        "H. Dodwell"
+      ],
+      "publication_year": 1922,
+      "collection": "general-heritage",
+      "edition_tier": "community",
+      "rubric_score": 95.0,
+      "pages": 516,
+      "tables_count": 3,
+      "footnotes_count": 646,
+      "archive_id": "diaryofanandaran08anan",
+      "path": "collections/general-heritage/private-diary-ananda-ranga-pillai-vol-8"
+    },
+    {
+      "book_id": "private-diary-ananda-ranga-pillai-vol-9",
+      "title": "The Private Diary of Ananda Ranga Pillai, Vol. IX",
+      "subtitle": "Dubash to Joseph François Dupleix: A Record of Matters Political, Historical, Social, and Personal, from 1736 to 1761",
+      "authors": [
+        "Ananda Ranga Pillai",
+        "H. Dodwell"
+      ],
+      "publication_year": 1924,
+      "collection": "general-heritage",
+      "edition_tier": "community",
+      "rubric_score": 95.0,
+      "pages": 488,
+      "tables_count": 4,
+      "footnotes_count": 419,
+      "archive_id": "the_private_dairy_of_ananda_ranga_pillai_volume9",
+      "path": "collections/general-heritage/private-diary-ananda-ranga-pillai-vol-9"
     },
     {
       "book_id": "religion-of-the-veda",
@@ -1231,6 +1450,26 @@
       "footnotes_count": 20,
       "archive_id": "expositionofprac00ramm",
       "path": "collections/indian-economic-history/judicial-revenue-systems-india-rammohun-1832"
+    },
+    {
+      "book_id": "land-and-labour-deccan-village-study-1",
+      "title": "Land and Labour in a Deccan Village",
+      "subtitle": "University of Bombay Economic Series, No. 1 (Pimpla Soudagar)",
+      "authors": [
+        "Harold H. Mann",
+        "D. L. Sahasrabuddhe",
+        "N. V. Kanitkar",
+        "V. A. Tamhane"
+      ],
+      "publication_year": 1917,
+      "collection": "indian-economic-history",
+      "edition_tier": "community",
+      "rubric_score": 97.3,
+      "pages": 224,
+      "tables_count": 119,
+      "footnotes_count": 31,
+      "archive_id": "landlabourindecc00mannrich",
+      "path": "collections/indian-economic-history/land-and-labour-deccan-village-study-1"
     },
     {
       "book_id": "musalmans-and-money-lenders",

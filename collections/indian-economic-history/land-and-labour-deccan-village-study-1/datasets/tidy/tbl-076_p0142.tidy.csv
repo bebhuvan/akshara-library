@@ -1,0 +1,79 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,1,data,,"Seed (16,000 sets per acre)",2,With hired labour. :: Rs.,80,80.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,1,data,,"Seed (16,000 sets per acre)",3,With hired labour. :: a.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,1,data,,"Seed (16,000 sets per acre)",4,With hired labour. :: p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,1,data,,"Seed (16,000 sets per acre)",5,With cultivator's own labour. :: Rs.,80,80.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,1,data,,"Seed (16,000 sets per acre)",6,With cultivator's own labour. :: a.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,1,data,,"Seed (16,000 sets per acre)",7,With cultivator's own labour. :: p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,3,data,Manuring—,75 carts farmyard manure,2,With hired labour. :: Rs.,112,112.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,3,data,Manuring—,75 carts farmyard manure,3,With hired labour. :: a.,8,8.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,3,data,Manuring—,75 carts farmyard manure,4,With hired labour. :: p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,3,data,Manuring—,75 carts farmyard manure,5,With cultivator's own labour. :: Rs.,112,112.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,3,data,Manuring—,75 carts farmyard manure,6,With cultivator's own labour. :: a.,8,8.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,3,data,Manuring—,75 carts farmyard manure,7,With cultivator's own labour. :: p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,4,data,Manuring—,21 bags fish manure,2,With hired labour. :: Rs.,75,75.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,4,data,Manuring—,21 bags fish manure,3,With hired labour. :: a.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,4,data,Manuring—,21 bags fish manure,4,With hired labour. :: p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,4,data,Manuring—,21 bags fish manure,5,With cultivator's own labour. :: Rs.,75,75.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,4,data,Manuring—,21 bags fish manure,6,With cultivator's own labour. :: a.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,4,data,Manuring—,21 bags fish manure,7,With cultivator's own labour. :: p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,6,data,Labour charges (men and animals)—,(a) Ploughing,2,With hired labour. :: Rs.,36,36.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,6,data,Labour charges (men and animals)—,(a) Ploughing,3,With hired labour. :: a.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,6,data,Labour charges (men and animals)—,(a) Ploughing,4,With hired labour. :: p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,6,data,Labour charges (men and animals)—,(a) Ploughing,5,With cultivator's own labour. :: Rs.,24,24.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,6,data,Labour charges (men and animals)—,(a) Ploughing,6,With cultivator's own labour. :: a.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,6,data,Labour charges (men and animals)—,(a) Ploughing,7,With cultivator's own labour. :: p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,7,data,Labour charges (men and animals)—,(b) Harrowing and levelling,2,With hired labour. :: Rs.,1,1.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,7,data,Labour charges (men and animals)—,(b) Harrowing and levelling,3,With hired labour. :: a.,2,2.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,7,data,Labour charges (men and animals)—,(b) Harrowing and levelling,4,With hired labour. :: p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,7,data,Labour charges (men and animals)—,(b) Harrowing and levelling,5,With cultivator's own labour. :: Rs.,0,0.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,7,data,Labour charges (men and animals)—,(b) Harrowing and levelling,6,With cultivator's own labour. :: a.,12,12.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,7,data,Labour charges (men and animals)—,(b) Harrowing and levelling,7,With cultivator's own labour. :: p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,8,data,Labour charges (men and animals)—,(c) Planting,2,With hired labour. :: Rs.,5,5.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,8,data,Labour charges (men and animals)—,(c) Planting,3,With hired labour. :: a.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,8,data,Labour charges (men and animals)—,(c) Planting,4,With hired labour. :: p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,8,data,Labour charges (men and animals)—,(c) Planting,5,With cultivator's own labour. :: Rs.,....,,Rs,True,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,8,data,Labour charges (men and animals)—,(c) Planting,6,With cultivator's own labour. :: a.,,,,True,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,8,data,Labour charges (men and animals)—,(c) Planting,7,With cultivator's own labour. :: p.,,,,True,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,9,data,Labour charges (men and animals)—,(d) Weeding,2,With hired labour. :: Rs.,10,10.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,9,data,Labour charges (men and animals)—,(d) Weeding,3,With hired labour. :: a.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,9,data,Labour charges (men and animals)—,(d) Weeding,4,With hired labour. :: p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,9,data,Labour charges (men and animals)—,(d) Weeding,5,With cultivator's own labour. :: Rs.,....,,Rs,True,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,9,data,Labour charges (men and animals)—,(d) Weeding,6,With cultivator's own labour. :: a.,,,,True,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,9,data,Labour charges (men and animals)—,(d) Weeding,7,With cultivator's own labour. :: p.,,,,True,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,10,data,Labour charges (men and animals)—,(e) Earthing up,2,With hired labour. :: Rs.,8,8.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,10,data,Labour charges (men and animals)—,(e) Earthing up,3,With hired labour. :: a.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,10,data,Labour charges (men and animals)—,(e) Earthing up,4,With hired labour. :: p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,10,data,Labour charges (men and animals)—,(e) Earthing up,5,With cultivator's own labour. :: Rs.,....,,Rs,True,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,10,data,Labour charges (men and animals)—,(e) Earthing up,6,With cultivator's own labour. :: a.,,,,True,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,10,data,Labour charges (men and animals)—,(e) Earthing up,7,With cultivator's own labour. :: p.,,,,True,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,11,data,Labour charges (men and animals)—,(f) Watering (30 waterings),2,With hired labour. :: Rs.,95,95.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,11,data,Labour charges (men and animals)—,(f) Watering (30 waterings),3,With hired labour. :: a.,10,10.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,11,data,Labour charges (men and animals)—,(f) Watering (30 waterings),4,With hired labour. :: p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,11,data,Labour charges (men and animals)—,(f) Watering (30 waterings),5,With cultivator's own labour. :: Rs.,64,64.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,11,data,Labour charges (men and animals)—,(f) Watering (30 waterings),6,With cultivator's own labour. :: a.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,11,data,Labour charges (men and animals)—,(f) Watering (30 waterings),7,With cultivator's own labour. :: p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,12,data,Labour charges (men and animals)—,(g) Harvesting and preparing gul,2,With hired labour. :: Rs.,60,60.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,12,data,Labour charges (men and animals)—,(g) Harvesting and preparing gul,3,With hired labour. :: a.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,12,data,Labour charges (men and animals)—,(g) Harvesting and preparing gul,4,With hired labour. :: p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,12,data,Labour charges (men and animals)—,(g) Harvesting and preparing gul,5,With cultivator's own labour. :: Rs.,60,60.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,12,data,Labour charges (men and animals)—,(g) Harvesting and preparing gul,6,With cultivator's own labour. :: a.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,12,data,Labour charges (men and animals)—,(g) Harvesting and preparing gul,7,With cultivator's own labour. :: p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,13,data,Labour charges (men and animals)—,Assessment,2,With hired labour. :: Rs.,2,2.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,13,data,Labour charges (men and animals)—,Assessment,3,With hired labour. :: a.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,13,data,Labour charges (men and animals)—,Assessment,4,With hired labour. :: p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,13,data,Labour charges (men and animals)—,Assessment,5,With cultivator's own labour. :: Rs.,2,2.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,13,data,Labour charges (men and animals)—,Assessment,6,With cultivator's own labour. :: a.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,13,data,Labour charges (men and animals)—,Assessment,7,With cultivator's own labour. :: p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,14,total,,Total Rs,2,With hired labour. :: Rs.,485,485.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,14,total,,Total Rs,3,With hired labour. :: a.,4,4.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,14,total,,Total Rs,4,With hired labour. :: p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,14,total,,Total Rs,5,With cultivator's own labour. :: Rs.,418,418.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,14,total,,Total Rs,6,With cultivator's own labour. :: a.,4,4.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,14,total,,Total Rs,7,With cultivator's own labour. :: p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,16,data,Income.—,"7,200 pounds gul at Rs. 18 per palla of 240 lbs",2,With hired labour. :: Rs.,Rs. 540,540.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,16,data,Income.—,"7,200 pounds gul at Rs. 18 per palla of 240 lbs",3,With hired labour. :: a.,,,,True,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,16,data,Income.—,"7,200 pounds gul at Rs. 18 per palla of 240 lbs",4,With hired labour. :: p.,a. 0,,,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,16,data,Income.—,"7,200 pounds gul at Rs. 18 per palla of 240 lbs",5,With cultivator's own labour. :: Rs.,,,Rs,True,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,16,data,Income.—,"7,200 pounds gul at Rs. 18 per palla of 240 lbs",6,With cultivator's own labour. :: a.,p. 0,,,False,False
+land-and-labour-deccan-village-study-1,tbl-076,Table 76,142,112,16,data,Income.—,"7,200 pounds gul at Rs. 18 per palla of 240 lbs",7,With cultivator's own labour. :: p.,,,,True,False

@@ -1,0 +1,4 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+land-and-labour-deccan-village-study-1,tbl-012,Table 12,43,19,1,data,,"Above 12 annas, or soil considered to be of above average value",2,Column 2,387 acres.,,acres,False,False
+land-and-labour-deccan-village-study-1,tbl-012,Table 12,43,19,2,data,,"8 to 12 annas, or soil of medium value",2,Column 2,398 acres.,,acres,False,False
+land-and-labour-deccan-village-study-1,tbl-012,Table 12,43,19,3,data,,"Under 8 annas, or inferior soil",2,Column 2,235 acres.,,acres,False,False

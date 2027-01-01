@@ -1,0 +1,124 @@
+{
+  "sections": [
+    {
+      "kind": "frontmatter",
+      "title": "Frontmatter",
+      "start_page": 1,
+      "end_page": 1,
+      "start_block_id": "p0001-b0004",
+      "end_block_id": "p0001-b0017"
+    },
+    {
+      "kind": "frontmatter",
+      "title": "Corrigenda",
+      "start_page": 2,
+      "end_page": 2,
+      "start_block_id": "p0002-b0003",
+      "end_block_id": "p0002-b0009"
+    },
+    {
+      "kind": "frontmatter",
+      "title": "Contents",
+      "start_page": 3,
+      "end_page": 5,
+      "start_block_id": "p0003-b0004",
+      "end_block_id": "p0005-b0016"
+    },
+    {
+      "kind": "introduction",
+      "title": "Introduction",
+      "start_page": 6,
+      "end_page": 26,
+      "start_block_id": "p0006-b0003",
+      "end_block_id": "p0026-b0003"
+    },
+    {
+      "kind": "chapter",
+      "title": "January 1760",
+      "start_page": 27,
+      "end_page": 30,
+      "start_block_id": "p0027-b0003",
+      "end_block_id": "p0030-b0008"
+    },
+    {
+      "kind": "chapter",
+      "title": "March 1760",
+      "start_page": 31,
+      "end_page": 56,
+      "start_block_id": "p0031-b0003",
+      "end_block_id": "p0056-b0006"
+    },
+    {
+      "kind": "chapter",
+      "title": "April 1760",
+      "start_page": 57,
+      "end_page": 104,
+      "start_block_id": "p0057-b0001",
+      "end_block_id": "p0104-b0005"
+    },
+    {
+      "kind": "chapter",
+      "title": "May 1760",
+      "start_page": 105,
+      "end_page": 157,
+      "start_block_id": "p0105-b0001",
+      "end_block_id": "p0157-b0006"
+    },
+    {
+      "kind": "chapter",
+      "title": "June 1760",
+      "start_page": 158,
+      "end_page": 222,
+      "start_block_id": "p0158-b0001",
+      "end_block_id": "p0222-b0007"
+    },
+    {
+      "kind": "chapter",
+      "title": "July 1760",
+      "start_page": 223,
+      "end_page": 287,
+      "start_block_id": "p0223-b0003",
+      "end_block_id": "p0287-b0006"
+    },
+    {
+      "kind": "chapter",
+      "title": "August 1760",
+      "start_page": 288,
+      "end_page": 383,
+      "start_block_id": "p0288-b0001",
+      "end_block_id": "p0383-b0004"
+    },
+    {
+      "kind": "chapter",
+      "title": "September 1760",
+      "start_page": 384,
+      "end_page": 429,
+      "start_block_id": "p0384-b0002",
+      "end_block_id": "p0429-b0008"
+    },
+    {
+      "kind": "chapter",
+      "title": "January 1761",
+      "start_page": 430,
+      "end_page": 436,
+      "start_block_id": "p0430-b0001",
+      "end_block_id": "p0436-b0004"
+    },
+    {
+      "kind": "appendix",
+      "title": "Appendix",
+      "start_page": 437,
+      "end_page": 439,
+      "start_block_id": "p0437-b0003",
+      "end_block_id": "p0439-b0004"
+    },
+    {
+      "kind": "index",
+      "title": "Nominal Index",
+      "start_page": 440,
+      "end_page": 455,
+      "start_block_id": "p0440-b0003",
+      "end_block_id": "p0455-b0019"
+    }
+  ]
+}

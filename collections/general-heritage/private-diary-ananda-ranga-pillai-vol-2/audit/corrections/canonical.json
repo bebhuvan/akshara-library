@@ -1,0 +1,73 @@
+{
+  "version": "correction-v2",
+  "book_id": "private-diary-ananda-ranga-pillai-vol-2",
+  "corrections": [
+    {
+      "correction_id": "wave1-2026-12-31-p0184-b0010",
+      "page_number": 184,
+      "block_id_hint": "p0184-b0010",
+      "anchor_text": null,
+      "op": "split_block",
+      "split_blocks": [
+        {
+          "type": "margin_note",
+          "tagged_text": "Requests the extradition of a fugitive amaldar."
+        },
+        {
+          "type": "body",
+          "tagged_text": "<i>Sunday, 24th July 1746, or 12th Âḍi of Akshaya.</i>—A messenger from Arcot brought a letter from Ḥusain Ṣâḥib to the Governor. In this it was stated that Mangâ Piḷḷai, one of the amaldârs in the employ of Ḥusain Ṣâḥib, had betaken himself to Ozhukarai, a village within the jurisdiction of the French, and that when, under his orders, some men attempted to seize the man, they were driven away by the villagers. The extradition of the amaldâr was therefore requested. Madanânda Paṇḍit read and Accountant Ranga Piḷḷai interpreted it to the Governor, who then directed the former to tell Lazar to furnish him with a translation. Chinna Mudali continues to remain at home on the plea of illness."
+        }
+      ],
+      "reviewer": "scan-audit:antigravity-wave1",
+      "note": "300-DPI crop v2_p184_bottom_300.png recovers dropped Sunday 24th July 1746 entry and margin note.",
+      "created_at": "2026-12-31T04:40:00+00:00"
+    },
+    {
+      "correction_id": "wave1-2026-12-31-p0256-b0010",
+      "page_number": 256,
+      "block_id_hint": "p0256-b0010",
+      "anchor_text": null,
+      "op": "split_block",
+      "split_blocks": [
+        {
+          "type": "margin_note",
+          "tagged_text": "Asks what son-in-law of Husain Sahib said regarding certain interest due."
+        },
+        {
+          "type": "body",
+          "tagged_text": "He then said : “ What has the son-in-law of Ḥusain Ṣâḥib told you about the interest payable on the money borrowed from the latter ?” My"
+        },
+        {
+          "type": "footnote",
+          "note_label": "*",
+          "tagged_text": "<sup>*</sup> <i>Sic</i> in original ; 5th is the correct date."
+        }
+      ],
+      "reviewer": "scan-audit:antigravity-wave1",
+      "note": "300-DPI crop v2_p256_bottom_300.png recovers dropped bottom paragraph, margin note, and footnote '*'.",
+      "created_at": "2026-12-31T04:40:00+00:00"
+    },
+    {
+      "correction_id": "wave1-2026-12-31-p0366-b0004",
+      "page_number": 366,
+      "block_id_hint": "p0366-b0004",
+      "anchor_text": "Attributes what M. d'Espremenil has written to jealousy and promises to write to him.",
+      "op": "set_text",
+      "replacement_tagged_text": "Attributes what M. d'Esprémenil has written to jealousy and promises to write to him.",
+      "reviewer": "scan-audit:antigravity-wave1",
+      "note": "300-DPI crop v2_p366_mn_300.png confirms printed acute accent in M. d'Espré-menil.",
+      "created_at": "2026-12-31T04:40:00+00:00"
+    },
+    {
+      "correction_id": "pubprep-2027-01-01-p0015-b0007",
+      "page_number": 15,
+      "block_id_hint": "p0015-b0007",
+      "anchor_text": "FROM JUNE 12TH, 1746, TO JUNE",
+      "op": "set_text",
+      "replacement_tagged_text": "<i>FROM JUNE 12TH, 1746, TO JUNE 20TH, 1746.</i>",
+      "reviewer": "scan-audit:antigravity-publish-prep",
+      "note": "280-DPI crop highsig_00.png confirms legible italic '2' in '20TH'.",
+      "created_at": "2027-01-01T08:40:00+05:30"
+    }
+  ]
+}

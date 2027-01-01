@@ -1,0 +1,6 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+land-and-labour-deccan-village-study-1,tbl-059,Table 59,112,82,1,data,,90 to 100%,2,Proportion of Samples with this Percentage. :: %,25,25.0,%,False,False
+land-and-labour-deccan-village-study-1,tbl-059,Table 59,112,82,2,data,,80 to 90%,2,Proportion of Samples with this Percentage. :: %,26,26.0,%,False,False
+land-and-labour-deccan-village-study-1,tbl-059,Table 59,112,82,3,data,,70 to 80%,2,Proportion of Samples with this Percentage. :: %,4,4.0,%,False,False
+land-and-labour-deccan-village-study-1,tbl-059,Table 59,112,82,4,data,,40 to 50%,2,Proportion of Samples with this Percentage. :: %,4,4.0,%,False,False
+land-and-labour-deccan-village-study-1,tbl-059,Table 59,112,82,5,data,,10 to 20%,2,Proportion of Samples with this Percentage. :: %,11,11.0,%,False,False

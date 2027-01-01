@@ -1,0 +1,8 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+private-diary-ananda-ranga-pillai-vol-6,tbl-001,Table 1,49,25,1,data,,Scarlet broad-cloth,2,Column 2,2 pieces.,,,False,False
+private-diary-ananda-ranga-pillai-vol-6,tbl-001,Table 1,49,25,2,data,,Red velvet,2,Column 2,5 yards.,,,False,False
+private-diary-ananda-ranga-pillai-vol-6,tbl-001,Table 1,49,25,3,data,,Green velvet,2,Column 2,5 yards.,,,False,False
+private-diary-ananda-ranga-pillai-vol-6,tbl-001,Table 1,49,25,4,data,,Two-coloured broad-cloth,2,Column 2,3 yards.,,,False,False
+private-diary-ananda-ranga-pillai-vol-6,tbl-001,Table 1,49,25,5,data,,Two framed mirrors worth,2,Column 2,2 pagodas.,,,False,False
+private-diary-ananda-ranga-pillai-vol-6,tbl-001,Table 1,49,25,6,data,,Hungary water,2,Column 2,6 flasks.,,,False,False
+private-diary-ananda-ranga-pillai-vol-6,tbl-001,Table 1,49,25,7,data,,Ditto fine,2,Column 2,6 flasks.,,,False,False

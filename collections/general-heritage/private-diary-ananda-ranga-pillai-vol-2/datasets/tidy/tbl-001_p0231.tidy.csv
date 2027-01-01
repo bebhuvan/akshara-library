@@ -1,0 +1,9 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+private-diary-ananda-ranga-pillai-vol-2,tbl-001,Table 1,231,195,1,data,,Orange coloured,2,Roll.,1,1.0,,False,True
+private-diary-ananda-ranga-pillai-vol-2,tbl-001,Table 1,231,195,1,data,,Orange coloured,3,Cost. :: Star Pagodas.,24,24.0,,False,True
+private-diary-ananda-ranga-pillai-vol-2,tbl-001,Table 1,231,195,2,data,,Scarlet ‘ lac ’ coloured,2,Roll.,1,1.0,,False,True
+private-diary-ananda-ranga-pillai-vol-2,tbl-001,Table 1,231,195,2,data,,Scarlet ‘ lac ’ coloured,3,Cost. :: Star Pagodas.,17,17.0,,False,True
+private-diary-ananda-ranga-pillai-vol-2,tbl-001,Table 1,231,195,3,data,,Green coloured,2,Roll.,1,1.0,,False,True
+private-diary-ananda-ranga-pillai-vol-2,tbl-001,Table 1,231,195,3,data,,Green coloured,3,Cost. :: Star Pagodas.,16,16.0,,False,True
+private-diary-ananda-ranga-pillai-vol-2,tbl-001,Table 1,231,195,4,total,,Row 4,2,Roll.,Total,,,False,True
+private-diary-ananda-ranga-pillai-vol-2,tbl-001,Table 1,231,195,4,total,,Row 4,3,Cost. :: Star Pagodas.,57,57.0,,False,True

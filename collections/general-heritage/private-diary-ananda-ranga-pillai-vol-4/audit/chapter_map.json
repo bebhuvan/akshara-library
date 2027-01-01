@@ -1,0 +1,140 @@
+{
+  "sections": [
+    {
+      "kind": "frontmatter",
+      "title": "Prefatory Note",
+      "start_page": 9,
+      "end_page": 10,
+      "start_block_id": "p0009-b0001",
+      "end_block_id": "p0010-b0005"
+    },
+    {
+      "kind": "introduction",
+      "title": "Introduction to Vol. IV",
+      "start_page": 11,
+      "end_page": 21,
+      "start_block_id": "p0011-b0001",
+      "end_block_id": "p0021-b0006"
+    },
+    {
+      "kind": "chapter",
+      "title": "March 1747",
+      "start_page": 23,
+      "end_page": 67,
+      "start_block_id": "p0023-b0001",
+      "end_block_id": "p0067-b0005"
+    },
+    {
+      "kind": "chapter",
+      "title": "April 1747",
+      "start_page": 68,
+      "end_page": 95,
+      "start_block_id": "p0068-b0004",
+      "end_block_id": "p0095-b0004"
+    },
+    {
+      "kind": "chapter",
+      "title": "May 1747",
+      "start_page": 96,
+      "end_page": 111,
+      "start_block_id": "p0096-b0004",
+      "end_block_id": "p0111-b0009"
+    },
+    {
+      "kind": "chapter",
+      "title": "June 1747",
+      "start_page": 112,
+      "end_page": 134,
+      "start_block_id": "p0112-b0004",
+      "end_block_id": "p0134-b0006"
+    },
+    {
+      "kind": "chapter",
+      "title": "July 1747",
+      "start_page": 135,
+      "end_page": 155,
+      "start_block_id": "p0135-b0004",
+      "end_block_id": "p0155-b0005"
+    },
+    {
+      "kind": "chapter",
+      "title": "August 1747",
+      "start_page": 156,
+      "end_page": 161,
+      "start_block_id": "p0156-b0004",
+      "end_block_id": "p0161-b0007"
+    },
+    {
+      "kind": "chapter",
+      "title": "September 1747",
+      "start_page": 162,
+      "end_page": 175,
+      "start_block_id": "p0162-b0004",
+      "end_block_id": "p0175-b0004"
+    },
+    {
+      "kind": "chapter",
+      "title": "October 1747",
+      "start_page": 176,
+      "end_page": 215,
+      "start_block_id": "p0176-b0004",
+      "end_block_id": "p0215-b0004"
+    },
+    {
+      "kind": "chapter",
+      "title": "November 1747",
+      "start_page": 216,
+      "end_page": 261,
+      "start_block_id": "p0216-b0004",
+      "end_block_id": "p0261-b0005"
+    },
+    {
+      "kind": "chapter",
+      "title": "December 1747",
+      "start_page": 262,
+      "end_page": 320,
+      "start_block_id": "p0262-b0004",
+      "end_block_id": "p0320-b0005"
+    },
+    {
+      "kind": "chapter",
+      "title": "January 1748",
+      "start_page": 321,
+      "end_page": 366,
+      "start_block_id": "p0321-b0004",
+      "end_block_id": "p0366-b0007"
+    },
+    {
+      "kind": "chapter",
+      "title": "February 1748",
+      "start_page": 367,
+      "end_page": 419,
+      "start_block_id": "p0367-b0004",
+      "end_block_id": "p0419-b0004"
+    },
+    {
+      "kind": "chapter",
+      "title": "March 1748",
+      "start_page": 420,
+      "end_page": 498,
+      "start_block_id": "p0420-b0004",
+      "end_block_id": "p0498-b0004"
+    },
+    {
+      "kind": "appendix",
+      "title": "Appendix",
+      "start_page": 499,
+      "end_page": 502,
+      "start_block_id": "p0499-b0002",
+      "end_block_id": "p0502-b0012"
+    },
+    {
+      "kind": "index",
+      "title": "Nominal Index",
+      "start_page": 503,
+      "end_page": 527,
+      "start_block_id": "p0503-b0002",
+      "end_block_id": "p0527-b0039"
+    }
+  ]
+}

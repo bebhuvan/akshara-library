@@ -1,0 +1,40 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+land-and-labour-deccan-village-study-1,tbl-047,Table 47,92,64,1,data,,"(1) Plough, complete with yokes",2,Rs.,15,15.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-047,Table 47,92,64,1,data,,"(1) Plough, complete with yokes",3,a.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-047,Table 47,92,64,1,data,,"(1) Plough, complete with yokes",4,p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-047,Table 47,92,64,2,data,,"(2) Harrow, complete with yoke",2,Rs.,3,3.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-047,Table 47,92,64,2,data,,"(2) Harrow, complete with yoke",3,a.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-047,Table 47,92,64,2,data,,"(2) Harrow, complete with yoke",4,p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-047,Table 47,92,64,3,data,,"(3) Light harrow for covering the seed, called pharat",2,Rs.,3,3.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-047,Table 47,92,64,3,data,,"(3) Light harrow for covering the seed, called pharat",3,a.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-047,Table 47,92,64,3,data,,"(3) Light harrow for covering the seed, called pharat",4,p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-047,Table 47,92,64,4,data,,"(4) Seed drill, complete",2,Rs.,6,6.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-047,Table 47,92,64,4,data,,"(4) Seed drill, complete",3,a.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-047,Table 47,92,64,4,data,,"(4) Seed drill, complete",4,p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-047,Table 47,92,64,5,data,,(5) Heavy seed drill (moghan),2,Rs.,7,7.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-047,Table 47,92,64,5,data,,(5) Heavy seed drill (moghan),3,a.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-047,Table 47,92,64,5,data,,(5) Heavy seed drill (moghan),4,p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-047,Table 47,92,64,6,data,,(6) Bullock hoe,2,Rs.,3,3.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-047,Table 47,92,64,6,data,,(6) Bullock hoe,3,a.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-047,Table 47,92,64,6,data,,(6) Bullock hoe,4,p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-047,Table 47,92,64,7,data,,(7) Spade or kudal,2,Rs.,0,0.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-047,Table 47,92,64,7,data,,(7) Spade or kudal,3,a.,8,8.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-047,Table 47,92,64,7,data,,(7) Spade or kudal,4,p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-047,Table 47,92,64,8,data,,(8) Pick-axe,2,Rs.,0,0.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-047,Table 47,92,64,8,data,,(8) Pick-axe,3,a.,8,8.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-047,Table 47,92,64,8,data,,(8) Pick-axe,4,p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-047,Table 47,92,64,9,data,,(9) Hand harrow (khurpa),2,Rs.,0,0.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-047,Table 47,92,64,9,data,,(9) Hand harrow (khurpa),3,a.,4,4.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-047,Table 47,92,64,9,data,,(9) Hand harrow (khurpa),4,p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-047,Table 47,92,64,10,data,,(10) Sickle,2,Rs.,0,0.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-047,Table 47,92,64,10,data,,(10) Sickle,3,a.,12,12.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-047,Table 47,92,64,10,data,,(10) Sickle,4,p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-047,Table 47,92,64,11,data,,(11) Cart,2,Rs.,75,75.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-047,Table 47,92,64,11,data,,(11) Cart,3,a.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-047,Table 47,92,64,11,data,,(11) Cart,4,p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-047,Table 47,92,64,12,data,,to,2,Rs.,18,18.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-047,Table 47,92,64,12,data,,to,3,a.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-047,Table 47,92,64,12,data,,to,4,p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-047,Table 47,92,64,22,data,,to,2,Rs.,90,90.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-047,Table 47,92,64,22,data,,to,3,a.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-047,Table 47,92,64,22,data,,to,4,p.,0,0.0,,False,False

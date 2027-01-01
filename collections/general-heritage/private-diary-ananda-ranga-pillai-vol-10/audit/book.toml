@@ -1,0 +1,37 @@
+[book]
+book_id = "private-diary-ananda-ranga-pillai-vol-10"
+title = "The Private Diary of Ananda Ranga Pillai, Vol. X"
+subtitle = "Dubash to Joseph Fran\u00e7ois Dupleix: A Record of Matters Political, Historical, Social, and Personal, from 1736 to 1761"
+authors = ["Ananda Ranga Pillai", "H. Dodwell"]
+publication_year = 1925
+imprint = "Madras: Government Press"
+cover_archetype = "court_and_chronicle"
+collection = "general-heritage"
+language = "en"
+declared_scripts = ["Latin"]
+active_run_id = "s56-inkcrop-batch-v1"
+
+[source]
+archive_id = "dli.csl.6633"
+archive_page_offset = 2449
+backup_archive_ids = ["in.ernet.dli.2015.210761"]
+source_pdf = "sources/private-diary-ananda-ranga-pillai-vol-10.originals.pdf"
+source_pdf_sha256 = "a612884c547db051f44561c589d1bf209b71d2970bbdca3812b0fb8fa63b7102"
+
+[taxonomy]
+period_covered = "1756-1757"
+regions = ["Pondicherry", "Carnatic", "Madras", "South India"]
+subjects = ["diaries", "french_india", "colonial_history", "trade_and_currency", "carnatic_wars"]
+
+[extraction]
+# Heavy Hunterian/Madras diacritics, French passages, margin notes, and dual-currency tables.
+reader_profile = "transliteration"
+primary_provider = "anthropic"
+primary_model = "claude-sonnet-5-6:ink_crop"
+thinking_level = "medium"
+spelling_note = false
+enable_context_cache = false
+allow_fallback_models = false
+dual_witness_on_tables = false
+blind_totals_strip_on_tables = false
+enable_continuation_arbiter = false

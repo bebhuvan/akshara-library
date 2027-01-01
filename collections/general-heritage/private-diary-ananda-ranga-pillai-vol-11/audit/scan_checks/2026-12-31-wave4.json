@@ -1,0 +1,211 @@
+{
+  "version": "scan-check-v1",
+  "book_id": "private-diary-ananda-ranga-pillai-vol-11",
+  "check_id": "scan-check-2026-12-31-wave4",
+  "base_run_id": "s56-inkcrop-batch-v1",
+  "reviewer": "scan-audit:antigravity-wave4",
+  "checked_at": "2026-12-31T12:20:00+00:00",
+  "method": "Blind 150/300/400/450-DPI crops from Bangalore Scribe RGB JP2 (AES 2006 reprint of 1927 Madras Government Press).",
+  "checks": [
+    {
+      "page_number": 24,
+      "block_id": "p0024-b0003",
+      "category": "rare_character",
+      "token": "manœuvres",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v11_p0024-b0003_rare_cha_300.png confirms 'œ' ligature."
+    },
+    {
+      "page_number": 29,
+      "block_id": "p0029-b0001",
+      "category": "rare_character",
+      "token": "ÁNANDA",
+      "verdict": "printed_as_read",
+      "note": "450-DPI crop v11_p0029_ananda_450.png confirms sharp acute-leaning stroke 'Á' (likely worn/left-leg-only circumflex) in heading."
+    },
+    {
+      "page_number": 42,
+      "block_id": "p0042-b0027",
+      "category": "orthographic_diacritic_drift",
+      "token": "Srirangam",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v11_p0042-b0027_orthogra_300.png confirms plain dotted 'i' in fn 9 'Probably Srirangam.'."
+    },
+    {
+      "page_number": 43,
+      "block_id": "p0043-b0007",
+      "category": "table_total_mismatch",
+      "token": "5,00,000",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v11_p0043_tbl300.png confirms 'Gain for five years | 60.000' (literal period dot, excluded from total) above '2,00,000 + 3,00,000 = Total 5,00,000'; validator reads '60' from '60.000'. Preserved per D4/D22."
+    },
+    {
+      "page_number": 51,
+      "block_id": "p0051-b0005",
+      "category": "orthographic_diacritic_drift",
+      "token": "Ramachandra",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v11_p0051-b0005_orthogra_300.png confirms plain 'Ramachandra Rao.'."
+    },
+    {
+      "page_number": 104,
+      "block_id": "p0104-b0008",
+      "category": "footnote_marker_mismatch",
+      "token": "5",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v11_p0104_bot300.png confirms body has callout '5' while indented footnote 'January-February or February-March 1757.' omits printed label '5'."
+    },
+    {
+      "page_number": 104,
+      "block_id": "p0104-b0013",
+      "category": "unlabelled_footnote",
+      "token": "January-February",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v11_p0104_bot300.png confirms compositor omitted superscript label '5'."
+    },
+    {
+      "page_number": 122,
+      "block_id": "p0122-b0004",
+      "category": "rare_character",
+      "token": "Marēchal-de-camp",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v11_p0122-b0004_rare_cha_300.png confirms real horizontal macron 'ē' in 'Marēchal-de-camp' (distinct from acute 'é' in 'Maréchal de France' in same paragraph)."
+    },
+    {
+      "page_number": 140,
+      "block_id": "p0140-b0005",
+      "category": "rare_character",
+      "token": "Áni",
+      "verdict": "printed_as_read",
+      "note": "200-DPI full scan v11_p0140_full200.png confirms sharp acute-leaning stroke 'Á' in fn 1 'The last day of Áni was July 11. 1756.'."
+    },
+    {
+      "page_number": 154,
+      "block_id": "p0154-b0007",
+      "category": "rare_character",
+      "token": "Êndapalle",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v11_p0154-b0007_rare_cha_300.png confirms circumflex capital 'Ê'."
+    },
+    {
+      "page_number": 240,
+      "block_id": "p0240-b0006",
+      "category": "footnote_marker_mismatch",
+      "token": "4",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v11_p0240_bot300.png confirms compositor misprinted label '3' instead of '4' on the fourth footnote (duplicate '³' in print)."
+    },
+    {
+      "page_number": 240,
+      "block_id": "p0240-b0010",
+      "category": "footnote_marker_mismatch",
+      "token": "3",
+      "verdict": "printed_as_read",
+      "note": "Same duplicate printed superscript '³' confirmed on v11_p0240_bot300.png."
+    },
+    {
+      "page_number": 295,
+      "block_id": "p0295-b0008",
+      "category": "orthographic_diacritic_drift",
+      "token": "Bahudanya",
+      "verdict": "printed_as_read",
+      "note": "450-DPI crop v11_p0295_b8_450.png confirms plain unaccented 'a' in '[Bahudanya].'."
+    },
+    {
+      "page_number": 403,
+      "block_id": "p0403-b0005",
+      "category": "footnote_marker_mismatch",
+      "token": "1",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v11_p0403_bot300.png confirms fn 1 ('cross of St. Louis.') ends cleanly and does not continue onto p. 404."
+    },
+    {
+      "page_number": 404,
+      "block_id": "p0404-b0004",
+      "category": "footnote_marker_mismatch",
+      "token": "1",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v11_p0404_bot300.png confirms body has callout '1' while centered italic 'i.e., the Diarist.' omits printed label '1' (unstitched via D104)."
+    },
+    {
+      "page_number": 404,
+      "block_id": "p0404-b0005",
+      "category": "unlabelled_footnote",
+      "token": "i.e., the Diarist.",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v11_p0404_bot300.png confirms centered note omits printed label '1'."
+    },
+    {
+      "page_number": 417,
+      "block_id": "p0417-b0009",
+      "category": "footnote_marker_mismatch",
+      "token": "2",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v11_p0417_bot300.png confirms fn 2 ('...expedition.') ends cleanly and does not continue onto p. 418."
+    },
+    {
+      "page_number": 418,
+      "block_id": "p0418-b0004",
+      "category": "footnote_marker_mismatch",
+      "token": "1",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v11_p0418_bot300.png confirms body has callout '1' while centered italic '17th Âvani, Pramâdhi.' omits printed label '1' (unstitched via D104)."
+    },
+    {
+      "page_number": 418,
+      "block_id": "p0418-b0006",
+      "category": "unlabelled_footnote",
+      "token": "17th Âvani",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v11_p0418_bot300.png confirms centered note omits printed label '1'."
+    },
+    {
+      "page_number": 438,
+      "block_id": "p0438-b0008",
+      "category": "orthographic_diacritic_drift",
+      "token": "Avani",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v11_p0438-b0008_orthogra_300.png confirms plain italic 'Avani' (also omits printed superscript label)."
+    },
+    {
+      "page_number": 438,
+      "block_id": "p0438-b0008",
+      "category": "unlabelled_footnote",
+      "token": "Avani",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v11_p0438_bot300.png confirms centered note '28th Avani, Pramâdhi.' omits printed label."
+    },
+    {
+      "page_number": 446,
+      "block_id": "p0446-b0005",
+      "category": "orthographic_diacritic_drift",
+      "token": "Turaiyur",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v11_p0446-b0005_orthogra_300.png confirms plain roman 'Turaiyur'."
+    },
+    {
+      "page_number": 471,
+      "block_id": "p0471-b0009",
+      "category": "orthographic_diacritic_drift",
+      "token": "Srirangam",
+      "verdict": "printed_as_read",
+      "note": "400-DPI crop v11_p0471_b9_400.png confirms plain dotted 'i' in fn 3 'march from Srirangam'."
+    },
+    {
+      "page_number": 488,
+      "block_id": "p0488-b0008",
+      "category": "rare_character",
+      "token": "À",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v11_p0488-b0008_rare_cha_300.png confirms crisp grave capital 'À' (and plain 'FRANCAISE' without cedilla)."
+    },
+    {
+      "page_number": 504,
+      "block_id": "p0504-b0035",
+      "category": "rare_character",
+      "token": "Êndapalli,",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v11_p0504-b0035_rare_cha_300.png confirms circumflex capital 'Ê' in Nominal Index."
+    }
+  ]
+}

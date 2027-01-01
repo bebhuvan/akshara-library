@@ -1,0 +1,9 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+land-and-labour-deccan-village-study-1,tbl-014,Table 14,48,24,1,data,,Well No. 3,2,"March 21st, 1914.",6 feet,,,False,False
+land-and-labour-deccan-village-study-1,tbl-014,Table 14,48,24,1,data,,Well No. 3,3,"May 30th, 1914.",9 feet,,,False,False
+land-and-labour-deccan-village-study-1,tbl-014,Table 14,48,24,2,data,,Well No. 4,2,"March 21st, 1914.",7 feet,,,False,False
+land-and-labour-deccan-village-study-1,tbl-014,Table 14,48,24,2,data,,Well No. 4,3,"May 30th, 1914.",10 feet,,,False,False
+land-and-labour-deccan-village-study-1,tbl-014,Table 14,48,24,3,data,,Well No. 5,2,"March 21st, 1914.",10 feet,,,False,False
+land-and-labour-deccan-village-study-1,tbl-014,Table 14,48,24,3,data,,Well No. 5,3,"May 30th, 1914.",13 feet,,,False,False
+land-and-labour-deccan-village-study-1,tbl-014,Table 14,48,24,4,data,,Well No. 6,2,"March 21st, 1914.",20 feet,,,False,False
+land-and-labour-deccan-village-study-1,tbl-014,Table 14,48,24,4,data,,Well No. 6,3,"May 30th, 1914.",32 feet,,,False,False

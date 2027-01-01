@@ -1,6 +1,6 @@
 # Akshara Public-Domain Digital Library (`akshara-library`)
 
-**83 full scholarly editions · 1389 structured CSV/JSON statistical tables · CC BY 4.0**
+**96 full scholarly editions · 1561 structured CSV/JSON statistical tables · CC BY 4.0**
 
 Every edition in this repository is compiled from camera-original Archive.org JP2 scans with 100% diplomatic orthographic fidelity.
 
@@ -56,6 +56,7 @@ Typeset EPUB 3 (`<book_id>.epub`), Print PDF (`<book_id>.pdf`), and de-blotted `
 | [Indian Finance](collections/indian-economic-history/indian-finance-moxon-1881/README.md) | Thomas Bouchier Moxon | 1881 | `machine_checked` | 100.0 | 9 |
 | [Indian Shipping](collections/indian-economic-history/indian-shipping/README.md) | Radhakumud Mookerji | 1912 | `machine_checked` | 100.0 | 7 |
 | [Introduction to the Peishwa's Diaries](collections/indian-economic-history/peishwas-diaries-intro/README.md) | Mahadev Govind Ranade | 1900 | `machine_checked` | 100.0 | 0 |
+| [Land and Labour in a Deccan Village](collections/indian-economic-history/land-and-labour-deccan-village-study-1/README.md) | Harold H. Mann, D. L. Sahasrabuddhe, N. V. Kanitkar, V. A. Tamhane | 1917 | `community` | 97.3 | 119 |
 | [Lays of Ancient India](collections/general-heritage/lays-of-ancient-india/README.md) | Romesh Chunder Dutt | 1894 | `machine_checked` | 100.0 | 1 |
 | [Letters from Malabar](collections/general-heritage/letters-from-malabar/README.md) | Jacob Canter Visscher | 1862 | `machine_checked` | 100.0 | 5 |
 | [Life and Letters of Toru Dutt](collections/general-heritage/life-and-letters-of-toru-dutt/README.md) | Harihar Das | 1921 | `machine_checked` | 100.0 | 0 |
@@ -105,6 +106,18 @@ Typeset EPUB 3 (`<book_id>.epub`), Print PDF (`<book_id>.pdf`), and de-blotted `
 | [The Mughal Administration: Six Lectures](collections/general-heritage/mughal-administration/README.md) | Jadunath Sarkar | 1920 | `machine_checked` | 100.0 | 0 |
 | [The People of India](collections/general-heritage/people-of-india/README.md) | Sir Herbert Hope Risley | 1915 | `machine_checked` | 100.0 | 44 |
 | [The Periplus of the Erythræan Sea: Travel and Trade in the Indian Ocean by a Merchant of the First Century](collections/indian-economic-history/periplus-erythraean-sea/README.md) | Wilfred H. Schoff | 1912 | `machine_checked` | 100.0 | 4 |
+| [The Private Diary of Ananda Ranga Pillai, Vol. I](collections/general-heritage/private-diary-ananda-ranga-pillai-vol-1/README.md) | Ananda Ranga Pillai, J. Frederick Price, K. Rangachari | 1904 | `community` | 95.0 | 12 |
+| [The Private Diary of Ananda Ranga Pillai, Vol. II](collections/general-heritage/private-diary-ananda-ranga-pillai-vol-2/README.md) | Ananda Ranga Pillai, J. Frederick Price, K. Rangachari | 1907 | `community` | 95.0 | 1 |
+| [The Private Diary of Ananda Ranga Pillai, Vol. III](collections/general-heritage/private-diary-ananda-ranga-pillai-vol-3/README.md) | Ananda Ranga Pillai, J. Frederick Price, K. Rangachari | 1914 | `community` | 95.0 | 5 |
+| [The Private Diary of Ananda Ranga Pillai, Vol. IV](collections/general-heritage/private-diary-ananda-ranga-pillai-vol-4/README.md) | Ananda Ranga Pillai, H. Dodwell | 1916 | `community` | 90.0 | 9 |
+| [The Private Diary of Ananda Ranga Pillai, Vol. IX](collections/general-heritage/private-diary-ananda-ranga-pillai-vol-9/README.md) | Ananda Ranga Pillai, H. Dodwell | 1924 | `community` | 95.0 | 4 |
+| [The Private Diary of Ananda Ranga Pillai, Vol. V](collections/general-heritage/private-diary-ananda-ranga-pillai-vol-5/README.md) | Ananda Ranga Pillai, H. Dodwell | 1917 | `community` | 95.0 | 0 |
+| [The Private Diary of Ananda Ranga Pillai, Vol. VI](collections/general-heritage/private-diary-ananda-ranga-pillai-vol-6/README.md) | Ananda Ranga Pillai, H. Dodwell | 1918 | `community` | 95.0 | 4 |
+| [The Private Diary of Ananda Ranga Pillai, Vol. VII](collections/general-heritage/private-diary-ananda-ranga-pillai-vol-7/README.md) | Ananda Ranga Pillai, H. Dodwell | 1919 | `community` | 92.0 | 8 |
+| [The Private Diary of Ananda Ranga Pillai, Vol. VIII](collections/general-heritage/private-diary-ananda-ranga-pillai-vol-8/README.md) | Ananda Ranga Pillai, H. Dodwell | 1922 | `community` | 95.0 | 3 |
+| [The Private Diary of Ananda Ranga Pillai, Vol. X](collections/general-heritage/private-diary-ananda-ranga-pillai-vol-10/README.md) | Ananda Ranga Pillai, H. Dodwell | 1925 | `community` | 95.0 | 3 |
+| [The Private Diary of Ananda Ranga Pillai, Vol. XI](collections/general-heritage/private-diary-ananda-ranga-pillai-vol-11/README.md) | Ananda Ranga Pillai, H. Dodwell | 1927 | `community` | 92.0 | 3 |
+| [The Private Diary of Ananda Ranga Pillai, Vol. XII](collections/general-heritage/private-diary-ananda-ranga-pillai-vol-12/README.md) | Ananda Ranga Pillai, H. Dodwell | 1928 | `community` | 95.0 | 1 |
 | [The Pālas of Bengal](collections/general-heritage/palas-of-bengal/README.md) | R. D. Banerji | 1915 | `community` | 86.4 | 0 |
 | [The Register of Letters &c. of the Governour and Company of Merchants of London Trading into the East Indies, 1600–1619](collections/indian-economic-history/eic-first-letter-book-1600-1619/README.md) | George Birdwood, William Foster | 1893 | `community` | 99.8 | 18 |
 | [The Religion of the Veda](collections/general-heritage/religion-of-the-veda/README.md) | Maurice Bloomfield | 1908 | `machine_checked` | 100.0 | 0 |

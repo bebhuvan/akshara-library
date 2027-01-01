@@ -1,0 +1,11 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+land-and-labour-deccan-village-study-1,tbl-017,"Well No. 3. (Capacity of well—16,582 gallons).",49,25,1,data,,August 1914,2,Volume of water : Gallons.,"(well full) 16,582",,gallons,False,False
+land-and-labour-deccan-village-study-1,tbl-017,"Well No. 3. (Capacity of well—16,582 gallons).",49,25,1,data,,August 1914,3,Percentage of volume in August.,100.0 per cent.,100.0,%,False,False
+land-and-labour-deccan-village-study-1,tbl-017,"Well No. 3. (Capacity of well—16,582 gallons).",49,25,2,data,,October 1914,2,Volume of water : Gallons.,"14,028",14028.0,gallons,False,False
+land-and-labour-deccan-village-study-1,tbl-017,"Well No. 3. (Capacity of well—16,582 gallons).",49,25,2,data,,October 1914,3,Percentage of volume in August.,84.5 per cent.,84.5,%,False,False
+land-and-labour-deccan-village-study-1,tbl-017,"Well No. 3. (Capacity of well—16,582 gallons).",49,25,3,data,,January 1914,2,Volume of water : Gallons.,"12,983",12983.0,gallons,False,False
+land-and-labour-deccan-village-study-1,tbl-017,"Well No. 3. (Capacity of well—16,582 gallons).",49,25,3,data,,January 1914,3,Percentage of volume in August.,78.2 per cent.,78.2,%,False,False
+land-and-labour-deccan-village-study-1,tbl-017,"Well No. 3. (Capacity of well—16,582 gallons).",49,25,4,data,,March 1914,2,Volume of water : Gallons.,"11,607",11607.0,gallons,False,False
+land-and-labour-deccan-village-study-1,tbl-017,"Well No. 3. (Capacity of well—16,582 gallons).",49,25,4,data,,March 1914,3,Percentage of volume in August.,70.0 per cent.,70.0,%,False,False
+land-and-labour-deccan-village-study-1,tbl-017,"Well No. 3. (Capacity of well—16,582 gallons).",49,25,5,data,,May 1914,2,Volume of water : Gallons.,"4,521",4521.0,gallons,False,False
+land-and-labour-deccan-village-study-1,tbl-017,"Well No. 3. (Capacity of well—16,582 gallons).",49,25,5,data,,May 1914,3,Percentage of volume in August.,27.2 per cent.,27.2,%,False,False

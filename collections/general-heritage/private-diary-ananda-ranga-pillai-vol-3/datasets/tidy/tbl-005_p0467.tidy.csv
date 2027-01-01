@@ -1,0 +1,8 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+private-diary-ananda-ranga-pillai-vol-3,tbl-005,Table 5,467,421,1,data,,European soldiers and East Indians,2,Column 2,"1,000",1000.0,,False,False
+private-diary-ananda-ranga-pillai-vol-3,tbl-005,Table 5,467,421,2,data,,Coffres,2,Column 2,200,200.0,,False,False
+private-diary-ananda-ranga-pillai-vol-3,tbl-005,Table 5,467,421,3,data,,Company’s peons,2,Column 2,70,70.0,,False,False
+private-diary-ananda-ranga-pillai-vol-3,tbl-005,Table 5,467,421,4,data,,Nayinâr’s peons,2,Column 2,30,30.0,,False,False
+private-diary-ananda-ranga-pillai-vol-3,tbl-005,Table 5,467,421,5,data,,Mahé Sepoys,2,Column 2,600,600.0,,False,False
+private-diary-ananda-ranga-pillai-vol-3,tbl-005,Table 5,467,421,6,data,,"Âlattûr Poligar’s men, with Vîrâ Nâyakkan",2,Column 2,200,200.0,,False,False
+private-diary-ananda-ranga-pillai-vol-3,tbl-005,Table 5,467,421,7,data,,Earth-diggers,2,Column 2,305,305.0,,False,False

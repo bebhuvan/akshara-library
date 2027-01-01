@@ -1,0 +1,11 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+land-and-labour-deccan-village-study-1,tbl-067,Table 67,126,96,1,data,,1885-86,2,Column 2,"14,467 acres",14467.0,acres,False,False
+land-and-labour-deccan-village-study-1,tbl-067,Table 67,126,96,2,data,,1890-91,2,Column 2,"16,648 acres",16648.0,acres,False,False
+land-and-labour-deccan-village-study-1,tbl-067,Table 67,126,96,3,data,,1895-96,2,Column 2,"9,754 acres",9754.0,acres,False,False
+land-and-labour-deccan-village-study-1,tbl-067,Table 67,126,96,4,data,,1900-01,2,Column 2,"6,212 acres",6212.0,acres,False,False
+land-and-labour-deccan-village-study-1,tbl-067,Table 67,126,96,5,data,,1905-06,2,Column 2,"7,665 acres",7665.0,acres,False,False
+land-and-labour-deccan-village-study-1,tbl-067,Table 67,126,96,6,data,,1910-11,2,Column 2,"8,437 acres",8437.0,acres,False,False
+land-and-labour-deccan-village-study-1,tbl-067,Table 67,126,96,7,data,,1911-12,2,Column 2,"5,721 acres",5721.0,acres,False,False
+land-and-labour-deccan-village-study-1,tbl-067,Table 67,126,96,8,data,,1912-13,2,Column 2,"6,382 acres",6382.0,acres,False,False
+land-and-labour-deccan-village-study-1,tbl-067,Table 67,126,96,9,data,,1913-14,2,Column 2,"7,587 acres",7587.0,acres,False,False
+land-and-labour-deccan-village-study-1,tbl-067,Table 67,126,96,10,data,,1914-15,2,Column 2,"7,550 acres",7550.0,acres,False,False

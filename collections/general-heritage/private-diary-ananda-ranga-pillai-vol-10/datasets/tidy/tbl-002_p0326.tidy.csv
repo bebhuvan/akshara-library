@@ -1,0 +1,4 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+private-diary-ananda-ranga-pillai-vol-10,tbl-002,Table 2,326,302,1,data,,Star pagodas,2,Column 2,"1,772",1772.0,,False,False
+private-diary-ananda-ranga-pillai-vol-10,tbl-002,Table 2,326,302,2,data,,Vatta pagodas,2,Column 2,3,3.0,,False,False
+private-diary-ananda-ranga-pillai-vol-10,tbl-002,Table 2,326,302,3,data,,Porto Novo pagodas,2,Column 2,11,11.0,,False,False

@@ -1,0 +1,155 @@
+{
+  "version": "scan-check-v1",
+  "book_id": "private-diary-ananda-ranga-pillai-vol-10",
+  "check_id": "scan-check-2026-12-31-wave4",
+  "base_run_id": "s56-inkcrop-batch-v1",
+  "reviewer": "scan-audit:antigravity-wave4",
+  "checked_at": "2026-12-31T12:20:00+00:00",
+  "method": "Blind 150/300/600/1200-DPI crops from dli.csl.6633 slice 2449..2902 (1925 Madras Government Press).",
+  "checks": [
+    {
+      "page_number": 1,
+      "block_id": "p0001-b0007",
+      "category": "orthographic_diacritic_drift",
+      "token": "ANANDA",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v10_p0001-b0007_orthogra_300.png confirms unaccented 'ANANDA RANGA PILLAI' on 1925 Title Page."
+    },
+    {
+      "page_number": 24,
+      "block_id": "p0024-b0015",
+      "category": "table_total_mismatch",
+      "token": "1,532",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v10_p0024_tbl300.png confirms 'Total in money | 1,410' (col 2) + 'In cloth | 122' (col 3) = 'In all | 1,532' (col 2) exact; validator compares col 2 only (-122). Preserved per D4/D22."
+    },
+    {
+      "page_number": 37,
+      "block_id": "p0037-b0009",
+      "category": "rare_character",
+      "token": "Tāi,",
+      "verdict": "printed_as_read",
+      "note": "600-DPI crop v10_p0037_tai_600.png confirms flat horizontal macron 'ā' in '20th Tāi, Yuva.'."
+    },
+    {
+      "page_number": 262,
+      "block_id": "p0262-b0004",
+      "category": "orthographic_diacritic_drift",
+      "token": "Nayakkan",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v10_p0262-b0004_orthogra_300.png confirms plain 'Sîli Nayakkan'."
+    },
+    {
+      "page_number": 297,
+      "block_id": "p0297-b0007",
+      "category": "footnote_marker_mismatch",
+      "token": "2",
+      "verdict": "printed_as_read",
+      "note": "300-DPI full/bottom crops v10_p0297_full.png & bot300 confirm body has only callout '1' (Gingee.¹) while compositor omitted inline callout '2' for fn 2."
+    },
+    {
+      "page_number": 305,
+      "block_id": "p0305-b0008",
+      "category": "footnote_marker_mismatch",
+      "token": "2",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v10_p0305_bot300.png confirms fn 2 ('October 3 .') ends cleanly with a period and does not continue onto p. 306."
+    },
+    {
+      "page_number": 306,
+      "block_id": "p0306-b0008",
+      "category": "footnote_marker_mismatch",
+      "token": "1",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v10_p0306_bot300.png confirms body has callout '12th¹.' while centered italic footnote omits printed label '1' (unstitched via D104)."
+    },
+    {
+      "page_number": 306,
+      "block_id": "p0306-b0009",
+      "category": "unlabelled_footnote",
+      "token": "Mârgali",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v10_p0306_bot300.png confirms centered footnote 'i.e., I presume, the 12th Mârgali, or 23rd December.' has no printed superscript label."
+    },
+    {
+      "page_number": 314,
+      "block_id": "p0314-b0008",
+      "category": "rare_character",
+      "token": "Édmond",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v10_p0314-b0008_rare_cha_300.png confirms acute capital 'É' in 'Édmond Barthélemy'."
+    },
+    {
+      "page_number": 352,
+      "block_id": "p0352-b0007",
+      "category": "orthographic_diacritic_drift",
+      "token": "Avani",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v10_p0352-b0007_orthogra_300.png confirms plain italic 'Avani' in '4th Avani, Parâbhava,'."
+    },
+    {
+      "page_number": 412,
+      "block_id": "p0412-b0006",
+      "category": "rare_character",
+      "token": "Ûtatûr,",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v10_p0412-b0006_rare_cha_300.png confirms circumflex capital 'Û'."
+    },
+    {
+      "page_number": 425,
+      "block_id": "p0425-b0006",
+      "category": "script_anomaly",
+      "token": "Razậ",
+      "verdict": "printed_as_read",
+      "note": "1200-DPI crop v10_p0425_raza_1200.png confirms circumflex '^' above and crisp letterpress-density ink underdot directly beneath bowl of second 'a' in 'Razậ Sâhib' (preserved per D4)."
+    },
+    {
+      "page_number": 425,
+      "block_id": "p0425-b0006",
+      "category": "rare_character",
+      "token": "Razậ",
+      "verdict": "printed_as_read",
+      "note": "Same glyph confirmed at 1200 DPI (v10_p0425_raza_1200.png)."
+    },
+    {
+      "page_number": 430,
+      "block_id": "p0430-b0011",
+      "category": "rare_character",
+      "token": "ouï",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v10_p0430-b0011_rare_cha_300.png confirms diaeresis 'ï' in French Appendix 'Ayant ouï ensuite'."
+    },
+    {
+      "page_number": 435,
+      "block_id": "p0435-b0005",
+      "category": "rare_character",
+      "token": "d’oú",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v10_p0435-b0005_rare_cha_300.png confirms acute 'ú' in 'cachot d’oú'."
+    },
+    {
+      "page_number": 438,
+      "block_id": "p0438-b0039",
+      "category": "rare_character",
+      "token": "Édmond,",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v10_p0438-b0039_rare_cha_300.png confirms acute 'É' in Nominal Index."
+    },
+    {
+      "page_number": 450,
+      "block_id": "p0450-b0011",
+      "category": "rare_character",
+      "token": "Rânōji,",
+      "verdict": "printed_as_read",
+      "note": "600-DPI crop v10_p0450_ranoji_600.png confirms flat horizontal macron 'ō' in 'Rânōji, 59.'."
+    },
+    {
+      "page_number": 453,
+      "block_id": "p0453-b0016",
+      "category": "rare_character",
+      "token": "Ûtatûr,",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v10_p0453-b0016_rare_cha_300.png confirms circumflex capital 'Û' in Nominal Index."
+    }
+  ]
+}

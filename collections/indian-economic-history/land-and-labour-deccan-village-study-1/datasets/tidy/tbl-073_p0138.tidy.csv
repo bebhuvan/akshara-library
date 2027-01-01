@@ -1,0 +1,6 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+land-and-labour-deccan-village-study-1,tbl-073,Table 73,138,108,1,data,,First picking,2,Column 2,125 pounds.,,,False,False
+land-and-labour-deccan-village-study-1,tbl-073,Table 73,138,108,2,data,,Second picking,2,Column 2,250 pounds,,,False,False
+land-and-labour-deccan-village-study-1,tbl-073,Table 73,138,108,3,data,,Third picking,2,Column 2,200 to 250 pounds.,,,False,False
+land-and-labour-deccan-village-study-1,tbl-073,Table 73,138,108,4,data,,Fourth picking,2,Column 2,200 to 250 pounds.,,,False,False
+land-and-labour-deccan-village-study-1,tbl-073,Table 73,138,108,5,data,,Fifth picking,2,Column 2,100 pounds.,,,False,False

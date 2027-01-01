@@ -1,0 +1,187 @@
+{
+  "version": "scan-check-v1",
+  "book_id": "private-diary-ananda-ranga-pillai-vol-4",
+  "check_id": "scan-check-2026-12-31-wave2",
+  "base_run_id": "s56-inkcrop-batch-v1",
+  "reviewer": "scan-audit:antigravity-wave2",
+  "checked_at": "2026-12-31T06:45:00+00:00",
+  "method": "Blind 130/200/300/400/600-DPI camera-scan crops inspected against AES 2006 reprint of 1916 Madras edition.",
+  "checks": [
+    {
+      "page_number": 9,
+      "block_id": "p0009-b0004",
+      "category": "orthographic_diacritic_drift",
+      "token": "Diwan/Bahadur/Achariyar",
+      "verdict": "printed_as_read",
+      "note": "130-DPI Prefatory Note v4_fm_p0009.png confirms unaccented 'Diwan Bahadur' and 'Achariyar'."
+    },
+    {
+      "page_number": 15,
+      "block_id": "p0015-b0003",
+      "category": "orthographic_diacritic_drift",
+      "token": "Nasir/Nizam/Mutyalu",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v4_sheet_a_300.png confirms unaccented Introduction prose."
+    },
+    {
+      "page_number": 16,
+      "block_id": "p0016-b0003",
+      "category": "orthographic_diacritic_drift",
+      "token": "Nasir/Nizam/Alambarai",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v4_sheet_a_300.png confirms unaccented Introduction prose."
+    },
+    {
+      "page_number": 17,
+      "block_id": "p0017-b0004",
+      "category": "orthographic_diacritic_drift",
+      "token": "Mutyalu",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v4_sheet_a_300.png confirms unaccented Introduction prose."
+    },
+    {
+      "page_number": 20,
+      "block_id": "p0020-b0003",
+      "category": "footnote_marker_mismatch",
+      "token": "C2",
+      "verdict": "printed_as_read",
+      "note": "200-DPI scan v4_p0020_200.png confirms 'Ministère des Colonies, C² 15' is an archival series call number, not a footnote callout."
+    },
+    {
+      "page_number": 110,
+      "block_id": "p0110-b0004",
+      "category": "footnote_marker_mismatch",
+      "token": "1",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v4_p0110_fn_300.png confirms compositor omitted superscript '1' before 'I can neither confirm nor deny this story.'."
+    },
+    {
+      "page_number": 110,
+      "block_id": "p0110-b0005",
+      "category": "unlabelled_footnote",
+      "token": "I can neither",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v4_p0110_fn_300.png confirms footnote literally omits printed label '1'."
+    },
+    {
+      "page_number": 372,
+      "block_id": "p0372-b0007",
+      "category": "orthographic_diacritic_drift",
+      "token": "Elias",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v4_sheet_c_300.png confirms unaccented 'Elias Guillot'."
+    },
+    {
+      "page_number": 372,
+      "block_id": "p0372-b0007",
+      "category": "rare_character",
+      "token": "á",
+      "verdict": "printed_as_read",
+      "note": "600-DPI crop exact_600_words.png confirms acute mark/ink sort printed on 'by á person'."
+    },
+    {
+      "page_number": 390,
+      "block_id": "p0390-b0005",
+      "category": "footnote_marker_mismatch",
+      "token": "1",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v4_p0390_fn_300.png and v4_p0391_200.png confirm footnote rule is drawn but bottom area is blank (printer omitted note 1)."
+    },
+    {
+      "page_number": 403,
+      "block_id": "p0403-b0006",
+      "category": "footnote_marker_mismatch",
+      "token": "2",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v4_p0403_fn_300.png confirms 1916 compositor misprinted '² 15th Mâsi, Prabhava.' for body callout '¹'."
+    },
+    {
+      "page_number": 34,
+      "block_id": "p0034-b0005",
+      "category": "rare_character",
+      "token": "Redḍi",
+      "verdict": "printed_as_read",
+      "note": "400-DPI crop v4_p0034_400.png confirms underdot beneath second 'd' in 'Redḍi'."
+    },
+    {
+      "page_number": 67,
+      "block_id": "p0067-b0004",
+      "category": "rare_character",
+      "token": "’Alí",
+      "verdict": "printed_as_read",
+      "note": "400-DPI crop v4_p0067_400.png confirms acute 'í' in line 4 'Muhammad ’Alí Khân' (lines 1 and 7 print circumflex 'î')."
+    },
+    {
+      "page_number": 73,
+      "block_id": "p0073-b0010",
+      "category": "rare_character",
+      "token": "Muttiyâlpêttāi",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v4_sheet_b_300.png confirms macron 'ā' printed in 'Muttiyâlpêttāi'."
+    },
+    {
+      "page_number": 73,
+      "block_id": "p0073-b0024",
+      "category": "rare_character",
+      "token": "Oluḳarai",
+      "verdict": "printed_as_read",
+      "note": "600-DPI crop exact_600_words.png confirms printed dot beneath 'k' in 'Oluḳarai'."
+    },
+    {
+      "page_number": 161,
+      "block_id": "p0161-b0006",
+      "category": "rare_character",
+      "token": "Ávani",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v4_sheet_b_300.png confirms acute 'Á' in '17th Ávani, Prabhava.'."
+    },
+    {
+      "page_number": 237,
+      "block_id": "p0237-b0006",
+      "category": "rare_character",
+      "token": "Kárttigai",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop missed_fn_bands_300.png confirms acute 'á' in '9th Kárttigai, Prabhava.'."
+    },
+    {
+      "page_number": 284,
+      "block_id": "p0284-b0011",
+      "category": "rare_character",
+      "token": "Mârgaḷi",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v4_sheet_c_300.png confirms underdot 'ḷ' in '1st Mârgaḷi, Prabhava.'."
+    },
+    {
+      "page_number": 436,
+      "block_id": "p0436-b0005",
+      "category": "rare_character",
+      "token": "óne",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v4_sheet_c_300.png confirms sharp acute/ink mark printed over 'o' in 'óne thousand'."
+    },
+    {
+      "page_number": 499,
+      "block_id": "p0499-b0005",
+      "category": "rare_character",
+      "token": "Śrăvaṇa/Mârgaḻi",
+      "verdict": "printed_as_read",
+      "note": "200-DPI scan v4_p0499_200.png confirms Swamikannu Appendix literally prints breve 'ă', 'ṇ', and 'ḻ'."
+    },
+    {
+      "page_number": 499,
+      "block_id": "p0499-b0009",
+      "category": "rare_character",
+      "token": "Tamil",
+      "verdict": "printed_as_read",
+      "note": "200-DPI scan v4_p0499_200.png confirms authentic Tamil quotation in Appendix footnote 3."
+    },
+    {
+      "page_number": 501,
+      "block_id": "p0501-b0004",
+      "category": "rare_character",
+      "token": "Śrăvaṇa/Ṛishabha",
+      "verdict": "printed_as_read",
+      "note": "200-DPI scan v4_p0501_200.png confirms Swamikannu Appendix literally prints 'Śrăvaṇa' and 'Ṛishabha'."
+    }
+  ]
+}

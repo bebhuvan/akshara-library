@@ -1,0 +1,5 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+private-diary-ananda-ranga-pillai-vol-4,tbl-006,Table 6,420,398,1,data,,Scarlet broad-cloth,2,Column 2,8 yards.,,,False,False
+private-diary-ananda-ranga-pillai-vol-4,tbl-006,Table 6,420,398,2,data,,A pistol,2,Column 2,...,,,True,False
+private-diary-ananda-ranga-pillai-vol-4,tbl-006,Table 6,420,398,3,data,,Hungary water,2,Column 2,4 flasks.,,,False,False
+private-diary-ananda-ranga-pillai-vol-4,tbl-006,Table 6,420,398,4,data,,Imperial water,2,Column 2,4 flasks.,,,False,False

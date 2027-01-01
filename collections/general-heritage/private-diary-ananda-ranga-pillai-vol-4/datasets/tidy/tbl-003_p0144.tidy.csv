@@ -1,0 +1,15 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+private-diary-ananda-ranga-pillai-vol-4,tbl-003,Table 3,144,122,1,data,,"23 or 24 garse of paddy, ragi and other grain @ 45¾ pagodas the garse",2,Column 2,"1,058",1058.0,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-003,Table 3,144,122,1,data,,"23 or 24 garse of paddy, ragi and other grain @ 45¾ pagodas the garse",3,Column 3,pagodas.,,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-003,Table 3,144,122,2,data,,113 houses burnt down,2,Column 2,940,940.0,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-003,Table 3,144,122,2,data,,113 houses burnt down,3,Column 3,„,,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-003,Table 3,144,122,3,data,,177 head of cattle,2,Column 2,215,215.0,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-003,Table 3,144,122,3,data,,177 head of cattle,3,Column 3,„,,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-003,Table 3,144,122,4,data,,40 sheep,2,Column 2,8,8.0,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-003,Table 3,144,122,4,data,,40 sheep,3,Column 3,„,,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-003,Table 3,144,122,5,data,,4 plantain gardens,2,Column 2,125,125.0,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-003,Table 3,144,122,5,data,,4 plantain gardens,3,Column 3,„,,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-003,Table 3,144,122,6,data,,Gold jewels and other property,2,Column 2,143,143.0,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-003,Table 3,144,122,6,data,,Gold jewels and other property,3,Column 3,„,,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-003,Table 3,144,122,7,total,,Total,2,Column 2,"2,489",2489.0,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-003,Table 3,144,122,7,total,,Total,3,Column 3,pagodas.,,,False,True

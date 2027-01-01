@@ -1,0 +1,13 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+private-diary-ananda-ranga-pillai-vol-9,tbl-003,Table 3,195,157,1,data,,Pondichery to Arcot,2,Kâdam.,10,10.0,,False,True
+private-diary-ananda-ranga-pillai-vol-9,tbl-003,Table 3,195,157,2,data,,Arcot to Adoni,2,Kâdam.,25,25.0,,False,True
+private-diary-ananda-ranga-pillai-vol-9,tbl-003,Table 3,195,157,3,data,,Adoni to Râchûr,2,Kâdam.,5,5.0,,False,True
+private-diary-ananda-ranga-pillai-vol-9,tbl-003,Table 3,195,157,4,data,,Râchûr to the [Kistna],2,Kâdam.,1,1.0,,False,True
+private-diary-ananda-ranga-pillai-vol-9,tbl-003,Table 3,195,157,5,data,,[The Kistna] to Gulbarga,2,Kâdam.,9,9.0,,False,True
+private-diary-ananda-ranga-pillai-vol-9,tbl-003,Table 3,195,157,6,total,,Total,2,Kâdam.,50,50.0,,False,True
+private-diary-ananda-ranga-pillai-vol-9,tbl-003,Table 3,195,157,7,data,,Golconda to Gulbarga,2,Kâdam.,15,15.0,,False,True
+private-diary-ananda-ranga-pillai-vol-9,tbl-003,Table 3,195,157,8,data,,Gulbarga to Aurangabad,2,Kâdam.,25,25.0,,False,True
+private-diary-ananda-ranga-pillai-vol-9,tbl-003,Table 3,195,157,9,data,,Golconda to Aurangabad,2,Kâdam.,40,40.0,,False,True
+private-diary-ananda-ranga-pillai-vol-9,tbl-003,Table 3,195,157,10,data,,Adoni to Udanabad (Chandrasên’s country),2,Kâdam.,10,10.0,,False,True
+private-diary-ananda-ranga-pillai-vol-9,tbl-003,Table 3,195,157,11,data,,Aurangabad to Burhanpur,2,Kâdam.,8,8.0,,False,True
+private-diary-ananda-ranga-pillai-vol-9,tbl-003,Table 3,195,157,12,data,,Burhanpur to the Narbadâ,2,Kâdam.,8,8.0,,False,True

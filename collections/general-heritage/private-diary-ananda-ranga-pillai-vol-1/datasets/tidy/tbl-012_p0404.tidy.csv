@@ -1,0 +1,9 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+private-diary-ananda-ranga-pillai-vol-1,tbl-012,Table 12,404,354,1,data,,By the Governor,2,Column 2,Signature.,,,False,False
+private-diary-ananda-ranga-pillai-vol-1,tbl-012,Table 12,404,354,2,data,,„ Lakshmaṇa Nâyakkan,2,Column 2,Signatures.,,,False,False
+private-diary-ananda-ranga-pillai-vol-1,tbl-012,Table 12,404,354,11,data,„ Kâḷatti,„ Bhimaṇṇa Mudali,2,Column 2,Mark.,,,False,False
+private-diary-ananda-ranga-pillai-vol-1,tbl-012,Table 12,404,354,12,data,„ Kâḷatti,„ Chinnadu,2,Column 2,Signatures.,,,False,False
+private-diary-ananda-ranga-pillai-vol-1,tbl-012,Table 12,404,354,15,data,„ Peddu Cheṭṭi,„ Koṇḍi Cheṭṭi,2,Column 2,Mark.,,,False,False
+private-diary-ananda-ranga-pillai-vol-1,tbl-012,Table 12,404,354,16,data,„ Peddu Cheṭṭi,„ Peddâchi,2,Column 2,Signatures.,,,False,False
+private-diary-ananda-ranga-pillai-vol-1,tbl-012,Table 12,405,354,19,data,„ Ariyappan,By Tillaiyappan,2,Column 2,Signatures.,,,False,False
+private-diary-ananda-ranga-pillai-vol-1,tbl-012,Table 12,405,354,21,data,„ Chidambaram,„ Nallatambi Mudali,2,Column 2,Mark.,,,False,False

@@ -1,0 +1,3 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+land-and-labour-deccan-village-study-1,tbl-004,Table 4,34,12,1,data,,Sand and insoluble Silicates,2,Column 2,79.96%,79.96,%,False,False
+land-and-labour-deccan-village-study-1,tbl-004,Table 4,34,12,2,data,,Loss on Ignition,2,Column 2,8.06%,8.06,%,False,False

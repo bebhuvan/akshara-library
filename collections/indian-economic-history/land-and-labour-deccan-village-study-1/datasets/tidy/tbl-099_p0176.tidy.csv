@@ -1,0 +1,13 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+land-and-labour-deccan-village-study-1,tbl-099,Table 99,176,144,1,data,,From land,2,Column 2,Rs.,,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-099,Table 99,176,144,1,data,,From land,3,Column 3,"4,899",4899.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-099,Table 99,176,144,2,data,,From outside labour,2,Column 2,Rs.,,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-099,Table 99,176,144,2,data,,From outside labour,3,Column 3,"6,169",6169.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-099,Table 99,176,144,3,total,,Total,2,Column 2,Rs.,,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-099,Table 99,176,144,3,total,,Total,3,Column 3,"11,068",11068.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-099,Table 99,176,144,5,data,Expenditure.—,Estimated personal expenditure (including balutas),2,Column 2,Rs.,,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-099,Table 99,176,144,5,data,Expenditure.—,Estimated personal expenditure (including balutas),3,Column 3,"15,178",15178.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-099,Table 99,176,144,6,data,Expenditure.—,Interest on debts,2,Column 2,Rs.,,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-099,Table 99,176,144,6,data,Expenditure.—,Interest on debts,3,Column 3,"1,809",1809.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-099,Table 99,176,144,7,total,,Total,2,Column 2,Rs.,,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-099,Table 99,176,144,7,total,,Total,3,Column 3,"16,987",16987.0,,False,True

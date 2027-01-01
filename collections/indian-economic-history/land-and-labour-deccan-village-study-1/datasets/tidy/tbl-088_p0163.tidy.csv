@@ -1,0 +1,23 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+land-and-labour-deccan-village-study-1,tbl-088,Table 88,163,131,1,data,,At 12 per cent,2,Column 2,Rs.,,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-088,Table 88,163,131,1,data,,At 12 per cent,3,Column 3,"4,619",4619.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-088,Table 88,163,131,2,data,,At 18 per cent,2,Column 2,Rs.,,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-088,Table 88,163,131,2,data,,At 18 per cent,3,Column 3,200,200.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-088,Table 88,163,131,3,data,,At 24 per cent,2,Column 2,Rs.,,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-088,Table 88,163,131,3,data,,At 24 per cent,3,Column 3,"1,000",1000.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-088,Table 88,163,131,4,subtotal,,Row 4,2,Column 2,Rs.,,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-088,Table 88,163,131,4,subtotal,,Row 4,3,Column 3,"5,819",5819.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-088,Table 88,163,131,6,data,On Personal Security.—,At 12 per cent,2,Column 2,Rs.,,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-088,Table 88,163,131,6,data,On Personal Security.—,At 12 per cent,3,Column 3,"1,525",1525.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-088,Table 88,163,131,7,data,On Personal Security.—,At 18 per cent,2,Column 2,Rs.,,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-088,Table 88,163,131,7,data,On Personal Security.—,At 18 per cent,3,Column 3,"1,320",1320.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-088,Table 88,163,131,8,data,On Personal Security.—,At 24 per cent,2,Column 2,Rs.,,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-088,Table 88,163,131,8,data,On Personal Security.—,At 24 per cent,3,Column 3,"3,200",3200.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-088,Table 88,163,131,9,data,On Personal Security.—,At 36 per cent,2,Column 2,Rs.,,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-088,Table 88,163,131,9,data,On Personal Security.—,At 36 per cent,3,Column 3,"1,210",1210.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-088,Table 88,163,131,10,data,On Personal Security.—,At 54 per cent,2,Column 2,Rs.,,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-088,Table 88,163,131,10,data,On Personal Security.—,At 54 per cent,3,Column 3,40,40.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-088,Table 88,163,131,11,data,On Personal Security.—,At 72 per cent,2,Column 2,Rs.,,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-088,Table 88,163,131,11,data,On Personal Security.—,At 72 per cent,3,Column 3,200,200.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-088,Table 88,163,131,12,subtotal,,Row 12,2,Column 2,Rs.,,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-088,Table 88,163,131,12,subtotal,,Row 12,3,Column 3,"7,495",7495.0,,False,False

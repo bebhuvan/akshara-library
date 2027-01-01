@@ -1,0 +1,12 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+land-and-labour-deccan-village-study-1,tbl-043,Table 43,74,48,1,data,,Over 10 acres,2,Number of plots of each size,8,8.0,count,False,False
+land-and-labour-deccan-village-study-1,tbl-043,Table 43,74,48,2,data,,9 to 10 acres,2,Number of plots of each size,0,0.0,count,False,False
+land-and-labour-deccan-village-study-1,tbl-043,Table 43,74,48,3,data,,8 to 9 acres,2,Number of plots of each size,2,2.0,count,False,False
+land-and-labour-deccan-village-study-1,tbl-043,Table 43,74,48,4,data,,7 to 8 acres,2,Number of plots of each size,8,8.0,count,False,False
+land-and-labour-deccan-village-study-1,tbl-043,Table 43,74,48,5,data,,6 to 7 acres,2,Number of plots of each size,1,1.0,count,False,False
+land-and-labour-deccan-village-study-1,tbl-043,Table 43,74,48,6,data,,5 to 6 acres,2,Number of plots of each size,8,8.0,count,False,False
+land-and-labour-deccan-village-study-1,tbl-043,Table 43,74,48,7,data,,4 to 5 acres,2,Number of plots of each size,20,20.0,count,False,False
+land-and-labour-deccan-village-study-1,tbl-043,Table 43,74,48,8,data,,3 to 4 acres,2,Number of plots of each size,17,17.0,count,False,False
+land-and-labour-deccan-village-study-1,tbl-043,Table 43,74,48,9,data,,2 to 3 acres,2,Number of plots of each size,67,67.0,count,False,False
+land-and-labour-deccan-village-study-1,tbl-043,Table 43,74,48,10,data,,1 to 2 acres,2,Number of plots of each size,164,164.0,count,False,False
+land-and-labour-deccan-village-study-1,tbl-043,Table 43,74,48,11,data,,Below 1 acre,2,Number of plots of each size,428,428.0,count,False,False

@@ -1,0 +1,21 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+land-and-labour-deccan-village-study-1,tbl-085,Table 85,158,126,1,data,,"(1) Working in Ammunition Factory, Kirkee",2,Marathas.,62,62.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-085,Table 85,158,126,1,data,,"(1) Working in Ammunition Factory, Kirkee",3,Depre sed classes.,24,24.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-085,Table 85,158,126,1,data,,"(1) Working in Ammunition Factory, Kirkee",4,Others.,3,3.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-085,Table 85,158,126,1,data,,"(1) Working in Ammunition Factory, Kirkee",5,Total.,89,89.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-085,Table 85,158,126,2,data,,(2) Employed in carrying milk to Poona and selling it there,2,Marathas.,9,9.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-085,Table 85,158,126,2,data,,(2) Employed in carrying milk to Poona and selling it there,3,Depre sed classes.,..,,,True,False
+land-and-labour-deccan-village-study-1,tbl-085,Table 85,158,126,2,data,,(2) Employed in carrying milk to Poona and selling it there,4,Others.,1,1.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-085,Table 85,158,126,2,data,,(2) Employed in carrying milk to Poona and selling it there,5,Total.,10,10.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-085,Table 85,158,126,3,data,,"(3) Carting on the roads, chiefly with their own carts",2,Marathas.,4,4.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-085,Table 85,158,126,3,data,,"(3) Carting on the roads, chiefly with their own carts",3,Depre sed classes.,..,,,True,False
+land-and-labour-deccan-village-study-1,tbl-085,Table 85,158,126,3,data,,"(3) Carting on the roads, chiefly with their own carts",4,Others.,..,,,True,False
+land-and-labour-deccan-village-study-1,tbl-085,Table 85,158,126,3,data,,"(3) Carting on the roads, chiefly with their own carts",5,Total.,4,4.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-085,Table 85,158,126,4,data,,(4) Artisans,2,Marathas.,2,2.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-085,Table 85,158,126,4,data,,(4) Artisans,3,Depre sed classes.,..,,,True,False
+land-and-labour-deccan-village-study-1,tbl-085,Table 85,158,126,4,data,,(4) Artisans,4,Others.,2,2.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-085,Table 85,158,126,4,data,,(4) Artisans,5,Total.,4,4.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-085,Table 85,158,126,5,data,,(5) Labourers,2,Marathas.,14,14.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-085,Table 85,158,126,5,data,,(5) Labourers,3,Depre sed classes.,..,,,True,False
+land-and-labour-deccan-village-study-1,tbl-085,Table 85,158,126,5,data,,(5) Labourers,4,Others.,..,,,True,False
+land-and-labour-deccan-village-study-1,tbl-085,Table 85,158,126,5,data,,(5) Labourers,5,Total.,14,14.0,,False,False

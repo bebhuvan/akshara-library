@@ -1,0 +1,10 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+private-diary-ananda-ranga-pillai-vol-7,tbl-003,Table 3,235,201,1,data,,"A broad gold girdle, in sections, set with precious stones, weighing",2,Pagodas,180,180.0,,False,False
+private-diary-ananda-ranga-pillai-vol-7,tbl-003,Table 3,235,201,2,data,,210 small diamonds weighing 30 manjâdis at 5 pagodas a manjâdi,2,Pagodas,150,150.0,,False,False
+private-diary-ananda-ranga-pillai-vol-7,tbl-003,Table 3,235,201,3,data,,10 rubies in the middle,2,Pagodas,15,15.0,,False,False
+private-diary-ananda-ranga-pillai-vol-7,tbl-003,Table 3,235,201,4,data,,180 small rubies,2,Pagodas,36,36.0,,False,False
+private-diary-ananda-ranga-pillai-vol-7,tbl-003,Table 3,235,201,5,data,,160 small rubies,2,Pagodas,4,4.0,,False,False
+private-diary-ananda-ranga-pillai-vol-7,tbl-003,Table 3,235,201,6,data,,100 emeralds weighing 25 ratis at 1½ pagodas per rati,2,Pagodas,37½,37.5,,False,False
+private-diary-ananda-ranga-pillai-vol-7,tbl-003,Table 3,235,201,7,data,,96 small emeralds weighing 12 ratis at 1 pagoda per rati,2,Pagodas,12,12.0,,False,False
+private-diary-ananda-ranga-pillai-vol-7,tbl-003,Table 3,235,201,8,data,,Gold weighing 143½ pagodas (deducting 20 pagodas’ weight of lac) at 1¼ pagodas per pagoda weight. Total cost of gold,2,Pagodas,180,180.0,,False,False
+private-diary-ananda-ranga-pillai-vol-7,tbl-003,Table 3,235,201,9,total,,Total,2,Pagodas,434½,434.5,,False,False

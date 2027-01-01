@@ -1,0 +1,6 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+private-diary-ananda-ranga-pillai-vol-8,tbl-002,Table 2,245,211,1,data,,I gave,2,Column 2,21 mohurs.,,,False,False
+private-diary-ananda-ranga-pillai-vol-8,tbl-002,Table 2,245,211,2,data,,Annâswâmi,2,Column 2,10 mohurs.,,,False,False
+private-diary-ananda-ranga-pillai-vol-8,tbl-002,Table 2,245,211,3,data,,Appâvu,2,Column 2,5 mohurs.,,,False,False
+private-diary-ananda-ranga-pillai-vol-8,tbl-002,Table 2,245,211,4,data,,Razâ Sâhib,2,Column 2,7 pagodas.,,,False,False
+private-diary-ananda-ranga-pillai-vol-8,tbl-002,Table 2,245,211,5,data,,’Alî Naqî Sâhib,2,Column 2,5 pagodas.,,,False,False

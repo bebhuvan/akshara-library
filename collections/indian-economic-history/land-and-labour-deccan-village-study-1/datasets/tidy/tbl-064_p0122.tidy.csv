@@ -1,0 +1,55 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+land-and-labour-deccan-village-study-1,tbl-064,Table 64,122,92,1,data,,"Seed (carrots Rs. 5, peas Rs. 1-4)",2,With hired labour. :: Rs.,6,6.0,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-064,Table 64,122,92,1,data,,"Seed (carrots Rs. 5, peas Rs. 1-4)",3,With hired labour. :: a.,4,4.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-064,Table 64,122,92,1,data,,"Seed (carrots Rs. 5, peas Rs. 1-4)",4,With hired labour. :: p.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-064,Table 64,122,92,1,data,,"Seed (carrots Rs. 5, peas Rs. 1-4)",5,With cultivator's own labour. :: Rs.,6,6.0,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-064,Table 64,122,92,1,data,,"Seed (carrots Rs. 5, peas Rs. 1-4)",6,With cultivator's own labour. :: a.,4,4.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-064,Table 64,122,92,1,data,,"Seed (carrots Rs. 5, peas Rs. 1-4)",7,With cultivator's own labour. :: p.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-064,Table 64,122,92,2,data,,Manuring,2,With hired labour. :: Rs.,1,1.0,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-064,Table 64,122,92,2,data,,Manuring,3,With hired labour. :: a.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-064,Table 64,122,92,2,data,,Manuring,4,With hired labour. :: p.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-064,Table 64,122,92,2,data,,Manuring,5,With cultivator's own labour. :: Rs.,1,1.0,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-064,Table 64,122,92,2,data,,Manuring,6,With cultivator's own labour. :: a.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-064,Table 64,122,92,2,data,,Manuring,7,With cultivator's own labour. :: p.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-064,Table 64,122,92,4,data,Labour cost (men and animals)—,(a) One ploughing,2,With hired labour. :: Rs.,6,6.0,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-064,Table 64,122,92,4,data,Labour cost (men and animals)—,(a) One ploughing,3,With hired labour. :: a.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-064,Table 64,122,92,4,data,Labour cost (men and animals)—,(a) One ploughing,4,With hired labour. :: p.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-064,Table 64,122,92,4,data,Labour cost (men and animals)—,(a) One ploughing,5,With cultivator's own labour. :: Rs.,15,15.0,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-064,Table 64,122,92,4,data,Labour cost (men and animals)—,(a) One ploughing,6,With cultivator's own labour. :: a.,4,4.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-064,Table 64,122,92,4,data,Labour cost (men and animals)—,(a) One ploughing,7,With cultivator's own labour. :: p.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-064,Table 64,122,92,5,data,Labour cost (men and animals)—,(b) Harrowing,2,With hired labour. :: Rs.,0,0.0,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-064,Table 64,122,92,5,data,Labour cost (men and animals)—,(b) Harrowing,3,With hired labour. :: a.,10,10.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-064,Table 64,122,92,5,data,Labour cost (men and animals)—,(b) Harrowing,4,With hired labour. :: p.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-064,Table 64,122,92,5,data,Labour cost (men and animals)—,(b) Harrowing,5,With cultivator's own labour. :: Rs.,,,Rs,True,True
+land-and-labour-deccan-village-study-1,tbl-064,Table 64,122,92,5,data,Labour cost (men and animals)—,(b) Harrowing,6,With cultivator's own labour. :: a.,,,,True,True
+land-and-labour-deccan-village-study-1,tbl-064,Table 64,122,92,5,data,Labour cost (men and animals)—,(b) Harrowing,7,With cultivator's own labour. :: p.,,,,True,True
+land-and-labour-deccan-village-study-1,tbl-064,Table 64,122,92,6,data,Labour cost (men and animals)—,(c) Sowing and covering,2,With hired labour. :: Rs.,0,0.0,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-064,Table 64,122,92,6,data,Labour cost (men and animals)—,(c) Sowing and covering,3,With hired labour. :: a.,10,10.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-064,Table 64,122,92,6,data,Labour cost (men and animals)—,(c) Sowing and covering,4,With hired labour. :: p.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-064,Table 64,122,92,6,data,Labour cost (men and animals)—,(c) Sowing and covering,5,With cultivator's own labour. :: Rs.,,,Rs,True,True
+land-and-labour-deccan-village-study-1,tbl-064,Table 64,122,92,6,data,Labour cost (men and animals)—,(c) Sowing and covering,6,With cultivator's own labour. :: a.,,,,True,True
+land-and-labour-deccan-village-study-1,tbl-064,Table 64,122,92,6,data,Labour cost (men and animals)—,(c) Sowing and covering,7,With cultivator's own labour. :: p.,,,,True,True
+land-and-labour-deccan-village-study-1,tbl-064,Table 64,122,92,7,data,Labour cost (men and animals)—,(d) Plucking peas and digging carrots,2,With hired labour. :: Rs.,13,13.0,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-064,Table 64,122,92,7,data,Labour cost (men and animals)—,(d) Plucking peas and digging carrots,3,With hired labour. :: a.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-064,Table 64,122,92,7,data,Labour cost (men and animals)—,(d) Plucking peas and digging carrots,4,With hired labour. :: p.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-064,Table 64,122,92,7,data,Labour cost (men and animals)—,(d) Plucking peas and digging carrots,5,With cultivator's own labour. :: Rs.,,,Rs,True,True
+land-and-labour-deccan-village-study-1,tbl-064,Table 64,122,92,7,data,Labour cost (men and animals)—,(d) Plucking peas and digging carrots,6,With cultivator's own labour. :: a.,,,,True,True
+land-and-labour-deccan-village-study-1,tbl-064,Table 64,122,92,7,data,Labour cost (men and animals)—,(d) Plucking peas and digging carrots,7,With cultivator's own labour. :: p.,,,,True,True
+land-and-labour-deccan-village-study-1,tbl-064,Table 64,122,92,8,data,Labour cost (men and animals)—,(e) Carting carrots to market,2,With hired labour. :: Rs.,15,15.0,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-064,Table 64,122,92,8,data,Labour cost (men and animals)—,(e) Carting carrots to market,3,With hired labour. :: a.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-064,Table 64,122,92,8,data,Labour cost (men and animals)—,(e) Carting carrots to market,4,With hired labour. :: p.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-064,Table 64,122,92,8,data,Labour cost (men and animals)—,(e) Carting carrots to market,5,With cultivator's own labour. :: Rs.,,,Rs,True,True
+land-and-labour-deccan-village-study-1,tbl-064,Table 64,122,92,8,data,Labour cost (men and animals)—,(e) Carting carrots to market,6,With cultivator's own labour. :: a.,,,,True,True
+land-and-labour-deccan-village-study-1,tbl-064,Table 64,122,92,8,data,Labour cost (men and animals)—,(e) Carting carrots to market,7,With cultivator's own labour. :: p.,,,,True,True
+land-and-labour-deccan-village-study-1,tbl-064,Table 64,122,92,9,data,Labour cost (men and animals)—,Assessment,2,With hired labour. :: Rs.,2,2.0,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-064,Table 64,122,92,9,data,Labour cost (men and animals)—,Assessment,3,With hired labour. :: a.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-064,Table 64,122,92,9,data,Labour cost (men and animals)—,Assessment,4,With hired labour. :: p.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-064,Table 64,122,92,9,data,Labour cost (men and animals)—,Assessment,5,With cultivator's own labour. :: Rs.,2,2.0,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-064,Table 64,122,92,9,data,Labour cost (men and animals)—,Assessment,6,With cultivator's own labour. :: a.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-064,Table 64,122,92,9,data,Labour cost (men and animals)—,Assessment,7,With cultivator's own labour. :: p.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-064,Table 64,122,92,10,total,,Total Rs,2,With hired labour. :: Rs.,44,44.0,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-064,Table 64,122,92,10,total,,Total Rs,3,With hired labour. :: a.,8,8.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-064,Table 64,122,92,10,total,,Total Rs,4,With hired labour. :: p.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-064,Table 64,122,92,10,total,,Total Rs,5,With cultivator's own labour. :: Rs.,24,24.0,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-064,Table 64,122,92,10,total,,Total Rs,6,With cultivator's own labour. :: a.,8,8.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-064,Table 64,122,92,10,total,,Total Rs,7,With cultivator's own labour. :: p.,0,0.0,,False,True

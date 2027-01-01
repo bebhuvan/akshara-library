@@ -1,0 +1,8 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+land-and-labour-deccan-village-study-1,tbl-007,Table 7,38,14,1,data,,Sand and insoluble Silicates,2,Column 2,80.80%,80.8,%,False,False
+land-and-labour-deccan-village-study-1,tbl-007,Table 7,38,14,2,data,,Loss on ignition,2,Column 2,7.40%,7.4,%,False,False
+land-and-labour-deccan-village-study-1,tbl-007,Table 7,38,14,3,data,,Organic matter (by direct determination),2,Column 2,0.97%,0.97,%,False,False
+land-and-labour-deccan-village-study-1,tbl-007,Table 7,38,14,4,data,,Nitrogen,2,Column 2,0.03%,0.03,%,False,False
+land-and-labour-deccan-village-study-1,tbl-007,Table 7,38,14,5,data,,Phosphoric acid,2,Column 2,0.20%,0.2,%,False,False
+land-and-labour-deccan-village-study-1,tbl-007,Table 7,38,14,6,data,,Potash,2,Column 2,1.15%,1.15,%,False,False
+land-and-labour-deccan-village-study-1,tbl-007,Table 7,38,14,7,data,,Lime,2,Column 2,0.60%,0.6,%,False,False

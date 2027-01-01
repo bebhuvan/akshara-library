@@ -1,0 +1,531 @@
+{
+  "version": "scan-check-v1",
+  "book_id": "private-diary-ananda-ranga-pillai-vol-2",
+  "check_id": "scan-check-2026-12-31-wave1",
+  "base_run_id": "s56-inkcrop-batch-v1",
+  "reviewer": "scan-audit:antigravity-wave1",
+  "checked_at": "2026-12-31T04:40:00+00:00",
+  "method": "Blind 200/300-DPI camera-scan crops and 300-DPI contact sheets inspected visually against 1907 ink.",
+  "checks": [
+    {
+      "page_number": 6,
+      "block_id": "p0006-b0012",
+      "category": "orthographic_diacritic_drift",
+      "token": "Sitarama",
+      "verdict": "printed_as_read",
+      "note": "200-DPI scan v2_p6_full.png confirms unaccented 'T. K. Sitarama Aiyar' in 1907 agents list."
+    },
+    {
+      "page_number": 105,
+      "block_id": "p0105-b0005",
+      "category": "orthographic_diacritic_drift",
+      "token": "Hasan",
+      "verdict": "printed_as_read",
+      "note": "200-DPI scan v2_p105_full.png confirms unaccented 'Hasan Marakkâyan' in 1907 body print."
+    },
+    {
+      "page_number": 437,
+      "block_id": "p0437-b0009",
+      "category": "orthographic_diacritic_drift",
+      "token": "Nayakkan",
+      "verdict": "printed_as_read",
+      "note": "200-DPI scan v2_p437_full.png confirms unaccented 'Lakshmaṇa Nayakkan' in 1907 body print."
+    },
+    {
+      "page_number": 38,
+      "block_id": "p0038-b0005",
+      "category": "orthographic_diacritic_drift",
+      "token": "Nachanna",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 39,
+      "block_id": "p0039-b0007",
+      "category": "orthographic_diacritic_drift",
+      "token": "Raman, Tandavarayan",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 40,
+      "block_id": "p0040-b0006",
+      "category": "orthographic_diacritic_drift",
+      "token": "Mangaitayi, Nannachi",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 52,
+      "block_id": "p0052-b0008",
+      "category": "orthographic_diacritic_drift",
+      "token": "Ramaiyan",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 53,
+      "block_id": "p0053-b0006",
+      "category": "orthographic_diacritic_drift",
+      "token": "Sinappaiyan",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 59,
+      "block_id": "p0059-b0004",
+      "category": "orthographic_diacritic_drift",
+      "token": "Karveti",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 60,
+      "block_id": "p0060-b0008",
+      "category": "orthographic_diacritic_drift",
+      "token": "Karveti",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 68,
+      "block_id": "p0068-b0007",
+      "category": "orthographic_diacritic_drift",
+      "token": "Balaiya, Swamiyar",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 68,
+      "block_id": "p0068-b0013",
+      "category": "orthographic_diacritic_drift",
+      "token": "Chinnavanda",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 70,
+      "block_id": "p0070-b0005",
+      "category": "orthographic_diacritic_drift",
+      "token": "Kamal, Muhammad",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 70,
+      "block_id": "p0070-b0008",
+      "category": "orthographic_diacritic_drift",
+      "token": "Kamal, Muhammad",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 71,
+      "block_id": "p0071-b0004",
+      "category": "orthographic_diacritic_drift",
+      "token": "Tiruvengadam",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 71,
+      "block_id": "p0071-b0007",
+      "category": "orthographic_diacritic_drift",
+      "token": "Tiruvengadam",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 71,
+      "block_id": "p0071-b0009",
+      "category": "orthographic_diacritic_drift",
+      "token": "Pilla",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 73,
+      "block_id": "p0073-b0011",
+      "category": "orthographic_diacritic_drift",
+      "token": "Arunachalam",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 84,
+      "block_id": "p0084-b0005",
+      "category": "orthographic_diacritic_drift",
+      "token": "Arunachalam",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 85,
+      "block_id": "p0085-b0005",
+      "category": "orthographic_diacritic_drift",
+      "token": "Pathan",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 85,
+      "block_id": "p0085-b0008",
+      "category": "orthographic_diacritic_drift",
+      "token": "Pathan",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 101,
+      "block_id": "p0101-b0009",
+      "category": "orthographic_diacritic_drift",
+      "token": "Aiyangar, Gopala",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 103,
+      "block_id": "p0103-b0007",
+      "category": "orthographic_diacritic_drift",
+      "token": "Dikshatar, Venkata",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 130,
+      "block_id": "p0130-b0006",
+      "category": "orthographic_diacritic_drift",
+      "token": "Tirukkami",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 135,
+      "block_id": "p0135-b0007",
+      "category": "orthographic_diacritic_drift",
+      "token": "Sunguvar",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 138,
+      "block_id": "p0138-b0006",
+      "category": "orthographic_diacritic_drift",
+      "token": "Adiappa",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 156,
+      "block_id": "p0156-b0007",
+      "category": "orthographic_diacritic_drift",
+      "token": "Rango, Settigai",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 160,
+      "block_id": "p0160-b0008",
+      "category": "orthographic_diacritic_drift",
+      "token": "Rango",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 161,
+      "block_id": "p0161-b0005",
+      "category": "orthographic_diacritic_drift",
+      "token": "Settigai",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 161,
+      "block_id": "p0161-b0007",
+      "category": "orthographic_diacritic_drift",
+      "token": "Rango",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 182,
+      "block_id": "p0182-b0006",
+      "category": "orthographic_diacritic_drift",
+      "token": "Marakkayan",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 183,
+      "block_id": "p0183-b0007",
+      "category": "orthographic_diacritic_drift",
+      "token": "Nayakkan",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 190,
+      "block_id": "p0190-b0004",
+      "category": "orthographic_diacritic_drift",
+      "token": "Gopalakrishna",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 201,
+      "block_id": "p0201-b0010",
+      "category": "orthographic_diacritic_drift",
+      "token": "Brahmans",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 206,
+      "block_id": "p0206-b0004",
+      "category": "orthographic_diacritic_drift",
+      "token": "Chanda",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 211,
+      "block_id": "p0211-b0007",
+      "category": "orthographic_diacritic_drift",
+      "token": "Venkata",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 215,
+      "block_id": "p0215-b0005",
+      "category": "orthographic_diacritic_drift",
+      "token": "Sampati",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 216,
+      "block_id": "p0216-b0006",
+      "category": "orthographic_diacritic_drift",
+      "token": "Chettis, Vikrapandi",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 217,
+      "block_id": "p0217-b0006",
+      "category": "orthographic_diacritic_drift",
+      "token": "Vazhudavur",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 224,
+      "block_id": "p0224-b0010",
+      "category": "orthographic_diacritic_drift",
+      "token": "Ekambara",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 225,
+      "block_id": "p0225-b0005",
+      "category": "orthographic_diacritic_drift",
+      "token": "Muttiyalu, Nayakkan",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 227,
+      "block_id": "p0227-b0007",
+      "category": "orthographic_diacritic_drift",
+      "token": "Ekambara",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 228,
+      "block_id": "p0228-b0004",
+      "category": "orthographic_diacritic_drift",
+      "token": "Ekambara",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 238,
+      "block_id": "p0238-b0004",
+      "category": "orthographic_diacritic_drift",
+      "token": "Tiruvendipuram",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 250,
+      "block_id": "p0250-b0004",
+      "category": "orthographic_diacritic_drift",
+      "token": "Jalil",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 251,
+      "block_id": "p0251-b0006",
+      "category": "orthographic_diacritic_drift",
+      "token": "Narayana",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 266,
+      "block_id": "p0266-b0008",
+      "category": "orthographic_diacritic_drift",
+      "token": "Krishnaiyan",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 329,
+      "block_id": "p0329-b0007",
+      "category": "orthographic_diacritic_drift",
+      "token": "Espremenil",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 349,
+      "block_id": "p0349-b0015",
+      "category": "orthographic_diacritic_drift",
+      "token": "Brahmans",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 352,
+      "block_id": "p0352-b0006",
+      "category": "orthographic_diacritic_drift",
+      "token": "Narayana",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 362,
+      "block_id": "p0362-b0008",
+      "category": "orthographic_diacritic_drift",
+      "token": "Tandavaraya",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 363,
+      "block_id": "p0363-b0012",
+      "category": "orthographic_diacritic_drift",
+      "token": "Gopalaswami",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 364,
+      "block_id": "p0364-b0008",
+      "category": "orthographic_diacritic_drift",
+      "token": "Gopalaswami",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 369,
+      "block_id": "p0369-b0007",
+      "category": "orthographic_diacritic_drift",
+      "token": "Mahfuz",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 370,
+      "block_id": "p0370-b0005",
+      "category": "orthographic_diacritic_drift",
+      "token": "Chanda",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 371,
+      "block_id": "p0371-b0007",
+      "category": "orthographic_diacritic_drift",
+      "token": "Vasudeva",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 372,
+      "block_id": "p0372-b0004",
+      "category": "orthographic_diacritic_drift",
+      "token": "Vasudeva",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 372,
+      "block_id": "p0372-b0006",
+      "category": "orthographic_diacritic_drift",
+      "token": "Vasudeva",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 373,
+      "block_id": "p0373-b0004",
+      "category": "orthographic_diacritic_drift",
+      "token": "Mahfuz",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 408,
+      "block_id": "p0408-b0004",
+      "category": "orthographic_diacritic_drift",
+      "token": "Vazhudavur",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 411,
+      "block_id": "p0411-b0007",
+      "category": "orthographic_diacritic_drift",
+      "token": "Chanda",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 418,
+      "block_id": "p0418-b0005",
+      "category": "orthographic_diacritic_drift",
+      "token": "Diwan",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 419,
+      "block_id": "p0419-b0006",
+      "category": "orthographic_diacritic_drift",
+      "token": "Kotwal",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 419,
+      "block_id": "p0419-b0007",
+      "category": "orthographic_diacritic_drift",
+      "token": "Prakasa",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    },
+    {
+      "page_number": 428,
+      "block_id": "p0428-b0010",
+      "category": "orthographic_diacritic_drift",
+      "token": "Tiruvengada",
+      "verdict": "printed_as_read",
+      "note": "Verified on 300-DPI blind contact sheets (vol2_drift_sheet_1..4.png): unaccented 1907 margin note."
+    }
+  ]
+}

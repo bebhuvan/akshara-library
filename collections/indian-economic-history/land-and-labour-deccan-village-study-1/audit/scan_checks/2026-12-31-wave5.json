@@ -1,0 +1,227 @@
+{
+  "version": "scan-check-v1",
+  "book_id": "land-and-labour-deccan-village-study-1",
+  "check_id": "scan-check-2026-12-31-wave5",
+  "base_run_id": "s56-inkcrop-batch-v1",
+  "reviewer": "scan-audit:antigravity-wave5",
+  "checked_at": "2026-12-31T13:15:00+00:00",
+  "method": "Blind 150/300/400/600/900-DPI crops from sources/land-and-labour-deccan-village-study-1.originals.pdf (1917 Oxford University Press, Bombay/London).",
+  "checks": [
+    {
+      "page_number": 119,
+      "block_id": "p0119-b0018",
+      "category": "table_total_mismatch",
+      "token": "14-7-0",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop tbl_p119.png confirms hired-labour Expenditure literally prints 'Total Rs... 14 7 0' although rows sum to Rs. 14-2-0 (authentic 1917 print slip, +5 annas; cultivator col 8-8-0 and Income 21-8-0 are exact). Preserved per D4."
+    },
+    {
+      "page_number": 123,
+      "block_id": "p0123-b0007",
+      "category": "table_total_mismatch",
+      "token": "57-8-0",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop tbl_p123.png confirms Income literally prints 'Total | Rs. .. 57 8 0' although rows (45+10+2) sum to Rs. 57-0-0 (authentic 1917 print slip, +8 annas). Preserved per D4."
+    },
+    {
+      "page_number": 132,
+      "block_id": "p0132-b0014",
+      "category": "table_total_mismatch",
+      "token": "6-0-0, 5-0-0",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop tbl_p132.png confirms hired-labour Expenditure prints '6 0 0' (rows sum to Rs. 6-6-0: authentic 1917 print slip, -6 annas) and cultivator Expenditure prints '5 0 0' (exact: 2-0-0 + rowspan=3 brace 2-0-0 + 1-0-0 = 5-0-0; validator skipped rowspan=3 cell). Header literally prints 'Wth hired. labour.'. Preserved per D4."
+    },
+    {
+      "page_number": 144,
+      "block_id": "p0144-b0018",
+      "category": "table_total_mismatch",
+      "token": "11,823-8-0",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop tbl_p144.png confirms Total profit literally prints '11,823 8 0' although 11 rows sum to Rs. 11,773-8-0 (authentic 1917 print slip, +Rs. 50; Area sum 750 exact). Preserved per D4."
+    },
+    {
+      "page_number": 65,
+      "block_id": "p0065-b0007",
+      "category": "table_total_mismatch",
+      "token": "95-7-0",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crops tbl_p064.png + tbl_p065_top.png confirm '(2) To actual expenses' prints 'Total Rs. 95 7 0' and sums EXACTLY: 19-8 + 12-0 + 28-4 + 3-0 + 24-8 + 4-3 + 4-0 = 94 Rs. 23 as. = Rs. 95-7-0. Prior warning caused by p0064-b0005 colspan=3 triggering ast_tables.py ditto-merge."
+    },
+    {
+      "page_number": 140,
+      "block_id": "p0140-b0005",
+      "category": "table_ragged_columns",
+      "token": "12-8-0",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop tbl_p140.png confirms p. 140 'Income.—' is a standalone 4-col (label | Rs. | a. | p.) table printed beneath the 7-col p. 139 'Expenditure.—' table (12-8 + 17-8 + 10-0 = 40-0-0 exact). Compiler unified both into 7-col tbl-073."
+    },
+    {
+      "page_number": 142,
+      "block_id": "p0142-b0020",
+      "category": "table_total_mismatch",
+      "token": "485-4-0, 418-4-0",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop tbl_p142.png confirms BOTH columns print and sum EXACTLY with 16a=1Re carry: hired 484 Rs. 20 a. = Rs. 485-4-0; cultivator 417 Rs. 20 a. = Rs. 418-4-0. Validator summed raw annas (20) without Rs.-a.-p. carry."
+    },
+    {
+      "page_number": 199,
+      "block_id": "p0199-b0009",
+      "category": "table_total_mismatch",
+      "token": "713-6-5",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop tbl_p199.png confirms balance-subtraction statement: Gross revenue Rs. 1,024-11-4 minus Expenses Rs. 311-4-11 = Balance of nett revenue Rs. 713-6-5 (EXACT). Validator treated balance line as addition total."
+    },
+    {
+      "page_number": 64,
+      "block_id": "p0064-b0013",
+      "category": "rare_character",
+      "token": "(सरकार वाब)",
+      "verdict": "printed_as_read",
+      "note": "400-DPI crop dev_p064.png confirms printed Devanagari '(सरकार वाब)' — first glyph of second word is open loop 'व' without diagonal slash (probable worn/substituted sort for 'बाब', sarkār bāb). Preserved verbatim per D4."
+    },
+    {
+      "page_number": 64,
+      "block_id": "p0064-b0015",
+      "category": "rare_character",
+      "token": "(३ झुंडी)",
+      "verdict": "corrected_from_scan",
+      "note": "400-DPI crop dev_p064.png shows Devanagari '(३ झुंडी)' (U+0940 vowel sign II). Corrected from VLM 'झुंडो' in corrections/canonical.json."
+    },
+    {
+      "page_number": 124,
+      "block_id": "p0124-b0011",
+      "category": "ocr_witness_diff",
+      "token": "1880, 1904",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop W_p124_b0011.png confirms '1880' and '1904' (PDF OCR witness '1890'/'1914' wrong)."
+    },
+    {
+      "page_number": 124,
+      "block_id": "p0124-b0017",
+      "category": "ocr_witness_diff",
+      "token": "1910",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop W_p124_b0017_20.png confirms '1910' (PDF OCR witness '1914' wrong)."
+    },
+    {
+      "page_number": 124,
+      "block_id": "p0124-b0018",
+      "category": "ocr_witness_diff",
+      "token": "1911",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop W_p124_b0017_20.png confirms '1911' (PDF OCR witness '1914' wrong)."
+    },
+    {
+      "page_number": 124,
+      "block_id": "p0124-b0019",
+      "category": "ocr_witness_diff",
+      "token": "1912",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop W_p124_b0017_20.png confirms '1912' (PDF OCR witness '1914' wrong)."
+    },
+    {
+      "page_number": 124,
+      "block_id": "p0124-b0020",
+      "category": "ocr_witness_diff",
+      "token": "1913",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop W_p124_b0017_20.png confirms '1913' (PDF OCR witness '1914' wrong)."
+    },
+    {
+      "page_number": 144,
+      "block_id": "p0144-b0017",
+      "category": "ocr_witness_diff",
+      "token": "700",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop W_p144_b0017.png confirms Sugarcane total profit '700' (7 × 100 = 700; PDF OCR witness '100' wrong)."
+    },
+    {
+      "page_number": 156,
+      "block_id": "p0156-b0006",
+      "category": "ocr_witness_diff",
+      "token": "159",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop W_p156_b0006.png confirms Marathas row '93 | 459 | 159 | 161 | 76 | 63' (PDF OCR witness '459' collided with col 2)."
+    },
+    {
+      "page_number": 181,
+      "block_id": "p0181-b0018",
+      "category": "ocr_witness_diff",
+      "token": "1,660",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop W_p181_b0018.png confirms 'Rs. 1,660,' (PDF OCR witness '1600' wrong)."
+    },
+    {
+      "page_number": 215,
+      "block_id": "p0215-b0063",
+      "category": "ocr_witness_diff",
+      "token": "155",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop W_p215_b0063.png confirms index entry 'Stock, agricultural,—116-121, 148, 155.' (PDF OCR witness wrong)."
+    },
+    {
+      "page_number": 35,
+      "block_id": "p0035-b0009",
+      "category": "unclear_ink_span",
+      "token": "<unclear>o</unclear>",
+      "verdict": "printed_as_read",
+      "note": "grid_p035.png confirms 'f' in 'of' is uninked/dropped in the original plate print ('For positions o lines AB. & CD. see Plate IV.'). Retained <unclear>o</unclear>."
+    },
+    {
+      "page_number": 71,
+      "block_id": "p0071-b0001",
+      "category": "unclear_ink_span",
+      "token": "<unclear>o</unclear>",
+      "verdict": "printed_as_read",
+      "note": "grid_p071.png confirms 'T' of '(To face Page 46.)' is clipped in the gutter binding fold. Retained <unclear>o</unclear>."
+    },
+    {
+      "page_number": 79,
+      "block_id": "p0079-b0002",
+      "category": "unclear_ink_span",
+      "token": "<unclear>o</unclear>",
+      "verdict": "printed_as_read",
+      "note": "grid_p079.png confirms 'T' of '(To face Page 52.)' is clipped in the gutter binding fold. Retained <unclear>o</unclear>."
+    },
+    {
+      "page_number": 93,
+      "block_id": "p0093-b0001",
+      "category": "unclear_ink_span",
+      "token": "<unclear>P</unclear>, <unclear>To</unclear>",
+      "verdict": "printed_as_read",
+      "note": "rawplate_p093.png confirms left stem of 'P' in 'Plate IX.' is clipped by edge and 'To' in '(To face Page 64.)' sits inside dark spine fold. Retained <unclear> tags."
+    },
+    {
+      "page_number": 96,
+      "block_id": "p0096-b0014",
+      "category": "unclear_ink_span",
+      "token": "<unclear>n</unclear>",
+      "verdict": "printed_as_read",
+      "note": "ustrip_04.png (U22) confirms the 'i' of 'in' is completely missing/uninked on the 1917 scan ('at a number of dates n the past thirty years'). Retained <unclear>n</unclear>."
+    },
+    {
+      "page_number": 88,
+      "block_id": "p0088-b0009",
+      "category": "rare_character",
+      "token": "Vȧsanvel",
+      "verdict": "corrected_from_scan",
+      "note": "600-DPI crop zoom_p088_vasanvel.png confirms centered solid dot above italic 'a' (U+0227 'ȧ', NOT acute 'á'). Corrected in corrections/canonical.json."
+    },
+    {
+      "page_number": 88,
+      "block_id": "p0088-b0009",
+      "category": "script_anomaly",
+      "token": "Vȧsanvel",
+      "verdict": "printed_as_read",
+      "note": "600-DPI crop zoom_p088_vasanvel.png confirms printed italic 'a' with centered solid dot above (U+0227 'ȧ'). Retained per D4 (not acute 'á')."
+    },
+    {
+      "page_number": 187,
+      "block_id": "p0187-b0003",
+      "category": "unclear_ink_span",
+      "token": "similar villages similar to Pimpla Soudagar",
+      "verdict": "printed_as_read",
+      "note": "ustrip_06.png (U36): cleared 'improvements'/'would' `<unclear>` tags; also confirms authentic 1917 authorial/compositor duplicate word 'similar villages similar to Pimpla Soudagar'. Preserved verbatim per D4."
+    }
+  ]
+}

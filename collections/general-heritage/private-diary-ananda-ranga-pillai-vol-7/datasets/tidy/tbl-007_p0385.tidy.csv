@@ -1,0 +1,4 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+private-diary-ananda-ranga-pillai-vol-7,tbl-007,Table 7,385,351,1,data,,Muskets,2,Column 2,23,23.0,,False,False
+private-diary-ananda-ranga-pillai-vol-7,tbl-007,Table 7,385,351,2,data,,Swords,2,Column 2,21,21.0,,False,False
+private-diary-ananda-ranga-pillai-vol-7,tbl-007,Table 7,385,351,3,data,,Pistols,2,Column 2,2,2.0,,False,False

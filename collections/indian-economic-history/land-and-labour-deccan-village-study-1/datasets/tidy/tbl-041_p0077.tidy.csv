@@ -1,0 +1,29 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+land-and-labour-deccan-village-study-1,tbl-041,Table 41,77,51,1,data,,1 fragment,2,Fragmentation of :: (1) Holdings. :: Number with specified number of fragments.,18,18.0,count,False,False
+land-and-labour-deccan-village-study-1,tbl-041,Table 41,77,51,1,data,,1 fragment,3,Fragmentation of :: (1) Holdings. :: Per cent. of total.,12.8,12.8,%,False,False
+land-and-labour-deccan-village-study-1,tbl-041,Table 41,77,51,1,data,,1 fragment,4,Fragmentation of :: (2) Cultivations. :: Number with specified number of fragments.,14,14.0,count,False,False
+land-and-labour-deccan-village-study-1,tbl-041,Table 41,77,51,1,data,,1 fragment,5,Fragmentation of :: (2) Cultivations. :: Per cent. of total.,12.8,12.8,%,False,False
+land-and-labour-deccan-village-study-1,tbl-041,Table 41,77,51,2,data,,2 to 5 fragments,2,Fragmentation of :: (1) Holdings. :: Number with specified number of fragments.,75,75.0,count,False,False
+land-and-labour-deccan-village-study-1,tbl-041,Table 41,77,51,2,data,,2 to 5 fragments,3,Fragmentation of :: (1) Holdings. :: Per cent. of total.,53.6,53.6,%,False,False
+land-and-labour-deccan-village-study-1,tbl-041,Table 41,77,51,2,data,,2 to 5 fragments,4,Fragmentation of :: (2) Cultivations. :: Number with specified number of fragments.,43,43.0,count,False,False
+land-and-labour-deccan-village-study-1,tbl-041,Table 41,77,51,2,data,,2 to 5 fragments,5,Fragmentation of :: (2) Cultivations. :: Per cent. of total.,39.5,39.5,%,False,False
+land-and-labour-deccan-village-study-1,tbl-041,Table 41,77,51,3,data,,6 to 10 „,2,Fragmentation of :: (1) Holdings. :: Number with specified number of fragments.,34,34.0,count,False,False
+land-and-labour-deccan-village-study-1,tbl-041,Table 41,77,51,3,data,,6 to 10 „,3,Fragmentation of :: (1) Holdings. :: Per cent. of total.,24.3,24.3,%,False,False
+land-and-labour-deccan-village-study-1,tbl-041,Table 41,77,51,3,data,,6 to 10 „,4,Fragmentation of :: (2) Cultivations. :: Number with specified number of fragments.,34,34.0,count,False,False
+land-and-labour-deccan-village-study-1,tbl-041,Table 41,77,51,3,data,,6 to 10 „,5,Fragmentation of :: (2) Cultivations. :: Per cent. of total.,31.2,31.2,%,False,False
+land-and-labour-deccan-village-study-1,tbl-041,Table 41,77,51,4,data,,11 to 15 „,2,Fragmentation of :: (1) Holdings. :: Number with specified number of fragments.,8,8.0,count,False,False
+land-and-labour-deccan-village-study-1,tbl-041,Table 41,77,51,4,data,,11 to 15 „,3,Fragmentation of :: (1) Holdings. :: Per cent. of total.,5.7,5.7,%,False,False
+land-and-labour-deccan-village-study-1,tbl-041,Table 41,77,51,4,data,,11 to 15 „,4,Fragmentation of :: (2) Cultivations. :: Number with specified number of fragments.,8,8.0,count,False,False
+land-and-labour-deccan-village-study-1,tbl-041,Table 41,77,51,4,data,,11 to 15 „,5,Fragmentation of :: (2) Cultivations. :: Per cent. of total.,7.3,7.3,%,False,False
+land-and-labour-deccan-village-study-1,tbl-041,Table 41,77,51,5,data,,16 to 20 „,2,Fragmentation of :: (1) Holdings. :: Number with specified number of fragments.,4,4.0,count,False,False
+land-and-labour-deccan-village-study-1,tbl-041,Table 41,77,51,5,data,,16 to 20 „,3,Fragmentation of :: (1) Holdings. :: Per cent. of total.,2.9,2.9,%,False,False
+land-and-labour-deccan-village-study-1,tbl-041,Table 41,77,51,5,data,,16 to 20 „,4,Fragmentation of :: (2) Cultivations. :: Number with specified number of fragments.,5,5.0,count,False,False
+land-and-labour-deccan-village-study-1,tbl-041,Table 41,77,51,5,data,,16 to 20 „,5,Fragmentation of :: (2) Cultivations. :: Per cent. of total.,4.6,4.6,%,False,False
+land-and-labour-deccan-village-study-1,tbl-041,Table 41,77,51,6,data,,21 to 25 „,2,Fragmentation of :: (1) Holdings. :: Number with specified number of fragments.,1,1.0,count,False,False
+land-and-labour-deccan-village-study-1,tbl-041,Table 41,77,51,6,data,,21 to 25 „,3,Fragmentation of :: (1) Holdings. :: Per cent. of total.,0.7,0.7,%,False,False
+land-and-labour-deccan-village-study-1,tbl-041,Table 41,77,51,6,data,,21 to 25 „,4,Fragmentation of :: (2) Cultivations. :: Number with specified number of fragments.,4,4.0,count,False,False
+land-and-labour-deccan-village-study-1,tbl-041,Table 41,77,51,6,data,,21 to 25 „,5,Fragmentation of :: (2) Cultivations. :: Per cent. of total.,3.6,3.6,%,False,False
+land-and-labour-deccan-village-study-1,tbl-041,Table 41,77,51,7,data,,Over 25 „,2,Fragmentation of :: (1) Holdings. :: Number with specified number of fragments.,..,,count,True,False
+land-and-labour-deccan-village-study-1,tbl-041,Table 41,77,51,7,data,,Over 25 „,3,Fragmentation of :: (1) Holdings. :: Per cent. of total.,..,,%,True,False
+land-and-labour-deccan-village-study-1,tbl-041,Table 41,77,51,7,data,,Over 25 „,4,Fragmentation of :: (2) Cultivations. :: Number with specified number of fragments.,1,1.0,count,False,False
+land-and-labour-deccan-village-study-1,tbl-041,Table 41,77,51,7,data,,Over 25 „,5,Fragmentation of :: (2) Cultivations. :: Per cent. of total.,0.9,0.9,%,False,False

@@ -1,0 +1,9 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+private-diary-ananda-ranga-pillai-vol-1,tbl-008,Table 8,251,201,1,data,,"Blue cloths, and cloths printed with flowers",2,Column 2,100,100.0,,False,False
+private-diary-ananda-ranga-pillai-vol-1,tbl-008,Table 8,251,201,1,data,,"Blue cloths, and cloths printed with flowers",3,Column 3,bales.,,,False,False
+private-diary-ananda-ranga-pillai-vol-1,tbl-008,Table 8,251,201,2,data,,"Cloths belonging to the Governor, procured through my agency",2,Column 2,59,59.0,,False,False
+private-diary-ananda-ranga-pillai-vol-1,tbl-008,Table 8,251,201,2,data,,"Cloths belonging to the Governor, procured through my agency",3,Column 3,„,,,False,False
+private-diary-ananda-ranga-pillai-vol-1,tbl-008,Table 8,251,201,3,data,,Tobacco,2,Column 2,,,,True,False
+private-diary-ananda-ranga-pillai-vol-1,tbl-008,Table 8,251,201,3,data,,Tobacco,3,Column 3,candies.,,,False,False
+private-diary-ananda-ranga-pillai-vol-1,tbl-008,Table 8,251,201,4,data,,Opium,2,Column 2,,,,True,False
+private-diary-ananda-ranga-pillai-vol-1,tbl-008,Table 8,251,201,4,data,,Opium,3,Column 3,boxes.,,,False,False

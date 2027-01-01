@@ -1,0 +1,61 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+land-and-labour-deccan-village-study-1,tbl-028,Table 28,64,40,1,data,,(a) Deshmukh (1),2,(1) To local Officers :—,Rs.,,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-028,Table 28,64,40,1,data,,(a) Deshmukh (1),3,(1) To local Officers :—,25,25.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-028,Table 28,64,40,1,data,,(a) Deshmukh (1),4,(1) To local Officers :—,,,,True,False
+land-and-labour-deccan-village-study-1,tbl-028,Table 28,64,40,1,data,,(a) Deshmukh (1),5,(1) To local Officers :—,,,,True,False
+land-and-labour-deccan-village-study-1,tbl-028,Table 28,64,40,2,data,,(b) Deshmukh (2),2,(1) To local Officers :—,„,,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-028,Table 28,64,40,2,data,,(b) Deshmukh (2),3,(1) To local Officers :—,8,8.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-028,Table 28,64,40,2,data,,(b) Deshmukh (2),4,(1) To local Officers :—,,,,True,False
+land-and-labour-deccan-village-study-1,tbl-028,Table 28,64,40,2,data,,(b) Deshmukh (2),5,(1) To local Officers :—,,,,True,False
+land-and-labour-deccan-village-study-1,tbl-028,Table 28,64,40,3,data,,(c) Deshpande,2,(1) To local Officers :—,„,,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-028,Table 28,64,40,3,data,,(c) Deshpande,3,(1) To local Officers :—,25,25.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-028,Table 28,64,40,3,data,,(c) Deshpande,4,(1) To local Officers :—,,,,True,False
+land-and-labour-deccan-village-study-1,tbl-028,Table 28,64,40,3,data,,(c) Deshpande,5,(1) To local Officers :—,,,,True,False
+land-and-labour-deccan-village-study-1,tbl-028,Table 28,64,40,4,data,,(d) Sar Patil,2,(1) To local Officers :—,„,,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-028,Table 28,64,40,4,data,,(d) Sar Patil,3,(1) To local Officers :—,13,13.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-028,Table 28,64,40,4,data,,(d) Sar Patil,4,(1) To local Officers :—,,,,True,False
+land-and-labour-deccan-village-study-1,tbl-028,Table 28,64,40,4,data,,(d) Sar Patil,5,(1) To local Officers :—,,,,True,False
+land-and-labour-deccan-village-study-1,tbl-028,Table 28,64,40,5,data,,(e) Village Kulkarni,2,(1) To local Officers :—,„,,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-028,Table 28,64,40,5,data,,(e) Village Kulkarni,3,(1) To local Officers :—,16,16.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-028,Table 28,64,40,5,data,,(e) Village Kulkarni,4,(1) To local Officers :—,,,,True,False
+land-and-labour-deccan-village-study-1,tbl-028,Table 28,64,40,5,data,,(e) Village Kulkarni,5,(1) To local Officers :—,,,,True,False
+land-and-labour-deccan-village-study-1,tbl-028,Table 28,64,40,6,total,,Total,2,(1) To local Officers :—,Rs.,,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-028,Table 28,64,40,6,total,,Total,3,(1) To local Officers :—,87,87.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-028,Table 28,64,40,6,total,,Total,4,(1) To local Officers :—,,,,True,False
+land-and-labour-deccan-village-study-1,tbl-028,Table 28,64,40,6,total,,Total,5,(1) To local Officers :—,,,,True,False
+land-and-labour-deccan-village-study-1,tbl-028,Table 28,64,40,8,data,(2) To actual expenses :—,(a) Government (सरकार वाब),2,(1) To local Officers :—,Rs.,,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-028,Table 28,64,40,8,data,(2) To actual expenses :—,(a) Government (सरकार वाब),3,(1) To local Officers :—,19,19.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-028,Table 28,64,40,8,data,(2) To actual expenses :—,(a) Government (सरकार वाब),4,(1) To local Officers :—,8,8.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-028,Table 28,64,40,8,data,(2) To actual expenses :—,(a) Government (सरकार वाब),5,(1) To local Officers :—,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-028,Table 28,64,40,9,data,(2) To actual expenses :—,"(b) Festivities, visits, etc",2,(1) To local Officers :—,„,,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-028,Table 28,64,40,9,data,(2) To actual expenses :—,"(b) Festivities, visits, etc",3,(1) To local Officers :—,12,12.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-028,Table 28,64,40,9,data,(2) To actual expenses :—,"(b) Festivities, visits, etc",4,(1) To local Officers :—,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-028,Table 28,64,40,9,data,(2) To actual expenses :—,"(b) Festivities, visits, etc",5,(1) To local Officers :—,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-028,Table 28,64,40,10,data,(2) To actual expenses :—,(c) A wandering group (३ झुंडी) of Gosavis,2,(1) To local Officers :—,„,,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-028,Table 28,64,40,10,data,(2) To actual expenses :—,(c) A wandering group (३ झुंडी) of Gosavis,3,(1) To local Officers :—,28,28.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-028,Table 28,64,40,10,data,(2) To actual expenses :—,(c) A wandering group (३ झुंडी) of Gosavis,4,(1) To local Officers :—,4,4.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-028,Table 28,64,40,10,data,(2) To actual expenses :—,(c) A wandering group (३ झुंडी) of Gosavis,5,(1) To local Officers :—,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-028,Table 28,65,40,11,data,(2) To actual expenses :—,(d) Minor charities,2,(1) To local Officers :—,Rs.,,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-028,Table 28,65,40,11,data,(2) To actual expenses :—,(d) Minor charities,3,(1) To local Officers :—,3,3.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-028,Table 28,65,40,11,data,(2) To actual expenses :—,(d) Minor charities,4,(1) To local Officers :—,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-028,Table 28,65,40,11,data,(2) To actual expenses :—,(d) Minor charities,5,(1) To local Officers :—,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-028,Table 28,65,40,12,data,(2) To actual expenses :—,(e) Gifts,2,(1) To local Officers :—,„,,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-028,Table 28,65,40,12,data,(2) To actual expenses :—,(e) Gifts,3,(1) To local Officers :—,24,24.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-028,Table 28,65,40,12,data,(2) To actual expenses :—,(e) Gifts,4,(1) To local Officers :—,8,8.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-028,Table 28,65,40,12,data,(2) To actual expenses :—,(e) Gifts,5,(1) To local Officers :—,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-028,Table 28,65,40,13,data,(2) To actual expenses :—,(f) Spent on visits of Government Officers,2,(1) To local Officers :—,„,,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-028,Table 28,65,40,13,data,(2) To actual expenses :—,(f) Spent on visits of Government Officers,3,(1) To local Officers :—,4,4.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-028,Table 28,65,40,13,data,(2) To actual expenses :—,(f) Spent on visits of Government Officers,4,(1) To local Officers :—,3,3.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-028,Table 28,65,40,13,data,(2) To actual expenses :—,(f) Spent on visits of Government Officers,5,(1) To local Officers :—,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-028,Table 28,65,40,14,data,(2) To actual expenses :—,(g) Sundry expenses,2,(1) To local Officers :—,„,,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-028,Table 28,65,40,14,data,(2) To actual expenses :—,(g) Sundry expenses,3,(1) To local Officers :—,4,4.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-028,Table 28,65,40,14,data,(2) To actual expenses :—,(g) Sundry expenses,4,(1) To local Officers :—,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-028,Table 28,65,40,14,data,(2) To actual expenses :—,(g) Sundry expenses,5,(1) To local Officers :—,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-028,Table 28,65,40,15,total,,Total,2,(1) To local Officers :—,Rs.,,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-028,Table 28,65,40,15,total,,Total,3,(1) To local Officers :—,95,95.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-028,Table 28,65,40,15,total,,Total,4,(1) To local Officers :—,7,7.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-028,Table 28,65,40,15,total,,Total,5,(1) To local Officers :—,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-028,Table 28,65,40,16,data,(2) To actual expenses :—,(3) Minor and unexpected expenses,2,(1) To local Officers :—,Rs.,,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-028,Table 28,65,40,16,data,(2) To actual expenses :—,(3) Minor and unexpected expenses,3,(1) To local Officers :—,21,21.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-028,Table 28,65,40,16,data,(2) To actual expenses :—,(3) Minor and unexpected expenses,4,(1) To local Officers :—,7,7.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-028,Table 28,65,40,16,data,(2) To actual expenses :—,(3) Minor and unexpected expenses,5,(1) To local Officers :—,0,0.0,,False,False

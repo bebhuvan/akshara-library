@@ -1,0 +1,61 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+private-diary-ananda-ranga-pillai-vol-4,tbl-002,Table 2,73,51,1,data,,The Company’s merchants gave,2,Column 2,11,11.0,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-002,Table 2,73,51,1,data,,The Company’s merchants gave,3,Column 3,mohurs.,,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-002,Table 2,73,51,2,data,,Salatu Venkatâchala Chetti,2,Column 2,3,3.0,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-002,Table 2,73,51,2,data,,Salatu Venkatâchala Chetti,3,Column 3,„,,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-002,Table 2,73,51,3,data,,Sêshâchala Chetti,2,Column 2,3,3.0,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-002,Table 2,73,51,3,data,,Sêshâchala Chetti,3,Column 3,„,,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-002,Table 2,73,51,4,data,,The cloth merchants,2,Column 2,5,5.0,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-002,Table 2,73,51,4,data,,The cloth merchants,3,Column 3,„,,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-002,Table 2,73,51,5,data,,The coral merchants,2,Column 2,1,1.0,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-002,Table 2,73,51,5,data,,The coral merchants,3,Column 3,„,,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-002,Table 2,73,51,6,data,,The weavers,2,Column 2,1,1.0,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-002,Table 2,73,51,6,data,,The weavers,3,Column 3,„,,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-002,Table 2,73,51,7,data,,The men of Muttiyâlpêttāi,2,Column 2,1,1.0,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-002,Table 2,73,51,7,data,,The men of Muttiyâlpêttāi,3,Column 3,„,,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-002,Table 2,73,51,8,data,,The Foreign weavers,2,Column 2,1,1.0,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-002,Table 2,73,51,8,data,,The Foreign weavers,3,Column 3,„,,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-002,Table 2,73,51,9,data,,The potters,2,Column 2,1,1.0,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-002,Table 2,73,51,9,data,,The potters,3,Column 3,„,,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-002,Table 2,73,51,10,data,,"The blacksmiths, carpenters and artisans",2,Column 2,2,2.0,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-002,Table 2,73,51,10,data,,"The blacksmiths, carpenters and artisans",3,Column 3,„,,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-002,Table 2,73,51,11,data,,The arrack-sellers,2,Column 2,3,3.0,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-002,Table 2,73,51,11,data,,The arrack-sellers,3,Column 3,„,,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-002,Table 2,73,51,12,data,,Guntûr Ravanappa Chetti,2,Column 2,5,5.0,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-002,Table 2,73,51,12,data,,Guntûr Ravanappa Chetti,3,Column 3,„,,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-002,Table 2,73,51,13,data,,The people of Ariyânkuppam,2,Column 2,3,3.0,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-002,Table 2,73,51,13,data,,The people of Ariyânkuppam,3,Column 3,„,,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-002,Table 2,73,51,14,data,,The Kômutti caste,2,Column 2,1,1.0,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-002,Table 2,73,51,14,data,,The Kômutti caste,3,Column 3,„,,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-002,Table 2,73,51,15,data,,The Vellâlas,2,Column 2,3,3.0,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-002,Table 2,73,51,15,data,,The Vellâlas,3,Column 3,„,,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-002,Table 2,73,51,16,data,,The Mint people,2,Column 2,9,9.0,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-002,Table 2,73,51,16,data,,The Mint people,3,Column 3,„,,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-002,Table 2,73,51,17,data,,The petty bazaar men,2,Column 2,5,5.0,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-002,Table 2,73,51,17,data,,The petty bazaar men,3,Column 3,„,,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-002,Table 2,73,51,18,data,,The Nayinâr,2,Column 2,3,3.0,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-002,Table 2,73,51,18,data,,The Nayinâr,3,Column 3,„,,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-002,Table 2,73,51,19,data,,The people of the out-villages,2,Column 2,3,3.0,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-002,Table 2,73,51,19,data,,The people of the out-villages,3,Column 3,„,,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-002,Table 2,73,51,20,data,,The oil sellers,2,Column 2,1,1.0,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-002,Table 2,73,51,20,data,,The oil sellers,3,Column 3,„,,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-002,Table 2,73,51,21,data,,The people of Oluḳarai,2,Column 2,9,9.0,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-002,Table 2,73,51,21,data,,The people of Oluḳarai,3,Column 3,„,,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-002,Table 2,73,51,22,data,,The toddy-drawers,2,Column 2,3,3.0,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-002,Table 2,73,51,22,data,,The toddy-drawers,3,Column 3,„,,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-002,Table 2,73,51,23,data,,The painters,2,Column 2,1,1.0,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-002,Table 2,73,51,23,data,,The painters,3,Column 3,„,,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-002,Table 2,73,51,24,data,,The cotton pressers,2,Column 2,1,1.0,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-002,Table 2,73,51,24,data,,The cotton pressers,3,Column 3,„,,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-002,Table 2,73,51,25,data,,The washermen,2,Column 2,5,5.0,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-002,Table 2,73,51,25,data,,The washermen,3,Column 3,„,,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-002,Table 2,73,51,26,data,,The tobacco sellers,2,Column 2,5,5.0,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-002,Table 2,73,51,26,data,,The tobacco sellers,3,Column 3,„,,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-002,Table 2,73,51,27,data,,The money changers,2,Column 2,4,4.0,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-002,Table 2,73,51,27,data,,The money changers,3,Column 3,„,,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-002,Table 2,73,51,28,data,,The head of the Chettis,2,Column 2,1,1.0,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-002,Table 2,73,51,28,data,,The head of the Chettis,3,Column 3,„,,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-002,Table 2,73,51,29,data,,The indigo merchants,2,Column 2,2,2.0,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-002,Table 2,73,51,29,data,,The indigo merchants,3,Column 3,„,,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-002,Table 2,73,51,30,total,,Total,2,Column 2,96,96.0,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-002,Table 2,73,51,30,total,,Total,3,Column 3,mohurs.,,,False,True

@@ -1,0 +1,13 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+land-and-labour-deccan-village-study-1,tbl-065,Table 65,123,93,1,data,,Value of carrots in market,2,Rs.,45,45.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-065,Table 65,123,93,1,data,,Value of carrots in market,3,a.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-065,Table 65,123,93,1,data,,Value of carrots in market,4,p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-065,Table 65,123,93,2,data,,Value of peas,2,Rs.,10,10.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-065,Table 65,123,93,2,data,,Value of peas,3,a.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-065,Table 65,123,93,2,data,,Value of peas,4,p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-065,Table 65,123,93,3,data,,Value of fodder,2,Rs.,2,2.0,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-065,Table 65,123,93,3,data,,Value of fodder,3,a.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-065,Table 65,123,93,3,data,,Value of fodder,4,p.,0,0.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-065,Table 65,123,93,4,total,,Total,2,Rs.,Rs. .. 57,,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-065,Table 65,123,93,4,total,,Total,3,a.,8,8.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-065,Table 65,123,93,4,total,,Total,4,p.,0,0.0,,False,False

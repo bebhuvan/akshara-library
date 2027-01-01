@@ -1,0 +1,15 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+land-and-labour-deccan-village-study-1,tbl-009,Chemical Analysis.,39,15,1,data,,Sand and insoluble Silicates,2,Soil (0 to 9″ deep) %,63. 8,63.8,%,False,False
+land-and-labour-deccan-village-study-1,tbl-009,Chemical Analysis.,39,15,1,data,,Sand and insoluble Silicates,3,Subsoil (9″ to 18″ deep) %,65. 7,65.7,%,False,False
+land-and-labour-deccan-village-study-1,tbl-009,Chemical Analysis.,39,15,2,data,,Loss on ignition,2,Soil (0 to 9″ deep) %,19. 2,19.2,%,False,False
+land-and-labour-deccan-village-study-1,tbl-009,Chemical Analysis.,39,15,2,data,,Loss on ignition,3,Subsoil (9″ to 18″ deep) %,20. 6,20.6,%,False,False
+land-and-labour-deccan-village-study-1,tbl-009,Chemical Analysis.,39,15,3,data,,Organic matter (by direct determination),2,Soil (0 to 9″ deep) %,2.38,2.38,%,False,False
+land-and-labour-deccan-village-study-1,tbl-009,Chemical Analysis.,39,15,3,data,,Organic matter (by direct determination),3,Subsoil (9″ to 18″ deep) %,(not determined.),,%,False,False
+land-and-labour-deccan-village-study-1,tbl-009,Chemical Analysis.,40,15,4,data,,Nitrogen,2,Soil (0 to 9″ deep) %,0.06,0.06,%,False,False
+land-and-labour-deccan-village-study-1,tbl-009,Chemical Analysis.,40,15,4,data,,Nitrogen,3,Subsoil (9″ to 18″ deep) %,0.05,0.05,%,False,False
+land-and-labour-deccan-village-study-1,tbl-009,Chemical Analysis.,40,15,5,data,,Phosphoric acid,2,Soil (0 to 9″ deep) %,0.23,0.23,%,False,False
+land-and-labour-deccan-village-study-1,tbl-009,Chemical Analysis.,40,15,5,data,,Phosphoric acid,3,Subsoil (9″ to 18″ deep) %,0.42,0.42,%,False,False
+land-and-labour-deccan-village-study-1,tbl-009,Chemical Analysis.,40,15,6,data,,Potash,2,Soil (0 to 9″ deep) %,1. 6,1.6,%,False,False
+land-and-labour-deccan-village-study-1,tbl-009,Chemical Analysis.,40,15,6,data,,Potash,3,Subsoil (9″ to 18″ deep) %,0. 8,0.8,%,False,False
+land-and-labour-deccan-village-study-1,tbl-009,Chemical Analysis.,40,15,7,data,,Lime,2,Soil (0 to 9″ deep) %,1. 9,1.9,%,False,False
+land-and-labour-deccan-village-study-1,tbl-009,Chemical Analysis.,40,15,7,data,,Lime,3,Subsoil (9″ to 18″ deep) %,1. 4,1.4,%,False,False

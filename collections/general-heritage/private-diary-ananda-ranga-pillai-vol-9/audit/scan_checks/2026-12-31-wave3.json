@@ -1,0 +1,179 @@
+{
+  "version": "scan-check-v1",
+  "book_id": "private-diary-ananda-ranga-pillai-vol-9",
+  "check_id": "scan-check-2026-12-31-wave3",
+  "base_run_id": "s56-inkcrop-batch-v1",
+  "reviewer": "scan-audit:antigravity-wave3",
+  "checked_at": "2026-12-31T10:15:00+00:00",
+  "method": "Blind 170/300/600-DPI camera-scan crops inspected against 1924 Madras Government Press / AES 2006 reprint ink.",
+  "checks": [
+    {
+      "page_number": 68,
+      "block_id": "p0068-b0004",
+      "category": "rare_character",
+      "token": "Ûtatûr,",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v9_p0068-b0004_300.png confirms circumflex capital 'Û'."
+    },
+    {
+      "page_number": 75,
+      "block_id": "p0075-b0004",
+      "category": "orthographic_diacritic_drift",
+      "token": "Sahib",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v9_p0075-b0004_300.png confirms unaccented 'Chan-dâ Sahib’s' on line 17."
+    },
+    {
+      "page_number": 82,
+      "block_id": "p0082-b0010",
+      "category": "table_total_mismatch",
+      "token": "600",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v9_p0082_crop300.png confirms printed 'Altogether | 600 ¹' (sum = 590) with centered italic 'Sic.' footnote below. Preserved per D4/D22."
+    },
+    {
+      "page_number": 82,
+      "block_id": "p0082-b0011",
+      "category": "rare_character",
+      "token": "hórses",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v9_p0082_crop300.png confirms literal acute 'ó' in 'two hórses'."
+    },
+    {
+      "page_number": 107,
+      "block_id": "p0107-b0004",
+      "category": "footnote_marker_mismatch",
+      "token": "2",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v9_p0107_crop300.png confirms compositor omitted label '2' before 'Ranga Pillai writes ‘ Avisikal.’'."
+    },
+    {
+      "page_number": 107,
+      "block_id": "p0107-b0006",
+      "category": "unlabelled_footnote",
+      "token": "Avisikal",
+      "verdict": "printed_as_read",
+      "note": "Scan confirms note 2 omits printed superscript label '2'."
+    },
+    {
+      "page_number": 211,
+      "block_id": "p0211-b0007",
+      "category": "rare_character",
+      "token": "Ôdinakapitân",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v9_p0211-b0007_300.png confirms circumflex capital 'Ô'."
+    },
+    {
+      "page_number": 225,
+      "block_id": "p0225-b0008",
+      "category": "rare_character",
+      "token": "Êkâm-",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v9_p0225-b0008_300.png confirms circumflex capital 'Ê'."
+    },
+    {
+      "page_number": 327,
+      "block_id": "p0327-b0005",
+      "category": "orthographic_diacritic_drift",
+      "token": "Padre’s",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v9_p0327-b0005_300.png confirms unaccented 'our Padre’s church'."
+    },
+    {
+      "page_number": 338,
+      "block_id": "p0338-b0006",
+      "category": "footnote_marker_mismatch",
+      "token": "1",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v9_p0338_crop300.png confirms compositor omitted label '1' before '1st Vaigâsi, Yuva.' (p. 337 fn 2 ends cleanly; D103 prevented cross-page theft)."
+    },
+    {
+      "page_number": 338,
+      "block_id": "p0338-b0007",
+      "category": "unlabelled_footnote",
+      "token": "1st Vaigâsi",
+      "verdict": "printed_as_read",
+      "note": "Scan confirms note 1 omits printed superscript label '1'."
+    },
+    {
+      "page_number": 395,
+      "block_id": "p0395-b0004",
+      "category": "rare_character",
+      "token": "Lalú,",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v9_p0395-b0004_300.png confirms literal acute 'ú' in 'M. Lalú,'."
+    },
+    {
+      "page_number": 416,
+      "block_id": "p0416-b0005",
+      "category": "rare_character",
+      "token": "’Ālî",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v9_p0416_ali_300.png confirms literal macron 'Ā' in 'Muhammad ’Ālî Khân'."
+    },
+    {
+      "page_number": 424,
+      "block_id": "p0424-b0006",
+      "category": "footnote_marker_mismatch",
+      "token": "3",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v9_p0424_crop300.png confirms compositor omitted label '3' before '30th Arppisi, Yuva.'."
+    },
+    {
+      "page_number": 424,
+      "block_id": "p0424-b0009",
+      "category": "unlabelled_footnote",
+      "token": "30th Arppisi",
+      "verdict": "printed_as_read",
+      "note": "Scan confirms note 3 omits printed superscript label '3'."
+    },
+    {
+      "page_number": 441,
+      "block_id": "p0441-b0009",
+      "category": "orthographic_diacritic_drift",
+      "token": "Kalahasti",
+      "verdict": "printed_as_read",
+      "note": "600-DPI crop v9_p0441_karttigai_600.png confirms plain 'Kalahasti' in fn 2."
+    },
+    {
+      "page_number": 441,
+      "block_id": "p0441-b0010",
+      "category": "footnote_marker_mismatch",
+      "token": "4",
+      "verdict": "printed_as_read",
+      "note": "170-DPI scan v9_p0441_full.png confirms body 'Tuesday, December 9. —' omits callout '4' while fn 4 prints '27th Kârttigai, Yuva.' (and line 2 prints literal 'ettled.')."
+    },
+    {
+      "page_number": 452,
+      "block_id": "p0452-b0004",
+      "category": "rare_character",
+      "token": "Ganjām.",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v9_p0452_ganjam_300.png confirms literal macron 'ā' in 'Ganjām.'."
+    },
+    {
+      "page_number": 460,
+      "block_id": "p0460-b0005",
+      "category": "orthographic_diacritic_drift",
+      "token": "Chanda",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v9_p0460-b0005_300.png confirms unaccented 'de Chanda Saeb' in French Appendix."
+    },
+    {
+      "page_number": 467,
+      "block_id": "p0467-b0022",
+      "category": "rare_character",
+      "token": "Êkâmbara",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v9_p0467-b0022_300.png confirms circumflex capital 'Ê'."
+    },
+    {
+      "page_number": 479,
+      "block_id": "p0479-b0035",
+      "category": "rare_character",
+      "token": "Ûtatûr,",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v9_p0479-b0035_300.png confirms circumflex capital 'Û'."
+    }
+  ]
+}

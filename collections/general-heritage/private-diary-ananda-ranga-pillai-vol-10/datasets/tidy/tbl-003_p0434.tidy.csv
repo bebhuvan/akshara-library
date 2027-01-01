@@ -1,0 +1,8 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+private-diary-ananda-ranga-pillai-vol-10,tbl-003,Table 3,434,408,1,data,,Mr Very,2,RS.,"14,000",14000.0,Rs,False,True
+private-diary-ananda-ranga-pillai-vol-10,tbl-003,Table 3,434,408,2,data,,„ Solminiach,2,RS.,"11,000",11000.0,Rs,False,True
+private-diary-ananda-ranga-pillai-vol-10,tbl-003,Table 3,434,408,3,data,,„ Bury,2,RS.,"16,000",16000.0,Rs,False,True
+private-diary-ananda-ranga-pillai-vol-10,tbl-003,Table 3,434,408,4,data,,„ Dulaurens,2,RS.,"3,000",3000.0,Rs,False,True
+private-diary-ananda-ranga-pillai-vol-10,tbl-003,Table 3,434,408,5,data,,„ Le Blanc,2,RS.,"14,000",14000.0,Rs,False,True
+private-diary-ananda-ranga-pillai-vol-10,tbl-003,Table 3,434,408,6,data,,„ Gossard,2,RS.,"15,000",15000.0,Rs,False,True
+private-diary-ananda-ranga-pillai-vol-10,tbl-003,Table 3,434,408,7,total,,Total,2,RS.,"73,000",73000.0,Rs,False,True

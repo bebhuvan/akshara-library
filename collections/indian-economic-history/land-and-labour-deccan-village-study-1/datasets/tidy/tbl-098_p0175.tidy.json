@@ -1,0 +1,38 @@
+[
+  {
+    "book_id": "land-and-labour-deccan-village-study-1",
+    "table_id": "tbl-098",
+    "caption": "Table 98",
+    "page_number": 175,
+    "printed_folio": "143",
+    "row_index": 1,
+    "row_role": "data",
+    "row_group": "",
+    "row_label": "Group I (solvent from land alone)",
+    "column_index": 2,
+    "column_header": "Per cent. of children.",
+    "raw_text": "22 per cent.",
+    "value_numeric": 22.0,
+    "unit": "%",
+    "is_null_or_leader": false,
+    "arithmetic_verified": false
+  },
+  {
+    "book_id": "land-and-labour-deccan-village-study-1",
+    "table_id": "tbl-098",
+    "caption": "Table 98",
+    "page_number": 175,
+    "printed_folio": "143",
+    "row_index": 3,
+    "row_role": "data",
+    "row_group": "Group II (solvent from land and labour)",
+    "row_label": "Group III (insolvent)",
+    "column_index": 2,
+    "column_header": "Per cent. of children.",
+    "raw_text": "32 per cent.",
+    "value_numeric": 32.0,
+    "unit": "%",
+    "is_null_or_leader": false,
+    "arithmetic_verified": false
+  }
+]

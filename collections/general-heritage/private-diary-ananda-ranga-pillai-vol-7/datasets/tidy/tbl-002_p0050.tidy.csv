@@ -1,0 +1,7 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+private-diary-ananda-ranga-pillai-vol-7,tbl-002,Table 2,50,16,1,data,,"Elephants, big and little",2,Column 2,16,16.0,,False,False
+private-diary-ananda-ranga-pillai-vol-7,tbl-002,Table 2,50,16,2,data,,Camels,2,Column 2,70,70.0,,False,False
+private-diary-ananda-ranga-pillai-vol-7,tbl-002,Table 2,50,16,3,data,,Coaches,2,Column 2,26,26.0,,False,False
+private-diary-ananda-ranga-pillai-vol-7,tbl-002,Table 2,50,16,4,data,,Carts,2,Column 2,10,10.0,,False,False
+private-diary-ananda-ranga-pillai-vol-7,tbl-002,Table 2,50,16,5,data,,Cannon,2,Column 2,12,12.0,,False,False
+private-diary-ananda-ranga-pillai-vol-7,tbl-002,Table 2,50,16,6,data,,Rêklas,2,Column 2,4,4.0,,False,False

@@ -1,0 +1,9 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+land-and-labour-deccan-village-study-1,tbl-101,Table 101,181,149,1,data,,Larger Implements,2,Column 2,Rs.,,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-101,Table 101,181,149,1,data,,Larger Implements,3,Column 3,805,805.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-101,Table 101,181,149,2,data,,Smaller or hand Implements,2,Column 2,Rs.,,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-101,Table 101,181,149,2,data,,Smaller or hand Implements,3,Column 3,195,195.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-101,Table 101,181,149,3,data,,Carts,2,Column 2,Rs.,,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-101,Table 101,181,149,3,data,,Carts,3,Column 3,"1,600",1600.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-101,Table 101,181,149,4,total,,Row 4,2,Column 2,Rs.,,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-101,Table 101,181,149,4,total,,Row 4,3,Column 3,"2,600",2600.0,,False,True

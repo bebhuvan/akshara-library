@@ -1,0 +1,49 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+land-and-labour-deccan-village-study-1,tbl-045,Table 45,85,57,1,data,,Anona squamosa,2,Marathi and English names.,"Sita-phal, Custard apple",,,False,False
+land-and-labour-deccan-village-study-1,tbl-045,Table 45,85,57,1,data,,Anona squamosa,3,Number in Village.,10,10.0,count,False,False
+land-and-labour-deccan-village-study-1,tbl-045,Table 45,85,57,2,data,,Zizyphus jujuba,2,Marathi and English names.,"Bor, Jujube tree",,,False,False
+land-and-labour-deccan-village-study-1,tbl-045,Table 45,85,57,2,data,,Zizyphus jujuba,3,Number in Village.,9,9.0,count,False,False
+land-and-labour-deccan-village-study-1,tbl-045,Table 45,85,57,3,data,,Tamarindus indica,2,Marathi and English names.,"Chinch, tamarind",,,False,False
+land-and-labour-deccan-village-study-1,tbl-045,Table 45,85,57,3,data,,Tamarindus indica,3,Number in Village.,7,7.0,count,False,False
+land-and-labour-deccan-village-study-1,tbl-045,Table 45,85,57,4,data,,Aegle marmelos,2,Marathi and English names.,Bael,,,False,False
+land-and-labour-deccan-village-study-1,tbl-045,Table 45,85,57,4,data,,Aegle marmelos,3,Number in Village.,5,5.0,count,False,False
+land-and-labour-deccan-village-study-1,tbl-045,Table 45,85,57,5,data,,Eugenia jambolana,2,Marathi and English names.,Jambul,,,False,False
+land-and-labour-deccan-village-study-1,tbl-045,Table 45,85,57,5,data,,Eugenia jambolana,3,Number in Village.,5,5.0,count,False,False
+land-and-labour-deccan-village-study-1,tbl-045,Table 45,85,57,6,data,,Moringa pterygosperma,2,Marathi and English names.,"Shevga, Horse-radish tree",,,False,False
+land-and-labour-deccan-village-study-1,tbl-045,Table 45,85,57,6,data,,Moringa pterygosperma,3,Number in Village.,4,4.0,count,False,False
+land-and-labour-deccan-village-study-1,tbl-045,Table 45,85,57,7,data,,Feronia elephantum,2,Marathi and English names.,"Kavat, the wood apple",,,False,False
+land-and-labour-deccan-village-study-1,tbl-045,Table 45,85,57,7,data,,Feronia elephantum,3,Number in Village.,1,1.0,count,False,False
+land-and-labour-deccan-village-study-1,tbl-045,Table 45,85,57,9,data,(2) Ornamental and other trees.—,Ficus bengalensis,2,Marathi and English names.,Banyan,,,False,False
+land-and-labour-deccan-village-study-1,tbl-045,Table 45,85,57,9,data,(2) Ornamental and other trees.—,Ficus bengalensis,3,Number in Village.,8,8.0,count,False,False
+land-and-labour-deccan-village-study-1,tbl-045,Table 45,85,57,10,data,(2) Ornamental and other trees.—,Ficus retusa,2,Marathi and English names.,Nandurki,,,False,False
+land-and-labour-deccan-village-study-1,tbl-045,Table 45,85,57,10,data,(2) Ornamental and other trees.—,Ficus retusa,3,Number in Village.,7,7.0,count,False,False
+land-and-labour-deccan-village-study-1,tbl-045,Table 45,85,57,11,data,(2) Ornamental and other trees.—,Ficus glomerata,2,Marathi and English names.,Umber,,,False,False
+land-and-labour-deccan-village-study-1,tbl-045,Table 45,85,57,11,data,(2) Ornamental and other trees.—,Ficus glomerata,3,Number in Village.,5,5.0,count,False,False
+land-and-labour-deccan-village-study-1,tbl-045,Table 45,85,57,12,data,(2) Ornamental and other trees.—,Ficus religiosa,2,Marathi and English names.,Pimpal,,,False,False
+land-and-labour-deccan-village-study-1,tbl-045,Table 45,85,57,12,data,(2) Ornamental and other trees.—,Ficus religiosa,3,Number in Village.,4,4.0,count,False,False
+land-and-labour-deccan-village-study-1,tbl-045,Table 45,85,57,13,data,(2) Ornamental and other trees.—,Melia azidirachta,2,Marathi and English names.,"Kadu nimb, the neem tree",,,False,False
+land-and-labour-deccan-village-study-1,tbl-045,Table 45,85,57,13,data,(2) Ornamental and other trees.—,Melia azidirachta,3,Number in Village.,4,4.0,count,False,False
+land-and-labour-deccan-village-study-1,tbl-045,Table 45,85,57,14,data,(2) Ornamental and other trees.—,Plumeria acutifolia,2,Marathi and English names.,"Pandra chapha, the pagoda tree",,,False,False
+land-and-labour-deccan-village-study-1,tbl-045,Table 45,85,57,14,data,(2) Ornamental and other trees.—,Plumeria acutifolia,3,Number in Village.,3,3.0,count,False,False
+land-and-labour-deccan-village-study-1,tbl-045,Table 45,85,57,15,data,(2) Ornamental and other trees.—,Ailanthus excelsa,2,Marathi and English names.,Maharug,,,False,False
+land-and-labour-deccan-village-study-1,tbl-045,Table 45,85,57,15,data,(2) Ornamental and other trees.—,Ailanthus excelsa,3,Number in Village.,2,2.0,count,False,False
+land-and-labour-deccan-village-study-1,tbl-045,Table 45,85,57,16,data,(2) Ornamental and other trees.—,Cordia myxa,2,Marathi and English names.,Bhokur,,,False,False
+land-and-labour-deccan-village-study-1,tbl-045,Table 45,85,57,16,data,(2) Ornamental and other trees.—,Cordia myxa,3,Number in Village.,2,2.0,count,False,False
+land-and-labour-deccan-village-study-1,tbl-045,Table 45,85,57,17,data,(2) Ornamental and other trees.—,Nyctanthes arbortristis,2,Marathi and English names.,Pari jatak,,,False,False
+land-and-labour-deccan-village-study-1,tbl-045,Table 45,85,57,17,data,(2) Ornamental and other trees.—,Nyctanthes arbortristis,3,Number in Village.,2,2.0,count,False,False
+land-and-labour-deccan-village-study-1,tbl-045,Table 45,85,57,18,data,(2) Ornamental and other trees.—,Jatropha curcas,2,Marathi and English names.,"Mogli erand, the physic nut",,,False,False
+land-and-labour-deccan-village-study-1,tbl-045,Table 45,85,57,18,data,(2) Ornamental and other trees.—,Jatropha curcas,3,Number in Village.,2,2.0,count,False,False
+land-and-labour-deccan-village-study-1,tbl-045,Table 45,85,57,19,data,(2) Ornamental and other trees.—,Erythrina indica,2,Marathi and English names.,Pangara,,,False,False
+land-and-labour-deccan-village-study-1,tbl-045,Table 45,85,57,19,data,(2) Ornamental and other trees.—,Erythrina indica,3,Number in Village.,2,2.0,count,False,False
+land-and-labour-deccan-village-study-1,tbl-045,Table 45,85,57,20,data,(2) Ornamental and other trees.—,Hibiscus rosasinensis,2,Marathi and English names.,Jaswand,,,False,False
+land-and-labour-deccan-village-study-1,tbl-045,Table 45,85,57,20,data,(2) Ornamental and other trees.—,Hibiscus rosasinensis,3,Number in Village.,2,2.0,count,False,False
+land-and-labour-deccan-village-study-1,tbl-045,Table 45,85,57,21,data,(2) Ornamental and other trees.—,Gossypium arboreum,2,Marathi and English names.,"Dev-kapas, cotton",,,False,False
+land-and-labour-deccan-village-study-1,tbl-045,Table 45,85,57,21,data,(2) Ornamental and other trees.—,Gossypium arboreum,3,Number in Village.,1,1.0,count,False,False
+land-and-labour-deccan-village-study-1,tbl-045,Table 45,85,57,22,data,(2) Ornamental and other trees.—,Poinciana regia,2,Marathi and English names.,"Gulmohur, the gold mohur",,,False,False
+land-and-labour-deccan-village-study-1,tbl-045,Table 45,85,57,22,data,(2) Ornamental and other trees.—,Poinciana regia,3,Number in Village.,1,1.0,count,False,False
+land-and-labour-deccan-village-study-1,tbl-045,Table 45,85,57,23,data,(2) Ornamental and other trees.—,Bombax malabaricum,2,Marathi and English names.,"Kate, the silk cotton tree",,,False,False
+land-and-labour-deccan-village-study-1,tbl-045,Table 45,85,57,23,data,(2) Ornamental and other trees.—,Bombax malabaricum,3,Number in Village.,1,1.0,count,False,False
+land-and-labour-deccan-village-study-1,tbl-045,Table 45,85,57,24,data,(2) Ornamental and other trees.—,Sapindus trifoliatus,2,Marathi and English names.,"Ritha, the soap nut tree",,,False,False
+land-and-labour-deccan-village-study-1,tbl-045,Table 45,85,57,24,data,(2) Ornamental and other trees.—,Sapindus trifoliatus,3,Number in Village.,1,1.0,count,False,False
+land-and-labour-deccan-village-study-1,tbl-045,Table 45,85,57,25,data,(2) Ornamental and other trees.—,Phoenix sylvaticus,2,Marathi and English names.,"Shinde, the toddy palm",,,False,False
+land-and-labour-deccan-village-study-1,tbl-045,Table 45,85,57,25,data,(2) Ornamental and other trees.—,Phoenix sylvaticus,3,Number in Village.,7,7.0,count,False,False

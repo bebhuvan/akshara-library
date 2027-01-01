@@ -1,0 +1,6 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+land-and-labour-deccan-village-study-1,tbl-048,Table 48,96,66,1,data,,Ploughs,2,Column 2,25,25.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-048,Table 48,96,66,2,data,,Harrows,2,Column 2,35,35.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-048,Table 48,96,66,3,data,,Light harrows,2,Column 2,30,30.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-048,Table 48,96,66,4,data,,Seed drills,2,Column 2,30,30.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-048,Table 48,96,66,5,data,,Carts,2,Column 2,20,20.0,,False,False

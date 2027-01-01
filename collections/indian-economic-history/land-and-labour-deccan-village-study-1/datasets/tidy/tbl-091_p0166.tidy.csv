@@ -1,0 +1,37 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+land-and-labour-deccan-village-study-1,tbl-091,Table 91,166,134,1,data,,(1) Bajri and jowar grain (24 lbs. per rupee),2,Quantity required per annum.,"192 lbs. per month =2,304 lbs. per annum.",,lbs,False,True
+land-and-labour-deccan-village-study-1,tbl-091,Table 91,166,134,1,data,,(1) Bajri and jowar grain (24 lbs. per rupee),3,Value per annum. :: Rs.,96,96.0,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-091,Table 91,166,134,1,data,,(1) Bajri and jowar grain (24 lbs. per rupee),4,Value per annum. :: a.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-091,Table 91,166,134,1,data,,(1) Bajri and jowar grain (24 lbs. per rupee),5,Value per annum. :: p.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-091,Table 91,166,134,2,data,,(2) Rice (12 lbs. per rupee),2,Quantity required per annum.,48 lbs. per annum,,lbs,False,True
+land-and-labour-deccan-village-study-1,tbl-091,Table 91,166,134,2,data,,(2) Rice (12 lbs. per rupee),3,Value per annum. :: Rs.,4,4.0,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-091,Table 91,166,134,2,data,,(2) Rice (12 lbs. per rupee),4,Value per annum. :: a.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-091,Table 91,166,134,2,data,,(2) Rice (12 lbs. per rupee),5,Value per annum. :: p.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-091,Table 91,166,134,3,data,,(3) Pulses (16 lbs. per rupee),2,Quantity required per annum.,80 lbs. per annum,,lbs,False,True
+land-and-labour-deccan-village-study-1,tbl-091,Table 91,166,134,3,data,,(3) Pulses (16 lbs. per rupee),3,Value per annum. :: Rs.,5,5.0,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-091,Table 91,166,134,3,data,,(3) Pulses (16 lbs. per rupee),4,Value per annum. :: a.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-091,Table 91,166,134,3,data,,(3) Pulses (16 lbs. per rupee),5,Value per annum. :: p.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-091,Table 91,166,134,4,data,,(4) Wheat (12 lbs. per rupee),2,Quantity required per annum.,48 lbs. per annum,,lbs,False,True
+land-and-labour-deccan-village-study-1,tbl-091,Table 91,166,134,4,data,,(4) Wheat (12 lbs. per rupee),3,Value per annum. :: Rs.,4,4.0,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-091,Table 91,166,134,4,data,,(4) Wheat (12 lbs. per rupee),4,Value per annum. :: a.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-091,Table 91,166,134,4,data,,(4) Wheat (12 lbs. per rupee),5,Value per annum. :: p.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-091,Table 91,166,134,5,data,,(5) Gul (sugar) (10 lbs. per rupee),2,Quantity required per annum.,30 lbs. per annum,,lbs,False,True
+land-and-labour-deccan-village-study-1,tbl-091,Table 91,166,134,5,data,,(5) Gul (sugar) (10 lbs. per rupee),3,Value per annum. :: Rs.,3,3.0,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-091,Table 91,166,134,5,data,,(5) Gul (sugar) (10 lbs. per rupee),4,Value per annum. :: a.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-091,Table 91,166,134,5,data,,(5) Gul (sugar) (10 lbs. per rupee),5,Value per annum. :: p.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-091,Table 91,166,134,6,data,,(6) Salt (24 lbs. per rupee),2,Quantity required per annum.,48 lbs. per annum,,lbs,False,True
+land-and-labour-deccan-village-study-1,tbl-091,Table 91,166,134,6,data,,(6) Salt (24 lbs. per rupee),3,Value per annum. :: Rs.,2,2.0,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-091,Table 91,166,134,6,data,,(6) Salt (24 lbs. per rupee),4,Value per annum. :: a.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-091,Table 91,166,134,6,data,,(6) Salt (24 lbs. per rupee),5,Value per annum. :: p.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-091,Table 91,166,134,7,data,,(7) Chillies (6 lbs. per rupee),2,Quantity required per annum.,24 lbs. per annum,,lbs,False,True
+land-and-labour-deccan-village-study-1,tbl-091,Table 91,166,134,7,data,,(7) Chillies (6 lbs. per rupee),3,Value per annum. :: Rs.,4,4.0,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-091,Table 91,166,134,7,data,,(7) Chillies (6 lbs. per rupee),4,Value per annum. :: a.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-091,Table 91,166,134,7,data,,(7) Chillies (6 lbs. per rupee),5,Value per annum. :: p.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-091,Table 91,166,134,8,data,,"(8) Oil, spice, etc",2,Quantity required per annum.,..,,,True,True
+land-and-labour-deccan-village-study-1,tbl-091,Table 91,166,134,8,data,,"(8) Oil, spice, etc",3,Value per annum. :: Rs.,24,24.0,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-091,Table 91,166,134,8,data,,"(8) Oil, spice, etc",4,Value per annum. :: a.,8,8.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-091,Table 91,166,134,8,data,,"(8) Oil, spice, etc",5,Value per annum. :: p.,0,0.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-091,Table 91,166,134,9,total,,Row 9,2,Quantity required per annum.,Rs.,,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-091,Table 91,166,134,9,total,,Row 9,3,Value per annum. :: Rs.,142,142.0,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-091,Table 91,166,134,9,total,,Row 9,4,Value per annum. :: a.,8,8.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-091,Table 91,166,134,9,total,,Row 9,5,Value per annum. :: p.,0,0.0,,False,True

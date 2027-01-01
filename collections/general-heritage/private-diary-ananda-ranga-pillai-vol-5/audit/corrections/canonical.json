@@ -1,0 +1,126 @@
+{
+  "version": "correction-v2",
+  "book_id": "private-diary-ananda-ranga-pillai-vol-5",
+  "corrections": [
+    {
+      "correction_id": "wave2-2026-12-31-p0014-b0004",
+      "page_number": 14,
+      "block_id_hint": "p0014-b0004",
+      "anchor_text": "French fort at Ariyankuppam",
+      "op": "split_block",
+      "split_blocks": [
+        {
+          "type": "body",
+          "tagged_text": "Even when Boscawen had arrived, there were prodigious delays in beginning operations, due, so he declared, to the total absence of preparations before his arrival. He marched on August 8/19, and on the 11th/22nd encountered a party of French sepoys, who were driven from their entrenchments ; on the 13th/24th he attacked the French fort at Ariyankuppam<sup>1</sup> which was not taken until August 19/30 ; and it was not until August 30/September 10 that the English broke ground before Pondichery. They had wasted a month of precious time. Moreover when the attack was thus begun, the besiegers took up the worst possible position that could have been chosen, north-west of the town, where their trenches could not be cleared of water, and where the troops were worn out by harassing marches to convoy all the stores that had to be brought up from the ships to the camp. Ranga Pillai’s comment,"
+        },
+        {
+          "type": "footnote",
+          "note_label": "1",
+          "tagged_text": "<sup>1</sup> In regard to topographical detail, the reader is recommended to examine the plans in Nazelie’s <i>Dupleix et la Défense de Pondichéry</i>."
+        }
+      ],
+      "reviewer": "scan-audit:antigravity-wave2",
+      "note": "200-DPI scan v5_p0014_200.png recovers silently dropped footnote 1 (preserving printed spelling 'Nazelie’s').",
+      "created_at": "2026-12-31T06:45:00+00:00"
+    },
+    {
+      "correction_id": "wave2-2026-12-31-p0176-b0008",
+      "page_number": 176,
+      "block_id_hint": "p0176-b0008",
+      "anchor_text": "10th Âdi, Vibhava.",
+      "op": "set_text",
+      "replacement_tagged_text": "10<i>th Âdi, Vibhava,</i>",
+      "reviewer": "scan-audit:antigravity-wave2",
+      "note": "300-DPI crop v5_p0176_fn_300.png confirms trailing comma (not period) and omitted label 3.",
+      "created_at": "2026-12-31T06:45:00+00:00"
+    },
+    {
+      "correction_id": "wave2-2026-12-31-p0275-b0006",
+      "page_number": 275,
+      "block_id_hint": "p0275-b0006",
+      "anchor_text": "I.e., Boscawen (Collection Historique, p. 255).",
+      "op": "split_block",
+      "split_blocks": [
+        {
+          "type": "footnote",
+          "note_label": "1",
+          "tagged_text": "<sup>1</sup> I.e., Boscawen (<i>Collection Historique</i>, p. 255). This letter was in answer to one from La Touche offering to permit the removal of the bodies of two dead officers. ‘La Tour’ in the text should probably read ‘La Touche.’"
+        },
+        {
+          "type": "footnote",
+          "note_label": "2",
+          "tagged_text": "<sup>2</sup> Boscawen’s aid-de-camp, <i>ibid.</i>"
+        }
+      ],
+      "reviewer": "scan-audit:antigravity-wave2",
+      "note": "300-DPI crop v5_p0275_fn_300.png recovers silently dropped footnote 2 (preserving printed 'aid-de-camp').",
+      "created_at": "2026-12-31T06:45:00+00:00"
+    },
+    {
+      "correction_id": "wave2-2026-12-31-p0288-b0008",
+      "page_number": 288,
+      "block_id_hint": "p0288-b0008",
+      "anchor_text": "",
+      "op": "set_text",
+      "replacement_note_label": "1",
+      "replacement_tagged_text": "<sup>1</sup> The sanads occur in the <i>Country Correspondence</i>, 1748, p. 5; orders to assist the English were also obtained from Anwar-ud-dîn. <i>Ibid.</i>, p. 55. The sanads were sent out <sup>July 31</sup>⁄<sub>Aug. 11</sub>. <i>Ibid.</i>, p. 47.",
+      "reviewer": "scan-audit:antigravity-wave2",
+      "note": "300-DPI crop v5_p0288_bot_300.png recovers empty ink_crop-clipped footnote 1.",
+      "created_at": "2026-12-31T06:45:00+00:00"
+    },
+    {
+      "correction_id": "wave2-2026-12-31-p0372-b0008",
+      "page_number": 372,
+      "block_id_hint": "p0372-b0008",
+      "anchor_text": "Sunday, September 22.",
+      "op": "split_block",
+      "split_blocks": [
+        {
+          "type": "body",
+          "tagged_text": "<i>Sunday, September 22.</i><sup>1</sup>—When I went to the Governor this morning and salaamed, he asked when Chandâ Sâhib was coming, and whether his family had had any news of him. I said none had come. He then asked when it would rain. I replied, ‘As now it is very hot, soon there will be heavy rains and storms; then the English will depart and you will be joyful.’—‘I doubt that,’ he said. So I answered that it was certain to happen, or at any rate the English would have to retire before the end"
+        },
+        {
+          "type": "footnote",
+          "note_label": "1",
+          "tagged_text": "<sup>1</sup> 10<i>th Purattâsi, Vibhava.</i>"
+        }
+      ],
+      "reviewer": "scan-audit:antigravity-wave2",
+      "note": "300-DPI crop v5_p0372_fn_300.png recovers silently dropped footnote 1.",
+      "created_at": "2026-12-31T06:45:00+00:00"
+    },
+    {
+      "correction_id": "wave2-2026-12-31-p0386-b0005",
+      "page_number": 386,
+      "block_id_hint": "p0386-b0005",
+      "anchor_text": "north wind to-day people say",
+      "op": "split_block",
+      "split_blocks": [
+        {
+          "type": "body",
+          "tagged_text": "As there was a north wind to-day people say that if it rains as it did last night, the English army will depart. It is also said that the rain last night prevented our battery outside the walls from being manned, but that Europeans, sepoys and Coffrees will be ready to go to-night."
+        },
+        {
+          "type": "footnote",
+          "note_label": "1",
+          "tagged_text": "<sup>1</sup> It is not clear whether this passage should be understood literally or metaphorically. I suppose the latter."
+        }
+      ],
+      "reviewer": "scan-audit:antigravity-wave2",
+      "note": "300-DPI crop v5_p0386_fn_300.png recovers silently dropped footnote 1 (split from cp=F cn=F block p0386-b0005).",
+      "created_at": "2026-12-31T06:45:00+00:00"
+    },
+    {
+      "correction_id": "wave2-2026-12-31-p0409-b0006",
+      "page_number": 409,
+      "block_id_hint": "p0409-b0006",
+      "anchor_text": "",
+      "op": "set_text",
+      "replacement_note_label": "1",
+      "replacement_tagged_text": "<sup>1</sup> This by no means corroborates the account in the <i>Relation du Siége</i> which says that the ‘troupes noires’ were greatly encouraged by the rewards they received. (<i>Collection Historique</i>, p. 315.)",
+      "reviewer": "scan-audit:antigravity-wave2",
+      "note": "450-DPI crop micro_600_b.png recovers empty ink_crop-clipped footnote 1 (preserving printed acute in 'Siége').",
+      "created_at": "2026-12-31T06:45:00+00:00"
+    }
+  ]
+}

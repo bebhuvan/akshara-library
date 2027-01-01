@@ -1,0 +1,942 @@
+{
+  "version": "edition-manifest-v2",
+  "book_id": "land-and-labour-deccan-village-study-1",
+  "run_id": "s56-inkcrop-batch-v1",
+  "run_kind": "canonical",
+  "is_partial_pages": false,
+  "is_preview": false,
+  "collection": "indian-economic-history",
+  "edition_tier": "community",
+  "rubric_score": 97.3,
+  "cover_archetype": "survey_and_gazetteer",
+  "cover_palette": "Topographic Umber",
+  "edition_root": "library/indian-economic-history/land-and-labour-deccan-village-study-1",
+  "outputs": {
+    "book_ast": "library/indian-economic-history/land-and-labour-deccan-village-study-1/book_ast.json",
+    "rubric_score": "library/indian-economic-history/land-and-labour-deccan-village-study-1/rubric_score.json",
+    "editorial_note": "library/indian-economic-history/land-and-labour-deccan-village-study-1/EDITORIAL_NOTE.md",
+    "edition_report": "library/indian-economic-history/land-and-labour-deccan-village-study-1/EDITION_REPORT.md",
+    "proofing_briefing": "library/indian-economic-history/land-and-labour-deccan-village-study-1/PROOFING_BRIEFING.md",
+    "cover_svg": "library/indian-economic-history/land-and-labour-deccan-village-study-1/cover.svg",
+    "cover_webp": "library/indian-economic-history/land-and-labour-deccan-village-study-1/cover.webp",
+    "web_index": "library/indian-economic-history/land-and-labour-deccan-village-study-1/web/index.html",
+    "hugo_dir": "library/indian-economic-history/land-and-labour-deccan-village-study-1/web/hugo",
+    "hugo_manifest": "library/indian-economic-history/land-and-labour-deccan-village-study-1/web/hugo/hugo_manifest.json",
+    "epub3": "library/indian-economic-history/land-and-labour-deccan-village-study-1/epub/land-and-labour-deccan-village-study-1.epub",
+    "markdown": "library/indian-economic-history/land-and-labour-deccan-village-study-1/markdown/land-and-labour-deccan-village-study-1.md",
+    "tei_xml": "library/indian-economic-history/land-and-labour-deccan-village-study-1/tei/land-and-labour-deccan-village-study-1.tei.xml",
+    "print_source": "library/indian-economic-history/land-and-labour-deccan-village-study-1/print/land-and-labour-deccan-village-study-1.typ",
+    "pdf": "library/indian-economic-history/land-and-labour-deccan-village-study-1/print/land-and-labour-deccan-village-study-1.pdf",
+    "onepage_html": "library/indian-economic-history/land-and-labour-deccan-village-study-1/html/land-and-labour-deccan-village-study-1.html",
+    "datasets": "library/indian-economic-history/land-and-labour-deccan-village-study-1/datasets/tables_manifest.json",
+    "datapackage": "library/indian-economic-history/land-and-labour-deccan-village-study-1/datasets/datapackage.json"
+  },
+  "post_compile_validation": {
+    "ok": true,
+    "valid": true,
+    "edition_root": "library/indian-economic-history/land-and-labour-deccan-village-study-1",
+    "error_count": 0,
+    "errors": []
+  },
+  "taxonomy": {
+    "version": "taxonomy-v1",
+    "tier": {
+      "code": "community",
+      "label": "Community Edition",
+      "contract": "Complete, readable edition scoring 70+ with open validator review items linked to exact page scans in the Proofing Workbench."
+    },
+    "provenance_tags": [
+      {
+        "id": "reader:claude-sonnet-5-6",
+        "axis": "provenance",
+        "label": "Read: claude-sonnet-5-6",
+        "detail": "Models: claude-sonnet-5-6 (208/208 pp.) · reader_profile=tables"
+      },
+      {
+        "id": "source:jp2_originals",
+        "axis": "provenance",
+        "label": "Source: Camera JP2 Originals",
+        "detail": "sources/land-and-labour-deccan-village-study-1.originals.pdf"
+      },
+      {
+        "id": "audit:scan_triage",
+        "axis": "provenance",
+        "label": "Scan-Triaged: 50 fixes · 20 pp. checked",
+        "detail": "50 anchored emendation(s) applied; 20 machine re-read / scan-check page(s) in proof_ledger.json"
+      },
+      {
+        "id": "human:0pct",
+        "axis": "provenance",
+        "label": "Human Proofed: 0% (Machine + Scan-Crop Only)",
+        "detail": "0 of 208 extracted pages signed off by a human reviewer"
+      },
+      {
+        "id": "tables:arithmetic",
+        "axis": "provenance",
+        "label": "Tables: 32/33 Arithmetic-Checked",
+        "detail": "32 of 33 tables pass arithmetic & column checks; 13 printed compositor discrepancy(ies) confirmed on scan; 1 flagged for scan review"
+      }
+    ],
+    "diplomatic_and_script_tags": [
+      {
+        "id": "method:diplomatic",
+        "axis": "diplomatic",
+        "label": "Diplomatic Orthography",
+        "detail": "Preserves printed historical spelling, ligatures, and scan-confirmed compositor variants"
+      },
+      {
+        "id": "script:latin",
+        "axis": "diplomatic",
+        "label": "Script: Latin",
+        "detail": "Declared script: Latin"
+      },
+      {
+        "id": "script:devanagari",
+        "axis": "diplomatic",
+        "label": "Script: Devanagari",
+        "detail": "Declared script: Devanagari"
+      },
+      {
+        "id": "script:diacritics",
+        "axis": "diplomatic",
+        "label": "IAST / Diacritics",
+        "detail": "Contains accented Romanization and scholarly transliteration diacritics"
+      },
+      {
+        "id": "genre:statistical_ledger",
+        "axis": "diplomatic",
+        "label": "Statistical Ledger",
+        "detail": "Contains 119 structured historical tables exported to CSV"
+      },
+      {
+        "id": "apparatus:critical",
+        "axis": "diplomatic",
+        "label": "Critical Apparatus",
+        "detail": "Linked apparatus with 31 footnotes and 0 margin/shoulder notes"
+      }
+    ],
+    "archival_tags": {
+      "period_covered": "1913-1917",
+      "regions": [
+        "Deccan",
+        "Poona",
+        "Bombay Presidency"
+      ],
+      "subjects": [
+        "Village Survey",
+        "Land Fragmentation",
+        "Household Budgets",
+        "Rural Credit",
+        "Soils And Crops"
+      ],
+      "artifacts": [
+        "119 Statistical Tables",
+        "11 Archival Plates",
+        "31 Footnotes",
+        "Linked Index"
+      ]
+    }
+  },
+  "quality_summary": {
+    "readiness": {
+      "eligible_tier": "community",
+      "community_edition_ready": true,
+      "machine_checked_ready": false,
+      "source_certified_ready": false,
+      "critical_blockers": 0,
+      "open_hotspots": 7,
+      "extracted_page_count": 208,
+      "p1_proofed_page_count": 0,
+      "reread_page_count": 20,
+      "machine_reread_page_count": 20,
+      "human_verified_page_count": 0,
+      "two_person_verified_page_count": 0,
+      "unevidenced_stamp_count": 0,
+      "reread_pages": [
+        35,
+        64,
+        65,
+        71,
+        79,
+        88,
+        93,
+        96,
+        119,
+        123,
+        124,
+        132,
+        140,
+        142,
+        144,
+        156,
+        181,
+        187,
+        199,
+        215
+      ],
+      "human_verified_pages": [],
+      "stale_proof_page_count": 0,
+      "provenance_statement": "Automated reading (7 open review items); 20 of 208 pages had flagged passages re-read against the scan; no pages yet checked by a person."
+    },
+    "validation_summary": {
+      "critical": 0,
+      "review": 7,
+      "informational": 26,
+      "total": 33
+    },
+    "corrections": {
+      "applied": 50,
+      "unmatched": 0,
+      "details": [
+        {
+          "correction_id": "wave5-2026-12-31-p0011-b0004",
+          "page_number": 11,
+          "matched_block_id": "p0011-b0004",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "wave5-2026-12-31-p0013-b0007",
+          "page_number": 13,
+          "matched_block_id": "p0013-b0007",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "wave5-2026-12-31-p0021-b0003",
+          "page_number": 21,
+          "matched_block_id": "p0021-b0003",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "wave5-2026-12-31-p0031-b0001",
+          "page_number": 31,
+          "matched_block_id": "p0031-b0001",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "wave5-2026-12-31-p0031-b0002",
+          "page_number": 31,
+          "matched_block_id": "p0031-b0002",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "wave5-2026-12-31-p0035-b0004",
+          "page_number": 35,
+          "matched_block_id": "p0035-b0004",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "wave5-2026-12-31-p0035-b0007",
+          "page_number": 35,
+          "matched_block_id": "p0035-b0007",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "wave5-2026-12-31-p0036-b0002",
+          "page_number": 36,
+          "matched_block_id": "p0036-b0002",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "wave5-2026-12-31-p0038-b0011",
+          "page_number": 38,
+          "matched_block_id": "p0038-b0011",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "wave5-2026-12-31-p0049-b0003",
+          "page_number": 49,
+          "matched_block_id": "p0049-b0003",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "wave5-2026-12-31-p0050-b0018",
+          "page_number": 50,
+          "matched_block_id": "p0050-b0018",
+          "op": "set_cells",
+          "status": "applied"
+        },
+        {
+          "correction_id": "wave5-2026-12-31-p0051-b0006",
+          "page_number": 51,
+          "matched_block_id": "p0051-b0006",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "wave5-2026-12-31-p0055-b0003",
+          "page_number": 55,
+          "matched_block_id": "p0055-b0003",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "wave5-2026-12-31-p0055-b0004",
+          "page_number": 55,
+          "matched_block_id": "p0055-b0004",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "wave5-2026-12-31-p0055-b0006",
+          "page_number": 55,
+          "matched_block_id": "p0055-b0006",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "wave5-2026-12-31-p0056-b0004",
+          "page_number": 56,
+          "matched_block_id": "p0056-b0004",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "wave5-2026-12-31-p0059-b0008",
+          "page_number": 59,
+          "matched_block_id": "p0059-b0008",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "wave5-2026-12-31-p0064-b0005",
+          "page_number": 64,
+          "matched_block_id": "p0064-b0005",
+          "op": "set_cells",
+          "status": "applied"
+        },
+        {
+          "correction_id": "wave5-2026-12-31-p0064-b0006",
+          "page_number": 64,
+          "matched_block_id": "p0064-b0006",
+          "op": "set_cells",
+          "status": "applied"
+        },
+        {
+          "correction_id": "wave5-2026-12-31-p0064-b0007",
+          "page_number": 64,
+          "matched_block_id": "p0064-b0007",
+          "op": "set_cells",
+          "status": "applied"
+        },
+        {
+          "correction_id": "wave5-2026-12-31-p0064-b0008",
+          "page_number": 64,
+          "matched_block_id": "p0064-b0008",
+          "op": "set_cells",
+          "status": "applied"
+        },
+        {
+          "correction_id": "wave5-2026-12-31-p0064-b0009",
+          "page_number": 64,
+          "matched_block_id": "p0064-b0009",
+          "op": "set_cells",
+          "status": "applied"
+        },
+        {
+          "correction_id": "wave5-2026-12-31-p0064-b0010",
+          "page_number": 64,
+          "matched_block_id": "p0064-b0010",
+          "op": "set_cells",
+          "status": "applied"
+        },
+        {
+          "correction_id": "wave5-2026-12-31-p0064-b0011",
+          "page_number": 64,
+          "matched_block_id": "p0064-b0011",
+          "op": "set_cells",
+          "status": "applied"
+        },
+        {
+          "correction_id": "wave5-2026-12-31-p0064-b0015",
+          "page_number": 64,
+          "matched_block_id": "p0064-b0015",
+          "op": "set_cells",
+          "status": "applied"
+        },
+        {
+          "correction_id": "wave5-2026-12-31-p0064-b0016",
+          "page_number": 64,
+          "matched_block_id": "p0064-b0016",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "wave5-2026-12-31-p0066-b0003",
+          "page_number": 66,
+          "matched_block_id": "p0066-b0003",
+          "op": "set_cells",
+          "status": "applied"
+        },
+        {
+          "correction_id": "wave5-2026-12-31-p0066-b0004",
+          "page_number": 66,
+          "matched_block_id": "p0066-b0004",
+          "op": "set_cells",
+          "status": "applied"
+        },
+        {
+          "correction_id": "wave5-2026-12-31-p0071-b0002",
+          "page_number": 71,
+          "matched_block_id": "p0071-b0002",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "wave5-2026-12-31-p0079-b0003",
+          "page_number": 79,
+          "matched_block_id": "p0079-b0003",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "wave5-2026-12-31-p0082-b0003",
+          "page_number": 82,
+          "matched_block_id": "p0082-b0003",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "wave5-2026-12-31-p0088-b0009",
+          "page_number": 88,
+          "matched_block_id": "p0088-b0009",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "wave5-2026-12-31-p0095-b0003",
+          "page_number": 95,
+          "matched_block_id": "p0095-b0003",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "wave5-2026-12-31-p0095-b0006",
+          "page_number": 95,
+          "matched_block_id": "p0095-b0006",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "wave5-2026-12-31-p0097-b0012",
+          "page_number": 97,
+          "matched_block_id": "p0097-b0012",
+          "op": "set_cells",
+          "status": "applied"
+        },
+        {
+          "correction_id": "wave5-2026-12-31-p0102-b0003",
+          "page_number": 102,
+          "matched_block_id": "p0102-b0003",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "wave5-2026-12-31-p0110-b0005",
+          "page_number": 110,
+          "matched_block_id": "p0110-b0005",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "wave5-2026-12-31-p0116-b0012",
+          "page_number": 116,
+          "matched_block_id": "p0116-b0012",
+          "op": "set_cells",
+          "status": "applied"
+        },
+        {
+          "correction_id": "wave5-2026-12-31-p0124-b0004",
+          "page_number": 124,
+          "matched_block_id": "p0124-b0004",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "wave5-2026-12-31-p0124-b0006",
+          "page_number": 124,
+          "matched_block_id": "p0124-b0006",
+          "op": "set_cells",
+          "status": "applied"
+        },
+        {
+          "correction_id": "wave5-2026-12-31-p0151-b0007",
+          "page_number": 151,
+          "matched_block_id": "p0151-b0007",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "wave5-2026-12-31-p0160-b0003",
+          "page_number": 160,
+          "matched_block_id": "p0160-b0003",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "wave5-2026-12-31-p0164-b0004",
+          "page_number": 164,
+          "matched_block_id": "p0164-b0004",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "wave5-2026-12-31-p0165-b0016",
+          "page_number": 165,
+          "matched_block_id": "p0165-b0016",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "wave5-2026-12-31-p0168-b0011",
+          "page_number": 168,
+          "matched_block_id": "p0168-b0011",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "wave5-2026-12-31-p0174-b0013",
+          "page_number": 174,
+          "matched_block_id": "p0174-b0013",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "wave5-2026-12-31-p0187-b0003",
+          "page_number": 187,
+          "matched_block_id": "p0187-b0003",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "wave5-2026-12-31-p0190-b0003",
+          "page_number": 190,
+          "matched_block_id": "p0190-b0003",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "wave5-2026-12-31-p0197-b0003",
+          "page_number": 197,
+          "matched_block_id": "p0197-b0003",
+          "op": "set_text",
+          "status": "applied"
+        },
+        {
+          "correction_id": "wave5-2026-12-31-p0211-b0061",
+          "page_number": 211,
+          "matched_block_id": "p0211-b0061",
+          "op": "set_text",
+          "status": "applied"
+        }
+      ]
+    },
+    "review_items": [
+      {
+        "page_number": 35,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>o</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0035-b0009"
+      },
+      {
+        "page_number": 71,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>o</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0071-b0001"
+      },
+      {
+        "page_number": 79,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>o</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0079-b0002"
+      },
+      {
+        "page_number": 93,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>P</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0093-b0001"
+      },
+      {
+        "page_number": 93,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>To</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0093-b0001"
+      },
+      {
+        "page_number": 96,
+        "severity": "review",
+        "category": "unclear_ink_span",
+        "message": "Uncertain glyph reading marked <unclear>n</unclear>.",
+        "expected_action": "Check scan crop in Proofing UI and confirm or replace.",
+        "validator": "unclear_detector",
+        "block_id": "p0096-b0014"
+      },
+      {
+        "page_number": 140,
+        "severity": "review",
+        "category": "table_ragged_columns",
+        "message": "Table row p0140-b0005 expands to 4 columns vs. table body width 7 (even after accounting for colspan/rowspan).",
+        "expected_action": "Align header/body cell spans on scan so columns do not shift.",
+        "validator": "table_geometry",
+        "block_id": "p0140-b0005"
+      },
+      {
+        "page_number": 64,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'क' (U+0915 DEVANAGARI LETTER KA) appears only 1 time(s) in this book, here in '(सरकार'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0064-b0013"
+      },
+      {
+        "page_number": 64,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'ब' (U+092C DEVANAGARI LETTER BA) appears only 1 time(s) in this book, here in 'वाब)'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0064-b0013"
+      },
+      {
+        "page_number": 64,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'र' (U+0930 DEVANAGARI LETTER RA) appears only 2 time(s) in this book, here in '(सरकार'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0064-b0013"
+      },
+      {
+        "page_number": 64,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'व' (U+0935 DEVANAGARI LETTER VA) appears only 1 time(s) in this book, here in 'वाब)'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0064-b0013"
+      },
+      {
+        "page_number": 64,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'स' (U+0938 DEVANAGARI LETTER SA) appears only 1 time(s) in this book, here in '(सरकार'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0064-b0013"
+      },
+      {
+        "page_number": 64,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'ा' (U+093E DEVANAGARI VOWEL SIGN AA) appears only 2 time(s) in this book, here in '(सरकार'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0064-b0013"
+      },
+      {
+        "page_number": 64,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'ं' (U+0902 DEVANAGARI SIGN ANUSVARA) appears only 1 time(s) in this book, here in 'झुंडी)'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0064-b0015"
+      },
+      {
+        "page_number": 64,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'झ' (U+091D DEVANAGARI LETTER JHA) appears only 1 time(s) in this book, here in 'झुंडी)'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0064-b0015"
+      },
+      {
+        "page_number": 64,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'ड' (U+0921 DEVANAGARI LETTER DDA) appears only 1 time(s) in this book, here in 'झुंडी)'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0064-b0015"
+      },
+      {
+        "page_number": 64,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'ी' (U+0940 DEVANAGARI VOWEL SIGN II) appears only 1 time(s) in this book, here in 'झुंडी)'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0064-b0015"
+      },
+      {
+        "page_number": 64,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'ु' (U+0941 DEVANAGARI VOWEL SIGN U) appears only 1 time(s) in this book, here in 'झुंडी)'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0064-b0015"
+      },
+      {
+        "page_number": 65,
+        "severity": "informational",
+        "category": "table_compositor_arithmetic_variant",
+        "message": "Column 3 states total 95 but its 7 contributing cells sum to 94 (difference -1).",
+        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "table_arithmetic",
+        "block_id": "p0065-b0007"
+      },
+      {
+        "page_number": 65,
+        "severity": "informational",
+        "category": "table_compositor_arithmetic_variant",
+        "message": "Column 4 states total 7 but its 7 contributing cells sum to 23 (difference 16).",
+        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "table_arithmetic",
+        "block_id": "p0065-b0007"
+      },
+      {
+        "page_number": 88,
+        "severity": "informational",
+        "category": "script_character_confirmed",
+        "message": "Out-of-alphabet Latin character U+0227 LATIN SMALL LETTER A WITH DOT ABOVE.",
+        "expected_action": "Confirmed against scan as authentic printed glyph (preserved per AGENTS.md §D4).",
+        "validator": "script_validator",
+        "block_id": "p0088-b0009"
+      },
+      {
+        "page_number": 88,
+        "severity": "informational",
+        "category": "rare_character",
+        "message": "'ȧ' (U+0227 LATIN SMALL LETTER A WITH DOT ABOVE) appears only 1 time(s) in this book, here in 'Vȧsanvel'.",
+        "expected_action": "Look at the scan to confirm this character is printed; never change it automatically.",
+        "validator": "rare_characters",
+        "block_id": "p0088-b0009"
+      },
+      {
+        "page_number": 119,
+        "severity": "informational",
+        "category": "table_compositor_arithmetic_variant",
+        "message": "Compound Rs_a_p columns 2..4 state a total of Rs. 14-7-0, but the 9 contributing rows sum to Rs. 14-2-0.",
+        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "table_arithmetic",
+        "block_id": "p0119-b0018"
+      },
+      {
+        "page_number": 123,
+        "severity": "informational",
+        "category": "table_compositor_arithmetic_variant",
+        "message": "Column 3 states total 8 but its 1 contributing cells sum to 0 (difference -8).",
+        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "table_arithmetic",
+        "block_id": "p0123-b0007"
+      },
+      {
+        "page_number": 132,
+        "severity": "informational",
+        "category": "table_compositor_arithmetic_variant",
+        "message": "Compound Rs_a_p columns 2..4 state a total of Rs. 6-0-0, but the 6 contributing rows sum to Rs. 6-6-0.",
+        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "table_arithmetic",
+        "block_id": "p0132-b0014"
+      },
+      {
+        "page_number": 132,
+        "severity": "informational",
+        "category": "table_compositor_arithmetic_variant",
+        "message": "Compound Rs_a_p columns 5..7 state a total of Rs. 5-0-0, but the 4 contributing rows sum to Rs. 3-0-0.",
+        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "table_arithmetic",
+        "block_id": "p0132-b0014"
+      },
+      {
+        "page_number": 142,
+        "severity": "informational",
+        "category": "table_compositor_arithmetic_variant",
+        "message": "Column 2 states total 485 but its 11 contributing cells sum to 484 (difference -1).",
+        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "table_arithmetic",
+        "block_id": "p0142-b0020"
+      },
+      {
+        "page_number": 142,
+        "severity": "informational",
+        "category": "table_compositor_arithmetic_variant",
+        "message": "Column 3 states total 4 but its 11 contributing cells sum to 20 (difference 16).",
+        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "table_arithmetic",
+        "block_id": "p0142-b0020"
+      },
+      {
+        "page_number": 142,
+        "severity": "informational",
+        "category": "table_compositor_arithmetic_variant",
+        "message": "Column 5 states total 418 but its 11 contributing cells sum to 417 (difference -1).",
+        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "table_arithmetic",
+        "block_id": "p0142-b0020"
+      },
+      {
+        "page_number": 142,
+        "severity": "informational",
+        "category": "table_compositor_arithmetic_variant",
+        "message": "Column 6 states total 4 but its 11 contributing cells sum to 20 (difference 16).",
+        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "table_arithmetic",
+        "block_id": "p0142-b0020"
+      },
+      {
+        "page_number": 144,
+        "severity": "informational",
+        "category": "table_compositor_arithmetic_variant",
+        "message": "Compound Rs_a_p columns 6..8 state a total of Rs. 11823-8-0, but the 11 contributing rows sum to Rs. 11773-8-0.",
+        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "table_arithmetic",
+        "block_id": "p0144-b0018"
+      },
+      {
+        "page_number": 199,
+        "severity": "informational",
+        "category": "table_compositor_arithmetic_variant",
+        "message": "Column 4 states total 6 but its 2 contributing cells sum to 15 (difference 9).",
+        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "table_arithmetic",
+        "block_id": "p0199-b0009"
+      },
+      {
+        "page_number": 199,
+        "severity": "informational",
+        "category": "table_compositor_arithmetic_variant",
+        "message": "Column 5 states total 5 but its 2 contributing cells sum to 15 (difference 10).",
+        "expected_action": "Confirmed against scan as original compositor arithmetic discrepancy (preserved per AGENTS.md §D4).",
+        "validator": "table_arithmetic",
+        "block_id": "p0199-b0009"
+      }
+    ],
+    "taxonomy": {
+      "version": "taxonomy-v1",
+      "tier": {
+        "code": "community",
+        "label": "Community Edition",
+        "contract": "Complete, readable edition scoring 70+ with open validator review items linked to exact page scans in the Proofing Workbench."
+      },
+      "provenance_tags": [
+        {
+          "id": "reader:claude-sonnet-5-6",
+          "axis": "provenance",
+          "label": "Read: claude-sonnet-5-6",
+          "detail": "Models: claude-sonnet-5-6 (208/208 pp.) · reader_profile=tables"
+        },
+        {
+          "id": "source:jp2_originals",
+          "axis": "provenance",
+          "label": "Source: Camera JP2 Originals",
+          "detail": "sources/land-and-labour-deccan-village-study-1.originals.pdf"
+        },
+        {
+          "id": "audit:scan_triage",
+          "axis": "provenance",
+          "label": "Scan-Triaged: 50 fixes · 20 pp. checked",
+          "detail": "50 anchored emendation(s) applied; 20 machine re-read / scan-check page(s) in proof_ledger.json"
+        },
+        {
+          "id": "human:0pct",
+          "axis": "provenance",
+          "label": "Human Proofed: 0% (Machine + Scan-Crop Only)",
+          "detail": "0 of 208 extracted pages signed off by a human reviewer"
+        },
+        {
+          "id": "tables:arithmetic",
+          "axis": "provenance",
+          "label": "Tables: 32/33 Arithmetic-Checked",
+          "detail": "32 of 33 tables pass arithmetic & column checks; 13 printed compositor discrepancy(ies) confirmed on scan; 1 flagged for scan review"
+        }
+      ],
+      "diplomatic_and_script_tags": [
+        {
+          "id": "method:diplomatic",
+          "axis": "diplomatic",
+          "label": "Diplomatic Orthography",
+          "detail": "Preserves printed historical spelling, ligatures, and scan-confirmed compositor variants"
+        },
+        {
+          "id": "script:latin",
+          "axis": "diplomatic",
+          "label": "Script: Latin",
+          "detail": "Declared script: Latin"
+        },
+        {
+          "id": "script:devanagari",
+          "axis": "diplomatic",
+          "label": "Script: Devanagari",
+          "detail": "Declared script: Devanagari"
+        },
+        {
+          "id": "script:diacritics",
+          "axis": "diplomatic",
+          "label": "IAST / Diacritics",
+          "detail": "Contains accented Romanization and scholarly transliteration diacritics"
+        },
+        {
+          "id": "genre:statistical_ledger",
+          "axis": "diplomatic",
+          "label": "Statistical Ledger",
+          "detail": "Contains 119 structured historical tables exported to CSV"
+        },
+        {
+          "id": "apparatus:critical",
+          "axis": "diplomatic",
+          "label": "Critical Apparatus",
+          "detail": "Linked apparatus with 31 footnotes and 0 margin/shoulder notes"
+        }
+      ],
+      "archival_tags": {
+        "period_covered": "1913-1917",
+        "regions": [
+          "Deccan",
+          "Poona",
+          "Bombay Presidency"
+        ],
+        "subjects": [
+          "Village Survey",
+          "Land Fragmentation",
+          "Household Budgets",
+          "Rural Credit",
+          "Soils And Crops"
+        ],
+        "artifacts": [
+          "119 Statistical Tables",
+          "11 Archival Plates",
+          "31 Footnotes",
+          "Linked Index"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+land-and-labour-deccan-village-study-1,tbl-050,Table 50,99,69,1,data,,1885-86,2,Column 2,720,720.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-050,Table 50,99,69,1,data,,1885-86,3,Column 3,acres.,,acres,False,False
+land-and-labour-deccan-village-study-1,tbl-050,Table 50,99,69,2,data,,1891-92,2,Column 2,686,686.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-050,Table 50,99,69,2,data,,1891-92,3,Column 3,„,,acres,False,False
+land-and-labour-deccan-village-study-1,tbl-050,Table 50,99,69,3,data,,1894-95,2,Column 2,604,604.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-050,Table 50,99,69,3,data,,1894-95,3,Column 3,„,,acres,False,False
+land-and-labour-deccan-village-study-1,tbl-050,Table 50,99,69,4,data,,1900-01,2,Column 2,671,671.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-050,Table 50,99,69,4,data,,1900-01,3,Column 3,„,,acres,False,False
+land-and-labour-deccan-village-study-1,tbl-050,Table 50,99,69,5,data,,1905-06,2,Column 2,749,749.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-050,Table 50,99,69,5,data,,1905-06,3,Column 3,„,,acres,False,False
+land-and-labour-deccan-village-study-1,tbl-050,Table 50,99,69,6,data,,1913-14,2,Column 2,809,809.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-050,Table 50,99,69,6,data,,1913-14,3,Column 3,„,,acres,False,False
+land-and-labour-deccan-village-study-1,tbl-050,Table 50,99,69,7,data,,1914-15,2,Column 2,672,672.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-050,Table 50,99,69,7,data,,1914-15,3,Column 3,„,,acres,False,False
+land-and-labour-deccan-village-study-1,tbl-050,Table 50,99,69,8,data,,1915-16,2,Column 2,482,482.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-050,Table 50,99,69,8,data,,1915-16,3,Column 3,„,,acres,False,False

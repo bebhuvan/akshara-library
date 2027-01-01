@@ -1,0 +1,49 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+land-and-labour-deccan-village-study-1,tbl-083,Table 83,156,124,1,data,,Marathas,2,No. of families.,93,93.0,count,False,False
+land-and-labour-deccan-village-study-1,tbl-083,Table 83,156,124,1,data,,Marathas,3,Total population.,459,459.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-083,Table 83,156,124,1,data,,Marathas,4,Men.,159,159.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-083,Table 83,156,124,1,data,,Marathas,5,Women.,161,161.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-083,Table 83,156,124,1,data,,Marathas,6,Boys.,76,76.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-083,Table 83,156,124,1,data,,Marathas,7,Girls.,63,63.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-083,Table 83,156,124,2,data,,Sonars (goldsmiths),2,No. of families.,1,1.0,count,False,False
+land-and-labour-deccan-village-study-1,tbl-083,Table 83,156,124,2,data,,Sonars (goldsmiths),3,Total population.,3,3.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-083,Table 83,156,124,2,data,,Sonars (goldsmiths),4,Men.,1,1.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-083,Table 83,156,124,2,data,,Sonars (goldsmiths),5,Women.,2,2.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-083,Table 83,156,124,2,data,,Sonars (goldsmiths),6,Boys.,..,,,True,False
+land-and-labour-deccan-village-study-1,tbl-083,Table 83,156,124,2,data,,Sonars (goldsmiths),7,Girls.,..,,,True,False
+land-and-labour-deccan-village-study-1,tbl-083,Table 83,156,124,3,data,,Sutars (carpenters),2,No. of families.,1,1.0,count,False,False
+land-and-labour-deccan-village-study-1,tbl-083,Table 83,156,124,3,data,,Sutars (carpenters),3,Total population.,3,3.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-083,Table 83,156,124,3,data,,Sutars (carpenters),4,Men.,1,1.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-083,Table 83,156,124,3,data,,Sutars (carpenters),5,Women.,1,1.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-083,Table 83,156,124,3,data,,Sutars (carpenters),6,Boys.,1,1.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-083,Table 83,156,124,3,data,,Sutars (carpenters),7,Girls.,..,,,True,False
+land-and-labour-deccan-village-study-1,tbl-083,Table 83,156,124,4,data,,Ramoshis,2,No. of families.,1,1.0,count,False,False
+land-and-labour-deccan-village-study-1,tbl-083,Table 83,156,124,4,data,,Ramoshis,3,Total population.,11,11.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-083,Table 83,156,124,4,data,,Ramoshis,4,Men.,3,3.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-083,Table 83,156,124,4,data,,Ramoshis,5,Women.,5,5.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-083,Table 83,156,124,4,data,,Ramoshis,6,Boys.,2,2.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-083,Table 83,156,124,4,data,,Ramoshis,7,Girls.,1,1.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-083,Table 83,156,124,5,data,,Chambhars,2,No. of families.,1,1.0,count,False,False
+land-and-labour-deccan-village-study-1,tbl-083,Table 83,156,124,5,data,,Chambhars,3,Total population.,6,6.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-083,Table 83,156,124,5,data,,Chambhars,4,Men.,1,1.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-083,Table 83,156,124,5,data,,Chambhars,5,Women.,3,3.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-083,Table 83,156,124,5,data,,Chambhars,6,Boys.,1,1.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-083,Table 83,156,124,5,data,,Chambhars,7,Girls.,1,1.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-083,Table 83,156,124,6,data,,Mahars,2,No. of families.,10,10.0,count,False,False
+land-and-labour-deccan-village-study-1,tbl-083,Table 83,156,124,6,data,,Mahars,3,Total population.,50,50.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-083,Table 83,156,124,6,data,,Mahars,4,Men.,16,16.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-083,Table 83,156,124,6,data,,Mahars,5,Women.,20,20.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-083,Table 83,156,124,6,data,,Mahars,6,Boys.,8,8.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-083,Table 83,156,124,6,data,,Mahars,7,Girls.,6,6.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-083,Table 83,156,124,7,data,,Mangs,2,No. of families.,3,3.0,count,False,False
+land-and-labour-deccan-village-study-1,tbl-083,Table 83,156,124,7,data,,Mangs,3,Total population.,20,20.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-083,Table 83,156,124,7,data,,Mangs,4,Men.,12,12.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-083,Table 83,156,124,7,data,,Mangs,5,Women.,7,7.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-083,Table 83,156,124,7,data,,Mangs,6,Boys.,..,,,True,False
+land-and-labour-deccan-village-study-1,tbl-083,Table 83,156,124,7,data,,Mangs,7,Girls.,1,1.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-083,Table 83,156,124,8,data,,Mohamedans,2,No. of families.,1,1.0,count,False,False
+land-and-labour-deccan-village-study-1,tbl-083,Table 83,156,124,8,data,,Mohamedans,3,Total population.,4,4.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-083,Table 83,156,124,8,data,,Mohamedans,4,Men.,2,2.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-083,Table 83,156,124,8,data,,Mohamedans,5,Women.,1,1.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-083,Table 83,156,124,8,data,,Mohamedans,6,Boys.,..,,,True,False
+land-and-labour-deccan-village-study-1,tbl-083,Table 83,156,124,8,data,,Mohamedans,7,Girls.,1,1.0,,False,False

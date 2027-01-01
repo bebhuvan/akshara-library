@@ -1,0 +1,13 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+land-and-labour-deccan-village-study-1,tbl-086,Table 86,161,129,1,subtotal,,Total income of 103 families,2,Column 2,Rs.,,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-086,Table 86,161,129,1,subtotal,,Total income of 103 families,3,Column 3,"21,450",21450.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-086,Table 86,161,129,1,subtotal,,Total income of 103 families,4,Column 4,per annum.,,,False,True
+land-and-labour-deccan-village-study-1,tbl-086,Table 86,161,129,2,data,,Income from fruit trees and babul,2,Column 2,Rs.,,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-086,Table 86,161,129,2,data,,Income from fruit trees and babul,3,Column 3,409,409.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-086,Table 86,161,129,2,data,,Income from fruit trees and babul,4,Column 4,per annum.,,,False,True
+land-and-labour-deccan-village-study-1,tbl-086,Table 86,161,129,3,data,,Income from sale of dung cakes,2,Column 2,Rs.,,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-086,Table 86,161,129,3,data,,Income from sale of dung cakes,3,Column 3,600,600.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-086,Table 86,161,129,3,data,,Income from sale of dung cakes,4,Column 4,per annum.,,,False,True
+land-and-labour-deccan-village-study-1,tbl-086,Table 86,161,129,4,total,,Total,2,Column 2,Rs.,,Rs,False,True
+land-and-labour-deccan-village-study-1,tbl-086,Table 86,161,129,4,total,,Total,3,Column 3,"22,459",22459.0,,False,True
+land-and-labour-deccan-village-study-1,tbl-086,Table 86,161,129,4,total,,Total,4,Column 4,,,,True,True

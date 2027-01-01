@@ -1,0 +1,20 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+land-and-labour-deccan-village-study-1,tbl-056,Table 56,105,75,1,data,,Bajri and jowar,2,Column 2,98,98.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-056,Table 56,105,75,2,data,,Jowar and jowar,2,Column 2,60,60.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-056,Table 56,105,75,3,data,,Bajri and fallow,2,Column 2,50,50.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-056,Table 56,105,75,4,data,,Bajri and bajri,2,Column 2,42,42.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-056,Table 56,105,75,5,data,,Carrots and bajri,2,Column 2,42,42.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-056,Table 56,105,75,6,data,,Carrots and jowar,2,Column 2,36,36.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-056,Table 56,105,75,7,data,,Wheat and jowar,2,Column 2,32,32.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-056,Table 56,105,75,9,data,Jowar and wheat,Jowar and niger seed,2,Column 2,20,20.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-056,Table 56,105,75,10,data,Jowar and wheat,Jowar and fallow,2,Column 2,20,20.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-056,Table 56,105,75,11,data,Jowar and wheat,Jowar and carrots,2,Column 2,18,18.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-056,Table 56,105,75,12,data,Jowar and wheat,Bajri and groundnut ; groundnut and bajri,2,Column 2,18,18.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-056,Table 56,105,75,13,data,Jowar and wheat,Peas and jowar,2,Column 2,16,16.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-056,Table 56,105,75,14,data,Jowar and wheat,Bajri and wheat,2,Column 2,15,15.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-056,Table 56,105,75,15,data,Jowar and wheat,Wheat and gram,2,Column 2,12,12.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-056,Table 56,105,75,16,data,Jowar and wheat,Groundnut and jowar,2,Column 2,12,12.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-056,Table 56,105,75,17,data,Jowar and wheat,Bajri and carrots,2,Column 2,8,8.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-056,Table 56,105,75,18,data,Jowar and wheat,Carrots and wheat,2,Column 2,8,8.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-056,Table 56,105,75,19,data,Jowar and wheat,Jowar and groundnut,2,Column 2,6,6.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-056,Table 56,105,75,20,data,Jowar and wheat,Carrots and gram,2,Column 2,6,6.0,,False,False

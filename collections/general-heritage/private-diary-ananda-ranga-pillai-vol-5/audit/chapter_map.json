@@ -1,0 +1,14 @@
+{
+  "sections": [
+    {"kind": "frontmatter", "title": "Frontmatter", "start_page": 1, "end_page": 6, "start_block_id": "p0001-b0001", "end_block_id": "p0005-b0009"},
+    {"kind": "introduction", "title": "Introduction to Volume V", "start_page": 7, "end_page": 23, "start_block_id": "p0007-b0001", "end_block_id": "p0023-b0006"},
+    {"kind": "chapter", "title": "April 1748", "start_page": 25, "end_page": 49, "start_block_id": "p0025-b0001", "end_block_id": "p0049-b0006"},
+    {"kind": "chapter", "title": "May 1748", "start_page": 50, "end_page": 58, "start_block_id": "p0050-b0004", "end_block_id": "p0058-b0007"},
+    {"kind": "chapter", "title": "June 1748", "start_page": 59, "end_page": 114, "start_block_id": "p0059-b0004", "end_block_id": "p0114-b0005"},
+    {"kind": "chapter", "title": "July 1748", "start_page": 115, "end_page": 192, "start_block_id": "p0115-b0004", "end_block_id": "p0192-b0004"},
+    {"kind": "chapter", "title": "August 1748", "start_page": 193, "end_page": 308, "start_block_id": "p0193-b0004", "end_block_id": "p0308-b0006"},
+    {"kind": "chapter", "title": "September 1748", "start_page": 309, "end_page": 391, "start_block_id": "p0309-b0004", "end_block_id": "p0391-b0007"},
+    {"kind": "chapter", "title": "October 1748", "start_page": 392, "end_page": 479, "start_block_id": "p0392-b0004", "end_block_id": "p0479-b0004"},
+    {"kind": "index", "title": "Nominal Index", "start_page": 481, "end_page": 499, "start_block_id": "p0481-b0002", "end_block_id": "p0499-b0039"}
+  ]
+}

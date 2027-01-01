@@ -1,0 +1,34 @@
+[book]
+book_id = "private-diary-ananda-ranga-pillai-vol-1"
+title = "The Private Diary of Ananda Ranga Pillai, Vol. I"
+subtitle = "Dubash to Joseph Fran\u00e7ois Dupleix: A Record of Matters Political, Historical, Social, and Personal, from 1736 to 1761"
+authors = ["Ananda Ranga Pillai", "J. Frederick Price", "K. Rangachari"]
+publication_year = 1904
+imprint = "Madras: Government Press"
+cover_archetype = "court_and_chronicle"
+collection = "general-heritage"
+language = "en"
+declared_scripts = ["Latin"]
+active_run_id = "s56-inkcrop-batch-v1"
+
+[source]
+archive_id = "privatediaryofan01ananuoft"
+source_pdf = "sources/private-diary-ananda-ranga-pillai-vol-1.originals.pdf"
+source_pdf_sha256 = "526eed44c08572641da3f50b870ca029188b2a02d7104f886990cb15377992bc"
+
+[taxonomy]
+period_covered = "1736-1746"
+regions = ["Pondicherry", "Carnatic", "Madras", "South India"]
+subjects = ["diaries", "french_india", "colonial_history", "trade_and_currency", "carnatic_wars"]
+
+[extraction]
+# Heavy Hunterian/Madras diacritics (incl. K͟h/G͟h U+035F), margin notes, and dual-currency tables.
+reader_profile = "transliteration"
+primary_provider = "anthropic"
+primary_model = "claude-sonnet-5-6:ink_crop"
+thinking_level = "medium"
+enable_context_cache = false
+allow_fallback_models = false
+dual_witness_on_tables = false
+blind_totals_strip_on_tables = false
+enable_continuation_arbiter = false

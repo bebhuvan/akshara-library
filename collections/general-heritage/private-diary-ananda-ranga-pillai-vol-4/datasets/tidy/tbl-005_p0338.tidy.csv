@@ -1,0 +1,5 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+private-diary-ananda-ranga-pillai-vol-4,tbl-005,Table 5,338,316,1,data,,Pâdirikuppam Châvadi to Tiruppâppuliyûr,2,Column 2,1⅓,1.333333,,False,False
+private-diary-ananda-ranga-pillai-vol-4,tbl-005,Table 5,338,316,1,data,,Pâdirikuppam Châvadi to Tiruppâppuliyûr,3,Column 3,miles.,,,False,False
+private-diary-ananda-ranga-pillai-vol-4,tbl-005,Table 5,338,316,2,data,,Tiruppâppuliyûr to Fort St. David,2,Column 2,2,2.0,,False,False
+private-diary-ananda-ranga-pillai-vol-4,tbl-005,Table 5,338,316,2,data,,Tiruppâppuliyûr to Fort St. David,3,Column 3,„,,,False,False

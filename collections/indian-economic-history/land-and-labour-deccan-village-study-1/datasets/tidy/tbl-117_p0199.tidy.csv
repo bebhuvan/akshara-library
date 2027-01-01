@@ -1,0 +1,13 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+land-and-labour-deccan-village-study-1,tbl-117,Table 117,199,167,1,data,,Gross revenue,2,Column 2,Rs.,,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-117,Table 117,199,167,1,data,,Gross revenue,3,Column 3,"1,024",1024.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-117,Table 117,199,167,1,data,,Gross revenue,4,Column 4,11,11.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-117,Table 117,199,167,1,data,,Gross revenue,5,Column 5,4,4.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-117,Table 117,199,167,2,data,,Expenses,2,Column 2,Rs.,,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-117,Table 117,199,167,2,data,,Expenses,3,Column 3,311,311.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-117,Table 117,199,167,2,data,,Expenses,4,Column 4,4,4.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-117,Table 117,199,167,2,data,,Expenses,5,Column 5,11,11.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-117,Table 117,199,167,3,total,,Balance of nett revenue,2,Column 2,Rs.,,Rs,False,False
+land-and-labour-deccan-village-study-1,tbl-117,Table 117,199,167,3,total,,Balance of nett revenue,3,Column 3,713,713.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-117,Table 117,199,167,3,total,,Balance of nett revenue,4,Column 4,6,6.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-117,Table 117,199,167,3,total,,Balance of nett revenue,5,Column 5,5,5.0,,False,False

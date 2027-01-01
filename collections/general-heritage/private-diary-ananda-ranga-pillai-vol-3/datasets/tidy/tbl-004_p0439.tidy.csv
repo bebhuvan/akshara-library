@@ -1,0 +1,5 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+private-diary-ananda-ranga-pillai-vol-3,tbl-004,Table 4,439,393,1,data,,6,2,Column 2,Parcels of broad-cloth,,,False,False
+private-diary-ananda-ranga-pillai-vol-3,tbl-004,Table 4,439,393,1,data,,6,3,Column 3,...,,,True,False
+private-diary-ananda-ranga-pillai-vol-3,tbl-004,Table 4,439,393,2,data,,Row 2,2,Column 2,"Cash sent to the chobdars, &c., Rs. 1,000",,Rs,False,False
+private-diary-ananda-ranga-pillai-vol-3,tbl-004,Table 4,439,393,2,data,,Row 2,3,Column 3,...,,,True,False

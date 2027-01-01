@@ -1,0 +1,7 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+land-and-labour-deccan-village-study-1,tbl-032,Table 32,67,43,1,data,,Number with more than 30 acres of land,2,Column 2,12,12.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-032,Table 32,67,43,2,data,,Number with 20 to 30 acres of land,2,Column 2,6,6.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-032,Table 32,67,43,3,data,,Number below 20 acres,2,Column 2,1,1.0,,False,False
+land-and-labour-deccan-village-study-1,tbl-032,Table 32,67,43,4,data,,Largest individual holding,2,Column 2,74 acres.,,acres,False,False
+land-and-labour-deccan-village-study-1,tbl-032,Table 32,67,43,5,data,,Smallest individual holding,2,Column 2,7 acres.,,acres,False,False
+land-and-labour-deccan-village-study-1,tbl-032,Table 32,67,43,6,summary,,Average size of holding,2,Column 2,40 acres.,,acres,False,False

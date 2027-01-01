@@ -1,0 +1,6 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+land-and-labour-deccan-village-study-1,tbl-005,Table 5,37,13,1,data,,Organic matter (by direct determination),2,Column 2,0.82%,0.82,%,False,False
+land-and-labour-deccan-village-study-1,tbl-005,Table 5,37,13,2,data,,Nitrogen,2,Column 2,0.05%,0.05,%,False,False
+land-and-labour-deccan-village-study-1,tbl-005,Table 5,37,13,3,data,,Phosphoric acid (P2 O5),2,Column 2,0.11%,0.11,%,False,False
+land-and-labour-deccan-village-study-1,tbl-005,Table 5,37,13,4,data,,Potash (K2 O),2,Column 2,0.93%,0.93,%,False,False
+land-and-labour-deccan-village-study-1,tbl-005,Table 5,37,13,5,data,,Lime (Ca O),2,Column 2,0.80%,0.8,%,False,False

@@ -1,0 +1,187 @@
+{
+  "version": "scan-check-v1",
+  "book_id": "private-diary-ananda-ranga-pillai-vol-5",
+  "check_id": "scan-check-2026-12-31-wave2",
+  "base_run_id": "s56-inkcrop-batch-v1",
+  "reviewer": "scan-audit:antigravity-wave2",
+  "checked_at": "2026-12-31T06:45:00+00:00",
+  "method": "Blind 130/200/300/450/600-DPI camera-scan crops inspected against 1917 Madras Government Press ink.",
+  "checks": [
+    {
+      "page_number": 1,
+      "block_id": "p0001-b0001",
+      "category": "orthographic_diacritic_drift",
+      "token": "Ananda",
+      "verdict": "printed_as_read",
+      "note": "130-DPI cover scan v5_p0001_130.png confirms unaccented 'Ananda'."
+    },
+    {
+      "page_number": 5,
+      "block_id": "p0005-b0001",
+      "category": "orthographic_diacritic_drift",
+      "token": "ANANDA",
+      "verdict": "printed_as_read",
+      "note": "130-DPI title page v5_fm_p0005.png confirms unaccented 'ANANDA'."
+    },
+    {
+      "page_number": 14,
+      "block_id": "p0014-b0004-s1",
+      "category": "orthographic_diacritic_drift",
+      "token": "Ariyankuppam",
+      "verdict": "printed_as_read",
+      "note": "200-DPI scan v5_p0014_200.png confirms unaccented 'Ariyankuppam' in Introduction."
+    },
+    {
+      "page_number": 15,
+      "block_id": "p0015-b0005",
+      "category": "orthographic_diacritic_drift",
+      "token": "Iswaran",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v5_sheet_a_300.png confirms unaccented 'Iswaran Temple'."
+    },
+    {
+      "page_number": 19,
+      "block_id": "p0019-b0003",
+      "category": "orthographic_diacritic_drift",
+      "token": "Villiyanallur/Valudavur/Nizam",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v5_sheet_a_300.png confirms unaccented Introduction prose."
+    },
+    {
+      "page_number": 20,
+      "block_id": "p0020-b0003",
+      "category": "orthographic_diacritic_drift",
+      "token": "Nizam",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v5_sheet_a_300.png confirms unaccented Introduction prose."
+    },
+    {
+      "page_number": 20,
+      "block_id": "p0020-b0004",
+      "category": "orthographic_diacritic_drift",
+      "token": "Satara",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v5_sheet_a_300.png confirms unaccented 'Satara'."
+    },
+    {
+      "page_number": 21,
+      "block_id": "p0021-b0003",
+      "category": "orthographic_diacritic_drift",
+      "token": "Nawab",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v5_sheet_a_300.png confirms unaccented 'Nawab'."
+    },
+    {
+      "page_number": 22,
+      "block_id": "p0022-b0003",
+      "category": "orthographic_diacritic_drift",
+      "token": "Nizam/Nawab/Nawabs/Murtaza",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v5_sheet_b_300.png confirms unaccented Introduction prose."
+    },
+    {
+      "page_number": 87,
+      "block_id": "p0087-b0004",
+      "category": "orthographic_diacritic_drift",
+      "token": "Nayakkan",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v5_sheet_b_300.png confirms unaccented 'Akkal Nayakkan’s'."
+    },
+    {
+      "page_number": 133,
+      "block_id": "p0133-b0004",
+      "category": "footnote_marker_mismatch",
+      "token": "1",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v5_p0133_fn_300.png confirms compositor omitted label '1' before '28th Âni, Vibhava.'."
+    },
+    {
+      "page_number": 133,
+      "block_id": "p0133-b0006",
+      "category": "unlabelled_footnote",
+      "token": "28th Âni",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v5_p0133_fn_300.png confirms footnote literally omits printed label '1'."
+    },
+    {
+      "page_number": 175,
+      "block_id": "p0175-b0005",
+      "category": "rare_character",
+      "token": "’Ābd-ul-hamîd",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v5_sheet_c_300.png confirms flat macron bar over 'A' in '’Ābd-ul-hamîd'."
+    },
+    {
+      "page_number": 176,
+      "block_id": "p0176-b0005",
+      "category": "footnote_marker_mismatch",
+      "token": "3",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v5_p0176_fn_300.png confirms compositor omitted label '3' before '10th Âdi, Vibhava,'."
+    },
+    {
+      "page_number": 176,
+      "block_id": "p0176-b0008",
+      "category": "unlabelled_footnote",
+      "token": "10th Âdi",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v5_p0176_fn_300.png confirms footnote literally omits printed label '3' and ends with comma."
+    },
+    {
+      "page_number": 198,
+      "block_id": "p0198-b0008",
+      "category": "orthographic_diacritic_drift",
+      "token": "Siege",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v5_sheet_b_300.png confirms unaccented 'Siege of Pondichery'."
+    },
+    {
+      "page_number": 206,
+      "block_id": "p0206-b0005",
+      "category": "rare_character",
+      "token": "Ántanan",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v5_sheet_c_300.png confirms mark/speck above 'A' in second 'Vallûr Ántanan'."
+    },
+    {
+      "page_number": 224,
+      "block_id": "p0224-b0007",
+      "category": "orthographic_diacritic_drift",
+      "token": "Avani",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v5_p0224_bot_300.png confirms unaccented '3rd Avani, Vibhava.'."
+    },
+    {
+      "page_number": 262,
+      "block_id": "p0262-b0007",
+      "category": "rare_character",
+      "token": "Ávani",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop missed_fn_bands_300.png confirms acute 'Á' in '11th Ávani, Vibhava.'."
+    },
+    {
+      "page_number": 348,
+      "block_id": "p0348-b0007",
+      "category": "unlabelled_footnote",
+      "token": "30th Âvani",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v5_p0348_bot_300.png confirms footnote '30th Âvani, Vibhava.' literally omits printed label '1'."
+    },
+    {
+      "page_number": 450,
+      "block_id": "p0450-b0004",
+      "category": "orthographic_diacritic_drift",
+      "token": "Sadasiva",
+      "verdict": "printed_as_read",
+      "note": "300-DPI crop v5_sheet_b_300.png confirms unaccented 'Sadasiva Ayyan'."
+    },
+    {
+      "page_number": 489,
+      "block_id": "p0489-b0040",
+      "category": "rare_character",
+      "token": "Lenōir",
+      "verdict": "printed_as_read",
+      "note": "600-DPI crop exact_600_words.png confirms flat macron bar over 'o' in 'Lenōir, M.'."
+    }
+  ]
+}

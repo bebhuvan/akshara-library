@@ -1,0 +1,17 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+private-diary-ananda-ranga-pillai-vol-4,tbl-001,Table 1,71,49,3,data,"Broad-cloth, green, 4 rolls",8 rolls,2,Column 2,160,160.0,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-001,Table 1,71,49,3,data,"Broad-cloth, green, 4 rolls",8 rolls,3,Column 3,pagodas.,,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-001,Table 1,71,49,4,data,"Broad-cloth, green, 4 rolls","Cloth of gold, 10 yards at 18 pagodas",2,Column 2,180,180.0,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-001,Table 1,71,49,4,data,"Broad-cloth, green, 4 rolls","Cloth of gold, 10 yards at 18 pagodas",3,Column 3,„,,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-001,Table 1,71,49,5,data,"Broad-cloth, green, 4 rolls","Red velvet, 20 yards",2,Column 2,80,80.0,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-001,Table 1,71,49,5,data,"Broad-cloth, green, 4 rolls","Red velvet, 20 yards",3,Column 3,„,,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-001,Table 1,71,49,6,data,"Broad-cloth, green, 4 rolls","Gold galloon, 2 marcs",2,Column 2,28,28.0,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-001,Table 1,71,49,6,data,"Broad-cloth, green, 4 rolls","Gold galloon, 2 marcs",3,Column 3,„,,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-001,Table 1,71,49,7,data,"Broad-cloth, green, 4 rolls","Silver ditto, 1 marc",2,Column 2,12,12.0,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-001,Table 1,71,49,7,data,"Broad-cloth, green, 4 rolls","Silver ditto, 1 marc",3,Column 3,„,,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-001,Table 1,71,49,8,data,"Broad-cloth, green, 4 rolls","Sugar-candy (instead of Hungary and Imperial waters), 1 pound",2,Column 2,2,2.0,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-001,Table 1,71,49,8,data,"Broad-cloth, green, 4 rolls","Sugar-candy (instead of Hungary and Imperial waters), 1 pound",3,Column 3,„,,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-001,Table 1,71,49,9,data,"Broad-cloth, green, 4 rolls",One large mirror,2,Column 2,10,10.0,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-001,Table 1,71,49,9,data,"Broad-cloth, green, 4 rolls",One large mirror,3,Column 3,„,,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-001,Table 1,71,49,10,total,,Total,2,Column 2,472,472.0,,False,True
+private-diary-ananda-ranga-pillai-vol-4,tbl-001,Table 1,71,49,10,total,,Total,3,Column 3,pagodas.,,,False,True

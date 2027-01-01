@@ -1,0 +1,10 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+land-and-labour-deccan-village-study-1,tbl-057,Table 57,110,80,1,data,,Highest quality seed,2,(1) Purity of seed.,100 per cent. purity.,,%,False,False
+land-and-labour-deccan-village-study-1,tbl-057,Table 57,110,80,2,data,,Lowest quality seed,2,(1) Purity of seed.,92 per cent. purity.,,%,False,False
+land-and-labour-deccan-village-study-1,tbl-057,Table 57,110,80,3,summary,,Average purity of seed,2,(1) Purity of seed.,98.2 per cent.,98.2,%,False,False
+land-and-labour-deccan-village-study-1,tbl-057,Table 57,110,80,5,data,(2) Germinating power of seed,Highest quality seed,2,(1) Purity of seed.,94 per cent. germination.,,%,False,False
+land-and-labour-deccan-village-study-1,tbl-057,Table 57,110,80,6,data,(2) Germinating power of seed,Lowest quality seed,2,(1) Purity of seed.,59 per cent. germination.,,%,False,False
+land-and-labour-deccan-village-study-1,tbl-057,Table 57,110,80,7,summary,,Average germination of seed,2,(1) Purity of seed.,84.6 per cent.,84.6,%,False,False
+land-and-labour-deccan-village-study-1,tbl-057,Table 57,110,80,9,data,(3) Proportion of useful seed,Highest quality seed,2,(1) Purity of seed.,93.2 per cent. good,,%,False,False
+land-and-labour-deccan-village-study-1,tbl-057,Table 57,110,80,10,data,(3) Proportion of useful seed,Lowest quality seed,2,(1) Purity of seed.,54.2 per cent. good,,%,False,False
+land-and-labour-deccan-village-study-1,tbl-057,Table 57,110,80,11,summary,,Average sample contained,2,(1) Purity of seed.,83.1 per cent. good seed.,,%,False,False

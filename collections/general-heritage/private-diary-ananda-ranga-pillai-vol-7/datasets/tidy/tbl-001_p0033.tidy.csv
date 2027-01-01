@@ -1,0 +1,34 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+private-diary-ananda-ranga-pillai-vol-7,tbl-001,ERRATA.,33,xxv,1,data,,3,2,Line,30,30.0,,False,False
+private-diary-ananda-ranga-pillai-vol-7,tbl-001,ERRATA.,33,xxv,1,data,,3,3,For,became,,,False,False
+private-diary-ananda-ranga-pillai-vol-7,tbl-001,ERRATA.,33,xxv,1,data,,3,4,Read,become,,,False,False
+private-diary-ananda-ranga-pillai-vol-7,tbl-001,ERRATA.,33,xxv,2,data,,67,2,Line,...,,,True,False
+private-diary-ananda-ranga-pillai-vol-7,tbl-001,ERRATA.,33,xxv,2,data,,67,3,For,"Page No, 76",,,False,False
+private-diary-ananda-ranga-pillai-vol-7,tbl-001,ERRATA.,33,xxv,2,data,,67,4,Read,Page No. 67,,,False,False
+private-diary-ananda-ranga-pillai-vol-7,tbl-001,ERRATA.,33,xxv,3,data,,84,2,Line,Note 1,,,False,False
+private-diary-ananda-ranga-pillai-vol-7,tbl-001,ERRATA.,33,xxv,3,data,,84,3,For,no tapparent,,,False,False
+private-diary-ananda-ranga-pillai-vol-7,tbl-001,ERRATA.,33,xxv,3,data,,84,4,Read,not apparent,,,False,False
+private-diary-ananda-ranga-pillai-vol-7,tbl-001,ERRATA.,33,xxv,4,data,,130,2,Line,...,,,True,False
+private-diary-ananda-ranga-pillai-vol-7,tbl-001,ERRATA.,33,xxv,4,data,,130,3,For,"Page No, 301",,,False,False
+private-diary-ananda-ranga-pillai-vol-7,tbl-001,ERRATA.,33,xxv,4,data,,130,4,Read,Page No. 130,,,False,False
+private-diary-ananda-ranga-pillai-vol-7,tbl-001,ERRATA.,33,xxv,5,data,,250,2,Line,26,26.0,,False,False
+private-diary-ananda-ranga-pillai-vol-7,tbl-001,ERRATA.,33,xxv,5,data,,250,3,For,Jang,,,False,False
+private-diary-ananda-ranga-pillai-vol-7,tbl-001,ERRATA.,33,xxv,5,data,,250,4,Read,Khân,,,False,False
+private-diary-ananda-ranga-pillai-vol-7,tbl-001,ERRATA.,33,xxv,6,data,,263,2,Line,8,8.0,,False,False
+private-diary-ananda-ranga-pillai-vol-7,tbl-001,ERRATA.,33,xxv,6,data,,263,3,For,Maratha,,,False,False
+private-diary-ananda-ranga-pillai-vol-7,tbl-001,ERRATA.,33,xxv,6,data,,263,4,Read,Marathi,,,False,False
+private-diary-ananda-ranga-pillai-vol-7,tbl-001,ERRATA.,33,xxv,7,data,,269,2,Line,16,16.0,,False,False
+private-diary-ananda-ranga-pillai-vol-7,tbl-001,ERRATA.,33,xxv,7,data,,269,3,For,Choultry’,,,False,False
+private-diary-ananda-ranga-pillai-vol-7,tbl-001,ERRATA.,33,xxv,7,data,,269,4,Read,"Choultry,",,,False,False
+private-diary-ananda-ranga-pillai-vol-7,tbl-001,ERRATA.,33,xxv,8,data,,288,2,Line,17,17.0,,False,False
+private-diary-ananda-ranga-pillai-vol-7,tbl-001,ERRATA.,33,xxv,8,data,,288,3,For,’Alî,,,False,False
+private-diary-ananda-ranga-pillai-vol-7,tbl-001,ERRATA.,33,xxv,8,data,,288,4,Read,‘’Alî,,,False,False
+private-diary-ananda-ranga-pillai-vol-7,tbl-001,ERRATA.,33,xxv,9,data,,295,2,Line,15,15.0,,False,False
+private-diary-ananda-ranga-pillai-vol-7,tbl-001,ERRATA.,33,xxv,9,data,,295,3,For,hree,,,False,False
+private-diary-ananda-ranga-pillai-vol-7,tbl-001,ERRATA.,33,xxv,9,data,,295,4,Read,three,,,False,False
+private-diary-ananda-ranga-pillai-vol-7,tbl-001,ERRATA.,33,xxv,10,data,,335,2,Line,...,,,True,False
+private-diary-ananda-ranga-pillai-vol-7,tbl-001,ERRATA.,33,xxv,10,data,,335,3,For,Page No. 533,,,False,False
+private-diary-ananda-ranga-pillai-vol-7,tbl-001,ERRATA.,33,xxv,10,data,,335,4,Read,Page No. 335,,,False,False
+private-diary-ananda-ranga-pillai-vol-7,tbl-001,ERRATA.,33,xxv,11,data,,417,2,Line,14,14.0,,False,False
+private-diary-ananda-ranga-pillai-vol-7,tbl-001,ERRATA.,33,xxv,11,data,,417,3,For,of me,,,False,False
+private-diary-ananda-ranga-pillai-vol-7,tbl-001,ERRATA.,33,xxv,11,data,,417,4,Read,me of,,,False,False

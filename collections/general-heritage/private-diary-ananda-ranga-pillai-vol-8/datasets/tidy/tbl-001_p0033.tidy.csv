@@ -1,0 +1,10 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+private-diary-ananda-ranga-pillai-vol-8,tbl-001,ERRATA.,33,xxvii,1,data,,15,2,Line,"3, note 1",,,False,False
+private-diary-ananda-ranga-pillai-vol-8,tbl-001,ERRATA.,33,xxvii,1,data,,15,3,For,II,,,False,False
+private-diary-ananda-ranga-pillai-vol-8,tbl-001,ERRATA.,33,xxvii,1,data,,15,4,Read,Il,,,False,False
+private-diary-ananda-ranga-pillai-vol-8,tbl-001,ERRATA.,33,xxvii,2,data,,139,2,Line,"1, note 1",,,False,False
+private-diary-ananda-ranga-pillai-vol-8,tbl-001,ERRATA.,33,xxvii,2,data,,139,3,For,Montaron,,,False,False
+private-diary-ananda-ranga-pillai-vol-8,tbl-001,ERRATA.,33,xxvii,2,data,,139,4,Read,Montaran,,,False,False
+private-diary-ananda-ranga-pillai-vol-8,tbl-001,ERRATA.,33,xxvii,3,data,,233,2,Line,6,6.0,,False,False
+private-diary-ananda-ranga-pillai-vol-8,tbl-001,ERRATA.,33,xxvii,3,data,,233,3,For,Bourgogue,,,False,False
+private-diary-ananda-ranga-pillai-vol-8,tbl-001,ERRATA.,33,xxvii,3,data,,233,4,Read,Bourgogne,,,False,False

@@ -1,0 +1,253 @@
+{
+  "version": "correction-v2",
+  "book_id": "private-diary-ananda-ranga-pillai-vol-8",
+  "corrections": [
+    {
+      "correction_id": "wave3-2026-12-31-p0045-b0008",
+      "page_number": 45,
+      "block_id_hint": "p0045-b0008",
+      "anchor_text": "Gingens took Vriddhachalam on May 23/June 3",
+      "op": "split_block",
+      "split_blocks": [
+        {
+          "type": "footnote",
+          "note_label": "2",
+          "tagged_text": "<sup>2</sup> Gingens took Vriddhachalam on May 23/June 3. It had been garrisoned for Chandâ Sâhib. Orme, <i>History</i>, Vol. I, p. 171, and Extraordinary Occurrences, May 27, 1751."
+        },
+        {
+          "type": "footnote",
+          "note_label": "3",
+          "tagged_text": "<sup>3</sup> <i>i.e.</i>, disturb the collection of the revenues."
+        }
+      ],
+      "reviewer": "scan-audit:antigravity-wave3",
+      "note": "300-DPI crop v8_p0045_crop300.png recovers silently dropped footnote 3.",
+      "created_at": "2026-12-31T10:15:00+00:00"
+    },
+    {
+      "correction_id": "wave3-2026-12-31-p0070-b0005",
+      "page_number": 70,
+      "block_id_hint": "p0070-b0005",
+      "anchor_text": "",
+      "op": "set_text",
+      "replacement_note_label": "1",
+      "replacement_tagged_text": "<sup>1</sup> Saunders’ letter to Chandâ Sâhib dated August 3/14, and Chandâ Sâhib’s answer received August 20/31 occur in the <i>Country Correspondence</i>, <i>1751</i>, pp. 51 and 52. They substantially agree with the version in the text.",
+      "reviewer": "scan-audit:antigravity-wave3",
+      "note": "300-DPI crop v8_p0070_crop300.png recovers empty ink_crop-clipped footnote 1.",
+      "created_at": "2026-12-31T10:15:00+00:00"
+    },
+    {
+      "correction_id": "wave3-2026-12-31-p0070-b0006",
+      "page_number": 70,
+      "block_id_hint": "p0070-b0006",
+      "anchor_text": "",
+      "op": "drop_residue",
+      "reviewer": "scan-audit:antigravity-wave3",
+      "note": "Duplicate empty ink_crop footnote stub on p. 70 (only fn 1 exists on scan v8_p0070_crop300.png).",
+      "created_at": "2026-12-31T10:15:00+00:00"
+    },
+    {
+      "correction_id": "wave3-2026-12-31-p0075-b0006",
+      "page_number": 75,
+      "block_id_hint": "p0075-b0006",
+      "anchor_text": "",
+      "op": "set_text",
+      "replacement_note_label": "1",
+      "replacement_tagged_text": "<sup>1</sup> As Morâri Râo joined Muhammad ’Alî, we may conclude he offered better terms.",
+      "reviewer": "scan-audit:antigravity-wave3",
+      "note": "300-DPI crop v8_p0075_crop300.png recovers empty ink_crop-clipped footnote 1.",
+      "created_at": "2026-12-31T10:15:00+00:00"
+    },
+    {
+      "correction_id": "wave3-2026-12-31-p0075-b0007",
+      "page_number": 75,
+      "block_id_hint": "p0075-b0007",
+      "anchor_text": "",
+      "op": "set_text",
+      "replacement_note_label": "2",
+      "replacement_tagged_text": "<sup>2</sup> When Gentil was at Aurangabad, the French officers were accommodated in a house which was separated from the Nawâb’s palace only by gardens, Gentil, <i>Mémoires sur l’Indoustan</i>, p. 63.",
+      "reviewer": "scan-audit:antigravity-wave3",
+      "note": "300-DPI crop v8_p0075_crop300.png recovers empty ink_crop-clipped footnote 2.",
+      "created_at": "2026-12-31T10:15:00+00:00"
+    },
+    {
+      "correction_id": "wave3-2026-12-31-p0089-b0007",
+      "page_number": 89,
+      "block_id_hint": "p0089-b0007",
+      "anchor_text": "reached Conjeeveram and tied",
+      "op": "split_block",
+      "split_blocks": [
+        {
+          "type": "body",
+          "tagged_text": "Muhî-ud-dîn Sâhib has received a letter from Conjeeveram saying that the English have reached Conjeeveram and tied <i>tôranams</i>"
+        },
+        {
+          "type": "footnote",
+          "note_label": "1",
+          "tagged_text": "<sup>1</sup> <i>30th Âvani, Prajôtpatti.</i>"
+        }
+      ],
+      "reviewer": "scan-audit:antigravity-wave3",
+      "note": "300-DPI crop v8_p0089_crop300.png recovers silently dropped footnote 1.",
+      "created_at": "2026-12-31T10:15:00+00:00"
+    },
+    {
+      "correction_id": "wave3-2026-12-31-p0166-b0009",
+      "page_number": 166,
+      "block_id_hint": "p0166-b0009",
+      "anchor_text": "villages in the Valudâvûr country",
+      "op": "split_block",
+      "split_blocks": [
+        {
+          "type": "footnote",
+          "note_label": "3",
+          "tagged_text": "<sup>3</sup> <i>i.e.</i>, the villages in the Valudâvûr country, granted to Dupleix as a jaghir, and which he enjoyed until this region was occupied by the English under Coote."
+        },
+        {
+          "type": "footnote",
+          "note_label": "4",
+          "tagged_text": "<sup>4</sup> <i>30th Âni, Ângîrasa.</i>"
+        }
+      ],
+      "reviewer": "scan-audit:antigravity-wave3",
+      "note": "300-DPI crop v8_p0166_crop300.png recovers silently dropped footnote 4.",
+      "created_at": "2026-12-31T10:15:00+00:00"
+    },
+    {
+      "correction_id": "wave3-2026-12-31-p0197-b0005",
+      "page_number": 197,
+      "block_id_hint": "p0197-b0005",
+      "anchor_text": "Mr. Kinneer, the commander of Muhammad",
+      "op": "set_text",
+      "replacement_tagged_text": "The Governor sent for me this evening and asked [the news]. I said there was some. ‘What is it?’ he asked. I replied, ‘At nine o’clock this morning, Mr. Kinneer, the commander of Muhammad ’Alî Khân’s troops, who was wounded in the thigh, and Monichan<sup>1</sup>, who was slightly wounded in the shoulder and severely in the leg, reached Fort St. David in palankins. They visited Mr. Boddam, the Governor, and then went to the hospital to have their wounds dressed. Forty or fifty wounded men also arrived, escorted by a few soldiers and sepoys. When Mr. Kinneer visited the Governor in spite of his wounds, 21 guns were fired to make people think a victory had been won. A Europe ship arrived with 50 soldiers and sailed for Madras next day. A new Governor is to be appointed at Madras. Muhammad ’Alî Khân’s beaten army is returning to Tiruviti whither Muhammad ’Alî Khân is also going. He is now halting at Tirubhâskharanallûr, on the banks of the",
+      "reviewer": "scan-audit:antigravity-wave3",
+      "note": "180-DPI scan v8_p0197_full.png recovers truncated lower half of body prose (suspected_text_omission).",
+      "created_at": "2026-12-31T10:15:00+00:00"
+    },
+    {
+      "correction_id": "wave3-2026-12-31-p0252-b0007",
+      "page_number": 252,
+      "block_id_hint": "p0252-b0007",
+      "anchor_text": "This was the occasion when Clive’s uniformed troops",
+      "op": "split_block",
+      "split_blocks": [
+        {
+          "type": "footnote",
+          "note_label": "1",
+          "tagged_text": "<sup>1</sup> This was the occasion when Clive’s unformed troops ran away with such discreditable alacrity. See Orme, <i>History</i>, I. 261."
+        },
+        {
+          "type": "footnote",
+          "note_label": "2",
+          "tagged_text": "<sup>2</sup> Both Dupleix and Clive (<i>French Correspondence</i>, <i>loc. cit.</i>, and Hill, <i>Catalogue of the Orme MSS.</i>, p. 221) mention Saint-Germain as commander of the troops at Chingleput. But the summons to surrender that place was addressed to Melon. In default of better information, I suggest that Melon was the Civil Commandant, and Saint-Germain, the Commander of the troops. Renault de St. Germain (son of the Company’s servant who surrendered Chandernagore in 1757) was a Lieutenant of 1750."
+        },
+        {
+          "type": "footnote",
+          "note_label": "3",
+          "tagged_text": "<sup>3</sup> At this time the French do not seem to have appointed European officers to their sepoys. The commission in question was probably similar to that granted by the English to Yûsuf Khân in 1754."
+        },
+        {
+          "type": "footnote",
+          "note_label": "4",
+          "tagged_text": "<sup>4</sup> <i>8th Purattâsi, Ângîrasa,</i>"
+        }
+      ],
+      "reviewer": "scan-audit:antigravity-wave3",
+      "note": "180-DPI scan v8_p0252_full.png fixes 'uniformed'->'unformed' and recovers truncated fn 1 plus dropped fns 2–4 (fn 4 preserves printed trailing comma).",
+      "created_at": "2026-12-31T10:15:00+00:00"
+    },
+    {
+      "correction_id": "wave3-2026-12-31-p0304-b0006",
+      "page_number": 304,
+      "block_id_hint": "p0304-b0006",
+      "anchor_text": "Friday, December 29.",
+      "op": "split_block",
+      "split_blocks": [
+        {
+          "type": "body",
+          "tagged_text": "<i>Friday, December 29.</i><sup>1</sup>—I hear that the following news, 18 days old, has been received by Nâganna Nâyakkan, Gôvardhana Dâs’s gumastah, from Salabat Jang’s camp :—When Salabat Jang was about to march to settle the Carnatic, Bhâji Râo asked why he should go thither, and offered to send his own army. When Salabat Jang persisted, Bhâji Râo replied that Ghâzi-ud-dîn Khân had granted him the Carnatic, and, desiring him to confirm the grant, proposed that he himself should march to settle it, while Salabat Jang proceeded to Aurangabad. Salabat Jang could not oppose his words, so he marched with his army towards Aurangabad and halted at Avasippudigâi, while Bhâji Râo encamped at Aminabad, six kos from Avasippudigâi. Bhâji Râo’s younger brother, Raghunâtha Râo, and"
+        },
+        {
+          "type": "footnote",
+          "note_label": "1",
+          "tagged_text": "<sup>1</sup> <i>18th Mârgali, Ângîrasa.</i>"
+        }
+      ],
+      "reviewer": "scan-audit:antigravity-wave3",
+      "note": "180-DPI scan v8_p0304_full.png and 600-DPI crop v8_p0304_fn1_600.png recover truncated lower half of body prose and dropped fn 1 (suspected_text_omission).",
+      "created_at": "2026-12-31T10:15:00+00:00"
+    },
+    {
+      "correction_id": "wave3-2026-12-31-p0325-b0007",
+      "page_number": 325,
+      "block_id_hint": "p0325-b0007",
+      "anchor_text": "When Bussy went to Masulipatam",
+      "op": "split_block",
+      "split_blocks": [
+        {
+          "type": "footnote",
+          "note_label": "1",
+          "tagged_text": "<sup>1</sup> When Bussy went to Masulipatam, on account of ill health, he left Goupil in command. For the beginning of this intrigue to get rid of the French, see a curious report from a spy in English service <i>ap. Country Correspondence</i>, 1753, p. 66."
+        },
+        {
+          "type": "footnote",
+          "note_label": "2",
+          "tagged_text": "<sup>2</sup> <i>18th Panguni, Ângîrasa.</i>"
+        },
+        {
+          "type": "footnote",
+          "note_label": "3",
+          "tagged_text": "<sup>3</sup> <i>21st Panguni, Ângîrasa.</i>"
+        }
+      ],
+      "reviewer": "scan-audit:antigravity-wave3",
+      "note": "300-DPI crop v8_p0325_crop300.png recovers silently dropped footnotes 2–3.",
+      "created_at": "2026-12-31T10:15:00+00:00"
+    },
+    {
+      "correction_id": "wave3-2026-12-31-p0376-b0007",
+      "page_number": 376,
+      "block_id_hint": "p0376-b0007",
+      "anchor_text": "",
+      "op": "set_text",
+      "replacement_note_label": "1",
+      "replacement_tagged_text": "<sup>1</sup> The <i>Anson</i> was an English Company’s ship taken off Bombay in 1747 by two French privateers. See Vol. IV, p. 176 and n. <i>supra</i>. She had been employed subsequently in ‘ voyages de l ’Inde en l ’ Inde,’ and that is why, I suppose, Dupleix calls her a country ship.",
+      "reviewer": "scan-audit:antigravity-wave3",
+      "note": "300-DPI crop v8_p0376_crop300.png recovers empty ink_crop-clipped footnote 1 (preserving literal apostrophe spacing).",
+      "created_at": "2026-12-31T10:15:00+00:00"
+    },
+    {
+      "correction_id": "wave3-2026-12-31-p0376-b0008",
+      "page_number": 376,
+      "block_id_hint": "p0376-b0008",
+      "anchor_text": "",
+      "op": "drop_residue",
+      "reviewer": "scan-audit:antigravity-wave3",
+      "note": "Duplicate empty ink_crop footnote stub on p. 376 (only fn 1 exists on scan v8_p0376_crop300.png).",
+      "created_at": "2026-12-31T10:15:00+00:00"
+    },
+    {
+      "correction_id": "wave3-2026-12-31-p0402-b0006",
+      "page_number": 402,
+      "block_id_hint": "p0402-b0006",
+      "anchor_text": "",
+      "op": "set_text",
+      "replacement_note_label": "1",
+      "replacement_tagged_text": "<sup>1</sup> This is the action of June 26, called by Orme the Battle of the Golden Rock, which was brought on by Astruc’s seizing the Faqîr’s Rock (or Golden Rock). The Tamil name is literally Ass’s Rock.",
+      "reviewer": "scan-audit:antigravity-wave3",
+      "note": "300-DPI crop v8_p0402_crop300.png recovers empty ink_crop-clipped footnote 1.",
+      "created_at": "2026-12-31T10:15:00+00:00"
+    },
+    {
+      "correction_id": "wave3-2026-12-31-p0424-b0006",
+      "page_number": 424,
+      "block_id_hint": "p0424-b0006",
+      "anchor_text": "21st Ádi, [Srímukha].",
+      "op": "set_text",
+      "replacement_tagged_text": "<sup>1</sup> <i>21st Ádi</i>, [<i>Srîmukha</i>].",
+      "reviewer": "scan-audit:antigravity-wave3",
+      "note": "600-DPI crop v8_p0424_srimukha_600.png confirms circumflex 'î' in '[Srîmukha]' (while preserving literal acute 'Á' in 'Ádi').",
+      "created_at": "2026-12-31T10:15:00+00:00"
+    }
+  ]
+}
